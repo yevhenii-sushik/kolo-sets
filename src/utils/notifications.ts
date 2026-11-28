@@ -1,26 +1,8 @@
 import { APP_TITLE } from './pageMeta';
+import type { ReminderPrefs } from '../prefs/learning';
 
-const REMINDER_KEY = 'kolo_reminder_v1';
-
-export interface ReminderSettings {
-  enabled: boolean;
-  hour: number;
-  minute: number;
-}
-
-export const DEFAULT_REMINDER: ReminderSettings = { enabled: false, hour: 20, minute: 0 };
-
-export const getReminderSettings = (): ReminderSettings => {
-  try {
-    return JSON.parse(localStorage.getItem(REMINDER_KEY) ?? 'null') ?? DEFAULT_REMINDER;
-  } catch {
-    return DEFAULT_REMINDER;
-  }
-};
-
-export const saveReminderSettings = (s: ReminderSettings): void => {
-  localStorage.setItem(REMINDER_KEY, JSON.stringify(s));
-};
+// Время и включение напоминания — в аккаунте (src/prefs/learning.ts); планирует ReminderScheduler в App
+export type ReminderSettings = ReminderPrefs;
 
 export type NotificationAccess = NotificationPermission | 'unsupported';
 
@@ -48,7 +30,7 @@ export const cancelReminder = (): void => {
 
 // dueCount считаем колбэком В МОМЕНТ срабатывания (а не при планировании),
 // иначе число протухает за часы ожидания таймера. Геттер регистрирует
-// ReminderScheduler в App; SettingsPage может перепланировать, не зная о нём.
+// ReminderScheduler в App.
 let dueCountGetter: () => number = () => 0;
 
 export const registerDueCountGetter = (fn: () => number): void => {

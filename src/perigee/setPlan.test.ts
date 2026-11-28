@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { Card } from "../types";
 import { daysToStart, setPlan } from "./setPlan";
-import { parseDailyNew } from "./prefs";
+import { DEFAULT_PREFS, resolvePrefs } from "../prefs/learning";
 
 const NOW = new Date(2026, 10, 15, 12);
 const day = (offset: number) => new Date(2026, 10, 15 + offset, 12);
@@ -45,11 +45,9 @@ describe("daysToStart", () => {
 });
 
 describe("темп новых слов", () => {
-  it("только 5, 12 или 20; иначе по умолчанию 12", () => {
-    expect(parseDailyNew("5")).toBe(5);
-    expect(parseDailyNew("20")).toBe(20);
-    expect(parseDailyNew("7")).toBe(12);
-    expect(parseDailyNew(null)).toBe(12);
-    expect(parseDailyNew("abc")).toBe(12);
+  // Разбор настроек — src/prefs/learning.test.ts; здесь — что темп по умолчанию тот же, что у плана сессии
+  it("по умолчанию 12", () => {
+    expect(DEFAULT_PREFS.dailyNew).toBe(12);
+    expect(resolvePrefs({}, {}).dailyNew).toBe(12);
   });
 });

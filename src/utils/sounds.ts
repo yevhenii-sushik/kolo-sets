@@ -1,4 +1,5 @@
 import { KnowledgeLevel } from "../types";
+import { deviceSoundEnabled } from "../prefs/learning";
 
 // Звуковые эффекты: файлы public/sounds/<id>.mp3 собирает scripts/sounds/synth.py (там же README с высотами
 // и громкостью). Играем через один общий AudioContext: каждый файл декодируется один раз, высота меняется
@@ -63,15 +64,8 @@ export const RATING_PITCH: Record<KnowledgeLevel, number> = {
   [KnowledgeLevel.KNOW]: semitones(2),
 };
 
-// Настройка в localStorage (ключ указан в политике cookies)
-export const getSoundEnabled = (): boolean => {
-  const saved = localStorage.getItem("soundEnabled");
-  return saved !== "false"; // По умолчанию включено
-};
-
-export const setSoundEnabled = (enabled: boolean): void => {
-  localStorage.setItem("soundEnabled", String(enabled));
-};
+// Настройка — в аккаунте (src/prefs/learning.ts); здесь читаем её копию на устройстве: звук играет и без React
+export const getSoundEnabled = (): boolean => deviceSoundEnabled();
 
 let ctx: AudioContext | null = null;
 const buffers = new Map<SoundId, Promise<AudioBuffer | null>>();

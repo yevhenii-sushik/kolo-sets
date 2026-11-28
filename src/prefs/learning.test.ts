@@ -1,0 +1,93 @@
+import { describe, expect, it } from "vitest";
+import {
+  DEFAULT_PREFS,
+  devicePrefsFrom,
+  missingFromAccount,
+  parsePrefs,
+  resolvePrefs,
+  writeDevicePrefsTo,
+} from "./learning";
+
+describe("parsePrefs", () => {
+  it("берёт годные значения и отбрасывает негодные по одному", () => {
+    expect(
+      parsePrefs({
+        dailyNew: 20,
+        dailyGoal: 15,
+        sound: false,
+        reminder: { enabled: true, hour: 8, minute: 30 },
+      }),
+    ).toEqual({ dailyNew: 20, dailyGoal: 15, sound: false, reminder: { enabled: true, hour: 8, minute: 30 } });
+
+    expect(parsePrefs({ dailyNew: 7, dailyGoal: "10", sound: "no", reminder: { enabled: true, hour: 25, minute: 0 } })).toEqual({});
+    expect(parsePrefs({ dailyNew: 5, sound: 1 })).toEqual({ dailyNew: 5 });
+  });
+
+  it("цель дня держит в пределах 1–200", () => {
+    expect(parsePrefs({ dailyGoal: 0 }).dailyGoal).toBe(1);
+    expect(parsePrefs({ dailyGoal: 999 }).dailyGoal).toBe(200);
+    expect(parsePrefs({ dailyGoal: 12.4 }).dailyGoal).toBe(12);
+  });
+
+  it("пустое и не-объект — пустые настройки", () => {
+    expect(parsePrefs(undefined)).toEqual({});
+    expect(parsePrefs(null)).toEqual({});
+    expect(parsePrefs("x")).toEqual({});
+  });
+});
+
+describe("resolvePrefs", () => {
+  it("аккаунт важнее устройства, устройство важнее умолчания", () => {
+    const p = resolvePrefs({ sound: false }, { sound: true, dailyNew: 5 });
+    expect(p.sound).toBe(false);
+    expect(p.dailyNew).toBe(5);
+    expect(p.dailyGoal).toBe(DEFAULT_PREFS.dailyGoal);
+    expect(p.reminder).toEqual(DEFAULT_PREFS.reminder);
+  });
+});
+
+describe("missingFromAccount", () => {
+  it("переносит только то, чего в аккаунте нет", () => {
+    expect(missingFromAccount({ sound: false }, { sound: true, dailyGoal: 30 })).toEqual({ dailyGoal: 30 });
+    expect(missingFromAccount({ sound: true, dailyGoal: 5 }, { sound: false })).toEqual({});
+    expect(missingFromAccount({}, {})).toEqual({});
+  });
+});
+
+describe("копия на устройстве", () => {
+  const store = (init: Record<string, string> = {}) => {
+    const data = new Map(Object.entries(init));
+    return {
+      data,
+      read: (k: string) => data.get(k) ?? null,
+      write: (k: string, v: string) => void data.set(k, v),
+    };
+  };
+
+  it("читает прежние ключи, записанные до шага 9", () => {
+    const s = store({
+      kolo_daily_new: "20",
+      kolo_daily_goal: "30",
+      soundEnabled: "false",
+      kolo_reminder_v1: JSON.stringify({ enabled: true, hour: 21, minute: 15 }),
+    });
+    expect(devicePrefsFrom(s.read)).toEqual({
+      dailyNew: 20,
+      dailyGoal: 30,
+      sound: false,
+      reminder: { enabled: true, hour: 21, minute: 15 },
+    });
+  });
+
+  it("незаписанное и испорченное — как будто нет", () => {
+    expect(devicePrefsFrom(store().read)).toEqual({});
+    expect(devicePrefsFrom(store({ kolo_daily_new: "7", soundEnabled: "maybe", kolo_reminder_v1: "{" }).read)).toEqual({});
+  });
+
+  it("пишет только то, что передали, и читается обратно тем же", () => {
+    const s = store();
+    writeDevicePrefsTo(s.write, { sound: true, reminder: { enabled: false, hour: 7, minute: 45 } });
+    expect([...s.data.keys()].sort()).toEqual(["kolo_reminder_v1", "soundEnabled"]);
+    expect(devicePrefsFrom(s.read)).toEqual({ sound: true, reminder: { enabled: false, hour: 7, minute: 45 } });
+  });
+});

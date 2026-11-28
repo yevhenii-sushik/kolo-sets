@@ -10,6 +10,19 @@
   },
   "versions": [
     {
+      "number": "0.5.1",
+      "date": "November 2026",
+      "title": "Innstillingene dine på alle enheter",
+      "intro": "Kolo husker hvordan du liker å lære: læringsinnstillingene lagres nå i kontoen din og følger deg til alle enheter.",
+      "features": [
+        {
+          "title": "Læringsinnstillinger i kontoen",
+          "text": "Nye ord om dagen, dagsmålet, lydeffekter og tidspunktet for påminnelsen lå før bare i nettleseren der du valgte dem, så en ny telefon betydde å begynne på nytt. Nå lagres de i kontoen din og er like overalt der du logger inn i Kolo. Det som allerede er stilt inn på denne enheten, flyttes til kontoen av seg selv første gang du åpner Kolo. Temaet velges fortsatt for hver enhet for seg."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.0",
       "date": "November 2026",
       "title": "Prøv først, registrer deg senere",

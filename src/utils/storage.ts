@@ -129,19 +129,6 @@ export const applyCollectionOrder = (collections: import('../types').Collection[
   return sorted;
 };
 
-// ── Ежедневная цель (карточек в день) ──
-const DAILY_GOAL_KEY = 'kolo_daily_goal';
-
-export const getDailyGoal = (): number => {
-  const saved = localStorage.getItem(DAILY_GOAL_KEY);
-  const n = saved ? parseInt(saved, 10) : 10;
-  return isNaN(n) ? 10 : Math.max(1, Math.min(200, n));
-};
-
-export const setDailyGoal = (goal: number): void => {
-  localStorage.setItem(DAILY_GOAL_KEY, String(Math.max(1, Math.min(200, goal))));
-};
-
 // Тема (dark/light/system mode)
 export const getThemePref = (): 'light' | 'dark' | 'system' => {
   const saved = localStorage.getItem(THEME_KEY);

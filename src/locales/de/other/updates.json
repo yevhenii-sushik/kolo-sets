@@ -10,6 +10,19 @@
   },
   "versions": [
     {
+      "number": "0.5.1",
+      "date": "November 2026",
+      "title": "Deine Einstellungen auf jedem Gerät",
+      "intro": "Kolo merkt sich, wie du gern lernst: Deine Lerneinstellungen liegen jetzt in deinem Konto und ziehen mit dir auf jedes Gerät um.",
+      "features": [
+        {
+          "title": "Lerneinstellungen im Konto",
+          "text": "Neue Wörter pro Tag, Tagesziel, Soundeffekte und die Uhrzeit der Erinnerung lagen bisher nur in dem Browser, in dem du sie gewählt hast – auf einem neuen Handy ging alles von vorn los. Jetzt sind sie in deinem Konto gespeichert und überall gleich, wo du dich bei Kolo anmeldest. Was auf diesem Gerät schon eingestellt ist, wandert beim ersten Start von selbst in dein Konto. Das Design wählst du weiterhin für jedes Gerät einzeln."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.0",
       "date": "November 2026",
       "title": "Erst ausprobieren, dann anmelden",

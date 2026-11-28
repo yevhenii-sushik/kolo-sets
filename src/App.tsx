@@ -6,7 +6,7 @@ import { DataProvider, useData } from "./contexts/DataContext";
 import { Collection } from "./types";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { isDueCard } from "./utils/storage";
-import { getReminderSettings, scheduleReminder, cancelReminder, registerDueCountGetter, registerReminderText } from "./utils/notifications";
+import { scheduleReminder, cancelReminder, registerDueCountGetter, registerReminderText } from "./utils/notifications";
 import { plural } from "./utils/plural";
 import { localDateKey } from "./utils/progress";
 import { genericIndex } from "./motivation/nudge";
@@ -69,8 +69,9 @@ function SetRedirect({ to }: { to: "speed" | "learn" }) {
 }
 
 function ReminderScheduler() {
-  // Напоминание считает карточки всех курсов
-  const { allCollections: collections } = useData();
+  // Напоминание считает карточки всех курсов; время и включение — из аккаунта (src/prefs/learning.ts)
+  const { allCollections: collections, prefs } = useData();
+  const { enabled, hour, minute } = prefs.reminder;
   // Ref, чтобы не пересоздавать таймер на каждое изменение коллекций:
   // dueCount вычисляется в момент срабатывания из актуального снапшота
   const collectionsRef = useRef<Collection[]>(collections);
@@ -95,9 +96,12 @@ function ReminderScheduler() {
       collectionsRef.current.reduce((n, col) => n + col.cards.filter(isDueCard).length, 0)
     );
     registerReminderText((due) => textRef.current(due));
-    scheduleReminder(getReminderSettings());
     return cancelReminder;
   }, []);
+  // Перепланируем, когда настройка меняется здесь или приходит из аккаунта (поменяли на другом устройстве)
+  useEffect(() => {
+    scheduleReminder({ enabled, hour, minute });
+  }, [enabled, hour, minute]);
   return null;
 }
 

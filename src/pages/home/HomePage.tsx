@@ -9,9 +9,8 @@ import { TIPS_ICONS } from "../../data/home/tips";
 import DailyGameWidget from "../../components/game/DailyGameWidget";
 import { FirstSteps, FirstStepsGuides, useFirstSteps } from "../../components/onboarding/FirstSteps";
 import { FEATURES } from "../../config/features";
-import { getDailyGoal, isDueCard, isNewCard } from "../../utils/storage";
+import { isDueCard, isNewCard } from "../../utils/storage";
 import { newLeftToday } from "../../perigee/plan";
-import { readDailyNew } from "../../perigee/prefs";
 import { localDateKey } from "../../utils/progress";
 import { medalCount } from "../../progression/medals";
 import { getLanguageInfo } from "../../locales/languages";
@@ -29,7 +28,7 @@ const MILESTONES = [10, 25, 50, 100, 200, 500];
 export default function HomePage() {
   const { t, language } = useI18n();
   const h = t.home;
-  const { profile, collections, totalCards, profileLoading, contentReady, progression, loot } = useData();
+  const { profile, collections, totalCards, profileLoading, contentReady, progression, loot, prefs } = useData();
   const { user } = useAuth();
   const locale = getLanguageInfo(language).htmlLang;
   const count = (n: number, forms: PluralForms) => plural(locale, n, forms);
@@ -46,7 +45,7 @@ export default function HomePage() {
   // Новые слова ещё не тренировались — они не «к повторению», но и «всё повторено» про них говорить нельзя
   const newCount = useMemo(() => collections.reduce((n, col) => n + col.cards.filter(isNewCard).length, 0), [collections]);
   // Главная кнопка — сессия Perigee (docs/specs/perigee.md); исчерпан дневной лимит новых — предлагаем ещё, но не навязываем
-  const dailyNew = readDailyNew();
+  const dailyNew = prefs.dailyNew;
   const newAllowed = useMemo(() => newLeftToday(collections, new Date(), dailyNew), [collections, dailyNew]);
   // Сцена рассказывает то же, что заголовок: слова уплывают (повторить), заходят на орбиту (новые),
   // орбита пуста (начать), луна (на сегодня хватит), всё спокойно (повторено)
@@ -62,7 +61,7 @@ export default function HomePage() {
             : newCount > 0
             ? { title: h.review.limitTitle, text: h.review.limitText, button: h.review.limitButton, to: "/learn?extra=1", scene: "rest" }
             : { title: h.review.doneTitle, text: h.review.doneText, button: h.review.doneButton, to: "/words", scene: "calm" };
-  const dailyGoal = getDailyGoal();
+  const dailyGoal = prefs.dailyGoal;
   const todayStudied = useMemo(() => {
     // Ключ дня — по местному времени: так сервер записывает историю (docs/specs/00-server.md)
     const today = localDateKey(new Date());

@@ -17,6 +17,7 @@ import {
 } from 'firebase/firestore';
 import { db } from './config';
 import { Collection } from '../types';
+import type { LearningPrefs, PrefKey } from '../prefs/learning';
 import { generateUsername, normalizeUsername } from '../utils/username';
 
 // Firestore отвергает undefined ('Unsupported field value: undefined').
@@ -287,6 +288,12 @@ export const getUserProfile = async (userId: string) => {
 export const updateUserProfile = async (userId: string, data: any) => {
   const docRef = doc(db, 'users', userId);
   await setDoc(docRef, data, { merge: true });
+};
+
+// Одна настройка обучения (src/prefs/learning.ts). updateDoc с путём `prefs.<ключ>`, а не setDoc: меняет только эту
+// настройку — правка с другого устройства в соседнем ключе не затрётся — и не создаёт профиль, если его ещё нет
+export const saveLearningPref = async <K extends PrefKey>(userId: string, key: K, value: LearningPrefs[K]) => {
+  await updateDoc(doc(db, 'users', userId), { [`prefs.${key}`]: value });
 };
 
 // Фиксируем, какую версию Условий и Политики пользователь принял и когда.

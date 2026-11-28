@@ -10,6 +10,19 @@
   },
   "versions": [
     {
+      "number": "0.5.1",
+      "date": "November 2026",
+      "title": "Your settings on every device",
+      "intro": "Kolo remembers how you like to learn: your learning settings are now stored in your account and follow you to any device.",
+      "features": [
+        {
+          "title": "Learning settings in your account",
+          "text": "New words a day, your daily goal, sound effects and reminder time used to live only in the browser where you picked them, so a new phone meant starting over. Now they're stored in your account and stay the same wherever you sign in to Kolo. Whatever is already set up on this device moves to your account by itself the first time you open Kolo. The theme is still chosen separately on each device."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.0",
       "date": "November 2026",
       "title": "Try first, sign up later",

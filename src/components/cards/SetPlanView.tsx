@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Collection } from "../../types";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
@@ -8,7 +7,7 @@ import { cx } from "../../ui";
 import { Segmented } from "../other/SettingsList";
 import { SetPlan, daysToStart, setPlan } from "../../perigee/setPlan";
 import { newLeftToday } from "../../perigee/plan";
-import { DAILY_NEW_OPTIONS, DailyNew, readDailyNew, saveDailyNew } from "../../perigee/prefs";
+import { DAILY_NEW_OPTIONS, DailyNew } from "../../prefs/learning";
 
 // План набора (docs/specs/perigee.md, «План набора и темп новых слов»): слова по силе памяти — те же
 // ступени, что точки на карточке, — и когда все новые будут в работе. Ступени различаются оттенком,
@@ -54,10 +53,11 @@ export function SetPlanLegend({ plan, className }: { plan: SetPlan; className?: 
 /** План набора в окне «Учить»: полоса, легенда, срок новых слов и темп */
 export function SetPlanPanel({ collection }: { collection: Collection }) {
   const { t, language } = useI18n();
-  const { collections } = useData();
+  // Темп — настройка аккаунта: тот же, что в настройках и на других устройствах
+  const { collections, prefs, setPrefs } = useData();
   const p = t.words.setPlan;
   const locale = getLanguageInfo(language).htmlLang;
-  const [dailyNew, setDailyNew] = useState<DailyNew>(readDailyNew);
+  const dailyNew = prefs.dailyNew;
 
   const plan = setPlan(collection.cards);
   if (plan.total === 0) return null;
@@ -66,10 +66,7 @@ export function SetPlanPanel({ collection }: { collection: Collection }) {
   const days = daysToStart(plan.fresh, newLeftToday(course, new Date(), dailyNew), dailyNew);
   const eta =
     plan.fresh === 0 ? p.allStarted : days === 0 ? p.today : plural(locale, days, p.eta).replace("{d}", String(dailyNew));
-  const change = (n: DailyNew) => {
-    setDailyNew(n);
-    saveDailyNew(n);
-  };
+  const change = (n: DailyNew) => setPrefs({ dailyNew: n });
 
   return (
     <section className="grid gap-2.5 rounded-2xl bg-inset p-3.5" aria-label={p.title}>

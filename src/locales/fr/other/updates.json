@@ -10,6 +10,19 @@
   },
   "versions": [
     {
+      "number": "0.5.1",
+      "date": "Novembre 2026",
+      "title": "Tes réglages sur tous tes appareils",
+      "intro": "Kolo se souvient de ta façon d’apprendre : tes réglages d’apprentissage sont désormais enregistrés dans ton compte et te suivent sur tous tes appareils.",
+      "features": [
+        {
+          "title": "Réglages d’apprentissage dans ton compte",
+          "text": "Le nombre de nouveaux mots par jour, l’objectif du jour, les effets sonores et l’heure du rappel ne vivaient jusqu’ici que dans le navigateur où tu les avais choisis : sur un nouveau téléphone, tout recommençait à zéro. Désormais, ils sont enregistrés dans ton compte et restent les mêmes partout où tu te connectes à Kolo. Ce qui est déjà réglé sur cet appareil passe tout seul dans ton compte au premier lancement. Le thème se choisit toujours séparément sur chaque appareil."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.0",
       "date": "Novembre 2026",
       "title": "Essaie d’abord, inscris-toi ensuite",

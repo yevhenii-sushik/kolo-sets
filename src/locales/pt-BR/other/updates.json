@@ -10,6 +10,19 @@
   },
   "versions": [
     {
+      "number": "0.5.1",
+      "date": "Novembro de 2026",
+      "title": "Seus ajustes em qualquer aparelho",
+      "intro": "O Kolo lembra como você gosta de aprender: seus ajustes de aprendizado agora ficam na sua conta e vão com você para qualquer aparelho.",
+      "features": [
+        {
+          "title": "Ajustes de aprendizado na sua conta",
+          "text": "Palavras novas por dia, meta do dia, efeitos sonoros e o horário do lembrete ficavam só no navegador onde você os escolheu — num celular novo, tudo começava do zero. Agora eles ficam salvos na sua conta e são iguais em qualquer lugar onde você entrar no Kolo. O que já está configurado neste aparelho vai para a sua conta sozinho na primeira vez que você abrir o Kolo. O tema continua sendo escolhido separadamente em cada aparelho."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.0",
       "date": "Novembro de 2026",
       "title": "Primeiro experimente, depois se cadastre",

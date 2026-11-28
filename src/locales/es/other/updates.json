@@ -10,6 +10,19 @@
   },
   "versions": [
     {
+      "number": "0.5.1",
+      "date": "Noviembre de 2026",
+      "title": "Tus ajustes en cualquier dispositivo",
+      "intro": "Kolo recuerda cómo te gusta aprender: tus ajustes de aprendizaje ahora se guardan en tu cuenta y te acompañan a cualquier dispositivo.",
+      "features": [
+        {
+          "title": "Ajustes de aprendizaje en tu cuenta",
+          "text": "Las palabras nuevas al día, la meta del día, los efectos de sonido y la hora del recordatorio antes vivían solo en el navegador donde los elegiste: con un teléfono nuevo, todo empezaba de cero. Ahora se guardan en tu cuenta y son iguales dondequiera que inicies sesión en Kolo. Lo que ya está configurado en este dispositivo pasa a tu cuenta por sí solo la primera vez que abres Kolo. El tema se sigue eligiendo por separado en cada dispositivo."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.0",
       "date": "Noviembre de 2026",
       "title": "Primero prueba, luego regístrate",

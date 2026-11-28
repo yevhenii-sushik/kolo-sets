@@ -25,7 +25,6 @@ import PerigeeResult, { PerigeeOutcome } from "../../components/perigee/PerigeeR
 import { setPlan } from "../../perigee/setPlan";
 import { coachSeen, markCoachSeen } from "../../utils/firstRun";
 import { answer, dueTomorrow, isFinished, pickCards, SessionState, startSession, summarize, answerSheet } from "../../perigee/plan";
-import { readDailyNew } from "../../perigee/prefs";
 
 // Сессия Perigee — главная тренировка: до 20 слов из всех наборов курса, формат по силе памяти,
 // ошибки возвращаются в той же сессии (docs/specs/perigee.md). Логика — в src/perigee/plan.ts.
@@ -37,7 +36,7 @@ export default function PerigeeSessionPage() {
   const { user } = useAuth();
   const { t, language } = useI18n();
   const p = t.words.perigee;
-  const { reportSession, activeCourse, coursesReady, voiceForCollection } = useData();
+  const { reportSession, activeCourse, coursesReady, voiceForCollection, prefs } = useData();
   const writer = useSrsWriter();
   const setId = params.get("set") ?? undefined;
   const leave = () => (setId ? navigate(-1) : navigate("/"));
@@ -63,7 +62,7 @@ export default function PerigeeSessionPage() {
 
   const begin = (all: Collection[], extra: boolean) => {
     // Темп новых слов — выбор человека (5 / 12 / 20 в день)
-    let cards = pickCards(all, new Date(), extra, setId, readDailyNew());
+    let cards = pickCards(all, new Date(), extra, setId, prefs.dailyNew);
     // В набор пришли сознательно: если новые слова не влезают в дневной лимит — берём их сверх лимита
     if (cards.length === 0 && setId && !extra) cards = pickCards(all, new Date(), true, setId);
     if (cards.length === 0) {
@@ -158,7 +157,7 @@ export default function PerigeeSessionPage() {
     setOutcome({
       summary,
       tomorrow: dueTomorrow(scope, now),
-      next: pickCards(latest, now, false, setId, readDailyNew()).length > 0 ? "again" : hasNew ? "extra" : "sets",
+      next: pickCards(latest, now, false, setId, prefs.dailyNew).length > 0 ? "again" : hasNew ? "extra" : "sets",
       grew,
       back,
       bestStreak: bestStreakRef.current,

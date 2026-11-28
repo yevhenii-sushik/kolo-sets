@@ -7,7 +7,7 @@ import { blankExample } from "./cloze";
 
 export const SESSION_CARDS = 20;
 export const NEW_PER_SESSION = 6;
-export const DAILY_NEW = 12; // по умолчанию; темп 5 / 12 / 20 выбирает человек (src/perigee/prefs.ts)
+export const DAILY_NEW = 12; // по умолчанию; темп 5 / 12 / 20 выбирает человек (src/prefs/learning.ts)
 const GROUP = 3; // новые слова идут группами: знакомство с тремя, потом проверка каждого
 const RETRY_GAP = 3; // повтор после ошибки — через три шага
 const MAX_RETRIES = 3;

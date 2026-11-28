@@ -16,6 +16,7 @@ import {
   parseCourses,
   parseFolders,
   saveCoursesState,
+  saveLearningPref,
 } from '../firebase/firestore';
 import { getCollections, deleteCollection, updateCollection, updateCollectionMeta } from '../utils/storage';
 import { saveInBackground } from '../utils/backgroundSave';
@@ -38,6 +39,16 @@ import {
 import { announceFirstSession, announceMedals, announceProgress } from '../components/progress/ProgressMoments';
 import { localDateKey } from '../utils/progress';
 import { readCache, writeCache, profileCacheKey, progressionCacheKey } from '../utils/profileCache';
+import {
+  missingFromAccount,
+  parsePrefs,
+  readDevicePrefs,
+  resolvePrefs,
+  writeDevicePrefs,
+  type LearningPrefs,
+  type PrefKey,
+  type StoredPrefs,
+} from '../prefs/learning';
 
 interface DataContextType {
   profile: any | null;
@@ -100,6 +111,10 @@ interface DataContextType {
   applyLoot: (loot: Loot) => void;
   /** Ответ сервера с опытом и орбитой (покупка щита и т. п.) */
   applyProgression: (p: Progression | null | undefined, celebrate: boolean) => void;
+  /** Настройки обучения из аккаунта: темп новых слов, цель дня, звук, напоминание (src/prefs/learning.ts) */
+  prefs: LearningPrefs;
+  /** Сразу на экране и на устройстве, в аккаунт — в фоне, без ожидания сети */
+  setPrefs: (patch: StoredPrefs) => void;
 }
 
 const DataContext = createContext<DataContextType | undefined>(undefined);
@@ -176,18 +191,6 @@ export function DataProvider({ children }: { children: ReactNode }) {
     writeProfileCache(uid, normalized);
   }, []);
 
-  const refreshProfile = useCallback(async () => {
-    if (!user) return;
-    setProfileLoading(true);
-    try {
-      const p = await getUserProfile(user.uid);
-      setProfile(p, user.uid);
-      setProfileFresh(true);
-    } finally {
-      setProfileLoading(false);
-    }
-  }, [user, setProfile]);
-
   // Точечно меняет поля профиля в памяти и кэше (после записи курсов и папок)
   const patchProfile = useCallback((fields: Record<string, unknown>) => {
     if (!user) return;
@@ -197,6 +200,67 @@ export function DataProvider({ children }: { children: ReactNode }) {
       return next;
     });
   }, [user]);
+
+  // ── Настройки обучения (src/prefs/learning.ts, шаг 9 в docs/specs/06-audit-fixes.md) ──
+  // Что в аккаунте — в ref: две правки подряд не должны строиться на одной и той же старой версии
+  const accountPrefsRef = useRef<StoredPrefs>({});
+
+  // Каждая настройка пишется своим путём и своим ключом фоновой записи: повтор после отказа берёт последнее
+  // значение из памяти, а правка соседней настройки с другого устройства не затирается
+  const storePrefs = useCallback((uid: string, base: StoredPrefs, patch: StoredPrefs) => {
+    accountPrefsRef.current = { ...base, ...patch };
+    patchProfile({ prefs: accountPrefsRef.current });
+    writeDevicePrefs(patch);
+    (Object.keys(patch) as PrefKey[]).forEach((key) => {
+      void saveInBackground(
+        () => {
+          const value = accountPrefsRef.current[key];
+          return value === undefined ? Promise.resolve() : saveLearningPref(uid, key, value);
+        },
+        { key: `prefs:${key}` },
+      );
+    });
+  }, [patchProfile]);
+
+  const setPrefs = useCallback((patch: StoredPrefs) => {
+    if (user) storePrefs(user.uid, accountPrefsRef.current, patch);
+  }, [user, storePrefs]);
+
+  // Перенос с устройства — по первому ответу сервера для этого аккаунта, а не по копии профиля: решать, чего в
+  // аккаунте нет, можно только по нему
+  const movedPrefsRef = useRef<string | null>(null);
+  const movePrefs = useCallback((uid: string, fresh: any) => {
+    if (movedPrefsRef.current === uid) return;
+    movedPrefsRef.current = uid;
+    const account = parsePrefs(fresh?.prefs);
+    const missing = missingFromAccount(account, readDevicePrefs());
+    if (Object.keys(missing).length > 0) storePrefs(uid, account, missing);
+  }, [storePrefs]);
+
+  const refreshProfile = useCallback(async () => {
+    if (!user) return;
+    setProfileLoading(true);
+    try {
+      const p = await getUserProfile(user.uid);
+      setProfile(p, user.uid);
+      setProfileFresh(true);
+      // Ответ пришёл уже для другого аккаунта (вышли и вошли) — переносить в него чужое нельзя
+      if (p && uidRef.current === user.uid) movePrefs(user.uid, p);
+    } finally {
+      setProfileLoading(false);
+    }
+  }, [user, setProfile, movePrefs]);
+
+  const accountPrefs = useMemo(() => parsePrefs(profile?.prefs), [profile?.prefs]);
+  // Копия устройства на момент входа — запасной вариант, пока аккаунт не ответил (и до переноса)
+  const devicePrefs = useMemo(() => readDevicePrefs(), [user?.uid]); // eslint-disable-line react-hooks/exhaustive-deps
+  const prefs = useMemo(() => resolvePrefs(accountPrefs, devicePrefs), [accountPrefs, devicePrefs]);
+
+  // Копия на устройстве повторяет аккаунт: по ней звук и темп читаются без React и без сети
+  useEffect(() => {
+    accountPrefsRef.current = accountPrefs;
+    writeDevicePrefs(accountPrefs);
+  }, [accountPrefs]);
 
   const refreshCollections = useCallback(async () => {
     if (!user) return;
@@ -595,6 +659,8 @@ export function DataProvider({ children }: { children: ReactNode }) {
         loot,
         applyLoot,
         applyProgression,
+        prefs,
+        setPrefs,
       }}
     >
       {children}
