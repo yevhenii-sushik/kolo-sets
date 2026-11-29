@@ -27,10 +27,25 @@ export const hasRounds = (total: number) => roundAt(total, 0).to < total;
 export interface RoundState {
   pos: number;
   done: Record<string, KnowledgeLevel>; // id карточки → первая оценка в этом круге
+  // Оценки этого круга, которые ещё не засчитаны, и время на них: 6 карточек сейчас и 4 потом вместе дают зачёт
+  // (docs/specs/06-audit-fixes.md, шаг 11)
+  pending?: Pending;
+}
+
+export interface Pending {
+  cards: number;
+  sec: number;
 }
 
 const EMPTY: RoundState = { pos: 0, done: {} };
 const LEVELS = new Set<string>(Object.values(KnowledgeLevel));
+
+// Не больше, чем оценок в круге: незачтённого не бывает больше сделанного
+function parsePending(value: unknown, max: number): Pending | undefined {
+  const { cards, sec } = (value ?? {}) as Record<string, unknown>;
+  if (typeof cards !== "number" || typeof sec !== "number" || !(cards > 0) || !(sec >= 0) || max === 0) return undefined;
+  return { cards: Math.min(Math.floor(cards), max), sec };
+}
 
 // Раньше хранили только число (позицию) — его тоже понимаем
 export function parseRoundState(raw: string | null): RoundState {
@@ -39,12 +54,13 @@ export function parseRoundState(raw: string | null): RoundState {
     const value: unknown = JSON.parse(raw);
     if (typeof value === "number") return value > 0 ? { pos: value, done: {} } : EMPTY;
     if (!value || typeof value !== "object") return EMPTY;
-    const { pos, done } = value as { pos?: unknown; done?: unknown };
+    const { pos, done, pending } = value as { pos?: unknown; done?: unknown; pending?: unknown };
     const clean: Record<string, KnowledgeLevel> = {};
     if (done && typeof done === "object") {
       for (const [id, level] of Object.entries(done)) if (LEVELS.has(level as string)) clean[id] = level as KnowledgeLevel;
     }
-    return { pos: typeof pos === "number" && pos > 0 ? pos : 0, done: clean };
+    const waiting = parsePending(pending, Object.keys(clean).length);
+    return { pos: typeof pos === "number" && pos > 0 ? pos : 0, done: clean, ...(waiting ? { pending: waiting } : {}) };
   } catch {
     return EMPTY;
   }

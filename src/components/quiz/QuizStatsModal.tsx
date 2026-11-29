@@ -3,6 +3,7 @@ import { useI18n } from "../../contexts/I18nContext";
 import { Badge, Button, cx } from "../../ui";
 import SessionResult from "../session/SessionResult";
 import { QuizQuestion, SetProgress } from "../../quiz/plan";
+import { FINISHED_MIN } from "../../../server/core/counting";
 import { PERFECT_QUIZ_MIN } from "../../../server/core/xp";
 
 export interface QuizMistake {
@@ -188,6 +189,9 @@ export default function QuizStatsModal({ isOpen, practice, total, correct, durat
             </div>
           </div>
         )}
+
+        {/* Набор из четырёх слов: тренировкой не засчитывается (server/core/counting.ts) */}
+        {total < FINISHED_MIN && <p className="text-center text-xs text-muted">{t.words.session.smallSet}</p>}
 
         {/* Без ошибок, но коротко: бонус за идеальный тест — от 10 вопросов, скажем честно */}
         {pct === 100 && total < PERFECT_QUIZ_MIN && (

@@ -405,17 +405,33 @@
     "rate": "Hvor godt kan du ordet?",
     "settings": "Innstillinger",
     "leave": {
-      "titleNear": "Så nærme – og gi opp nå?",
-      "title": "Fullføre det du har startet?",
+      "title": "Vil du avslutte økten?",
       "left": {
         "one": "{n} ord igjen",
         "other": "{n} ord igjen"
       },
-      "reward": "Kom deg til slutten, så teller økten: XP og en dag i ukens bane.",
-      "loss": "Hvis du går nå, lagres svarene, men økten teller ikke.",
+      "counted": {
+        "one": "Vi teller {n} ord: XP og en dag i ukens bane.",
+        "other": "Vi teller {n} ord: XP og en dag i ukens bane."
+      },
+      "countedAnswers": {
+        "one": "Vi teller {n} svar: XP og en dag i ukens bane.",
+        "other": "Vi teller {n} svar: XP og en dag i ukens bane."
+      },
+      "more": {
+        "one": "{n} ord til, så teller økten.",
+        "other": "{n} ord til, så teller økten."
+      },
+      "moreAnswers": {
+        "one": "{n} svar til, så teller runden.",
+        "other": "{n} svar til, så teller runden."
+      },
+      "kept": "Svarene er allerede lagret.",
+      "resume": "Svarene er allerede lagret. Kom tilbake i dag, så fortsetter du herfra.",
       "stay": "Fortsett",
       "leave": "Avslutt"
     },
+    "smallSet": "En økt teller fra 5 ord i settet.",
     "cheer": [
       "I fyr og flamme!",
       "Ustoppelig!",
@@ -454,7 +470,6 @@
       "one": "{n} sekund igjen",
       "other": "{n} sekunder igjen"
     },
-    "leaveReward": "Spill minuttet ut: med {n} svar eller flere teller runden – XP og en dag i ukens bane.",
     "settings": {
       "title": "Innstillinger for lynrunde",
       "mode": "Hvordan spørre",

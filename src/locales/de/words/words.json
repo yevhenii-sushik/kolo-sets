@@ -405,17 +405,33 @@
     "rate": "Wie gut kennst du es?",
     "settings": "Einstellungen",
     "leave": {
-      "titleNear": "So nah dran – und jetzt aufgeben?",
-      "title": "Zu Ende bringen?",
+      "title": "Session verlassen?",
       "left": {
         "one": "Noch {n} Wort",
         "other": "Noch {n} Wörter"
       },
-      "reward": "Bleib bis zum Schluss dran – dann zählt die Session: XP und ein Tag für deinen Wochen-Orbit.",
-      "loss": "Wenn du jetzt gehst, bleiben deine Antworten gespeichert, aber die Session zählt nicht.",
+      "counted": {
+        "one": "Wir zählen {n} Wort: XP und ein Tag für deinen Wochen-Orbit.",
+        "other": "Wir zählen {n} Wörter: XP und ein Tag für deinen Wochen-Orbit."
+      },
+      "countedAnswers": {
+        "one": "Wir zählen {n} Antwort: XP und ein Tag für deinen Wochen-Orbit.",
+        "other": "Wir zählen {n} Antworten: XP und ein Tag für deinen Wochen-Orbit."
+      },
+      "more": {
+        "one": "Noch {n} Wort, dann zählt die Session.",
+        "other": "Noch {n} Wörter, dann zählt die Session."
+      },
+      "moreAnswers": {
+        "one": "Noch {n} Antwort, dann zählt die Runde.",
+        "other": "Noch {n} Antworten, dann zählt die Runde."
+      },
+      "kept": "Deine Antworten sind schon gespeichert.",
+      "resume": "Deine Antworten sind schon gespeichert. Komm heute zurück und mach hier weiter.",
       "stay": "Weitermachen",
       "leave": "Beenden"
     },
+    "smallSet": "Eine Session zählt ab 5 Wörtern im Set.",
     "cheer": [
       "Läuft heiß!",
       "Nicht zu stoppen!",
@@ -454,7 +470,6 @@
       "one": "Noch {n} Sekunde",
       "other": "Noch {n} Sekunden"
     },
-    "leaveReward": "Spiel die Minute zu Ende: Ab {n} Antworten zählt die Runde – XP und ein Tag für deinen Wochen-Orbit.",
     "settings": {
       "title": "Einstellungen der Blitzrunde",
       "mode": "Abfragen als",

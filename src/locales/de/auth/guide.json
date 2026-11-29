@@ -101,6 +101,7 @@
           "id": "xp",
           "title": "Wie du XP verdienst",
           "points": [
+            { "title": "Was zählt", "text": "Eine Session zählt ab 10 Antworten, auch wenn du mittendrin aufhörst. Eine kürzere zählt, wenn du sie zu Ende bringst: Karteikarten und Quiz ab 5 Wörtern, eine Perigee-Session in jeder Länge." },
             { "title": "Perigee-Session", "text": "1 XP für jedes Wort, plus 1 weiteres, wenn du es beim ersten Versuch richtig hattest. Ein Wort, das du auf einer Karteikarte selbst bewertest, bringt nur das erste." },
             { "title": "Karteikarten", "text": "1 XP für jede Karte." },
             { "title": "Quiz", "text": "1 XP pro Frage und 1 weiteres pro richtiger Antwort, plus 10 für ein Quiz mit 10+ Fragen ohne Fehler." },

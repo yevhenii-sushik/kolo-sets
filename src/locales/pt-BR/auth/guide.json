@@ -101,6 +101,7 @@
           "id": "xp",
           "title": "Como ganhar XP",
           "points": [
+            { "title": "O que conta", "text": "Uma sessão conta a partir de 10 respostas, mesmo se você sair no meio. Uma mais curta conta se você terminar: flashcards e quiz a partir de 5 palavras, uma sessão Perigee de qualquer tamanho." },
             { "title": "Sessão Perigee", "text": "1 XP por palavra, mais 1 se você acertou de primeira. Uma palavra que você mesmo avalia num flashcard rende só o primeiro." },
             { "title": "Flashcards", "text": "1 XP por card." },
             { "title": "Quiz", "text": "1 XP por pergunta e mais 1 por acerto, mais 10 por um quiz de 10+ perguntas sem erros." },

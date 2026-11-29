@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.2",
+      "date": "Novembre 2026",
+      "title": "Ce que tu commences compte",
+      "intro": "Le téléphone sonne, le bus arrive, les dix minutes sont passées ? Ce que tu as fait ne se perd plus.",
+      "features": [
+        {
+          "title": "Partir au milieu compte aussi",
+          "text": "Avant, une séance ne comptait que si tu allais jusqu'au bout : en partant au 19e mot sur 20, tu n'avais ni XP ni jour. Maintenant, 10 réponses suffisent dans tous les modes, et tu gagnes de l'XP pour tout ce que tu as fait. La fenêtre de sortie dit simplement ce qui va se passer : combien de mots compteront, ou combien il en manque. Avec les cartes mémoire, ce qui reste en suspens s'additionne : 6 cartes maintenant et 4 plus tard dans la même manche font une séance. Les récompenses pour un sans-faute restent réservées à ce que tu termines."
+        },
+        {
+          "title": "La séance Perigee t'attend",
+          "text": "La page s'est rechargée, ou ton téléphone a fermé Kolo ? Rouvre la séance le même jour et tu reprendras au même mot, avec la même série de bonnes réponses."
+        }
+      ],
+      "fixes": [
+        "Les cartes mémoire et le quiz d'un set de moins de 5 mots ne donnent plus de jour : avant, un mot comptait autant que vingt."
+      ]
+    },
+    {
       "number": "0.5.1",
       "date": "Novembre 2026",
       "title": "Kolo te le rappelle",

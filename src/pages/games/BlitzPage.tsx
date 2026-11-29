@@ -40,6 +40,8 @@ import SessionShell from "../../components/session/SessionShell";
 import SessionLoadError from "../../components/session/SessionLoadError";
 import SessionLoading from "../../components/session/SessionLoading";
 import LeaveSessionDialog from "../../components/session/LeaveSessionDialog";
+import { useOnLeave } from "../../components/session/useOnLeave";
+import { leaveState } from "../../../server/core/counting";
 import ChoiceButton, { choiceState } from "../../components/session/ChoiceButton";
 import QuestionCard, { ListenButton, QuestionPrompt, QuestionTag, StreakChip } from "../../components/session/QuestionCard";
 import BlitzSettingsModal from "../../components/blitz/BlitzSettingsModal";
@@ -313,6 +315,16 @@ export default function BlitzPage() {
     return () => window.removeEventListener("keydown", handler);
   }, []);
 
+  // Начатое засчитывается: ушёл посреди минуты с десятью ответами — раунд идёт в зачёт, но не в рекорды набора
+  const sendStarted = useOnLeave(() => {
+    if (!collection || !user || finishedRef.current || !leaveState("speed", answers, 1).counted) return false;
+    const played = Math.max(1, Math.round((TOTAL_MS - remaining) / 1000));
+    reportSession({ kind: "speed", collectionIds: [collection.id], cards: answers, correct, durationSec: played, partial: true }).catch((err) =>
+      console.error("Не удалось отправить раунд", err),
+    );
+    return true;
+  }, { onClose: true });
+
   if (loadError) return <SessionLoadError onRetry={() => setReloadKey((k) => k + 1)} onExit={() => navigate(-1)} />;
   if (!collection) return <SessionLoading onExit={() => navigate(-1)} />;
 
@@ -326,7 +338,7 @@ export default function BlitzPage() {
   const mult = multiplierFor(streak);
   const modeLabel = { forward: b.settings.forward, reverse: b.settings.reverse, mixed: b.settings.mixed, listen: b.settings.listen }[mode];
 
-  // «Начал — закончи»: брошенный раунд не засчитывается, поэтому с середины спрашиваем
+  // С середины говорим, засчитается ли раунд
   const exit = () => navigate(-1);
   const inRound = phase === "playing" || phase === "paused" || phase === "countdown";
   const requestExit = () => (inRound && answers > 0 ? setConfirmLeave(true) : exit());
@@ -503,9 +515,14 @@ export default function BlitzPage() {
         done={BLITZ_SECONDS - seconds}
         total={BLITZ_SECONDS}
         left={plural(htmlLang, seconds, b.leftSeconds)}
-        reward={b.leaveReward.replace("{n}", String(GAME_MIN_ANSWERS))}
+        answered={answers}
+        more={leaveState("speed", answers, 1).more ?? 0}
+        unit="answers"
         onStay={() => setConfirmLeave(false)}
-        onLeave={exit}
+        onLeave={() => {
+          sendStarted();
+          exit();
+        }}
       />
     </SessionShell>
   );

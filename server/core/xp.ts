@@ -1,5 +1,6 @@
 // Опыт и уровни (docs/specs/02-progression.md → «Опыт и уровни»). Чистые функции.
 import { AchievementType } from "../../src/types";
+import { COUNT_FROM } from "./counting";
 
 export const DAILY_XP_CAP = 400; // опыт за тренировки в день; бонусы — сверх потолка
 export const FIRST_SESSION_BONUS = 5;
@@ -10,17 +11,18 @@ const PERFECT_QUIZ_BONUS = 10;
 // угадывается по свежей памяти и превращал бонус и достижения «Идеально» в накрутку
 export const PERFECT_QUIZ_MIN = 10;
 // Раунд игры засчитывается тренировкой от 10 ответов: иначе один ответ и минута ожидания давали день
-// в орбиту недели и серию (docs/specs/perigee.md, «Блиц: понятность и честность»)
-export const GAME_MIN_ANSWERS = 10;
+// в орбиту недели и серию (docs/specs/perigee.md, «Блиц: понятность и честность»). Правило общее — counting.ts
+export const GAME_MIN_ANSWERS = COUNT_FROM;
 
-// Идеальный тест: все ответы верные, вопросов не меньше PERFECT_QUIZ_MIN. Работа над ошибками — не тест
-export const isPerfectQuiz = (cards: number, correct: number | undefined, practice?: boolean) =>
-  !practice && cards >= PERFECT_QUIZ_MIN && correct === cards;
+// Идеальный тест: все ответы верные, вопросов не меньше PERFECT_QUIZ_MIN. Работа над ошибками и тест, брошенный
+// с середины (unfinished), — нет: иначе хватало бы выйти после десяти верных
+export const isPerfectQuiz = (cards: number, correct: number | undefined, unfinished?: boolean) =>
+  !unfinished && cards >= PERFECT_QUIZ_MIN && correct === cards;
 
 export type Kind = "flashcards" | "review" | "quiz" | "speed" | "survival" | "match" | "perigee";
 
 // Опыт за саму тренировку (до потолка)
-export function sessionXp(kind: Kind, cards: number, correct?: number, practice?: boolean): number {
+export function sessionXp(kind: Kind, cards: number, correct?: number, unfinished?: boolean): number {
   switch (kind) {
     case "flashcards":
     case "review":
@@ -30,7 +32,7 @@ export function sessionXp(kind: Kind, cards: number, correct?: number, practice?
       return cards + Math.min(correct ?? 0, cards);
     case "quiz": {
       const right = Math.min(correct ?? 0, cards);
-      return cards + right + (isPerfectQuiz(cards, correct, practice) ? PERFECT_QUIZ_BONUS : 0);
+      return cards + right + (isPerfectQuiz(cards, correct, unfinished) ? PERFECT_QUIZ_BONUS : 0);
     }
     default:
       return Math.min(correct ?? 0, GAME_ROUND_MAX);

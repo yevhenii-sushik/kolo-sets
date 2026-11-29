@@ -13,18 +13,22 @@ import CardStage from "../../components/session/CardStage";
 import SessionLoadError from "../../components/session/SessionLoadError";
 import SessionLoading from "../../components/session/SessionLoading";
 import { CarriedRating, SessionItem, useCardSession } from "../../components/session/useCardSession";
+import { useOnLeave } from "../../components/session/useOnLeave";
 import FlashSettingsModal from "../../components/session/FlashSettingsModal";
 import LeaveSessionDialog from "../../components/session/LeaveSessionDialog";
 import AnswerSheet, { SHEET_MAX, SheetTone } from "../../components/session/AnswerSheet";
 import { SWIPE, swipeLabels } from "../../components/session/ratingLabels";
 import FlashcardStatsModal from "../../components/FlashcardStatsModal";
 import { coachSeen, markCoachSeen } from "../../utils/firstRun";
-import { hasRounds, lastRoundResult, readRoundState, Round, RoundResult, roundAt, saveRoundResult, saveRoundState } from "../../utils/flashRounds";
+import { hasRounds, lastRoundResult, Pending, readRoundState, Round, RoundResult, roundAt, saveRoundResult, saveRoundState } from "../../utils/flashRounds";
 import { FlashPrefs, pickReverse, readFlashPrefs, saveFlashPrefs } from "../../utils/flashPrefs";
 import { memoryStrength } from "../../utils/srs";
 import { hasVoiceFor, speakWord } from "../../utils/tts";
 import { getSoundEnabled } from "../../utils/sounds";
 import { shuffle } from "../../utils/gameUtils";
+import { FINISHED_MIN, leaveState } from "../../../server/core/counting";
+
+const NOTHING: Pending = { cards: 0, sec: 0 };
 
 // Порядок набора — чтобы «По порядку» вернул оставшиеся карточки на свои места
 const setOrder = (collection: Collection) => {
@@ -54,6 +58,8 @@ export default function FlashcardsPage() {
   const [round, setRound] = useState<Round | null>(null);
   // Оценки этого круга, поставленные до перерыва: круг продолжили с места
   const carriedDone = useRef<Record<string, KnowledgeLevel>>({});
+  // Из них ещё не засчитано: сложится с этим заходом
+  const pending = useRef<Pending>(NOTHING);
   // Направление, порядок, озвучка (src/utils/flashPrefs.ts) — помнятся на устройстве
   const [prefs, setPrefs] = useState<FlashPrefs>(readFlashPrefs);
   const [showSettings, setShowSettings] = useState(false);
@@ -67,6 +73,9 @@ export default function FlashcardsPage() {
 
   // Прогресс, серию и достижения начисляет сервер; празднование — по его ответу
   const session = useCardSession((result) => {
+    // Оценки до перерыва, ещё не засчитанные, — вместе с этим заходом
+    const before = result.practice ? NOTHING : pending.current;
+    pending.current = NOTHING;
     // Круг пройден — следующий начнётся с места, где остановились; весь набор пройден — с начала.
     // Закрепление трудных круг не двигает: он уже засчитан
     if (collection && round && !result.practice) {
@@ -78,11 +87,14 @@ export default function FlashcardsPage() {
     reportSession({
       kind: "flashcards",
       collectionIds: result.collectionIds,
-      cards: result.cards,
-      durationSec: result.durationSec,
+      cards: result.cards + before.cards,
+      durationSec: result.durationSec + before.sec,
       ...(result.practice ? { practice: true } : {}),
     });
   });
+
+  // Незачтённое в этом круге на сейчас
+  const waiting = (): Pending => ({ cards: pending.current.cards + session.firsts.length, sec: pending.current.sec + session.elapsed() });
 
   // Посреди круга помним каждую оценку: ушёл — вернёшься к оставшимся карточкам этого же круга.
   // Конец круга сохраняет onFinish выше (раньше этого эффекта), поэтому законченный круг не трогаем
@@ -90,8 +102,23 @@ export default function FlashcardsPage() {
     if (!collection || !round || session.finished || session.practice) return;
     const done = { ...carriedDone.current };
     for (const r of session.firsts) done[r.cardId] = r.level;
-    saveRoundState(collection.id, { pos: round.from, done });
+    saveRoundState(collection.id, { pos: round.from, done, pending: waiting() });
   }, [session.firsts]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Начатое засчитывается: ушёл с десятью оценками — тренировка. Меньше — оценки ждут продолжения круга
+  const roundLeft = session.stats.totalCards - session.firstLevels.length;
+  const sendStarted = useOnLeave(() => {
+    if (!collection || !round || !user || session.finished || session.practice || session.firsts.length === 0) return false;
+    const now = waiting();
+    const { counted, partial } = leaveState("flashcards", now.cards, roundLeft);
+    if (!counted) return false;
+    const done = { ...carriedDone.current };
+    for (const r of session.firsts) done[r.cardId] = r.level;
+    // Оценены все слова круга (шли повторы «Не знаю») — круг пройден, в следующий раз — следующий
+    saveRoundState(collection.id, partial ? { pos: round.from, done } : { pos: round.to >= collection.cards.length ? 0 : round.to, done: {} });
+    reportSession({ kind: "flashcards", collectionIds: [collection.id], cards: now.cards, durationSec: now.sec, ...(partial ? { partial } : {}) });
+    return true;
+  });
 
   // Озвучка при перевороте: слово звучит, когда открываешь ответ — звук и написание запоминаются вместе.
   // Только с голосом языка набора и если звук не выключен: чужой голос учит неправильному произношению
@@ -150,6 +177,8 @@ export default function FlashcardsPage() {
       carried = [];
     }
     carriedDone.current = Object.fromEntries(carried.map((c) => [c.card.id, c.level]));
+    const kept = next.from === state.pos ? state.pending : undefined;
+    pending.current = kept && carried.length > 0 ? { cards: Math.min(kept.cards, carried.length), sec: kept.sec } : NOTHING;
 
     setCollection(loaded);
     setRound(next);
@@ -161,10 +190,12 @@ export default function FlashcardsPage() {
     loadData();
   }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Начал круг — перед выходом спросим: брошенный круг не засчитывается. Закрепление трудных — по желанию,
-  // круг уже засчитан, держать в нём незачем
+  // Начал круг — перед выходом скажем, засчитается ли он. Закрепление трудных — по желанию, и крошечный набор
+  // не засчитывается: спрашивать не о чем
   const exit = () => navigate(-1);
-  const requestExit = () => (session.canUndo && !session.practice ? setConfirmLeave(true) : exit());
+  const unreported = pending.current.cards + session.firsts.length;
+  const leaving = leaveState("flashcards", unreported, roundLeft);
+  const requestExit = () => (session.canUndo && !session.practice && leaving.more !== null ? setConfirmLeave(true) : exit());
 
   if (loadError) return <SessionLoadError onRetry={() => loadData()} onExit={() => navigate(-1)} />;
   if (!collection || !session.current || !session.currentCard || !round) return <SessionLoading onExit={() => navigate(-1)} />;
@@ -249,14 +280,21 @@ export default function FlashcardsPage() {
         onFromStart={() => loadData(true)}
         growth={session.practice ? undefined : session.growth}
         previous={session.practice ? undefined : previous}
+        smallSet={!session.practice && total < FINISHED_MIN}
       />
 
       <LeaveSessionDialog
         open={confirmLeave && !session.finished}
-        done={session.stats.dontKnow + session.stats.forgot + session.stats.remember + session.stats.know}
+        done={session.firstLevels.length}
         total={session.stats.totalCards}
+        answered={unreported}
+        more={leaving.more ?? 0}
+        resumable
         onStay={() => setConfirmLeave(false)}
-        onLeave={exit}
+        onLeave={() => {
+          sendStarted();
+          exit();
+        }}
       />
 
       <FlashSettingsModal open={showSettings} onClose={() => setShowSettings(false)} prefs={prefs} onChange={changePrefs} voice={voiceState} />

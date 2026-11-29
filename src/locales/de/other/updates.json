@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.2",
+      "date": "November 2026",
+      "title": "Was du anfängst, zählt",
+      "intro": "Das Telefon klingelt, der Bus kommt, die zehn Minuten sind um? Was du geschafft hast, geht nicht mehr verloren.",
+      "features": [
+        {
+          "title": "Auch mittendrin aufhören zählt",
+          "text": "Bisher zählte eine Session nur, wenn du ganz bis zum Ende kamst: Wer beim 19. von 20 Wörtern ging, bekam weder XP noch einen Tag. Jetzt reichen in jedem Modus 10 Antworten, und XP gibt es für alles, was du geschafft hast. Das Fenster beim Verlassen sagt einfach, was passiert: wie viele Wörter zählen oder wie viele noch fehlen. Bei Karteikarten summiert sich Angefangenes: 6 Karten jetzt und 4 später in derselben Runde ergeben eine Session. Belohnungen für ein fehlerfreies Ergebnis gibt es weiterhin nur, wenn du bis zum Ende kommst."
+        },
+        {
+          "title": "Die Perigee-Session wartet auf dich",
+          "text": "Seite neu geladen, oder das Handy hat Kolo aus dem Speicher geworfen? Öffne die Session am selben Tag wieder, und es geht beim selben Wort weiter, mit derselben Serie richtiger Antworten."
+        }
+      ],
+      "fixes": [
+        "Karteikarten und Quiz in einem Set mit weniger als 5 Wörtern geben keinen Tag mehr: Bisher zählte ein Wort genauso viel wie zwanzig."
+      ]
+    },
+    {
       "number": "0.5.1",
       "date": "November 2026",
       "title": "Kolo erinnert dich",

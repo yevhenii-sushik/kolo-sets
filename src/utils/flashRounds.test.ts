@@ -34,6 +34,15 @@ describe("где остановились посреди круга", () => {
     expect(parseRoundState(raw)).toEqual({ pos: 20, done: { a: KnowledgeLevel.KNOW, b: KnowledgeLevel.DONT_KNOW } });
   });
 
+  it("незачтённые оценки: помним, но не больше, чем оценок в круге; мусор отбрасываем", () => {
+    const done = { a: KnowledgeLevel.KNOW, b: KnowledgeLevel.KNOW };
+    expect(parseRoundState(JSON.stringify({ pos: 0, done, pending: { cards: 2, sec: 30 } })).pending).toEqual({ cards: 2, sec: 30 });
+    expect(parseRoundState(JSON.stringify({ pos: 0, done, pending: { cards: 50, sec: 30 } })).pending).toEqual({ cards: 2, sec: 30 });
+    for (const bad of [{ cards: 0, sec: 1 }, { cards: "2", sec: 1 }, { cards: 2, sec: -1 }, null, 7])
+      expect(parseRoundState(JSON.stringify({ pos: 0, done, pending: bad })).pending).toBeUndefined();
+    expect(parseRoundState(JSON.stringify({ pos: 0, done: {}, pending: { cards: 2, sec: 1 } })).pending).toBeUndefined();
+  });
+
   it("пусто, битая строка или странное значение — с начала", () => {
     expect(parseRoundState(null)).toEqual({ pos: 0, done: {} });
     expect(parseRoundState("{oops")).toEqual({ pos: 0, done: {} });

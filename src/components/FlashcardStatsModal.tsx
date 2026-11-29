@@ -18,6 +18,7 @@ interface FlashcardStatsModalProps {
   onFromStart?: () => void;
   growth?: { introduced: number; grew: number }; // новые слова пошли в работу, знакомые окрепли
   previous?: RoundResult; // прошлый проход этого же круга — для сравнения
+  smallSet?: boolean; // набор меньше пяти слов — тренировкой не засчитывается (server/core/counting.ts)
 }
 
 const MAX_SEGMENTS = 40; // больше — путь по набору сплошной полосой, иначе отрезки превращаются в пыль
@@ -30,7 +31,7 @@ const TIERS = {
 
 // Итог круга флэшкарт. Честный: «Отлично!» не пишем, если слова пока не держатся. Трудные слова видно
 // списком, и главная кнопка — прогнать их ещё раз, пока свежо (docs/specs/perigee.md, «Флэшкарты»)
-export default function FlashcardStatsModal({ isOpen, stats, hard, onClose, onAgain, onPractise, coach = false, rounds, onFromStart, growth, previous }: FlashcardStatsModalProps) {
+export default function FlashcardStatsModal({ isOpen, stats, hard, onClose, onAgain, onPractise, coach = false, rounds, onFromStart, growth, previous, smallSet = false }: FlashcardStatsModalProps) {
   const { t } = useI18n();
   const fs = t.words.flashcards.stats;
   const levels = t.words.flashcards.levels;
@@ -100,6 +101,8 @@ export default function FlashcardStatsModal({ isOpen, stats, hard, onClose, onAg
             {growth.grew > 0 && <Badge tone="success">{fs.grew.replace("{n}", String(growth.grew))}</Badge>}
           </div>
         )}
+
+        {smallSet && <p className="text-center text-xs text-muted">{t.words.session.smallSet}</p>}
 
         {previous && (
           <p className={cx("flex items-center justify-center gap-1.5 text-sm", trend > 0 ? "text-success" : "text-muted")}>

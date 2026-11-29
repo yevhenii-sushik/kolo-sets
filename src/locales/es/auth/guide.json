@@ -101,6 +101,7 @@
           "id": "xp",
           "title": "Cómo se gana XP",
           "points": [
+            { "title": "Qué cuenta", "text": "Una sesión cuenta a partir de 10 respuestas, aunque salgas a la mitad. Una más corta cuenta si la terminas: tarjetas y test a partir de 5 palabras, una sesión Perigee de cualquier duración." },
             { "title": "Sesión Perigee", "text": "1 XP por cada palabra, más 1 si la acertaste a la primera. Una palabra que valoras tú mismo en una tarjeta solo da el primero." },
             { "title": "Tarjetas", "text": "1 XP por cada tarjeta." },
             { "title": "Test", "text": "1 XP por pregunta y 1 más por cada acierto, más 10 por un test de 10+ preguntas sin errores." },

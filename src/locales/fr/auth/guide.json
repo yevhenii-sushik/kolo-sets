@@ -101,6 +101,7 @@
           "id": "xp",
           "title": "Comment gagner de l'XP",
           "points": [
+            { "title": "Ce qui compte", "text": "Une séance compte à partir de 10 réponses, même si tu pars au milieu. Une plus courte compte si tu la termines : cartes mémoire et quiz à partir de 5 mots, une séance Perigee quelle que soit sa longueur." },
             { "title": "Séance Perigee", "text": "1 XP par mot, plus 1 si tu l'as trouvé du premier coup. Un mot que tu notes toi-même sur une carte ne rapporte que le premier." },
             { "title": "Cartes mémoire", "text": "1 XP par carte." },
             { "title": "Quiz", "text": "1 XP par question et 1 de plus par bonne réponse, plus 10 pour un quiz de 10+ questions sans faute." },

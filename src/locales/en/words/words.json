@@ -405,17 +405,33 @@
     "rate": "How well do you know it?",
     "settings": "Settings",
     "leave": {
-      "titleNear": "So close — and quit now?",
-      "title": "Finish what you started?",
+      "title": "Leave the session?",
       "left": {
         "one": "{n} word left",
         "other": "{n} words left"
       },
-      "reward": "Get to the end and the session counts: XP and a day towards your weekly orbit.",
-      "loss": "If you leave now, your answers are kept, but the session won't count.",
+      "counted": {
+        "one": "We'll count {n} word: XP and a day towards your weekly orbit.",
+        "other": "We'll count {n} words: XP and a day towards your weekly orbit."
+      },
+      "countedAnswers": {
+        "one": "We'll count {n} answer: XP and a day towards your weekly orbit.",
+        "other": "We'll count {n} answers: XP and a day towards your weekly orbit."
+      },
+      "more": {
+        "one": "{n} more word and the session counts.",
+        "other": "{n} more words and the session counts."
+      },
+      "moreAnswers": {
+        "one": "{n} more answer and the round counts.",
+        "other": "{n} more answers and the round counts."
+      },
+      "kept": "Your answers are already saved.",
+      "resume": "Your answers are already saved. Come back today and you'll carry on from here.",
       "stay": "Keep going",
       "leave": "Leave"
     },
+    "smallSet": "A session counts from 5 words in a set.",
     "cheer": [
       "On fire!",
       "Unstoppable!",
@@ -454,7 +470,6 @@
       "one": "{n} second left",
       "other": "{n} seconds left"
     },
-    "leaveReward": "Play the minute out: with {n} or more answers the round counts — XP and a day towards your weekly orbit.",
     "settings": {
       "title": "Blitz settings",
       "mode": "How to ask",

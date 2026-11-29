@@ -89,7 +89,7 @@ describe("счётчики и достижения", () => {
   });
 
   it("короткий тест без ошибок — не идеальный: «Идеально» и бонус от 10 вопросов", () => {
-    const { patch, result } = applySession({}, session({ kind: "quiz", cards: 4, correct: 4, durationSec: 40 }), info, NOON);
+    const { patch, result } = applySession({}, session({ kind: "quiz", cards: 5, correct: 5, durationSec: 40 }), info, NOON);
     expect(patch.stats.quizzesTaken).toBe(1);
     expect(patch.stats.perfectQuizzes).toBe(0);
     expect(result.newAchievements).not.toContain(AchievementType.PERFECT_QUIZ);

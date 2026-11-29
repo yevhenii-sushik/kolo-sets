@@ -412,17 +412,33 @@
     "rate": "Quão bem você conhece?",
     "settings": "Ajustes",
     "leave": {
-      "titleNear": "Tão perto e vai desistir?",
-      "title": "Vamos terminar o que começou?",
+      "title": "Sair da sessão?",
       "left": {
         "one": "Falta {n} palavra",
         "other": "Faltam {n} palavras"
       },
-      "reward": "Chegue ao fim e a sessão conta: XP e um dia para a órbita da semana.",
-      "loss": "Se sair agora, suas respostas ficam salvas, mas a sessão não conta.",
+      "counted": {
+        "one": "Vamos contar {n} palavra: XP e um dia para a órbita da semana.",
+        "other": "Vamos contar {n} palavras: XP e um dia para a órbita da semana."
+      },
+      "countedAnswers": {
+        "one": "Vamos contar {n} resposta: XP e um dia para a órbita da semana.",
+        "other": "Vamos contar {n} respostas: XP e um dia para a órbita da semana."
+      },
+      "more": {
+        "one": "Mais {n} palavra e a sessão conta.",
+        "other": "Mais {n} palavras e a sessão conta."
+      },
+      "moreAnswers": {
+        "one": "Mais {n} resposta e a rodada conta.",
+        "other": "Mais {n} respostas e a rodada conta."
+      },
+      "kept": "Suas respostas já estão salvas.",
+      "resume": "Suas respostas já estão salvas. Volte hoje e continue daqui.",
       "stay": "Continuar",
       "leave": "Sair"
     },
+    "smallSet": "Uma sessão conta a partir de 5 palavras no set.",
     "cheer": [
       "Pegando fogo!",
       "Imparável!",
@@ -461,7 +477,6 @@
       "one": "Falta {n} segundo",
       "other": "Faltam {n} segundos"
     },
-    "leaveReward": "Jogue o minuto até o fim: com {n} respostas ou mais a rodada conta — XP e um dia para a órbita da semana.",
     "settings": {
       "title": "Ajustes da rodada relâmpago",
       "mode": "Como perguntar",

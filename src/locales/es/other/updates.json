@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.2",
+      "date": "Noviembre de 2026",
+      "title": "Lo que empiezas cuenta",
+      "intro": "¿Sonó el teléfono, llegó el autobús, se acabaron los diez minutos? Lo que has hecho ya no se pierde.",
+      "features": [
+        {
+          "title": "Salir a la mitad también cuenta",
+          "text": "Antes una sesión contaba solo si llegabas hasta el final: si salías en la palabra 19 de 20, no había ni XP ni día. Ahora bastan 10 respuestas en cualquier modo y recibes XP por todo lo que has hecho. La ventana de salida simplemente dice qué pasará: cuántas palabras contarán o cuántas faltan. En las tarjetas, lo que queda a medias se suma: 6 tarjetas ahora y 4 después en la misma ronda hacen una sesión. Las recompensas por un resultado perfecto siguen siendo solo para lo que terminas."
+        },
+        {
+          "title": "La sesión Perigee te espera",
+          "text": "¿Se recargó la página o el teléfono cerró Kolo? Abre la sesión el mismo día y seguirás en la misma palabra, con la misma racha de aciertos."
+        }
+      ],
+      "fixes": [
+        "Las tarjetas y el test de un set con menos de 5 palabras ya no dan un día: antes una palabra contaba lo mismo que veinte."
+      ]
+    },
+    {
       "number": "0.5.1",
       "date": "Noviembre de 2026",
       "title": "Kolo te lo recuerda",

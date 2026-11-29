@@ -101,6 +101,7 @@
           "id": "xp",
           "title": "How XP is earned",
           "points": [
+            { "title": "What counts", "text": "A session counts from 10 answers, even if you leave halfway. A shorter one counts if you finish it: flashcards and quizzes from 5 words, a Perigee session of any length." },
             { "title": "Perigee session", "text": "1 XP for every word, plus 1 more if you got it right the first time. A word you rate yourself on a flashcard earns just the first one." },
             { "title": "Flashcards", "text": "1 XP for every card." },
             { "title": "Quiz", "text": "1 XP per question and 1 more per correct answer, plus 10 for a quiz of 10+ questions without mistakes." },

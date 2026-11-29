@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.2",
+      "date": "November 2026",
+      "title": "Det du starter, teller",
+      "intro": "Telefonen ringte, bussen kom, de ti minuttene tok slutt? Det du har gjort, forsvinner ikke lenger.",
+      "features": [
+        {
+          "title": "Å gå midt i teller også",
+          "text": "Før telte en økt bare hvis du kom helt til slutten: gikk du på ord 19 av 20, fikk du verken XP eller en dag. Nå holder det med 10 svar i alle moduser, og du får XP for alt du har gjort. Vinduet sier rett og slett hva som skjer: hvor mange ord som teller, eller hvor mange som gjenstår. I flashkort legges det uferdige sammen: 6 kort nå og 4 senere i samme runde blir en økt. Belønninger for et feilfritt resultat gis fortsatt bare når du fullfører."
+        },
+        {
+          "title": "Perigee-økten venter på deg",
+          "text": "Ble siden lastet på nytt, eller fjernet telefonen Kolo fra minnet? Åpne økten igjen samme dag, så fortsetter du på samme ord, med samme rekke av riktige svar."
+        }
+      ],
+      "fixes": [
+        "Flashkort og quiz på et sett med færre enn 5 ord gir ikke lenger en dag: ett ord telte før like mye som tjue."
+      ]
+    },
+    {
       "number": "0.5.1",
       "date": "November 2026",
       "title": "Kolo minner deg på det",

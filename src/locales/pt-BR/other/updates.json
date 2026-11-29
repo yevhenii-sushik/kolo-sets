@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.2",
+      "date": "Novembro de 2026",
+      "title": "O que você começa conta",
+      "intro": "O telefone tocou, o ônibus chegou, os dez minutos acabaram? O que você fez não se perde mais.",
+      "features": [
+        {
+          "title": "Sair no meio também conta",
+          "text": "Antes uma sessão só contava se você chegasse até o fim: quem saía na palavra 19 de 20 não ganhava XP nem o dia. Agora bastam 10 respostas em qualquer modo, e você ganha XP por tudo o que fez. A janela de saída só diz o que vai acontecer: quantas palavras vão contar ou quantas faltam. Nos flashcards, o que ficou pela metade se soma: 6 cards agora e 4 depois na mesma rodada formam uma sessão. As recompensas por um resultado perfeito continuam só para o que você termina."
+        },
+        {
+          "title": "A sessão Perigee espera por você",
+          "text": "A página recarregou ou o celular fechou o Kolo? Abra a sessão no mesmo dia e continue na mesma palavra, com a mesma sequência de acertos."
+        }
+      ],
+      "fixes": [
+        "Flashcards e quiz de um set com menos de 5 palavras não dão mais o dia: antes uma palavra contava tanto quanto vinte."
+      ]
+    },
+    {
       "number": "0.5.1",
       "date": "Novembro de 2026",
       "title": "O Kolo te lembra",

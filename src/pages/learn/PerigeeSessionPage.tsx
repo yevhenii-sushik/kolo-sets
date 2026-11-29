@@ -15,6 +15,9 @@ import { getLanguageInfo } from "../../locales/languages";
 import { courseCodeFromLanguage } from "../../courses/languages";
 import SessionShell from "../../components/session/SessionShell";
 import LeaveSessionDialog from "../../components/session/LeaveSessionDialog";
+import { useOnLeave } from "../../components/session/useOnLeave";
+import { packSession, readSaved, restoreSession, RestoredSession, strengthsOf, writeSaved } from "../../perigee/saved";
+import { leaveState } from "../../../server/core/counting";
 import SessionLoadError from "../../components/session/SessionLoadError";
 import SessionLoading from "../../components/session/SessionLoading";
 import { withVariant } from "../../utils/answerCheck";
@@ -60,6 +63,35 @@ export default function PerigeeSessionPage() {
   // Первая сессия: строка о том, как она устроена; после первого ответа больше не показываем
   const [coach, setCoach] = useState(() => !coachSeen("perigee"));
 
+  // Сила памяти слов на начало сессии: после перезагрузки в наборах уже новые интервалы
+  const strengthRef = useRef<Record<string, number>>({});
+  const scopeRef = useRef(""); // курс или набор, которому принадлежит сессия
+
+  // Аудирование — только если звук не выключен и у браузера есть голос языка курса
+  const listenIn = (all: Collection[]) => {
+    const byId = new Map(all.map((c) => [c.id, c]));
+    return (pc: { collectionId: string }) => {
+      const col = byId.get(pc.collectionId);
+      return getSoundEnabled() && !!col && hasVoiceFor(voiceForCollection(col));
+    };
+  };
+
+  // Показать сессию — новую или продолженную после перезагрузки
+  const open = (all: Collection[], { state: next, meta }: RestoredSession) => {
+    writer.load(all);
+    setPool(all.flatMap((c) => c.cards));
+    setCollections(new Map(all.map((c) => [c.id, c])));
+    stateRef.current = next;
+    setState(next);
+    setOutcome(null);
+    setRound((r) => r + 1);
+    startedAt.current = Date.now() - meta.sec * 1000;
+    strengthRef.current = meta.strength;
+    streakRef.current = meta.streak;
+    bestStreakRef.current = meta.best;
+    setStreak(meta.streak);
+  };
+
   const begin = (all: Collection[], extra: boolean) => {
     // Темп новых слов — выбор человека (5 / 12 / 20 в день)
     let cards = pickCards(all, new Date(), extra, setId, prefs.dailyNew);
@@ -69,33 +101,40 @@ export default function PerigeeSessionPage() {
       leave();
       return;
     }
-    writer.load(all);
     const everyCard = all.flatMap((c) => c.cards);
-    setPool(everyCard);
-    setCollections(new Map(all.map((c) => [c.id, c])));
-    const byId = new Map(all.map((c) => [c.id, c]));
-    // Аудирование — только если звук не выключен и у браузера есть голос языка курса
-    const canListen = (pc: { collectionId: string }) => {
-      const col = byId.get(pc.collectionId);
-      return getSoundEnabled() && !!col && hasVoiceFor(voiceForCollection(col));
-    };
     const fresh = startSession(cards, Math.random, {
       canChoose: canMakeChoices(everyCard, "translation") && canMakeChoices(everyCard, "word"),
-      canListen,
+      canListen: listenIn(all),
       // Выбор — по слову: у слова с синонимами может не хватить трёх вариантов, тогда спрашиваем иначе
       choosable: (pc) => ({
         word: distractorsFor(pc.card, everyCard, "word").length >= 3,
         translation: distractorsFor(pc.card, everyCard, "translation").length >= 3,
       }),
     });
-    stateRef.current = fresh;
-    setState(fresh);
-    setOutcome(null);
-    setRound((r) => r + 1);
-    startedAt.current = Date.now();
-    streakRef.current = 0;
-    bestStreakRef.current = 0;
-    setStreak(0);
+    open(all, { state: fresh, meta: { scope: scopeRef.current, sec: 0, streak: 0, best: 0, strength: strengthsOf(fresh) } });
+  };
+
+  // Начатая сегодня сессия этого курса или набора: страницу перезагрузили, телефон выгрузил приложение или вышли,
+  // не дойдя до зачёта, — продолжаем с того же слова
+  const resume = (all: Collection[]): boolean => {
+    const saved = user ? readSaved(user.uid) : null;
+    const restored = saved && restoreSession(saved, all, { scope: scopeRef.current, now: new Date(), canListen: listenIn(all) });
+    if (!restored) return false;
+    open(all, restored);
+    return true;
+  };
+
+  // Что уже сделано — на устройство, после каждого ответа
+  const keep = (s: SessionState | null) => {
+    if (!user) return;
+    const meta = {
+      scope: scopeRef.current,
+      sec: Math.floor((Date.now() - startedAt.current) / 1000),
+      streak: streakRef.current,
+      best: bestStreakRef.current,
+      strength: strengthRef.current,
+    };
+    writeSaved(user.uid, s && packSession(s, meta, new Date()));
   };
 
   // Наборы одного курса: активного или того, к которому относится набор из «Учить». Набор старой
@@ -111,7 +150,9 @@ export default function PerigeeSessionPage() {
         navigate(setId ? "/words" : "/");
         return;
       }
-      begin(every.filter((c) => courseOf(c) === course), params.get("extra") === "1");
+      scopeRef.current = setId ?? course;
+      const inCourse = every.filter((c) => courseOf(c) === course);
+      if (!resume(inCourse)) begin(inCourse, params.get("extra") === "1");
     } catch (err) {
       console.error("Не удалось загрузить наборы", err);
       setLoadError(true);
@@ -130,8 +171,36 @@ export default function PerigeeSessionPage() {
     load();
   }, [coursesReady]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // Отправить тренировку: законченную или ту, из которой вышли с середины (тогда — только завершённые слова)
+  const report = (s: SessionState, partial: boolean) => {
+    const summary = summarize(s);
+    const words = Object.values(s.cards).filter((c) => !partial || s.progress[c.key]?.done);
+    return reportSession({
+      kind: "perigee",
+      collectionIds: [...new Set(words.map((c) => c.collectionId))],
+      cards: summary.done,
+      correct: summary.correctFirst,
+      allKnow: !partial && summary.correctFirst === summary.cards,
+      durationSec: Math.max(1, Math.floor((Date.now() - startedAt.current) / 1000)),
+      ...(partial ? { partial } : {}),
+    });
+  };
+
+  // Начатое засчитывается: ушёл с десятью словами — тренировка. Меньше — сессия ждёт до конца дня (keep)
+  const sendStarted = useOnLeave(() => {
+    const s = stateRef.current;
+    if (!s || !user || isFinished(s)) return false;
+    const { done, cards } = summarize(s);
+    const { counted, partial } = leaveState("perigee", done, cards - done);
+    if (!counted) return false;
+    keep(null);
+    report(s, partial).catch((err) => console.error("Не удалось отправить тренировку", err));
+    return true;
+  });
+
   const finish = (s: SessionState) => {
     writer.commit();
+    keep(null);
     playSound("session-complete");
     const summary = summarize(s);
     const latest = writer.collections();
@@ -144,7 +213,7 @@ export default function PerigeeSessionPage() {
     for (const pc of Object.values(s.cards)) {
       if (pc.isNew) continue;
       const after = writer.card(pc.collectionId, pc.card.id);
-      if (after && memoryStrength(after) > memoryStrength(pc.card)) grew += 1;
+      if (after && memoryStrength(after) > (strengthRef.current[pc.key] ?? 0)) grew += 1;
       if (s.progress[pc.key]?.first === false) back += 1;
     }
     const tough = summary.tough.map((key) => {
@@ -164,15 +233,7 @@ export default function PerigeeSessionPage() {
       tough,
       plan: setNow ? setPlan(setNow.cards, now) : undefined,
     });
-    if (!user) return;
-    reportSession({
-      kind: "perigee",
-      collectionIds: [...new Set(Object.values(s.cards).map((c) => c.collectionId))],
-      cards: summary.cards,
-      correct: summary.correctFirst,
-      allKnow: summary.correctFirst === summary.cards,
-      durationSec: Math.max(1, Math.floor((Date.now() - startedAt.current) / 1000)),
-    });
+    if (user) report(s, false);
   };
 
   const onAnswer = (result: AnswerOutcome | null) => {
@@ -194,6 +255,7 @@ export default function PerigeeSessionPage() {
     stateRef.current = next;
     setState(next);
     if (isFinished(next)) finish(next);
+    else keep(next);
   };
 
   // «Добавить в карточку» после неверного ввода: ответ остаётся ошибкой, а вариант дописывается в слово
@@ -223,7 +285,12 @@ export default function PerigeeSessionPage() {
   const total = Object.keys(state.cards).length;
   const done = Object.values(state.progress).filter((x) => x.done).length;
   const locale = getLanguageInfo(language).htmlLang;
-  // Начал сессию — перед выходом спросим: брошенная сессия не засчитывается (LeaveSessionDialog)
+  // Начал сессию — перед выходом скажем, засчитается ли она (LeaveSessionDialog)
+  const leaving = leaveState("perigee", done, total - done);
+  const exitStarted = () => {
+    sendStarted();
+    leave();
+  };
   const requestExit = () => (state.pos > 0 && !outcome ? setConfirmLeave(true) : leave());
 
   const again = {
@@ -304,7 +371,7 @@ export default function PerigeeSessionPage() {
 
       <PerigeeResult outcome={outcome} againLabel={again.label} onAgain={again.run} onExit={leave} />
 
-      <LeaveSessionDialog open={confirmLeave && !outcome} done={done} total={total} onStay={() => setConfirmLeave(false)} onLeave={leave} />
+      <LeaveSessionDialog open={confirmLeave && !outcome} done={done} total={total} answered={done} more={leaving.more ?? 0} resumable onStay={() => setConfirmLeave(false)} onLeave={exitStarted} />
     </SessionShell>
   );
 }

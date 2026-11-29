@@ -1,7 +1,7 @@
 // Запись прогресса в базу: транзакции поверх чистого ядра server/core (docs/specs/00-server.md)
 import { randomInt } from "node:crypto";
 import { Timestamp } from "firebase-admin/firestore";
-import { applyCollectionUnlocks, applySession, checkPlausibility, type ProgressState, type SessionInput } from "./core/session";
+import { applyCollectionUnlocks, applySession, checkPlausibility, verdictOf, type ProgressState, type SessionInput } from "./core/session";
 import { countCards } from "./core/cards";
 import { applyGoal, buyShield, syncProgress } from "./core/progression";
 import { craftItem, equipItem, grantBeta, openCapsule, satellitesOf, setSatellites, setShowcase, type Equipped, type LootState, type Slot } from "./core/loot";
@@ -137,6 +137,7 @@ export async function recordSession(uid: string, s: SessionInput, now = new Date
 
     const data = profile.data()!;
     const state = progressState(data);
+    if (verdictOf(state, s, now) === "too-few") return { status: 422, body: { error: "too-few" } };
     const firstSession = (state.studyHistory?.length ?? 0) === 0;
     const { patch, result } = applySession(state, s, info, now);
     // Медаль, титул и кольцо бета-тестера — за первую тренировку, вместе со стартовой капсулой (решение 2026-11-28):
@@ -150,6 +151,7 @@ export async function recordSession(uid: string, s: SessionInput, now = new Date
       cards: s.cards,
       ...(s.correct !== undefined ? { correct: s.correct } : {}),
       ...(s.practice ? { practice: true } : {}),
+      ...(s.partial ? { partial: true } : {}),
       durationSec: s.durationSec,
       timezone: s.timezone,
       day: result.day,

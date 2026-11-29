@@ -285,6 +285,9 @@ export function useCardSession(onFinish: (result: CardSessionResult) => void) {
 
   const progress = wordProgress(items, index, carried.length);
 
+  // Сколько длится этот заход — для тренировки, брошенной с середины
+  const elapsed = () => Math.floor((Date.now() - startedAt.current) / 1000);
+
   return {
     items,
     index,
@@ -309,6 +312,7 @@ export function useCardSession(onFinish: (result: CardSessionResult) => void) {
     total: progress.total,
     progress: progress.progress,
     canUndo: rated.length > 0 && !finished,
+    elapsed,
     start,
     practise,
     updateRest,

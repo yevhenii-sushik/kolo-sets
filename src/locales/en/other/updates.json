@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.2",
+      "date": "November 2026",
+      "title": "What you start counts",
+      "intro": "Phone rang, bus arrived, ten minutes ran out? What you've done no longer disappears.",
+      "features": [
+        {
+          "title": "Leave halfway and it still counts",
+          "text": "A session used to count only if you reached the very end: leave on the 19th word of 20 and you got neither XP nor a day. Now 10 answers are enough in every mode, and you get XP for everything you did. The leave window simply tells you what will happen: how many words will count, or how many are left. With flashcards, what's unfinished adds up: 6 cards now and 4 later in the same round make a session. Rewards for a flawless result are still only for sessions finished to the end."
+        },
+        {
+          "title": "A Perigee session waits for you",
+          "text": "Page reloaded, or your phone cleared Kolo from memory? Open the session again the same day and you'll carry on from the same word, with the same streak of correct answers."
+        }
+      ],
+      "fixes": [
+        "Flashcards and quizzes on a set with fewer than 5 words no longer give you a day: one word used to count the same as twenty."
+      ]
+    },
+    {
       "number": "0.5.1",
       "date": "November 2026",
       "title": "Kolo reminds you",

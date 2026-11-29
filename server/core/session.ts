@@ -4,6 +4,7 @@
 import { AchievementType } from "../../src/types";
 import { checkAndUnlockAchievements } from "../../src/utils/achievements";
 import { addDays, dayKey, daysBetween, hourIn, safeTimeZone } from "./time";
+import { isCounted } from "./counting";
 import { achievementXp, capDaily, FIRST_SESSION_BONUS, GAME_MIN_ANSWERS, isPerfectQuiz, ORBIT_BONUS, sessionXp } from "./xp";
 import { recordSession, type OrbitEvent } from "./orbit";
 import { prepare, settle, type ProgressionPatch, type ProgressionState, type ProgressionView } from "./progression";
@@ -23,6 +24,8 @@ export interface SessionInput {
   // Закрепление трудных слов сразу после круга флэшкарт и работа над ошибками после теста: это практика —
   // опыт, время и слова дня начисляются, но счётчики тренировок и тестов (и их достижения) не растут
   practice?: boolean;
+  // Ушёл с середины: cards — сколько успел. Награды за безупречность — только за пройденное до конца
+  partial?: boolean;
   durationSec: number;
   timezone: string;
 }
@@ -104,6 +107,7 @@ export function parseSession(body: unknown): { ok: true; session: SessionInput }
   if (b.correct !== undefined && (!int(b.correct) || (b.correct as number) < 0)) return { ok: false, reason: "correct" };
   if (b.allKnow !== undefined && typeof b.allKnow !== "boolean") return { ok: false, reason: "allKnow" };
   if (b.practice !== undefined && typeof b.practice !== "boolean") return { ok: false, reason: "practice" };
+  if (b.partial !== undefined && typeof b.partial !== "boolean") return { ok: false, reason: "partial" };
   if (typeof b.durationSec !== "number" || !Number.isFinite(b.durationSec) || b.durationSec <= 0) return { ok: false, reason: "durationSec" };
   return {
     ok: true,
@@ -115,6 +119,7 @@ export function parseSession(body: unknown): { ok: true; session: SessionInput }
       correct: b.correct as number | undefined,
       allKnow: b.allKnow as boolean | undefined,
       practice: b.practice === true ? true : undefined,
+      partial: b.partial === true ? true : undefined,
       durationSec: Math.round(b.durationSec),
       timezone: safeTimeZone(b.timezone),
     },
@@ -140,6 +145,17 @@ export function checkPlausibility(s: SessionInput, info: CollectionsInfo): strin
   return null;
 }
 
+// Что делать с тренировкой (counting.ts): counted — засчитать; extra — ответов мало, но сегодня уже занимались:
+// опыт и слова дня есть, тренировкой не считается (хвост круга, закрепление, крошечный набор); too-few — не принимать,
+// иначе пара ответов открывала бы день
+export type Verdict = "counted" | "extra" | "too-few";
+
+export function verdictOf(state: ProgressState, s: SessionInput, now: Date): Verdict {
+  if (isCounted(s)) return "counted";
+  const today = dayKey(now, s.timezone);
+  return (state.studyHistory ?? []).some((d) => d.date === today) ? "extra" : "too-few";
+}
+
 const STAT_DEFAULTS: Stats = {
   totalCards: 0,
   cardsLearned: 0,
@@ -159,6 +175,7 @@ export function applySession(
 ): { patch: ProgressPatch; result: SessionResult } {
   const tz = s.timezone;
   const today = dayKey(now, tz);
+  const training = isCounted(s); // иначе — «extra»: сегодня уже занимались, день и счётчики не двигаются
   const lastDay = state.lastStudyDay ?? (state.lastStudyDate ? dayKey(state.lastStudyDate, tz) : null);
 
   // ── Орбиты и опыт: переход со старых огоньков (по истории ДО этой тренировки) и итоги прошедших недель
@@ -187,7 +204,7 @@ export function applySession(
   const history = [...(state.studyHistory ?? [])];
   const idx = history.findIndex((d) => d.date === today);
   const firstToday = idx < 0;
-  const counted = s.practice ? 0 : 1; // закрепление — не отдельная тренировка
+  const counted = s.practice || !training ? 0 : 1; // закрепление и пара ответов — не отдельная тренировка
   if (idx >= 0) {
     const d = history[idx];
     history[idx] = { ...d, sessions: d.sessions + counted, cardsStudied: d.cardsStudied + s.cards, timeSpent: d.timeSpent + s.durationSec };
@@ -199,11 +216,11 @@ export function applySession(
   const stats: Stats = { ...STAT_DEFAULTS, ...state.stats };
   stats.totalStudyTime += s.durationSec;
   const isCards = s.kind === "flashcards" || s.kind === "review" || s.kind === "perigee";
-  if (isCards && !s.practice) stats.flashcardSessions += 1;
-  const isQuiz = s.kind === "quiz" && !s.practice;
+  if (isCards && counted) stats.flashcardSessions += 1;
+  const isQuiz = s.kind === "quiz" && counted > 0;
   if (isQuiz) {
     stats.quizzesTaken += 1;
-    if (isPerfectQuiz(s.cards, s.correct)) stats.perfectQuizzes += 1;
+    if (isPerfectQuiz(s.cards, s.correct, s.partial)) stats.perfectQuizzes += 1;
   }
   if (GAMES.includes(s.kind)) stats.gamesPlayed += 1;
 
@@ -216,19 +233,19 @@ export function applySession(
       duration: s.durationSec,
       // «Знаю всё!» — только за сессию Perigee, где каждое слово проверено ответом. Самооценка флэшкарт
       // не в счёт: награда за «Знаю» на всех карточках подталкивала оценивать нечестно
-      allKnow: s.kind === "perigee" && s.allKnow === true,
-      quizQuestions: isQuiz ? s.cards : undefined,
-      quizCorrect: isQuiz ? (s.correct ?? 0) : undefined,
-      blitzAnswers: s.kind === "speed" ? s.cards : undefined,
-      blitzCorrect: s.kind === "speed" ? (s.correct ?? 0) : undefined,
+      allKnow: s.kind === "perigee" && s.allKnow === true && !s.partial,
+      quizQuestions: isQuiz && !s.partial ? s.cards : undefined,
+      quizCorrect: isQuiz && !s.partial ? (s.correct ?? 0) : undefined,
+      blitzAnswers: s.kind === "speed" && !s.partial ? s.cards : undefined,
+      blitzCorrect: s.kind === "speed" && !s.partial ? (s.correct ?? 0) : undefined,
       isComeback,
       hour: hourIn(now, tz),
     },
   });
 
   // ── Орбита недели и опыт: тренировка (до дневного потолка) + бонусы сверх потолка; капсулы
-  const orbit = recordSession(prep.orbit, today, events);
-  const capped = capDaily(sessionXp(s.kind, s.cards, s.correct, s.practice), state.xpDay, today);
+  const orbit = training ? recordSession(prep.orbit, today, events) : prep.orbit;
+  const capped = capDaily(sessionXp(s.kind, s.cards, s.correct, s.practice || s.partial), state.xpDay, today);
   const gained =
     capped.gained +
     (firstToday ? FIRST_SESSION_BONUS : 0) +

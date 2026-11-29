@@ -273,6 +273,7 @@ export function answerSheet(s: SessionState): SheetMark[] {
 
 export interface SessionSummary {
   cards: number;
+  done: number; // слов завершено: при выходе с середины засчитываются они
   reviewed: number;
   learned: number;
   correctFirst: number; // верно с первого раза по проверенному ответу — за них опыт и «Знаю всё!»
@@ -286,6 +287,7 @@ export function summarize(s: SessionState): SessionSummary {
   const done = list.filter((c) => s.progress[c.key]?.done);
   return {
     cards: list.length,
+    done: done.length,
     reviewed: list.filter((c) => !c.isNew).length,
     learned: list.filter((c) => c.isNew && s.progress[c.key]?.done).length,
     correctFirst: done.filter((c) => s.progress[c.key].first === true && !s.progress[c.key].self).length,

@@ -412,17 +412,33 @@
     "rate": "Tu le connais à quel point ?",
     "settings": "Réglages",
     "leave": {
-      "titleNear": "Si près du but, et tu abandonnes ?",
-      "title": "On finit ce qu'on a commencé ?",
+      "title": "Quitter la séance ?",
       "left": {
         "one": "Plus que {n} mot",
         "other": "Plus que {n} mots"
       },
-      "reward": "Va jusqu'au bout et la séance comptera : de l'XP et un jour pour l'orbite de la semaine.",
-      "loss": "Si tu pars maintenant, tes réponses sont gardées, mais la séance ne comptera pas.",
+      "counted": {
+        "one": "On compte {n} mot : de l'XP et un jour pour l'orbite de la semaine.",
+        "other": "On compte {n} mots : de l'XP et un jour pour l'orbite de la semaine."
+      },
+      "countedAnswers": {
+        "one": "On compte {n} réponse : de l'XP et un jour pour l'orbite de la semaine.",
+        "other": "On compte {n} réponses : de l'XP et un jour pour l'orbite de la semaine."
+      },
+      "more": {
+        "one": "Encore {n} mot et la séance compte.",
+        "other": "Encore {n} mots et la séance compte."
+      },
+      "moreAnswers": {
+        "one": "Encore {n} réponse et la manche compte.",
+        "other": "Encore {n} réponses et la manche compte."
+      },
+      "kept": "Tes réponses sont déjà enregistrées.",
+      "resume": "Tes réponses sont déjà enregistrées. Reviens aujourd'hui et tu reprendras ici.",
       "stay": "Continuer",
       "leave": "Quitter"
     },
+    "smallSet": "Une séance compte à partir de 5 mots dans le set.",
     "cheer": [
       "En feu !",
       "Inarrêtable !",
@@ -461,7 +477,6 @@
       "one": "Encore {n} seconde",
       "other": "Encore {n} secondes"
     },
-    "leaveReward": "Joue la minute jusqu'au bout : à partir de {n} réponses, la manche compte — de l'XP et un jour pour l'orbite de la semaine.",
     "settings": {
       "title": "Réglages du Blitz",
       "mode": "Comment demander",

@@ -23,6 +23,7 @@ export interface SessionPayload {
   correct?: number;
   allKnow?: boolean;
   practice?: boolean; // закрепление трудных после круга: опыт есть, счётчик тренировок не растёт
+  partial?: boolean; // ушёл с середины: cards — сколько успел (правило зачёта — server/core/counting.ts)
   durationSec: number;
 }
 
@@ -64,18 +65,28 @@ function writeQueue(uid: string, items: Pending[]) {
   }
 }
 
+// По номеру, а не списком целиком: пока очередь отправляется, в неё могли добавить ещё одну тренировку
+const unqueue = (uid: string, id: string) => writeQueue(uid, readQueue(uid).filter((x) => x.id !== id));
+
 const timeZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone;
 
-// null — сервер пока недоступен, тренировка поставлена в очередь (или отклонена как неправдоподобная)
+// null — сервер пока недоступен, тренировка осталась в очереди (или отклонена как неправдоподобная)
 export async function submitSession(payload: SessionPayload): Promise<SessionReply | null> {
   const uid = auth.currentUser?.uid;
   if (!uid) return null;
   const body: Pending = { id: crypto.randomUUID(), ...payload, durationSec: Math.max(1, Math.round(payload.durationSec)), timezone: timeZone() };
+  // Сначала в очередь, потом на сервер: страницу могут закрыть, пока запрос в пути (вышли с середины и закрыли вкладку).
+  // Повтор сервер узнаёт по id и второй раз не засчитывает
+  writeQueue(uid, [...readQueue(uid), body]);
   try {
-    return await post<SessionReply>("/api/session", body);
+    const reply = await post<SessionReply>("/api/session", body);
+    unqueue(uid, body.id);
+    return reply;
   } catch (err) {
-    if (retriable(err)) writeQueue(uid, [...readQueue(uid), body]);
-    else console.warn("Session not accepted:", err);
+    if (!retriable(err)) {
+      unqueue(uid, body.id);
+      console.warn("Session not accepted:", err);
+    }
     return null;
   }
 }
@@ -87,15 +98,14 @@ export async function flushPendingSessions(): Promise<SessionReply[]> {
   const queue = readQueue(uid);
   if (queue.length === 0) return [];
   const replies: SessionReply[] = [];
-  const left: Pending[] = [];
   for (const item of queue) {
     try {
       replies.push(await post<SessionReply>("/api/session", item));
+      unqueue(uid, item.id);
     } catch (err) {
-      if (retriable(err)) left.push(item);
+      if (!retriable(err)) unqueue(uid, item.id);
     }
   }
-  writeQueue(uid, left);
   return replies;
 }
 

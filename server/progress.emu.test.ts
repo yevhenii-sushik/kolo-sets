@@ -124,6 +124,46 @@ describe("POST /api/session", () => {
   });
 });
 
+// Одно правило зачёта (core/counting.ts; docs/specs/06-audit-fixes.md, шаг 11)
+describe("начатое засчитывается", () => {
+  const profile = async () => (await db().doc(`users/${UID}`).get()).data()!;
+  beforeEach(() => db().doc(`users/${UID}`).collection("collections").doc("set-a").set({ name: "A", cards: cards(20) }));
+
+  it("ушёл с середины с десятью ответами — день, опыт и запись в журнале", async () => {
+    const s = session({ kind: "perigee", cards: 14, correct: 12, partial: true });
+    const body = await (await call(sessionFn, s)).json();
+    expect(body.streak.current).toBe(1);
+    expect(body.progression.orbit.days).toHaveLength(1);
+    expect((await profile()).xpDay.amount).toBe(26);
+    expect((await db().doc(`users/${UID}/sessions/${s.id}`).get()).data()).toMatchObject({ partial: true, cards: 14 });
+  });
+
+  it("девять ответов или карточка из одного слова в пустой день — 422, профиль и журнал не меняются", async () => {
+    for (const over of [{ cards: 9, partial: true }, { cards: 1 }, { cards: 4, kind: "quiz", correct: 4 }, { cards: 6, practice: true }]) {
+      const res = await call(sessionFn, session(over));
+      expect([over, res.status, (await res.json()).error]).toEqual([over, 422, "too-few"]);
+    }
+    expect((await profile()).studyHistory).toEqual([]);
+    expect((await db().collection(`users/${UID}/sessions`).get()).size).toBe(0);
+  });
+
+  it("после тренировки пара ответов даёт опыт, но не тренировку", async () => {
+    await call(sessionFn, session({ cards: 12 }));
+    const before = await profile();
+    expect((await call(sessionFn, session({ cards: 2 }))).status).toBe(200);
+    const after = await profile();
+    expect(after.xp).toBe(before.xp + 2);
+    expect(after.stats.flashcardSessions).toBe(1);
+    expect(after.studyHistory[0]).toMatchObject({ sessions: 1, cardsStudied: 14 });
+    expect(after.orbit).toEqual(before.orbit);
+  });
+
+  it("короткая сессия Perigee, пройденная до конца, засчитывается: её длину выбирает Kolo", async () => {
+    expect((await call(sessionFn, session({ kind: "perigee", cards: 2, correct: 2 }))).status).toBe(200);
+    expect((await profile()).currentStreak).toBe(1);
+  });
+});
+
 describe("POST /api/achievements", () => {
   it("открывает достижения за наборы и слова по данным сервера, один раз", async () => {
     // Медали считают только начатые слова (core/cards.ts) — у каждого слова здесь по одной оценке
@@ -201,9 +241,11 @@ describe("опыт и орбиты", () => {
 describe("капсулы, пыль и предметы", () => {
   const user = () => db().doc(`users/${UID}`);
 
-  it("первая синхронизация дарит капсулу; открыть — предмет в инвентаре, капсул меньше", async () => {
+  it("первая тренировка дарит капсулу, синхронизация — нет; открыть — предмет в инвентаре, капсул меньше", async () => {
+    const sync = await (await call(syncFn, { timezone: "Europe/Oslo" })).json();
+    expect(sync.progression.capsules).toEqual({ count: 0, gained: 0 });
     expect((await call(capsuleFn, {})).status).toBe(409); // капсул ещё нет
-    const { progression } = await (await call(syncFn, { timezone: "Europe/Oslo" })).json();
+    const { progression } = await (await call(sessionFn, session())).json();
     expect(progression.capsules).toEqual({ count: 1, gained: 1 });
 
     const res = await call(capsuleFn, {});
@@ -271,22 +313,24 @@ describe("удаление аккаунта", () => {
 });
 
 describe("бета-тестеры", () => {
-  it("первая синхронизация: дата регистрации из Auth, медаль, титул и кольцо — один раз", async () => {
-    const first = await (await call(syncFn, { timezone: "Europe/Oslo" })).json();
+  it("первая тренировка: медаль, титул и кольцо — один раз; дату регистрации из Auth пишет синхронизация", async () => {
+    const sync = await (await call(syncFn, { timezone: "Europe/Oslo" })).json();
+    expect(sync.granted).toBeUndefined();
+    const first = await (await call(sessionFn, session())).json();
     expect(first.granted).toEqual(["beta_tester"]);
     expect(first.loot.medals).toContain("beta_tester");
     const p = (await db().doc(`users/${UID}`).get()).data()!;
     expect(p.joinedAt).toBeInstanceOf(Timestamp);
     expect(p.inventory.title_beta_tester.n).toBe(1);
     expect(p.inventory.ring_beta.n).toBe(1);
-    const second = await (await call(syncFn, { timezone: "Europe/Oslo" })).json();
+    const second = await (await call(sessionFn, session())).json();
     expect(second.granted).toBeUndefined();
     expect((await call(equipFn, { slot: "ring", item: "ring_beta" })).status).toBe(200);
   });
 
   it("зарегистрировался после конца 2026 — ничего", async () => {
     await db().doc(`users/${UID}`).update({ joinedAt: Timestamp.fromMillis(Date.parse("2027-03-01")) });
-    const r = await (await call(syncFn, { timezone: "Europe/Oslo" })).json();
+    const r = await (await call(sessionFn, session())).json();
     expect(r.granted).toBeUndefined();
     expect((await db().doc(`users/${UID}`).get()).data()!.medals ?? []).not.toContain("beta_tester");
   });

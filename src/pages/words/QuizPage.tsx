@@ -38,6 +38,8 @@ import SessionShell from "../../components/session/SessionShell";
 import SessionLoadError from "../../components/session/SessionLoadError";
 import SessionLoading from "../../components/session/SessionLoading";
 import LeaveSessionDialog from "../../components/session/LeaveSessionDialog";
+import { useOnLeave } from "../../components/session/useOnLeave";
+import { leaveState } from "../../../server/core/counting";
 
 const AUTO_NEXT_MS = 650; // как в Perigee: успеть увидеть зелёный, и дальше
 
@@ -164,6 +166,23 @@ export default function QuizPage() {
       cancelled = true;
     };
   }, [id, navigate, reloadKey]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Начатое засчитывается: ушёл с теста с десятью ответами — тренировка (server/core/counting.ts). Бонус за тест без
+  // ошибок — только за пройденный до конца
+  const sendStarted = useOnLeave(() => {
+    if (!collection || !run || run.practice || finishedRef.current || !user) return false;
+    const { counted, partial } = leaveState("quiz", answers.length, run.words - answers.length);
+    if (!counted) return false;
+    reportSession({
+      kind: "quiz",
+      collectionIds: [collection.id],
+      cards: answers.length,
+      correct: answers.filter((a) => a.correct).length,
+      durationSec: Math.max(1, Math.round((Date.now() - startRef.current) / 1000)),
+      ...(partial ? { partial } : {}),
+    }).catch((err) => console.error("Не удалось отправить тренировку", err));
+    return true;
+  }, { onClose: true });
 
   if (loadError) return <SessionLoadError onRetry={() => setReloadKey((k) => k + 1)} onExit={() => navigate(-1)} />;
   if (!collection || !run || run.questions.length === 0) return <SessionLoading onExit={() => navigate(-1)} />;
@@ -330,10 +349,11 @@ export default function QuizPage() {
     if (!locked && !finished) startTest(col, nextPrefs);
   };
 
-  // «Начал — закончи»: брошенный тест не засчитывается, поэтому с середины спрашиваем. Работа над
-  // ошибками — по желанию, тест уже засчитан
+  // С середины говорим, засчитается ли тест. Работа над ошибками — по желанию, и тест из четырёх слов не
+  // засчитывается: спрашивать не о чем
   const exit = () => navigate(-1);
-  const requestExit = () => (!run.practice && !finished && answers.length > 0 ? setConfirmLeave(true) : exit());
+  const leaving = leaveState("quiz", answers.length, run.words - answers.length);
+  const requestExit = () => (!run.practice && !finished && answers.length > 0 && leaving.more !== null ? setConfirmLeave(true) : exit());
 
   const progress = run.practice ? cleared / run.words : answers.length / run.words;
   // Лист ответов — у теста до 30 вопросов: по сегменту на вопрос ещё различимо
@@ -430,8 +450,13 @@ export default function QuizPage() {
         open={confirmLeave && !finished}
         done={answers.length}
         total={run.words}
+        answered={answers.length}
+        more={leaving.more ?? 0}
         onStay={() => setConfirmLeave(false)}
-        onLeave={exit}
+        onLeave={() => {
+          sendStarted();
+          exit();
+        }}
       />
     </SessionShell>
   );
