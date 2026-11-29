@@ -21,20 +21,6 @@
     "title": "Idioma de la app",
     "hint": "Solo cambia el idioma de la app: tus sets de palabras se quedan como están."
   },
-  "goal": {
-    "title": "Meta del día",
-    "hint": "Cuántas tarjetas quieres repasar cada día. El anillo de la meta en la pantalla de inicio se llena hasta este número.",
-    "custom": "Tu número",
-    "unit": {
-      "one": "tarjeta al día",
-      "other": "tarjetas al día"
-    },
-    "value": {
-      "one": "{n} tarjeta",
-      "other": "{n} tarjetas"
-    },
-    "done": "Listo"
-  },
   "reminder": {
     "title": "Recordatorio diario",
     "unsupported": "Tu navegador no admite notificaciones.",
@@ -72,6 +58,12 @@
           "one": "{n} palabra, dos minutos, cero excusas.",
           "other": "{n} palabras, dos minutos, cero excusas."
         }
+      ],
+      "many": [
+        "Una sesión corta: las palabras que más tiempo llevan esperando. El resto puede esperar.",
+        "No todo a la vez: una sesión, unos minutos, y el día cuenta.",
+        "Llamó tu memoria: quiere una sesión corta. Solo una.",
+        "Una sesión, unos minutos, cero excusas."
       ],
       "idle": [
         "Hora de una sesión rápida: unos minutos te acercan a tu meta semanal.",

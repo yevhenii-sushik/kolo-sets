@@ -30,24 +30,34 @@
     "title": "Tipp"
   },
   "stats": {
-    "words": {
-      "one": "Wort",
-      "other": "Wörter"
+    "working": {
+      "one": "Wort in Arbeit",
+      "other": "Wörter in Arbeit"
     },
-    "sets": {
-      "one": "Set",
-      "other": "Sets"
-    }
+    "workingHint": "sitzen unter einem Monat",
+    "strong": {
+      "one": "Wort, das sitzt",
+      "other": "Wörter, die sitzen"
+    },
+    "strongHint": "einen Monat und länger"
   },
   "achievements": "Erfolge",
   "tipRefresh": "Noch ein Tipp",
   "review": {
-    "dueTitle": {
-      "one": "{n} Wort wartet auf Wiederholung",
-      "other": "{n} Wörter warten auf Wiederholung"
+    "sessionTitle": {
+      "one": "Eine Session, ~{n} Minute",
+      "other": "Eine Session, ~{n} Minuten"
     },
-    "dueText": "Sie stehen kurz vorm Vergessen. Zwei Minuten jetzt – und sie sind zurück im Orbit.",
-    "dueButton": "Wiederholung starten",
+    "dueOne": {
+      "one": "{n} Wort steht kurz vorm Vergessen. Ruf es ab, und für heute ist alles wiederholt.",
+      "other": "{n} Wörter stehen kurz vorm Vergessen. Ruf sie ab, und für heute ist alles wiederholt."
+    },
+    "dueSome": {
+      "one": "Zuerst die {w} Wörter, die am längsten warten. Noch {n} Session, dann ist alles wiederholt.",
+      "other": "Zuerst die {w} Wörter, die am längsten warten. Noch {n} Sessions, dann ist alles wiederholt."
+    },
+    "dueMany": "Die {w} Wörter, die am längsten warten. Der Rest kann warten.",
+    "dueButton": "Session starten",
     "doneTitle": "Alles wiederholt. Respekt.",
     "doneText": "Dein Gedächtnis ist aufgeräumt. Füg neue Wörter hinzu – oder stell einen Rekord in der Blitzrunde auf.",
     "doneButton": "Zu meinen Sets",
@@ -57,23 +67,19 @@
     "emptyTitle": "Dein Set ist noch leer",
     "emptyText": "Füg ein paar hinzu – und deine erste Session ist startklar.",
     "emptyButton": "Wörter hinzufügen",
-    "newTitle": {
-      "one": "{n} neues Wort zum Lernen",
-      "other": "{n} neue Wörter zum Lernen"
+    "newText": {
+      "one": "{n} neues Wort, bereit zum Start. Perigee stellt es dir Schritt für Schritt vor.",
+      "other": "{n} neue Wörter, bereit zum Start. Perigee stellt sie dir Schritt für Schritt vor."
     },
-    "newText": "Frische Wörter, bereit zum Start. Perigee stellt sie dir Schritt für Schritt vor.",
     "newButton": "Lernen",
     "limitTitle": "Genug neue Wörter für heute",
     "limitText": "Morgen bringt Perigee die Wörter von heute zurück – so bleiben sie hängen. Willst du trotzdem mehr? Nur zu.",
     "limitButton": "Mehr neue Wörter"
   },
-  "goal": {
-    "label": "Tagesziel",
-    "left": {
-      "one": "Noch {n} Karte",
-      "other": "Noch {n} Karten"
-    },
-    "met": "Ziel erreicht"
+  "week": {
+    "counted": "Heute zählt",
+    "open": "Heute steht noch aus",
+    "closed": "Orbit geschlossen"
   },
   "nudge": {
     "away": {
@@ -83,17 +89,13 @@
     "orbitToday": "Heute entscheidet sich die Woche: Eine Session schließt deinen Orbit.",
     "orbitAtRisk": "Die Woche hängt am seidenen Faden: bis Sonntag kein freier Tag.",
     "orbitLastDay": "Noch ein Tag – und der Wochen-Orbit ist geschlossen.",
-    "goalClose": {
-      "one": "Nur noch {n} Karte – und das Tagesziel gehört dir.",
-      "other": "Nur noch {n} Karten – und das Tagesziel gehört dir."
-    },
     "beatYesterday": {
       "one": "Gestern: {n} Karte. Schaffst du mehr?",
       "other": "Gestern: {n} Karten. Schaffst du mehr?"
     },
-    "goalMet": "Tagesziel geschafft. Dein Kopf ist warm – warum jetzt aufhören?",
+    "dayCounted": "Der Tag zählt. Dein Kopf ist warm – warum jetzt aufhören?",
     "lateNight": "Der Tag ist fast vorbei. Fünf Minuten zählen noch.",
-    "pileUp": "Der Stapel wächst, während du wartest. Zwei Minuten heute schlagen zwanzig morgen.",
+    "oneAtATime": "Nicht alles auf einmal. Eine Session, und es wird schon leichter.",
     "generic": [
       "Fünf Minuten. Mehr verlangt keiner.",
       "Wetten, du weißt mehr, als du denkst?",
@@ -108,12 +110,12 @@
   "milestone": {
     "label": "Nächstes Etappenziel",
     "left": {
-      "one": "Noch {n} Wort",
-      "other": "Noch {n} Wörter"
+      "one": "Noch {n} Wort, das eine Woche und länger sitzt",
+      "other": "Noch {n} Wörter, die eine Woche und länger sitzen"
     },
     "target": "{m} Wörter",
     "done": "Alle Etappenziele erreicht",
-    "add": "Wörter hinzufügen"
+    "learn": "Lernen"
   },
   "firstSteps": {
     "title": "Erste Schritte",

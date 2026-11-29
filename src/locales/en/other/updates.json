@@ -10,6 +10,30 @@
   },
   "versions": [
     {
+      "number": "0.5.3",
+      "date": "November 2026",
+      "title": "A session, not a mountain",
+      "intro": "Kolo no longer scares you with a word count: Home shows one session of a few minutes and what you really know.",
+      "features": [
+        {
+          "title": "Home invites you to one session",
+          "text": "Instead of “312 words are due for review” you'll see “A ~5-minute session”. The time is based on your own pace, and the words that have waited longest come first. If you're a few sessions away from being caught up, Kolo says how many; if it's a lot, the rest can simply wait."
+        },
+        {
+          "title": "Knowledge instead of quantity",
+          "text": "Home now shows words in progress and strong words, not how many words and sets you've added. Milestones count words you've held for a week or longer, and lead you to learning rather than adding more."
+        },
+        {
+          "title": "One ring: your weekly orbit",
+          "text": "The ring on Home shows the same thing as the one at the top: the days of your week and whether today counts. The daily card goal is gone: it gave you nothing and competed with your weekly goal."
+        }
+      ],
+      "fixes": [
+        "Reminders no longer scare you with a number: if more words have piled up than fit in one session, Kolo invites you to a short session.",
+        "The cookie policy now lists everything Kolo stores on your device."
+      ]
+    },
+    {
       "number": "0.5.2",
       "date": "November 2026",
       "title": "What you start counts",

@@ -6,7 +6,6 @@ const base: NudgeInput = {
   today: TODAY,
   hour: 12,
   todayStudied: 0,
-  dailyGoal: 20,
   dueCount: 0,
   history: [],
   orbit: null,
@@ -58,7 +57,7 @@ describe("pickNudge", () => {
 
   it("день уже засчитан в орбиту — про орбиту молчим", () => {
     const orbit = { status: "atRisk" as const, goal: 3, days: ["2026-11-17", TODAY] };
-    expect(pickNudge({ ...base, todayStudied: 30, history: [day(TODAY, 30)], orbit }).key).toBe("goalMet");
+    expect(pickNudge({ ...base, todayStudied: 30, history: [day(TODAY, 30)], orbit }).key).toBe("dayCounted");
   });
 
   it("замкнутая и потерянная неделя не подгоняют", () => {
@@ -68,15 +67,10 @@ describe("pickNudge", () => {
     }
   });
 
-  it("до цели дня 5 карточек и меньше — дожимаем", () => {
-    expect(pickNudge({ ...base, todayStudied: 16, history: [day(TODAY, 16)] })).toEqual({ key: "goalClose", n: 4 });
-    expect(pickNudge({ ...base, todayStudied: 10, history: [day(TODAY, 10)] }).key).not.toBe("goalClose");
-  });
-
   it("вчера было от 10 карточек и больше, чем сегодня, — вызов побить", () => {
     expect(pickNudge({ ...base, history: [day("2026-11-20", 24)] })).toEqual({ key: "beatYesterday", n: 24 });
     expect(pickNudge({ ...base, history: [day("2026-11-20", 6)] }).key).toBe("generic");
-    expect(pickNudge({ ...base, todayStudied: 30, history: [day("2026-11-20", 24), day(TODAY, 30)] }).key).toBe("goalMet");
+    expect(pickNudge({ ...base, todayStudied: 30, history: [day("2026-11-20", 24), day(TODAY, 30)] }).key).toBe("generic");
   });
 
   it("поздно вечером без занятий — «пять минут ещё считаются»", () => {
@@ -84,8 +78,15 @@ describe("pickNudge", () => {
     expect(pickNudge({ ...base, hour: 20, history: [day("2026-11-20", 5)] }).key).toBe("generic");
   });
 
-  it("много слов к повторению — «копится»", () => {
-    expect(pickNudge({ ...base, dueCount: 45, history: [day("2026-11-20", 5)] }).key).toBe("pileUp");
+  it("больше двух сессий к повторению — «не всё сразу», без упрёка", () => {
+    expect(pickNudge({ ...base, dueCount: 41, history: [day("2026-11-20", 5)] }).key).toBe("oneAtATime");
+    expect(pickNudge({ ...base, dueCount: 40, history: [day("2026-11-20", 5)] }).key).toBe("generic");
+  });
+
+  it("«день засчитан» — только если сервер записал его в орбиту: пара ответов днём не считается", () => {
+    const orbit = { status: "onTrack" as const, goal: 5, days: ["2026-11-17"] };
+    expect(pickNudge({ ...base, todayStudied: 4, history: [day(TODAY, 4, 0)], orbit }).key).toBe("generic");
+    expect(pickNudge({ ...base, todayStudied: 12, history: [day(TODAY, 12)], orbit: { ...orbit, days: ["2026-11-17", TODAY] } }).key).toBe("dayCounted");
   });
 
   it("фраза дня одна весь день и меняется на следующий", () => {

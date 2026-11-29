@@ -50,7 +50,7 @@
                   "Vertrag"
                 ],
                 [
-                  "**Lerndaten:** Wortsets und Karten, Wiederholungsplan, Lernverlauf, Statistiken, Serien, Erfolge, Lerneinstellungen (neue Wörter pro Tag, Tagesziel, Ton, Uhrzeit der Erinnerung) und Zeitzone; XP und Level, wöchentliche Orbits und Schilde, Kapseln, virtuelle Gegenstände, Sternenstaub und Medaillen.",
+                  "**Lerndaten:** Wortsets und Karten, Wiederholungsplan, Lernverlauf, Statistiken, Serien, Erfolge, Lerneinstellungen (neue Wörter pro Tag, Ton, Uhrzeit der Erinnerung) und Zeitzone; XP und Level, wöchentliche Orbits und Schilde, Kapseln, virtuelle Gegenstände, Sternenstaub und Medaillen.",
                   "Die Trainingsmodi betreiben, Wiederholungen planen und deinen Fortschritt zwischen Geräten synchronisieren.",
                   "Vertrag"
                 ],
@@ -407,8 +407,18 @@
                   "Bis du es löschst"
                 ],
                 [
-                  "`profile_cache_…` `kolo_col_order_…`",
+                  "`profile_cache_…` `progression_cache_…` `kolo_col_order_…`",
                   "Lokale Kopie deiner Wortsets und deines Profils für Tempo und Offline-Nutzung, Synchronisierungsstatus und Reihenfolge deiner Sets.",
+                  "Bis du es löschst"
+                ],
+                [
+                  "`kolo_pending_sessions_…` `kolo_perigee_session_…`",
+                  "Eine abgeschlossene Session, die noch nicht an den Server gesendet wurde, und eine unvollendete, die du fortsetzen kannst.",
+                  "Bis zum Senden; eine unvollendete lässt sich nur am selben Tag fortsetzen"
+                ],
+                [
+                  "`kolo_flash_pos_…` `kolo_flash_last_…` `kolo_flash_prefs` `kolo_quiz_checks_…` `kolo_quiz_hist_…` `kolo_quiz_prefs` `kolo_blitz_hist_…` `kolo_blitz_prefs` `kolo_share_style`",
+                  "Wo du in einem Set aufgehört hast, frühere Ergebnisse und deine Einstellungen für Lernmodi und geteilte Bilder.",
                   "Bis du es löschst"
                 ],
                 [
@@ -417,8 +427,8 @@
                   "Bis du es löschst"
                 ],
                 [
-                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Neue Wörter pro Tag, Tagesziel, Erinnerungen, Ton und Layout-Einstellungen.",
+                  "`kolo_daily_new` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Neue Wörter pro Tag, Erinnerungen, Ton und Layout-Einstellungen.",
                   "Bis du es löschst"
                 ],
                 [
@@ -427,9 +437,19 @@
                   "Bis du Erinnerungen ausschaltest oder dich abmeldest"
                 ],
                 [
-                  "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
-                  "Merkt sich, dass du die Einführung gesehen oder einen Hinweis geschlossen hast.",
+                  "`kolo_onboarding_v1` `kolo_first_steps_…` `kolo_coach_…` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
+                  "Merkt sich, dass du die Einführung und Hinweise gesehen hast, deinen Stand bei den ersten Schritten oder dass du einen Hinweis geschlossen hast.",
                   "Bis du es löschst"
+                ],
+                [
+                  "`kolo_pending_share`",
+                  "Das Set aus einem geteilten Link, damit du nach der Anmeldung dorthin zurückkommst.",
+                  "Gilt 24 Stunden"
+                ],
+                [
+                  "`kolo_update_reloaded_for`",
+                  "Verhindert wiederholtes Neuladen beim App-Update.",
+                  "Bis du den Tab schließt"
                 ]
               ]
             }

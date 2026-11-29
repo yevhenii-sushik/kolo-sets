@@ -21,20 +21,6 @@
     "title": "Sprache der App",
     "hint": "Ändert nur die Sprache der App – deine Sets bleiben, wie sie sind."
   },
-  "goal": {
-    "title": "Tagesziel",
-    "hint": "Wie viele Karten du jeden Tag wiederholen willst. Der Zielring auf der Startseite füllt sich bis zu dieser Zahl.",
-    "custom": "Eigene Zahl",
-    "unit": {
-      "one": "Karte pro Tag",
-      "other": "Karten pro Tag"
-    },
-    "value": {
-      "one": "{n} Karte",
-      "other": "{n} Karten"
-    },
-    "done": "Fertig"
-  },
   "reminder": {
     "title": "Tägliche Erinnerung",
     "unsupported": "Dein Browser unterstützt keine Benachrichtigungen.",
@@ -72,6 +58,12 @@
           "one": "{n} Wort, zwei Minuten, keine Ausreden.",
           "other": "{n} Wörter, zwei Minuten, keine Ausreden."
         }
+      ],
+      "many": [
+        "Eine kurze Session: die Wörter, die am längsten warten. Der Rest kann warten.",
+        "Nicht alles auf einmal: eine Session, ein paar Minuten, und der Tag zählt.",
+        "Dein Gedächtnis hat angerufen: Es will eine kurze Session. Nur eine.",
+        "Eine Session, ein paar Minuten, keine Ausreden."
       ],
       "idle": [
         "Zeit für eine kurze Session: Ein paar Minuten bringen dich deinem Wochenziel näher.",

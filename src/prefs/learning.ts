@@ -1,5 +1,5 @@
-// Настройки обучения — в аккаунте (шаг 9 в docs/specs/06-audit-fixes.md, находка Р6): темп новых слов, цель
-// дня, звук и напоминание одинаковы на всех устройствах человека, а по времени напоминания из аккаунта сервер
+// Настройки обучения — в аккаунте (шаг 9 в docs/specs/06-audit-fixes.md, находка Р6): темп новых слов,
+// звук и напоминание одинаковы на всех устройствах человека, а по времени напоминания из аккаунта сервер
 // будет слать push (шаг 10). Источник правды — поле профиля `prefs`; клиент правит его сам (в firestore.rules
 // оно не среди серверных полей).
 //
@@ -26,8 +26,6 @@ export interface ReminderPrefs {
 export interface LearningPrefs {
   /** Сколько новых слов Perigee начинает в день (docs/specs/perigee.md) */
   dailyNew: DailyNew;
-  /** Цель дня на главной, карточек */
-  dailyGoal: number;
   /** Звуки и озвучка */
   sound: boolean;
   reminder: ReminderPrefs;
@@ -37,22 +35,16 @@ export interface LearningPrefs {
 export type StoredPrefs = Partial<LearningPrefs>;
 export type PrefKey = keyof LearningPrefs;
 
-export const DAILY_GOAL_MIN = 1;
-export const DAILY_GOAL_MAX = 200;
-
 export const DEFAULT_PREFS: LearningPrefs = {
   dailyNew: DAILY_NEW as DailyNew,
-  dailyGoal: 10,
   sound: true,
   reminder: { enabled: false, hour: 20, minute: 0 },
 };
 
-const PREF_KEYS: PrefKey[] = ["dailyNew", "dailyGoal", "sound", "reminder"];
+const PREF_KEYS: PrefKey[] = ["dailyNew", "sound", "reminder"];
 
 const isInt = (v: unknown, min: number, max: number): v is number =>
   typeof v === "number" && Number.isInteger(v) && v >= min && v <= max;
-
-export const clampDailyGoal = (n: number) => Math.max(DAILY_GOAL_MIN, Math.min(DAILY_GOAL_MAX, Math.round(n)));
 
 function parseReminder(raw: unknown): ReminderPrefs | undefined {
   if (!raw || typeof raw !== "object") return undefined;
@@ -67,7 +59,6 @@ export function parsePrefs(raw: unknown): StoredPrefs {
   const r = raw as Record<string, unknown>;
   const out: StoredPrefs = {};
   if ((DAILY_NEW_OPTIONS as readonly unknown[]).includes(r.dailyNew)) out.dailyNew = r.dailyNew as DailyNew;
-  if (typeof r.dailyGoal === "number" && Number.isFinite(r.dailyGoal)) out.dailyGoal = clampDailyGoal(r.dailyGoal);
   if (typeof r.sound === "boolean") out.sound = r.sound;
   const reminder = parseReminder(r.reminder);
   if (reminder) out.reminder = reminder;
@@ -93,7 +84,6 @@ export function missingFromAccount(account: StoredPrefs, device: StoredPrefs): S
 
 const DEVICE_KEYS: Record<PrefKey, string> = {
   dailyNew: "kolo_daily_new",
-  dailyGoal: "kolo_daily_goal",
   sound: "soundEnabled",
   reminder: "kolo_reminder_v1",
 };
@@ -114,7 +104,6 @@ export function devicePrefsFrom(read: Read): StoredPrefs {
   const sound = read(DEVICE_KEYS.sound);
   return parsePrefs({
     dailyNew: Number(read(DEVICE_KEYS.dailyNew) ?? NaN),
-    dailyGoal: Number(read(DEVICE_KEYS.dailyGoal) ?? NaN),
     sound: sound === "true" ? true : sound === "false" ? false : undefined,
     reminder: json(read(DEVICE_KEYS.reminder)),
   });
@@ -122,7 +111,6 @@ export function devicePrefsFrom(read: Read): StoredPrefs {
 
 export function writeDevicePrefsTo(write: Write, prefs: StoredPrefs) {
   if (prefs.dailyNew !== undefined) write(DEVICE_KEYS.dailyNew, String(prefs.dailyNew));
-  if (prefs.dailyGoal !== undefined) write(DEVICE_KEYS.dailyGoal, String(prefs.dailyGoal));
   if (prefs.sound !== undefined) write(DEVICE_KEYS.sound, String(prefs.sound));
   if (prefs.reminder !== undefined) write(DEVICE_KEYS.reminder, JSON.stringify(prefs.reminder));
 }
@@ -140,6 +128,22 @@ export function writeDevicePrefs(prefs: StoredPrefs) {
     writeDevicePrefsTo((key, value) => localStorage.setItem(key, value), prefs);
   } catch {
     // Хранилище недоступно — копии не будет, аккаунт всё равно помнит
+  }
+}
+
+// Цель дня в карточках убрали (шаг 12 в docs/specs/06-audit-fixes.md): она ничего не давала и спорила с целью недели.
+// Прежнее значение не храним — ни на устройстве, ни в аккаунте: в политиках его больше нет
+export const DROPPED_PREF = "dailyGoal";
+const DROPPED_DEVICE_KEY = "kolo_daily_goal";
+
+/** В аккаунте осталась убранная настройка */
+export const hasDroppedPref = (raw: unknown): boolean => !!raw && typeof raw === "object" && DROPPED_PREF in raw;
+
+export function forgetDroppedDevicePref() {
+  try {
+    localStorage.removeItem(DROPPED_DEVICE_KEY);
+  } catch {
+    // Хранилище недоступно — и забывать нечего
   }
 }
 

@@ -21,7 +21,6 @@ import {
   Share,
   SquarePlus,
   Sun,
-  Target,
   Trash2,
   Upload,
   UserRound,
@@ -42,18 +41,17 @@ import { playSound } from "../../utils/sounds";
 import { APP_LANGUAGES, getLanguageInfo } from "../../locales/languages";
 import { courseFlag, courseName } from "../../courses/languages";
 import { plural } from "../../utils/plural";
-import { Button, Input, Modal, Select, Switch, cx } from "../../ui";
+import { Modal, Select, Switch, cx } from "../../ui";
 import ConfirmDialog from "../../components/ConfirmDialog";
 import Toast from "../../components/ui/Toast";
 import { PageHeader } from "../../components/other/PageSection";
 import { Segmented, SettingsGroup, SettingsRow } from "../../components/other/SettingsList";
-import { DAILY_NEW_OPTIONS, DailyNew, clampDailyGoal } from "../../prefs/learning";
+import { DAILY_NEW_OPTIONS, DailyNew } from "../../prefs/learning";
 import { restartOnboarding } from "../../utils/firstRun";
 import { openSaveProgress } from "../../components/auth/SaveProgress";
 
 type Theme = "light" | "dark" | "system";
 
-const GOAL_PRESETS = [5, 10, 15, 20, 30, 50];
 const pad = (n: number) => String(n).padStart(2, "0");
 
 // Разделы страницы — для оглавления на широком экране
@@ -67,8 +65,8 @@ const SECTIONS = [
 ] as const;
 
 // Настройки — сгруппированный список, как в системных настройках: аккаунт, оформление, обучение,
-// уведомления, данные, помощь и отдельно в самом низу — удаление аккаунта. Длинные выборы (язык, цель)
-// открываются в окне. На эту страницу ссылаются юридические документы («Ещё → Настройки»)
+// уведомления, данные, помощь и отдельно в самом низу — удаление аккаунта. Длинный выбор (язык)
+// открывается в окне. На эту страницу ссылаются юридические документы («Ещё → Настройки»)
 export default function SettingsPage() {
   const { t, language, setLanguage } = useI18n();
   const navigate = useNavigate();
@@ -77,14 +75,14 @@ export default function SettingsPage() {
   const { user, isTrial, logout, resetPassword, deleteAccount } = useAuth();
   // Настройки обучения — из аккаунта (src/prefs/learning.ts): одинаковые на всех устройствах
   const { profile, activeCourse, refreshCollections, prefs, setPrefs } = useData();
-  const { sound: soundEnabled, dailyGoal, dailyNew, reminder } = prefs;
+  const { sound: soundEnabled, dailyNew, reminder } = prefs;
   const { confirm, confirmState, handleConfirm, handleCancel } = useConfirm();
   const { success, error, toastState, hideToast } = useToast();
 
   const [currentTheme, setCurrentTheme] = useState<Theme>(getThemePref());
   const [notifAccess, setNotifAccess] = useState<PushAccess>(getPushAccess);
   const [busy, setBusy] = useState<"export" | "import" | "password" | "delete" | null>(null);
-  const [picker, setPicker] = useState<"language" | "goal" | null>(null);
+  const [picker, setPicker] = useState<"language" | null>(null);
   const [activeSection, setActiveSection] = useState<string>("account");
   const fileRef = useRef<HTMLInputElement>(null);
 
@@ -137,11 +135,6 @@ export default function SettingsPage() {
   const handleReminderToggle = (enabled: boolean) => {
     updateReminder({ enabled });
     if (enabled) subscribeDevice();
-  };
-
-  const handleGoalChange = (n: number) => {
-    if (!Number.isFinite(n)) return;
-    setPrefs({ dailyGoal: clampDailyGoal(n) });
   };
 
   // ── Аккаунт
@@ -358,14 +351,7 @@ export default function SettingsPage() {
         </SettingsGroup>
 
         {/* ── Обучение ── */}
-        <SettingsGroup id="learning" title={s.groups.learning} footnote={s.goal.hint}>
-          <SettingsRow
-            icon={<Target size={16} />}
-            tone="accent"
-            title={s.goal.title}
-            value={plural(locale, dailyGoal, s.goal.value)}
-            onClick={() => setPicker("goal")}
-          />
+        <SettingsGroup id="learning" title={s.groups.learning}>
           {/* Темп новых слов: сколько новых Perigee начинает в день (docs/specs/perigee.md, «План набора и темп») */}
           <SettingsRow
             icon={<Sprout size={16} />}
@@ -559,48 +545,6 @@ export default function SettingsPage() {
               </button>
             );
           })}
-        </div>
-      </Modal>
-
-      {/* Цель на день: готовые варианты и своё число */}
-      <Modal
-        open={picker === "goal"}
-        onClose={() => setPicker(null)}
-        title={s.goal.title}
-        size="sm"
-        footer={<Button onClick={() => setPicker(null)}>{s.goal.done}</Button>}
-      >
-        <div className="grid gap-5">
-          <p className="text-sm text-muted">{s.goal.hint}</p>
-          <div className="grid grid-cols-3 gap-2">
-            {GOAL_PRESETS.map((n) => (
-              <button
-                key={n}
-                type="button"
-                aria-pressed={dailyGoal === n}
-                onClick={() => handleGoalChange(n)}
-                className={cx(
-                  "h-12 rounded-2xl border text-base font-semibold tabular-nums transition-colors",
-                  dailyGoal === n ? "border-accent bg-accent-soft text-accent-ink" : "border-line text-fg hover:bg-inset",
-                )}
-              >
-                {n}
-              </button>
-            ))}
-          </div>
-          <label className="flex flex-wrap items-center gap-3">
-            <span className="text-sm font-medium text-fg">{s.goal.custom}</span>
-            <Input
-              type="number"
-              inputMode="numeric"
-              min={1}
-              max={200}
-              value={dailyGoal}
-              onChange={(e) => handleGoalChange(Number(e.target.value))}
-              className="w-24"
-            />
-            <span className="text-sm text-muted">{plural(locale, dailyGoal, s.goal.unit)}</span>
-          </label>
         </div>
       </Modal>
 

@@ -1,19 +1,20 @@
 // «Голос» главной: короткая фраза над главной кнопкой, которая подталкивает заниматься
 // (docs/roadmap.md, «Живой Kolo»). Фраза строится только из настоящих данных — дней без занятий,
-// орбиты недели, цели дня и вчерашнего счёта. Ничего не выдумываем: если сказать по делу нечего,
+// орбиты недели и вчерашнего счёта. Ничего не выдумываем: если сказать по делу нечего,
 // берём «фразу дня» из общего списка, одну и ту же весь день, чтобы главная не мигала разными словами.
 // Чистые функции без браузера — покрыты тестами (nudge.test.ts)
+
+import { SESSION_CARDS } from "../perigee/plan";
 
 export type NudgeKey =
   | "away" // давно не занимался: n — дней с последней тренировки
   | "orbitToday" // сегодня решает неделю: одна тренировка замкнёт орбиту
   | "orbitAtRisk" // до воскресенья нельзя пропустить ни дня
   | "orbitLastDay" // ещё один день — и орбита недели замкнута
-  | "goalClose" // до цели дня n карточек
   | "beatYesterday" // вчера — n карточек: побьёшь?
-  | "goalMet" // цель дня выполнена: почему бы не ещё
+  | "dayCounted" // сегодня уже в орбите: почему бы не ещё
   | "lateNight" // день почти прошёл, а занятий не было
-  | "pileUp"; // к повторению скопилось много слов
+  | "oneAtATime"; // к повторению скопилось много: хватит одной сессии, всё сразу не нужно
 
 export type Nudge = { key: NudgeKey; n?: number } | { key: "generic"; index: number };
 
@@ -21,7 +22,6 @@ export interface NudgeInput {
   today: string; // YYYY-MM-DD по местному времени (localDateKey)
   hour: number; // 0–23, местное время
   todayStudied: number; // карточек сегодня (из studyHistory)
-  dailyGoal: number;
   dueCount: number;
   history: { date: string; sessions?: number; cardsStudied?: number }[];
   /** Орбита недели из ответа сервера; null — сервер ещё не отвечал */
@@ -29,12 +29,11 @@ export interface NudgeInput {
   genericCount: number; // сколько фраз в общем списке перевода
 }
 
-// Пороги: «давно» — с двух дней, «близко к цели» — до 5 карточек, вчерашний счёт есть смысл
-// побивать от 10 карточек, «копится» — от 30 слов к повторению, «поздно» — с 21:00
+// Пороги: «давно» — с двух дней, вчерашний счёт есть смысл побивать от 10 карточек, «скопилось» — больше двух
+// сессий к повторению, «поздно» — с 21:00. Упрёка за гору нет: от него бросают (находка В3 в 06-audit-fixes.md)
 export const AWAY_DAYS = 2;
-export const GOAL_CLOSE = 5;
 export const BEAT_MIN = 10;
-export const PILE_UP = 30;
+export const PILE_UP = 2 * SESSION_CARDS;
 export const LATE_HOUR = 21;
 
 const dayNumber = (key: string) => {
@@ -60,7 +59,7 @@ export function daysSinceLastStudy(history: NudgeInput["history"], today: string
 export const genericIndex = (today: string, count: number) => (count > 0 ? ((dayNumber(today) % count) + count) % count : 0);
 
 export function pickNudge(input: NudgeInput): Nudge {
-  const { today, hour, todayStudied, dailyGoal, dueCount, history, orbit } = input;
+  const { today, hour, todayStudied, dueCount, history, orbit } = input;
   const gap = daysSinceLastStudy(history, today);
   const studiedToday = todayStudied > 0 || gap === 0;
 
@@ -74,16 +73,14 @@ export function pickNudge(input: NudgeInput): Nudge {
     if (need === 1) return { key: "orbitLastDay" };
   }
 
-  // 3. Цель дня: близко — дожимаем, вчера было больше — подзадориваем, выполнена — предлагаем ещё
-  const left = dailyGoal - todayStudied;
-  if (todayStudied > 0 && left > 0 && left <= GOAL_CLOSE) return { key: "goalClose", n: left };
+  // 3. Вчера было больше — подзадориваем; день уже в орбите — предлагаем ещё
   const yesterday = history.find((d) => dayNumber(d.date) === dayNumber(today) - 1)?.cardsStudied ?? 0;
   if (yesterday >= BEAT_MIN && todayStudied < yesterday) return { key: "beatYesterday", n: yesterday };
-  if (todayStudied >= dailyGoal && todayStudied > 0) return { key: "goalMet" };
+  if (orbit?.days.includes(today)) return { key: "dayCounted" };
 
   // 4. Поздно, а занятий не было; или повторений скопилось много
   if (!studiedToday && hour >= LATE_HOUR) return { key: "lateNight" };
-  if (dueCount >= PILE_UP) return { key: "pileUp" };
+  if (dueCount > PILE_UP) return { key: "oneAtATime" };
 
   return { key: "generic", index: genericIndex(today, input.genericCount) };
 }

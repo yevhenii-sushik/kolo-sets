@@ -21,20 +21,6 @@
     "title": "Språk i appen",
     "hint": "Endrer bare språket i appen – ordsettene dine forblir som de er."
   },
-  "goal": {
-    "title": "Dagsmål",
-    "hint": "Hvor mange kort du vil repetere hver dag. Målringen på forsiden fylles opp mot dette tallet.",
-    "custom": "Eget tall",
-    "unit": {
-      "one": "kort om dagen",
-      "other": "kort om dagen"
-    },
-    "value": {
-      "one": "{n} kort",
-      "other": "{n} kort"
-    },
-    "done": "Ferdig"
-  },
   "reminder": {
     "title": "Påminnelse",
     "unsupported": "Nettleseren støtter ikke varsler.",
@@ -72,6 +58,12 @@
           "one": "{n} ord, to minutter, null unnskyldninger.",
           "other": "{n} ord, to minutter, null unnskyldninger."
         }
+      ],
+      "many": [
+        "En kort økt: ordene som har ventet lengst. Resten kan vente.",
+        "Ikke alt på én gang: én økt på noen minutter, så teller dagen.",
+        "Hukommelsen ringte: den vil ha én kort økt. Bare én.",
+        "Én økt, noen minutter, null unnskyldninger."
       ],
       "idle": [
         "Tid for en kort økt: noen minutter bringer deg nærmere ukesmålet.",

@@ -10,6 +10,30 @@
   },
   "versions": [
     {
+      "number": "0.5.3",
+      "date": "November 2026",
+      "title": "En økt, ikke et fjell",
+      "intro": "Kolo skremmer deg ikke lenger med antall ord: forsiden viser én økt på noen minutter og det du faktisk kan.",
+      "features": [
+        {
+          "title": "Forsiden inviterer til én økt",
+          "text": "I stedet for «312 ord venter på repetisjon» ser du «En økt på ~5 minutter». Tiden regnes ut fra ditt eget tempo, og ordene som har ventet lengst kommer først. Er det bare noen få økter igjen til alt er repetert, sier Kolo hvor mange; er det mange, kan resten rolig vente."
+        },
+        {
+          "title": "Kunnskap i stedet for antall",
+          "text": "Forsiden viser nå ord i gang og ord som sitter, ikke hvor mange ord og sett du har lagt til. Milepælene teller ord som sitter i en uke eller lenger, og fører deg til øving i stedet for å legge til flere."
+        },
+        {
+          "title": "Én ring: ukens bane",
+          "text": "Ringen på forsiden viser det samme som den øverst: dagene i uka og om dagen i dag teller. Dagsmålet i kort er borte: det ga ingenting og konkurrerte med ukesmålet."
+        }
+      ],
+      "fixes": [
+        "Påminnelsen skremmer ikke lenger med et tall: har det samlet seg flere ord enn det er plass til i én økt, inviterer Kolo til en kort økt.",
+        "Retningslinjene for informasjonskapsler viser nå alt Kolo lagrer på enheten din."
+      ]
+    },
+    {
       "number": "0.5.2",
       "date": "November 2026",
       "title": "Det du starter, teller",

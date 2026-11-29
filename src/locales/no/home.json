@@ -30,24 +30,34 @@
     "title": "Tips"
   },
   "stats": {
-    "words": {
-      "one": "ord",
-      "other": "ord"
+    "working": {
+      "one": "ord i gang",
+      "other": "ord i gang"
     },
-    "sets": {
-      "one": "sett",
-      "other": "sett"
-    }
+    "workingHint": "sitter i under en måned",
+    "strong": {
+      "one": "ord som sitter",
+      "other": "ord som sitter"
+    },
+    "strongHint": "i en måned eller lenger"
   },
   "achievements": "Prestasjoner",
   "tipRefresh": "Et annet tips",
   "review": {
-    "dueTitle": {
-      "one": "{n} ord venter på repetisjon",
-      "other": "{n} ord venter på repetisjon"
+    "sessionTitle": {
+      "one": "En økt på ~{n} minutt",
+      "other": "En økt på ~{n} minutter"
     },
-    "dueText": "De står helt på kanten av glemselen. To minutter nå – så er de tilbake i bane.",
-    "dueButton": "Start repetisjonen",
+    "dueOne": {
+      "one": "{n} ord står helt på kanten av glemselen. Husk det, så er alt repetert for i dag.",
+      "other": "{n} ord står helt på kanten av glemselen. Husk dem, så er alt repetert for i dag."
+    },
+    "dueSome": {
+      "one": "Først de {w} ordene som har ventet lengst. {n} økt igjen til alt er repetert.",
+      "other": "Først de {w} ordene som har ventet lengst. {n} økter igjen til alt er repetert."
+    },
+    "dueMany": "De {w} ordene som har ventet lengst. Resten kan vente.",
+    "dueButton": "Start økten",
     "doneTitle": "Alt er repetert. Respekt.",
     "doneText": "Hukommelsen er i orden. Legg til nye ord – eller sett rekord i Lynrunde.",
     "doneButton": "Til settene mine",
@@ -57,23 +67,19 @@
     "emptyTitle": "Settet er fortsatt tomt",
     "emptyText": "Legg til noen få – så er den første økten klar.",
     "emptyButton": "Legg til ord",
-    "newTitle": {
-      "one": "{n} nytt ord venter på første økt",
-      "other": "{n} nye ord venter på første økt"
+    "newText": {
+      "one": "{n} nytt ord, klart for oppskyting. Perigee introduserer det steg for steg.",
+      "other": "{n} nye ord, klare for oppskyting. Perigee introduserer dem steg for steg."
     },
-    "newText": "Ferske ord, klare for oppskyting. Perigee introduserer dem steg for steg.",
     "newButton": "Studer",
     "limitTitle": "Det holder med nye ord for i dag",
     "limitText": "I morgen tar Perigee frem dagens ord igjen – slik sitter de bedre. Vil du ha flere likevel? Bare kjør på.",
     "limitButton": "Flere nye ord"
   },
-  "goal": {
-    "label": "Dagens mål",
-    "left": {
-      "one": "{n} kort igjen",
-      "other": "{n} kort igjen"
-    },
-    "met": "Målet er nådd"
+  "week": {
+    "counted": "I dag teller",
+    "open": "I dag gjenstår",
+    "closed": "Banen er lukket"
   },
   "nudge": {
     "away": {
@@ -83,17 +89,13 @@
     "orbitToday": "I dag avgjør uka: én økt, så er banen lukket.",
     "orbitAtRisk": "Uka henger i en tynn tråd: ingen fridager før søndag.",
     "orbitLastDay": "Én dag til – så er ukens bane lukket.",
-    "goalClose": {
-      "one": "Bare {n} kort til – så er dagens mål ditt.",
-      "other": "Bare {n} kort til – så er dagens mål ditt."
-    },
     "beatYesterday": {
       "one": "I går: {n} kort. Klarer du å slå det?",
       "other": "I går: {n} kort. Klarer du å slå det?"
     },
-    "goalMet": "Målet er nådd. Hjernen er varm – hvorfor stoppe nå?",
+    "dayCounted": "Dagen teller. Hjernen er varm – hvorfor stoppe nå?",
     "lateNight": "Dagen er nesten over. Fem minutter teller fortsatt.",
-    "pileUp": "Haugen vokser mens du venter. To minutter i dag slår tjue i morgen.",
+    "oneAtATime": "Ikke alt på én gang. Én økt, så er det allerede lettere.",
     "generic": [
       "Fem minutter. Det er hele avtalen.",
       "Vedder på at du husker mer enn du tror.",
@@ -108,12 +110,12 @@
   "milestone": {
     "label": "Neste milepæl",
     "left": {
-      "one": "{n} ord igjen",
-      "other": "{n} ord igjen"
+      "one": "{n} ord til som sitter i en uke eller lenger",
+      "other": "{n} ord til som sitter i en uke eller lenger"
     },
     "target": "{m} ord",
     "done": "Alle milepæler er nådd",
-    "add": "Legg til ord"
+    "learn": "Studer"
   },
   "tips": {
     "brain_1": {

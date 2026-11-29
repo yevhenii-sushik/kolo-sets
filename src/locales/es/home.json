@@ -30,24 +30,34 @@
     "title": "Consejo"
   },
   "stats": {
-    "words": {
-      "one": "palabra",
-      "other": "palabras"
+    "working": {
+      "one": "palabra en marcha",
+      "other": "palabras en marcha"
     },
-    "sets": {
-      "one": "set",
-      "other": "sets"
-    }
+    "workingHint": "aguantan menos de un mes",
+    "strong": {
+      "one": "palabra firme",
+      "other": "palabras firmes"
+    },
+    "strongHint": "aguantan un mes o más"
   },
   "achievements": "Logros",
   "tipRefresh": "Otro consejo",
   "review": {
-    "dueTitle": {
-      "one": "{n} palabra espera repaso",
-      "other": "{n} palabras esperan repaso"
+    "sessionTitle": {
+      "one": "Sesión de ~{n} minuto",
+      "other": "Sesión de ~{n} minutos"
     },
-    "dueText": "Están al borde del olvido. Dos minutos ahora y vuelven a su órbita.",
-    "dueButton": "Empezar repaso",
+    "dueOne": {
+      "one": "{n} palabra al borde del olvido. Recuérdala y hoy ya está todo repasado.",
+      "other": "{n} palabras al borde del olvido. Recuérdalas y hoy ya está todo repasado."
+    },
+    "dueSome": {
+      "one": "Primero, las {w} palabras que más tiempo llevan esperando. {n} sesión y todo queda repasado.",
+      "other": "Primero, las {w} palabras que más tiempo llevan esperando. {n} sesiones y todo queda repasado."
+    },
+    "dueMany": "Las {w} palabras que más tiempo llevan esperando. El resto puede esperar.",
+    "dueButton": "Empezar sesión",
     "doneTitle": "Todo repasado. Respeto.",
     "doneText": "Tu memoria está en orden. Añade palabras nuevas o bate un récord en la Ronda relámpago.",
     "doneButton": "A mis sets",
@@ -57,23 +67,19 @@
     "emptyTitle": "Tu set aún está vacío",
     "emptyText": "Añade unas cuantas y tu primera sesión estará lista.",
     "emptyButton": "Añadir palabras",
-    "newTitle": {
-      "one": "{n} palabra nueva por aprender",
-      "other": "{n} palabras nuevas por aprender"
+    "newText": {
+      "one": "{n} palabra nueva, lista para despegar. Perigee te la presentará paso a paso.",
+      "other": "{n} palabras nuevas, listas para despegar. Perigee te las presentará paso a paso."
     },
-    "newText": "Palabras frescas, listas para despegar. Perigee te las presentará paso a paso.",
     "newButton": "Aprender",
     "limitTitle": "Suficientes palabras nuevas por hoy",
     "limitText": "Mañana Perigee te traerá de vuelta las palabras de hoy: así se quedan. ¿Quieres más de todos modos? Adelante.",
     "limitButton": "Más palabras nuevas"
   },
-  "goal": {
-    "label": "Meta del día",
-    "left": {
-      "one": "Falta {n} tarjeta",
-      "other": "Faltan {n} tarjetas"
-    },
-    "met": "Meta cumplida"
+  "week": {
+    "counted": "Hoy ya cuenta",
+    "open": "Hoy aún está por hacer",
+    "closed": "Órbita cerrada"
   },
   "nudge": {
     "away": {
@@ -83,17 +89,13 @@
     "orbitToday": "Hoy se decide la semana: una sesión y cierras tu órbita.",
     "orbitAtRisk": "La semana pende de un hilo: sin días libres hasta el domingo.",
     "orbitLastDay": "Un día más y la órbita de la semana queda cerrada.",
-    "goalClose": {
-      "one": "Solo {n} tarjeta más y la meta del día es tuya.",
-      "other": "Solo {n} tarjetas más y la meta del día es tuya."
-    },
     "beatYesterday": {
       "one": "Ayer: {n} tarjeta. ¿Puedes superarlo?",
       "other": "Ayer: {n} tarjetas. ¿Puedes superarlo?"
     },
-    "goalMet": "Meta cumplida. Tu cerebro ya está en calor: ¿por qué parar ahora?",
+    "dayCounted": "El día ya cuenta. Tu cerebro está en calor: ¿por qué parar ahora?",
     "lateNight": "El día casi termina. Cinco minutos todavía cuentan.",
-    "pileUp": "La pila crece mientras esperas. Dos minutos hoy valen más que veinte mañana.",
+    "oneAtATime": "No todo a la vez. Una sesión y ya pesa menos.",
     "generic": [
       "Cinco minutos. Ese es todo el trato.",
       "¿Apostamos a que recuerdas más de lo que crees?",
@@ -108,12 +110,12 @@
   "milestone": {
     "label": "Próximo hito",
     "left": {
-      "one": "Falta {n} palabra",
-      "other": "Faltan {n} palabras"
+      "one": "Falta {n} palabra que aguante una semana o más",
+      "other": "Faltan {n} palabras que aguanten una semana o más"
     },
     "target": "{m} palabras",
     "done": "Todos los hitos alcanzados",
-    "add": "Añadir palabras"
+    "learn": "Aprender"
   },
   "firstSteps": {
     "title": "Primeros pasos",

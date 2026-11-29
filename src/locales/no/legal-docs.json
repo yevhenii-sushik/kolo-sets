@@ -50,7 +50,7 @@
                   "Avtale"
                 ],
                 [
-                  "**Læringsdata:** ordsett og kort, repetisjonsplan, studiehistorikk, statistikk, rekker, prestasjoner, læringsinnstillinger (nye ord per dag, dagsmål, lyd, tidspunkt for påminnelse) og tidssone; XP og nivå, ukentlige baner og skjold, kapsler, virtuelle gjenstander, stjernestøv og medaljer.",
+                  "**Læringsdata:** ordsett og kort, repetisjonsplan, studiehistorikk, statistikk, rekker, prestasjoner, læringsinnstillinger (nye ord per dag, lyd, tidspunkt for påminnelse) og tidssone; XP og nivå, ukentlige baner og skjold, kapsler, virtuelle gjenstander, stjernestøv og medaljer.",
                   "Drive treningsmodusene, planlegge repetisjoner og synkronisere fremgangen mellom enheter.",
                   "Avtale"
                 ],
@@ -407,8 +407,18 @@
                   "Til du sletter det"
                 ],
                 [
-                  "`profile_cache_…` `kolo_col_order_…`",
+                  "`profile_cache_…` `progression_cache_…` `kolo_col_order_…`",
                   "En lokal kopi av ordsettene og profilen din for fart og frakoblet bruk, synkroniseringsstatus og rekkefølgen på settene.",
+                  "Til du sletter det"
+                ],
+                [
+                  "`kolo_pending_sessions_…` `kolo_perigee_session_…`",
+                  "En fullført økt som ennå ikke er sendt til serveren, og en uferdig økt du kan fortsette.",
+                  "Til den er sendt; en uferdig økt kan bare fortsettes samme dag"
+                ],
+                [
+                  "`kolo_flash_pos_…` `kolo_flash_last_…` `kolo_flash_prefs` `kolo_quiz_checks_…` `kolo_quiz_hist_…` `kolo_quiz_prefs` `kolo_blitz_hist_…` `kolo_blitz_prefs` `kolo_share_style`",
+                  "Hvor du stoppet i et sett, tidligere resultater og valgene dine i øvingsmodusene og for delte bilder.",
                   "Til du sletter det"
                 ],
                 [
@@ -417,8 +427,8 @@
                   "Til du sletter det"
                 ],
                 [
-                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Nye ord per dag, dagsmål, påminnelser, lyd og oppsett.",
+                  "`kolo_daily_new` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Nye ord per dag, påminnelser, lyd og oppsett.",
                   "Til du sletter det"
                 ],
                 [
@@ -427,9 +437,19 @@
                   "Til du slår av påminnelser eller logger ut"
                 ],
                 [
-                  "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
-                  "Husker at du har sett velkomstomvisningen eller lukket et varsel.",
+                  "`kolo_onboarding_v1` `kolo_first_steps_…` `kolo_coach_…` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
+                  "Husker at du har sett velkomstomvisningen og tips, hvor langt du er kommet i de første stegene, eller at du har lukket et varsel.",
                   "Til du sletter det"
+                ],
+                [
+                  "`kolo_pending_share`",
+                  "Settet fra en delt lenke, så du kommer tilbake til det etter innlogging.",
+                  "Gjelder i 24 timer"
+                ],
+                [
+                  "`kolo_update_reloaded_for`",
+                  "Hindrer gjentatte omlastinger når appen oppdateres.",
+                  "Til du lukker fanen"
                 ]
               ]
             }

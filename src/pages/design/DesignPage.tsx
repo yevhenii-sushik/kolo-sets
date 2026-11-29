@@ -24,6 +24,7 @@ import {
   Textarea,
 } from "../../ui";
 import type { BadgeTone, ButtonVariant } from "../../ui";
+import { OrbitRing } from "../../components/progress/OrbitRing";
 import { OrbitScene, type SceneKind } from "../../components/scenes/OrbitScene";
 import { useMediaQuery } from "../../hooks/useMediaQuery";
 
@@ -343,7 +344,7 @@ export default function DesignPage() {
           <Card tone="inverse" padding="lg" className="relative mt-4 grid gap-8 overflow-hidden sm:grid-cols-[1fr_auto] sm:items-center">
             {!wide && <OrbitScene kind="drift" tone="inverse" className="absolute -right-16 -top-16 h-52 w-52" />}
             <div className="relative grid justify-items-start gap-3">
-              <p className="flex max-w-md items-start gap-2 pr-12 text-sm font-semibold leading-snug text-on-inverse/85 sm:pr-0">
+              <p className="flex max-w-md items-start gap-2 pr-20 text-sm font-semibold leading-snug text-on-inverse/85 sm:pr-0">
                 <span aria-hidden className="relative mt-1.5 flex h-2 w-2 shrink-0">
                   <span className="absolute inset-0 rounded-full bg-accent motion-safe:animate-ping" />
                   <span className="relative h-2 w-2 rounded-full bg-accent" />
@@ -351,27 +352,27 @@ export default function DesignPage() {
                 3 дня без практики — слова уплывают с орбиты.
               </p>
               <Heading size={1} as="h3" tone="inverse">
-                12 слов ждут повторения
+                Сессия на ~5 минут
               </Heading>
-              <Text tone="inverse">Они на самом краю забывания. Две минуты сейчас — и они снова на орбите.</Text>
+              <Text tone="inverse">Первыми — 20 слов, которые ждут дольше всех. До чистого расписания — 3 сессии.</Text>
               <Button size="lg" iconRight={<ArrowRight size={18} />} className="mt-2">
-                Начать повторение
+                Начать сессию
               </Button>
             </div>
             <div className="relative flex items-center gap-4 sm:grid sm:justify-items-center sm:gap-3 sm:text-center">
               <div className="relative grid shrink-0 place-items-center">
                 {wide && <OrbitScene kind="drift" tone="inverse" halo className="absolute left-1/2 top-1/2 h-68 w-68 -translate-x-1/2 -translate-y-1/2" />}
                 <span className="relative">
-                  <Ring value={0.4} size={112} stroke={10} track="inverse" label="Цель дня: 8 / 20">
+                  <OrbitRing goal={3} done={2} closed={false} size={112} track="inverse" label="Орбита недели: 2 из 3 дней">
                     <span className="font-display text-2xl font-extrabold text-on-inverse">
-                      8<span className="text-base text-on-inverse/50">/20</span>
+                      2<span className="text-base text-on-inverse/50">/3</span>
                     </span>
-                  </Ring>
+                  </OrbitRing>
                 </span>
               </div>
               <div className="relative">
-                <p className="text-sm font-semibold text-on-inverse">Цель дня</p>
-                <p className="text-sm text-on-inverse/75">Ещё 12 карточек</p>
+                <p className="text-sm font-semibold text-on-inverse">Орбита недели</p>
+                <p className="text-sm text-on-inverse/75">Сегодня ещё впереди</p>
               </div>
             </div>
           </Card>

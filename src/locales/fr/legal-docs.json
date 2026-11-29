@@ -50,7 +50,7 @@
                   "Contrat"
                 ],
                 [
-                  "**Données d'apprentissage :** sets de mots et cartes, calendrier de révision, historique, statistiques, séries, succès, réglages d'apprentissage (nouveaux mots par jour, objectif quotidien, son, heure du rappel) et fuseau horaire ; XP et niveau, orbites hebdomadaires et boucliers, capsules, objets virtuels, poussière d'étoiles et médailles.",
+                  "**Données d'apprentissage :** sets de mots et cartes, calendrier de révision, historique, statistiques, séries, succès, réglages d'apprentissage (nouveaux mots par jour, son, heure du rappel) et fuseau horaire ; XP et niveau, orbites hebdomadaires et boucliers, capsules, objets virtuels, poussière d'étoiles et médailles.",
                   "Faire fonctionner les modes d'entraînement, planifier les révisions et synchroniser ta progression entre appareils.",
                   "Contrat"
                 ],
@@ -407,8 +407,18 @@
                   "Jusqu'à ce que tu l'effaces"
                 ],
                 [
-                  "`profile_cache_…` `kolo_col_order_…`",
+                  "`profile_cache_…` `progression_cache_…` `kolo_col_order_…`",
                   "Copie locale de tes sets et de ton profil pour la rapidité et le hors-ligne, état de synchronisation et ordre de tes sets.",
+                  "Jusqu'à ce que tu l'effaces"
+                ],
+                [
+                  "`kolo_pending_sessions_…` `kolo_perigee_session_…`",
+                  "Une séance terminée pas encore envoyée au serveur, et une séance inachevée que tu peux reprendre.",
+                  "Jusqu'à l'envoi ; une séance inachevée ne se reprend que le jour même"
+                ],
+                [
+                  "`kolo_flash_pos_…` `kolo_flash_last_…` `kolo_flash_prefs` `kolo_quiz_checks_…` `kolo_quiz_hist_…` `kolo_quiz_prefs` `kolo_blitz_hist_…` `kolo_blitz_prefs` `kolo_share_style`",
+                  "L'endroit où tu t'es arrêté(e) dans un set, tes résultats précédents et tes choix dans les modes d'étude et pour les images partagées.",
                   "Jusqu'à ce que tu l'effaces"
                 ],
                 [
@@ -417,8 +427,8 @@
                   "Jusqu'à ce que tu l'effaces"
                 ],
                 [
-                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Nouveaux mots par jour, objectif quotidien, rappels, son et préférences d'affichage.",
+                  "`kolo_daily_new` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Nouveaux mots par jour, rappels, son et préférences d'affichage.",
                   "Jusqu'à ce que tu l'effaces"
                 ],
                 [
@@ -427,9 +437,19 @@
                   "Jusqu'à la désactivation des rappels ou la déconnexion"
                 ],
                 [
-                  "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
-                  "Retient que tu as vu la visite de bienvenue ou fermé une notification.",
+                  "`kolo_onboarding_v1` `kolo_first_steps_…` `kolo_coach_…` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
+                  "Retient que tu as vu la visite de bienvenue et les astuces, ton avancée dans les premiers pas, ou que tu as fermé une notification.",
                   "Jusqu'à ce que tu l'effaces"
+                ],
+                [
+                  "`kolo_pending_share`",
+                  "Le set d'un lien partagé, pour y revenir après la connexion.",
+                  "Valable 24 heures"
+                ],
+                [
+                  "`kolo_update_reloaded_for`",
+                  "Évite les rechargements en boucle lors d'une mise à jour de l'appli.",
+                  "Jusqu'à la fermeture de l'onglet"
                 ]
               ]
             }

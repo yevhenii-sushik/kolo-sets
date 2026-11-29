@@ -10,6 +10,30 @@
   },
   "versions": [
     {
+      "number": "0.5.3",
+      "date": "November 2026",
+      "title": "Eine Session statt eines Bergs",
+      "intro": "Kolo erschreckt dich nicht mehr mit Wortzahlen: Die Startseite zeigt eine Session von ein paar Minuten und das, was du wirklich kannst.",
+      "features": [
+        {
+          "title": "Die Startseite lädt zu einer Session ein",
+          "text": "Statt „312 Wörter warten auf Wiederholung“ steht dort „Eine Session, ~5 Minuten“. Die Zeit richtet sich nach deinem Tempo, und die Wörter, die am längsten warten, kommen zuerst. Fehlen nur noch ein paar Sessions, sagt Kolo, wie viele; sind es viele, kann der Rest ruhig warten."
+        },
+        {
+          "title": "Wissen statt Menge",
+          "text": "Die Startseite zeigt jetzt Wörter in Arbeit und Wörter, die sitzen, statt wie viele Wörter und Sets du hinzugefügt hast. Etappenziele zählen Wörter, die eine Woche und länger sitzen, und führen zum Lernen statt zum Hinzufügen."
+        },
+        {
+          "title": "Ein Ring: dein Wochen-Orbit",
+          "text": "Der Ring auf der Startseite zeigt dasselbe wie der oben: die Tage deiner Woche und ob heute schon zählt. Das Tagesziel in Karten ist weg: Es brachte nichts und stand dem Wochenziel im Weg."
+        }
+      ],
+      "fixes": [
+        "Die Erinnerung erschreckt nicht mehr mit einer Zahl: Haben sich mehr Wörter angesammelt, als in eine Session passen, lädt Kolo zu einer kurzen Session ein.",
+        "Die Cookie-Richtlinie listet jetzt alles auf, was Kolo auf deinem Gerät speichert."
+      ]
+    },
+    {
       "number": "0.5.2",
       "date": "November 2026",
       "title": "Was du anfängst, zählt",

@@ -21,20 +21,6 @@
     "title": "Interface language",
     "hint": "Changes only the app's language — your word sets stay as they are."
   },
-  "goal": {
-    "title": "Daily goal",
-    "hint": "How many cards you want to review each day. The goal ring on the home screen fills up towards this number.",
-    "custom": "Your number",
-    "unit": {
-      "one": "card a day",
-      "other": "cards a day"
-    },
-    "value": {
-      "one": "{n} card",
-      "other": "{n} cards"
-    },
-    "done": "Done"
-  },
   "reminder": {
     "title": "Daily reminder",
     "unsupported": "Your browser doesn't support notifications.",
@@ -72,6 +58,12 @@
           "one": "{n} word, two minutes, zero excuses.",
           "other": "{n} words, two minutes, zero excuses."
         }
+      ],
+      "many": [
+        "A short session: the words that have waited longest. The rest can wait.",
+        "Not all at once: one session, a few minutes, and today counts.",
+        "Your memory called: it wants one short session. Just one.",
+        "One session, a few minutes, zero excuses."
       ],
       "idle": [
         "Time for a quick session: a few minutes bring your weekly goal closer.",

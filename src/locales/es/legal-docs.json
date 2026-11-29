@@ -50,7 +50,7 @@
                   "Contrato"
                 ],
                 [
-                  "**Datos de aprendizaje:** sets de palabras y tarjetas, calendario de repasos, historial de estudio, estadísticas, rachas, logros, ajustes de aprendizaje (palabras nuevas al día, objetivo diario, sonido, hora del recordatorio) y zona horaria; XP y nivel, órbitas semanales y escudos, cápsulas, objetos virtuales, polvo de estrellas y medallas.",
+                  "**Datos de aprendizaje:** sets de palabras y tarjetas, calendario de repasos, historial de estudio, estadísticas, rachas, logros, ajustes de aprendizaje (palabras nuevas al día, sonido, hora del recordatorio) y zona horaria; XP y nivel, órbitas semanales y escudos, cápsulas, objetos virtuales, polvo de estrellas y medallas.",
                   "Hacer funcionar los modos de práctica, programar repasos y sincronizar tu progreso entre dispositivos.",
                   "Contrato"
                 ],
@@ -407,8 +407,18 @@
                   "Hasta que lo borres"
                 ],
                 [
-                  "`profile_cache_…` `kolo_col_order_…`",
+                  "`profile_cache_…` `progression_cache_…` `kolo_col_order_…`",
                   "Copia local de tus sets y tu perfil para mayor rapidez y uso sin conexión, estado de sincronización y orden de tus sets.",
+                  "Hasta que lo borres"
+                ],
+                [
+                  "`kolo_pending_sessions_…` `kolo_perigee_session_…`",
+                  "Una sesión terminada que aún no se ha enviado al servidor y una sin terminar que puedes continuar.",
+                  "Hasta que se envíe; una sin terminar solo se puede continuar el mismo día"
+                ],
+                [
+                  "`kolo_flash_pos_…` `kolo_flash_last_…` `kolo_flash_prefs` `kolo_quiz_checks_…` `kolo_quiz_hist_…` `kolo_quiz_prefs` `kolo_blitz_hist_…` `kolo_blitz_prefs` `kolo_share_style`",
+                  "Dónde te quedaste en un set, tus resultados anteriores y las opciones que elegiste en los modos de estudio y para las imágenes compartidas.",
                   "Hasta que lo borres"
                 ],
                 [
@@ -417,8 +427,8 @@
                   "Hasta que lo borres"
                 ],
                 [
-                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Tus palabras nuevas al día, objetivo diario, recordatorios, sonido y preferencias de diseño.",
+                  "`kolo_daily_new` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Tus palabras nuevas al día, recordatorios, sonido y preferencias de diseño.",
                   "Hasta que lo borres"
                 ],
                 [
@@ -427,9 +437,19 @@
                   "Hasta que desactives los recordatorios o cierres sesión"
                 ],
                 [
-                  "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
-                  "Recuerda que ya viste el recorrido de bienvenida o cerraste un aviso.",
+                  "`kolo_onboarding_v1` `kolo_first_steps_…` `kolo_coach_…` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
+                  "Recuerda que ya viste el recorrido de bienvenida y las pistas, tu avance en los primeros pasos o que cerraste un aviso.",
                   "Hasta que lo borres"
+                ],
+                [
+                  "`kolo_pending_share`",
+                  "El set de un enlace compartido, para volver a él después de iniciar sesión.",
+                  "Vale 24 horas"
+                ],
+                [
+                  "`kolo_update_reloaded_for`",
+                  "Evita recargas repetidas cuando la app se actualiza.",
+                  "Hasta que cierres la pestaña"
                 ]
               ]
             }

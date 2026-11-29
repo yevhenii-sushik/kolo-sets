@@ -16,6 +16,7 @@ import {
   parseCourses,
   parseFolders,
   saveCoursesState,
+  dropOldLearningPref,
   saveLearningPref,
 } from '../firebase/firestore';
 import { getCollections, deleteCollection, updateCollection, updateCollectionMeta } from '../utils/storage';
@@ -40,6 +41,8 @@ import { announceFirstSession, announceMedals, announceProgress } from '../compo
 import { localDateKey } from '../utils/progress';
 import { readCache, writeCache, profileCacheKey, progressionCacheKey } from '../utils/profileCache';
 import {
+  forgetDroppedDevicePref,
+  hasDroppedPref,
   missingFromAccount,
   parsePrefs,
   readDevicePrefs,
@@ -111,7 +114,7 @@ interface DataContextType {
   applyLoot: (loot: Loot) => void;
   /** Ответ сервера с опытом и орбитой (покупка щита и т. п.) */
   applyProgression: (p: Progression | null | undefined, celebrate: boolean) => void;
-  /** Настройки обучения из аккаунта: темп новых слов, цель дня, звук, напоминание (src/prefs/learning.ts) */
+  /** Настройки обучения из аккаунта: темп новых слов, звук, напоминание (src/prefs/learning.ts) */
   prefs: LearningPrefs;
   /** Сразу на экране и на устройстве, в аккаунт — в фоне, без ожидания сети */
   setPrefs: (patch: StoredPrefs) => void;
@@ -235,6 +238,9 @@ export function DataProvider({ children }: { children: ReactNode }) {
     const account = parsePrefs(fresh?.prefs);
     const missing = missingFromAccount(account, readDevicePrefs());
     if (Object.keys(missing).length > 0) storePrefs(uid, account, missing);
+    // Убранную цель дня не храним нигде
+    forgetDroppedDevicePref();
+    if (hasDroppedPref(fresh?.prefs)) void saveInBackground(() => dropOldLearningPref(uid), { key: 'prefs:dropped' });
   }, [storePrefs]);
 
   const refreshProfile = useCallback(async () => {

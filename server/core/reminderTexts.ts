@@ -14,6 +14,8 @@ import uk from "../../src/locales/uk/other/settings.json";
 export interface ReminderTexts {
   /** Есть слова к повторению: {n} — сколько */
   due: PluralForms[];
+  /** Слов больше, чем в одной сессии: зовём на сессию, число не называем */
+  many: string[];
   /** Повторять нечего — просто позвать позаниматься */
   idle: string[];
 }

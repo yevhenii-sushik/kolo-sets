@@ -30,24 +30,34 @@
     "title": "Astuce"
   },
   "stats": {
-    "words": {
-      "one": "mot",
-      "other": "mots"
+    "working": {
+      "one": "mot en cours",
+      "other": "mots en cours"
     },
-    "sets": {
-      "one": "set",
-      "other": "sets"
-    }
+    "workingHint": "tiennent moins d'un mois",
+    "strong": {
+      "one": "mot solide",
+      "other": "mots solides"
+    },
+    "strongHint": "tiennent un mois ou plus"
   },
   "achievements": "Succès",
   "tipRefresh": "Une autre astuce",
   "review": {
-    "dueTitle": {
-      "one": "{n} mot attend sa révision",
-      "other": "{n} mots attendent leur révision"
+    "sessionTitle": {
+      "one": "Séance de ~{n} minute",
+      "other": "Séance de ~{n} minutes"
     },
-    "dueText": "Ils sont au bord de l'oubli. Deux minutes maintenant, et les revoilà en orbite.",
-    "dueButton": "Commencer la révision",
+    "dueOne": {
+      "one": "{n} mot est au bord de l'oubli. Retrouve-le, et tout est révisé pour aujourd'hui.",
+      "other": "{n} mots sont au bord de l'oubli. Retrouve-les, et tout est révisé pour aujourd'hui."
+    },
+    "dueSome": {
+      "one": "D'abord les {w} mots qui attendent depuis le plus longtemps. Encore {n} séance, et tout est révisé.",
+      "other": "D'abord les {w} mots qui attendent depuis le plus longtemps. Encore {n} séances, et tout est révisé."
+    },
+    "dueMany": "Les {w} mots qui attendent depuis le plus longtemps. Les autres peuvent patienter.",
+    "dueButton": "Commencer la séance",
     "doneTitle": "Tout est révisé. Respect.",
     "doneText": "Ta mémoire est en ordre. Ajoute de nouveaux mots, ou va battre un record au Blitz.",
     "doneButton": "Vers mes sets",
@@ -57,23 +67,19 @@
     "emptyTitle": "Ton set est encore vide",
     "emptyText": "Ajoutes-en quelques-uns, et ta première séance est prête.",
     "emptyButton": "Ajouter des mots",
-    "newTitle": {
-      "one": "{n} nouveau mot à apprendre",
-      "other": "{n} nouveaux mots à apprendre"
+    "newText": {
+      "one": "{n} nouveau mot, prêt au décollage. Perigee te le présentera étape par étape.",
+      "other": "{n} nouveaux mots, prêts au décollage. Perigee te les présentera étape par étape."
     },
-    "newText": "Des mots tout frais, prêts au décollage. Perigee te les présentera étape par étape.",
     "newButton": "Apprendre",
     "limitTitle": "Assez de nouveaux mots pour aujourd'hui",
     "limitText": "Demain, Perigee te ramènera les mots d'aujourd'hui : c'est comme ça qu'ils restent. Tu en veux plus quand même ? Vas-y.",
     "limitButton": "Plus de nouveaux mots"
   },
-  "goal": {
-    "label": "Objectif du jour",
-    "left": {
-      "one": "Encore {n} carte",
-      "other": "Encore {n} cartes"
-    },
-    "met": "Objectif atteint"
+  "week": {
+    "counted": "Aujourd'hui compte",
+    "open": "Aujourd'hui reste à faire",
+    "closed": "Orbite bouclée"
   },
   "nudge": {
     "away": {
@@ -83,17 +89,13 @@
     "orbitToday": "Aujourd'hui, la semaine se joue : une séance et ton orbite est bouclée.",
     "orbitAtRisk": "La semaine ne tient qu'à un fil : pas de jour off avant dimanche.",
     "orbitLastDay": "Encore un jour, et l'orbite de la semaine est bouclée.",
-    "goalClose": {
-      "one": "Plus que {n} carte, et l'objectif du jour est à toi.",
-      "other": "Plus que {n} cartes, et l'objectif du jour est à toi."
-    },
     "beatYesterday": {
       "one": "Hier : {n} carte. Tu peux faire mieux ?",
       "other": "Hier : {n} cartes. Tu peux faire mieux ?"
     },
-    "goalMet": "Objectif atteint. Ton cerveau est chaud : pourquoi s'arrêter maintenant ?",
+    "dayCounted": "La journée compte. Ton cerveau est chaud : pourquoi s'arrêter maintenant ?",
     "lateNight": "La journée touche à sa fin. Cinq minutes, ça compte encore.",
-    "pileUp": "La pile grossit pendant que tu attends. Deux minutes aujourd'hui valent mieux que vingt demain.",
+    "oneAtATime": "Pas tout d'un coup. Une séance, et c'est déjà plus léger.",
     "generic": [
       "Cinq minutes. C'est tout le deal.",
       "Je parie que tu te souviens de plus de mots que tu ne crois.",
@@ -108,12 +110,12 @@
   "milestone": {
     "label": "Prochain palier",
     "left": {
-      "one": "Encore {n} mot",
-      "other": "Encore {n} mots"
+      "one": "Encore {n} mot qui tient une semaine ou plus",
+      "other": "Encore {n} mots qui tiennent une semaine ou plus"
     },
     "target": "{m} mots",
     "done": "Tous les paliers atteints",
-    "add": "Ajouter des mots"
+    "learn": "Apprendre"
   },
   "firstSteps": {
     "title": "Premiers pas",

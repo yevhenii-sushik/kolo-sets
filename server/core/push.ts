@@ -7,6 +7,7 @@
 import { parsePrefs } from "../../src/prefs/learning";
 import { isNewCard, toDate } from "../../src/utils/srs";
 import { genericIndex } from "../../src/motivation/nudge";
+import { SESSION_CARDS } from "../../src/perigee/plan";
 import { plural } from "../../src/utils/plural";
 import { DEFAULT_LANGUAGE, LANGUAGES, getLanguageInfo, type Language } from "../../src/locales/languages";
 import type { Card } from "../../src/types";
@@ -131,11 +132,14 @@ export interface ReminderMessage {
   tag: string;
 }
 
-/** Текст на языке устройства; вариантов несколько, каждый день — следующий (как было в настройках) */
+/** Текст на языке устройства; вариантов несколько, каждый день — следующий (как было в настройках). Слов больше, чем
+ *  в одной сессии, — число не называем: «312 слов ждут» отпугивает, а предстоит одна короткая сессия (шаг 12) */
 export function reminderMessage(lang: Language, due: number, day: string): ReminderMessage {
   const texts = REMINDER_TEXTS[lang] ?? REMINDER_TEXTS[DEFAULT_LANGUAGE];
   const body =
-    due > 0
+    due > SESSION_CARDS
+      ? texts.many[genericIndex(day, texts.many.length)]
+      : due > 0
       ? plural(getLanguageInfo(lang).htmlLang, due, texts.due[genericIndex(day, texts.due.length)])
       : texts.idle[genericIndex(day, texts.idle.length)];
   return { title: "Kolo", body, url: "/", tag: "kolo-daily-reminder" };

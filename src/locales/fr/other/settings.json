@@ -21,20 +21,6 @@
     "title": "Langue de l'appli",
     "hint": "Change seulement la langue de l'appli : tes sets de mots restent tels quels."
   },
-  "goal": {
-    "title": "Objectif du jour",
-    "hint": "Combien de cartes tu veux réviser chaque jour. L'anneau de l'objectif sur l'écran d'accueil se remplit jusqu'à ce nombre.",
-    "custom": "Ton nombre",
-    "unit": {
-      "one": "carte par jour",
-      "other": "cartes par jour"
-    },
-    "value": {
-      "one": "{n} carte",
-      "other": "{n} cartes"
-    },
-    "done": "OK"
-  },
   "reminder": {
     "title": "Rappel quotidien",
     "unsupported": "Ton navigateur ne prend pas en charge les notifications.",
@@ -72,6 +58,12 @@
           "one": "{n} mot, deux minutes, zéro excuse.",
           "other": "{n} mots, deux minutes, zéro excuse."
         }
+      ],
+      "many": [
+        "Une petite séance : les mots qui attendent depuis le plus longtemps. Les autres peuvent patienter.",
+        "Pas tout d'un coup : une séance, quelques minutes, et la journée compte.",
+        "Ta mémoire a appelé : elle veut une petite séance. Juste une.",
+        "Une séance, quelques minutes, zéro excuse."
       ],
       "idle": [
         "C'est l'heure d'une séance rapide : quelques minutes te rapprochent de ton objectif de la semaine.",

@@ -30,24 +30,34 @@
     "title": "Tip"
   },
   "stats": {
-    "words": {
-      "one": "word",
-      "other": "words"
+    "working": {
+      "one": "word in progress",
+      "other": "words in progress"
     },
-    "sets": {
-      "one": "set",
-      "other": "sets"
-    }
+    "workingHint": "held for less than a month",
+    "strong": {
+      "one": "strong word",
+      "other": "strong words"
+    },
+    "strongHint": "held for a month or longer"
   },
   "achievements": "Achievements",
   "tipRefresh": "Another tip",
   "review": {
-    "dueTitle": {
-      "one": "{n} word is due for review",
-      "other": "{n} words are due for review"
+    "sessionTitle": {
+      "one": "A ~{n}-minute session",
+      "other": "A ~{n}-minute session"
     },
-    "dueText": "They're right on the edge of forgetting. Two minutes now — and they're back on orbit.",
-    "dueButton": "Start review",
+    "dueOne": {
+      "one": "{n} word is right on the edge of forgetting. Recall it and you're all caught up for today.",
+      "other": "{n} words are right on the edge of forgetting. Recall them and you're all caught up for today."
+    },
+    "dueSome": {
+      "one": "First, the {w} words that have waited longest. {n} session until you're all caught up.",
+      "other": "First, the {w} words that have waited longest. {n} sessions until you're all caught up."
+    },
+    "dueMany": "The {w} words that have waited longest. The rest can wait.",
+    "dueButton": "Start session",
     "doneTitle": "All caught up. Respect.",
     "doneText": "Your memory is in order. Add new words — or go set a Blitz record.",
     "doneButton": "Go to my sets",
@@ -57,23 +67,19 @@
     "emptyTitle": "Your set is still empty",
     "emptyText": "Add a few — and your first session is ready to go.",
     "emptyButton": "Add words",
-    "newTitle": {
-      "one": "{n} new word to learn",
-      "other": "{n} new words to learn"
+    "newText": {
+      "one": "{n} new word, ready for launch. Perigee will introduce it step by step.",
+      "other": "{n} new words, ready for launch. Perigee will introduce them step by step."
     },
-    "newText": "Fresh words, ready for launch. Perigee will introduce them step by step.",
     "newButton": "Start learning",
     "limitTitle": "That's enough new words for today",
     "limitText": "Perigee will bring today's words back tomorrow — that's how they stick. Want more anyway? Go ahead.",
     "limitButton": "More new words"
   },
-  "goal": {
-    "label": "Daily goal",
-    "left": {
-      "one": "{n} more card to go",
-      "other": "{n} more cards to go"
-    },
-    "met": "Goal reached"
+  "week": {
+    "counted": "Today counts",
+    "open": "Today is still ahead",
+    "closed": "Orbit closed"
   },
   "nudge": {
     "away": {
@@ -83,17 +89,13 @@
     "orbitToday": "Today decides the week: one session closes your orbit.",
     "orbitAtRisk": "The week hangs by a thread: no days off until Sunday.",
     "orbitLastDay": "One more day — and this week's orbit is closed.",
-    "goalClose": {
-      "one": "Just {n} more card — and today's goal is yours.",
-      "other": "Just {n} more cards — and today's goal is yours."
-    },
     "beatYesterday": {
       "one": "Yesterday: {n} card. Can you beat it?",
       "other": "Yesterday: {n} cards. Can you beat it?"
     },
-    "goalMet": "Goal done. Your brain is warmed up — why stop now?",
+    "dayCounted": "Today counts. Your brain is warmed up — why stop now?",
     "lateNight": "The day is almost over. Five minutes still count.",
-    "pileUp": "The pile grows while you wait. Two minutes today beat twenty tomorrow.",
+    "oneAtATime": "Not all at once. One session and it's already lighter.",
     "generic": [
       "Five minutes. That's the whole deal.",
       "Bet you remember more than you think.",
@@ -108,12 +110,12 @@
   "milestone": {
     "label": "Next milestone",
     "left": {
-      "one": "{n} word to go",
-      "other": "{n} words to go"
+      "one": "{n} more word held for a week or longer",
+      "other": "{n} more words held for a week or longer"
     },
     "target": "{m} words",
     "done": "All milestones reached",
-    "add": "Add words"
+    "learn": "Learn"
   },
   "tips": {
     "brain_1": {

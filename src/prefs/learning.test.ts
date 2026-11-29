@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   DEFAULT_PREFS,
   devicePrefsFrom,
+  hasDroppedPref,
   missingFromAccount,
   parsePrefs,
   resolvePrefs,
@@ -13,20 +14,20 @@ describe("parsePrefs", () => {
     expect(
       parsePrefs({
         dailyNew: 20,
-        dailyGoal: 15,
         sound: false,
         reminder: { enabled: true, hour: 8, minute: 30 },
       }),
-    ).toEqual({ dailyNew: 20, dailyGoal: 15, sound: false, reminder: { enabled: true, hour: 8, minute: 30 } });
+    ).toEqual({ dailyNew: 20, sound: false, reminder: { enabled: true, hour: 8, minute: 30 } });
 
-    expect(parsePrefs({ dailyNew: 7, dailyGoal: "10", sound: "no", reminder: { enabled: true, hour: 25, minute: 0 } })).toEqual({});
+    expect(parsePrefs({ dailyNew: 7, sound: "no", reminder: { enabled: true, hour: 25, minute: 0 } })).toEqual({});
     expect(parsePrefs({ dailyNew: 5, sound: 1 })).toEqual({ dailyNew: 5 });
   });
 
-  it("цель дня держит в пределах 1–200", () => {
-    expect(parsePrefs({ dailyGoal: 0 }).dailyGoal).toBe(1);
-    expect(parsePrefs({ dailyGoal: 999 }).dailyGoal).toBe(200);
-    expect(parsePrefs({ dailyGoal: 12.4 }).dailyGoal).toBe(12);
+  it("убранная цель дня не читается, но её видно, чтобы стереть из аккаунта", () => {
+    expect(parsePrefs({ dailyNew: 5, dailyGoal: 15 })).toEqual({ dailyNew: 5 });
+    expect(hasDroppedPref({ dailyNew: 5, dailyGoal: 15 })).toBe(true);
+    expect(hasDroppedPref({ dailyNew: 5 })).toBe(false);
+    expect(hasDroppedPref(undefined)).toBe(false);
   });
 
   it("пустое и не-объект — пустые настройки", () => {
@@ -41,15 +42,14 @@ describe("resolvePrefs", () => {
     const p = resolvePrefs({ sound: false }, { sound: true, dailyNew: 5 });
     expect(p.sound).toBe(false);
     expect(p.dailyNew).toBe(5);
-    expect(p.dailyGoal).toBe(DEFAULT_PREFS.dailyGoal);
     expect(p.reminder).toEqual(DEFAULT_PREFS.reminder);
   });
 });
 
 describe("missingFromAccount", () => {
   it("переносит только то, чего в аккаунте нет", () => {
-    expect(missingFromAccount({ sound: false }, { sound: true, dailyGoal: 30 })).toEqual({ dailyGoal: 30 });
-    expect(missingFromAccount({ sound: true, dailyGoal: 5 }, { sound: false })).toEqual({});
+    expect(missingFromAccount({ sound: false }, { sound: true, dailyNew: 20 })).toEqual({ dailyNew: 20 });
+    expect(missingFromAccount({ sound: true, dailyNew: 5 }, { sound: false })).toEqual({});
     expect(missingFromAccount({}, {})).toEqual({});
   });
 });
@@ -67,13 +67,12 @@ describe("копия на устройстве", () => {
   it("читает прежние ключи, записанные до шага 9", () => {
     const s = store({
       kolo_daily_new: "20",
-      kolo_daily_goal: "30",
+      kolo_daily_goal: "30", // убранная цель дня — мимо
       soundEnabled: "false",
       kolo_reminder_v1: JSON.stringify({ enabled: true, hour: 21, minute: 15 }),
     });
     expect(devicePrefsFrom(s.read)).toEqual({
       dailyNew: 20,
-      dailyGoal: 30,
       sound: false,
       reminder: { enabled: true, hour: 21, minute: 15 },
     });

@@ -50,7 +50,7 @@
                   "Contract"
                 ],
                 [
-                  "**Learning data:** word sets and cards, review schedule, study history, statistics, streaks, achievements, learning settings (new words a day, daily goal, sound, reminder time) and time zone; XP and level, weekly orbits and shields, capsules, virtual items, stardust and medals.",
+                  "**Learning data:** word sets and cards, review schedule, study history, statistics, streaks, achievements, learning settings (new words a day, sound, reminder time) and time zone; XP and level, weekly orbits and shields, capsules, virtual items, stardust and medals.",
                   "Run the training modes, schedule reviews and sync your progress between devices.",
                   "Contract"
                 ],
@@ -407,8 +407,18 @@
                   "Until you clear it"
                 ],
                 [
-                  "`profile_cache_…` `kolo_col_order_…`",
+                  "`profile_cache_…` `progression_cache_…` `kolo_col_order_…`",
                   "A local copy of your word sets and profile for speed and offline use, sync status and the order of your sets.",
+                  "Until you clear it"
+                ],
+                [
+                  "`kolo_pending_sessions_…` `kolo_perigee_session_…`",
+                  "A finished session not yet sent to the server, and an unfinished session you can carry on.",
+                  "Until it is sent; an unfinished session is offered only on the same day"
+                ],
+                [
+                  "`kolo_flash_pos_…` `kolo_flash_last_…` `kolo_flash_prefs` `kolo_quiz_checks_…` `kolo_quiz_hist_…` `kolo_quiz_prefs` `kolo_blitz_hist_…` `kolo_blitz_prefs` `kolo_share_style`",
+                  "Where you stopped in a set, your last results and the options you chose in study modes and for shared images.",
                   "Until you clear it"
                 ],
                 [
@@ -417,8 +427,8 @@
                   "Until you clear it"
                 ],
                 [
-                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Your new words a day, daily goal, reminder, sound and layout preferences.",
+                  "`kolo_daily_new` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Your new words a day, reminder, sound and layout preferences.",
                   "Until you clear it"
                 ],
                 [
@@ -427,9 +437,19 @@
                   "Until you turn reminders off or sign out"
                 ],
                 [
-                  "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
-                  "Remembers that you've seen the welcome tour or closed a notice.",
+                  "`kolo_onboarding_v1` `kolo_first_steps_…` `kolo_coach_…` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
+                  "Remembers that you've seen the welcome tour and hints, your progress through the first steps, or that you closed a notice.",
                   "Until you clear it"
+                ],
+                [
+                  "`kolo_pending_share`",
+                  "The set from a shared link, so you come back to it after signing in.",
+                  "Used for 24 hours"
+                ],
+                [
+                  "`kolo_update_reloaded_for`",
+                  "Prevents repeated reloads when the app updates.",
+                  "Until you close the tab"
                 ]
               ]
             }

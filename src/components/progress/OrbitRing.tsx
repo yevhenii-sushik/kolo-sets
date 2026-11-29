@@ -8,6 +8,7 @@ export function OrbitRing({
   done,
   closed,
   size = 24,
+  track = "default",
   label,
   children,
   className,
@@ -16,6 +17,7 @@ export function OrbitRing({
   done: number;
   closed: boolean;
   size?: number;
+  track?: "default" | "inverse"; // inverse — на bg-fg, где обычная дорожка слишком яркая (как у Ring)
   label?: string; // без подписи кольцо декоративное (рядом есть текст)
   children?: ReactNode;
   className?: string;
@@ -27,6 +29,10 @@ export function OrbitRing({
   const filled = Math.min(done, goal);
   const arc = closed ? 1 : Math.max(0, filled - 1) / goal;
   const mid = size / 2;
+  const trackStroke = track === "inverse" ? "stroke-on-inverse/15" : "stroke-track";
+  // Дорожка на тёмном полупрозрачная: пустая точка того же тона слилась бы с ней, а плотнее — просвечивала бы. Поэтому
+  // она полая — с фоном блока внутри
+  const emptyDot = track === "inverse" ? "fill-fg stroke-on-inverse/40" : "fill-track";
 
   return (
     <span
@@ -37,7 +43,7 @@ export function OrbitRing({
       style={{ width: size, height: size }}
     >
       <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} aria-hidden>
-        <circle cx={mid} cy={mid} r={r} fill="none" strokeWidth={stroke} className="stroke-track" />
+        <circle cx={mid} cy={mid} r={r} fill="none" strokeWidth={stroke} className={trackStroke} />
         <circle
           cx={mid}
           cy={mid}
@@ -53,13 +59,17 @@ export function OrbitRing({
         />
         {Array.from({ length: goal }, (_, i) => {
           const a = -Math.PI / 2 + (i * 2 * Math.PI) / goal;
+          const on = i < filled || closed;
+          // Обводка полой точки идёт поровну внутрь и наружу: без поправки верхнюю срезал бы край рисунка
+          const hollow = !on && track === "inverse";
           return (
             <circle
               key={i}
               cx={mid + r * Math.cos(a)}
               cy={mid + r * Math.sin(a)}
-              r={dot}
-              className={i < filled || closed ? "fill-accent" : "fill-track"}
+              r={hollow ? dot - stroke / 4 : dot}
+              strokeWidth={hollow ? stroke / 2 : undefined}
+              className={on ? "fill-accent" : emptyDot}
               style={{ transition: "fill 0.3s ease" }}
             />
           );

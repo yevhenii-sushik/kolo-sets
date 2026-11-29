@@ -141,6 +141,8 @@ describe("текст напоминания", () => {
       const t = REMINDER_TEXTS[code];
       expect(t.due.length, code).toBeGreaterThan(0);
       expect(t.idle.length, code).toBeGreaterThan(0);
+      expect(t.many.length, code).toBeGreaterThan(0);
+      t.many.forEach((text) => expect(text, code).not.toContain("{n}"));
       t.due.forEach((forms) => expect(forms.other, code).toContain("{n}"));
     }
   });
@@ -150,6 +152,15 @@ describe("текст напоминания", () => {
     expect(due.body).toMatch(/^.*5 слов/);
     expect(due.url).toBe("/");
     expect(REMINDER_TEXTS.en.idle).toContain(reminderMessage("en", 0, "2026-12-01").body);
+  });
+
+  it("слов больше, чем в одной сессии, — зов на сессию без числа", () => {
+    expect(reminderMessage("ru", 20, "2026-12-01").body).toContain("20");
+    for (const due of [21, 312]) {
+      const { body } = reminderMessage("ru", due, "2026-12-01");
+      expect(REMINDER_TEXTS.ru.many).toContain(body);
+      expect(body).not.toMatch(/\d/);
+    }
   });
 
   it("каждый день — следующий вариант текста", () => {

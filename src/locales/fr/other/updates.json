@@ -10,6 +10,30 @@
   },
   "versions": [
     {
+      "number": "0.5.3",
+      "date": "Novembre 2026",
+      "title": "Une séance, pas une montagne",
+      "intro": "Kolo ne te fait plus peur avec des chiffres : l'accueil montre une séance de quelques minutes et ce que tu sais vraiment.",
+      "features": [
+        {
+          "title": "L'accueil t'invite à une séance",
+          "text": "Au lieu de « 312 mots attendent leur révision », tu verras « Séance de ~5 minutes ». La durée dépend de ton rythme, et les mots qui attendent depuis le plus longtemps passent en premier. S'il ne reste que quelques séances pour tout réviser, Kolo te dit combien ; s'il en reste beaucoup, les autres mots peuvent patienter."
+        },
+        {
+          "title": "Le savoir plutôt que la quantité",
+          "text": "L'accueil montre maintenant les mots en cours et les mots solides, pas le nombre de mots et de sets ajoutés. Les paliers comptent les mots qui tiennent une semaine ou plus et te mènent à apprendre plutôt qu'à en ajouter."
+        },
+        {
+          "title": "Un seul anneau : ton orbite de la semaine",
+          "text": "L'anneau de l'accueil montre la même chose que celui du haut : les jours de ta semaine et si aujourd'hui compte déjà. L'objectif quotidien en cartes disparaît : il n'apportait rien et concurrençait ton objectif de la semaine."
+        }
+      ],
+      "fixes": [
+        "Le rappel ne fait plus peur avec un chiffre : s'il y a plus de mots qu'il n'en tient dans une séance, Kolo t'invite à une petite séance.",
+        "La politique de cookies liste désormais tout ce que Kolo stocke sur ton appareil."
+      ]
+    },
+    {
       "number": "0.5.2",
       "date": "Novembre 2026",
       "title": "Ce que tu commences compte",

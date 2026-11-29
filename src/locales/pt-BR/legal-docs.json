@@ -50,7 +50,7 @@
                   "Contrato"
                 ],
                 [
-                  "**Dados de aprendizado:** sets de palavras e cartões, agenda de revisões, histórico de estudo, estatísticas, sequências, conquistas, ajustes de aprendizado (palavras novas por dia, meta diária, som, horário do lembrete) e fuso horário; XP e nível, órbitas semanais e escudos, cápsulas, itens virtuais, poeira estelar e medalhas.",
+                  "**Dados de aprendizado:** sets de palavras e cartões, agenda de revisões, histórico de estudo, estatísticas, sequências, conquistas, ajustes de aprendizado (palavras novas por dia, som, horário do lembrete) e fuso horário; XP e nível, órbitas semanais e escudos, cápsulas, itens virtuais, poeira estelar e medalhas.",
                   "Fazer os modos de treino funcionarem, agendar revisões e sincronizar seu progresso entre dispositivos.",
                   "Contrato"
                 ],
@@ -407,8 +407,18 @@
                   "Até você limpar"
                 ],
                 [
-                  "`profile_cache_…` `kolo_col_order_…`",
+                  "`profile_cache_…` `progression_cache_…` `kolo_col_order_…`",
                   "Cópia local dos seus sets e do seu perfil para rapidez e uso offline, status de sincronização e ordem dos sets.",
+                  "Até você limpar"
+                ],
+                [
+                  "`kolo_pending_sessions_…` `kolo_perigee_session_…`",
+                  "Uma sessão concluída que ainda não foi enviada ao servidor e uma inacabada que você pode continuar.",
+                  "Até ser enviada; a inacabada só pode ser continuada no mesmo dia"
+                ],
+                [
+                  "`kolo_flash_pos_…` `kolo_flash_last_…` `kolo_flash_prefs` `kolo_quiz_checks_…` `kolo_quiz_hist_…` `kolo_quiz_prefs` `kolo_blitz_hist_…` `kolo_blitz_prefs` `kolo_share_style`",
+                  "Onde você parou em um set, seus resultados anteriores e as opções escolhidas nos modos de estudo e para imagens compartilhadas.",
                   "Até você limpar"
                 ],
                 [
@@ -417,8 +427,8 @@
                   "Até você limpar"
                 ],
                 [
-                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Palavras novas por dia, meta diária, lembretes, som e preferências de layout.",
+                  "`kolo_daily_new` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Palavras novas por dia, lembretes, som e preferências de layout.",
                   "Até você limpar"
                 ],
                 [
@@ -427,9 +437,19 @@
                   "Até você desativar os lembretes ou sair da conta"
                 ],
                 [
-                  "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
-                  "Lembra que você já viu o tour de boas-vindas ou fechou um aviso.",
+                  "`kolo_onboarding_v1` `kolo_first_steps_…` `kolo_coach_…` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",
+                  "Lembra que você já viu o tour de boas-vindas e as dicas, seu avanço nos primeiros passos ou que fechou um aviso.",
                   "Até você limpar"
+                ],
+                [
+                  "`kolo_pending_share`",
+                  "O set de um link compartilhado, para você voltar a ele depois de entrar.",
+                  "Vale por 24 horas"
+                ],
+                [
+                  "`kolo_update_reloaded_for`",
+                  "Evita recarregamentos repetidos quando o app é atualizado.",
+                  "Até você fechar a aba"
                 ]
               ]
             }

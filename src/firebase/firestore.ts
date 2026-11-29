@@ -17,7 +17,7 @@ import {
 } from 'firebase/firestore';
 import { db } from './config';
 import { Collection } from '../types';
-import type { LearningPrefs, PrefKey } from '../prefs/learning';
+import { DROPPED_PREF, type LearningPrefs, type PrefKey } from '../prefs/learning';
 import { generateUsername, normalizeUsername } from '../utils/username';
 
 // Firestore отвергает undefined ('Unsupported field value: undefined').
@@ -294,6 +294,11 @@ export const updateUserProfile = async (userId: string, data: any) => {
 // настройку — правка с другого устройства в соседнем ключе не затрётся — и не создаёт профиль, если его ещё нет
 export const saveLearningPref = async <K extends PrefKey>(userId: string, key: K, value: LearningPrefs[K]) => {
   await updateDoc(doc(db, 'users', userId), { [`prefs.${key}`]: value });
+};
+
+// Стереть из аккаунта убранную настройку (цель дня)
+export const dropOldLearningPref = async (userId: string) => {
+  await updateDoc(doc(db, 'users', userId), { [`prefs.${DROPPED_PREF}`]: deleteField() });
 };
 
 // Фиксируем, какую версию Условий и Политики пользователь принял и когда.

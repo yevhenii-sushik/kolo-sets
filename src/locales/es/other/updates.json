@@ -10,6 +10,30 @@
   },
   "versions": [
     {
+      "number": "0.5.3",
+      "date": "Noviembre de 2026",
+      "title": "Una sesión, no una montaña",
+      "intro": "Kolo ya no te asusta con números: el inicio muestra una sesión de unos minutos y lo que sabes de verdad.",
+      "features": [
+        {
+          "title": "El inicio te invita a una sesión",
+          "text": "En vez de «312 palabras esperan repaso» verás «Sesión de ~5 minutos». El tiempo se calcula según tu ritmo y primero van las palabras que más tiempo llevan esperando. Si faltan unas pocas sesiones para tenerlo todo repasado, Kolo te dice cuántas; si faltan muchas, el resto puede esperar tranquilamente."
+        },
+        {
+          "title": "Conocimiento en vez de cantidad",
+          "text": "El inicio muestra ahora palabras en marcha y palabras firmes, no cuántas palabras y sets has añadido. Los hitos cuentan las palabras que aguantan una semana o más y te llevan a aprender, no a añadir más."
+        },
+        {
+          "title": "Un solo anillo: tu órbita semanal",
+          "text": "El anillo del inicio muestra lo mismo que el de arriba: los días de tu semana y si hoy ya cuenta. La meta diaria de tarjetas desaparece: no aportaba nada y competía con tu meta semanal."
+        }
+      ],
+      "fixes": [
+        "El recordatorio ya no asusta con un número: si se han acumulado más palabras de las que caben en una sesión, Kolo te invita a una sesión corta.",
+        "La política de cookies ya enumera todo lo que Kolo guarda en tu dispositivo."
+      ]
+    },
+    {
       "number": "0.5.2",
       "date": "Noviembre de 2026",
       "title": "Lo que empiezas cuenta",
