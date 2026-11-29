@@ -25,7 +25,8 @@
         }
       ],
       "fixes": [
-        "Flashcards e quiz de um set com menos de 5 palavras não dão mais o dia: antes uma palavra contava tanto quanto vinte."
+        "Flashcards e quiz de um set com menos de 5 palavras não dão mais o dia: antes uma palavra contava tanto quanto vinte.",
+        "Recuperar a sequência agora só conta sessões completas: antes, algumas palavras em “Revisar as difíceis” ou “Revisar erros” também valiam como sessão. Elas continuam dando XP."
       ]
     },
     {

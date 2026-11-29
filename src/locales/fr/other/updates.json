@@ -25,7 +25,8 @@
         }
       ],
       "fixes": [
-        "Les cartes mémoire et le quiz d'un set de moins de 5 mots ne donnent plus de jour : avant, un mot comptait autant que vingt."
+        "Les cartes mémoire et le quiz d'un set de moins de 5 mots ne donnent plus de jour : avant, un mot comptait autant que vingt.",
+        "Réparer la série ne compte plus que les séances complètes : avant, quelques mots dans « Revoir les difficiles » ou « Revoir les erreurs » passaient aussi pour une séance. Ils rapportent toujours de l'XP."
       ]
     },
     {

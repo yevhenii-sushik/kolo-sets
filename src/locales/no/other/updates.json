@@ -25,7 +25,8 @@
         }
       ],
       "fixes": [
-        "Flashkort og quiz på et sett med færre enn 5 ord gir ikke lenger en dag: ett ord telte før like mye som tjue."
+        "Flashkort og quiz på et sett med færre enn 5 ord gir ikke lenger en dag: ett ord telte før like mye som tjue.",
+        "Reparasjon av rekken teller nå bare hele økter: før telte også et par ord i «Øv på vanskelige» eller «Gå gjennom feilene» som en økt. Du får fortsatt XP for dem."
       ]
     },
     {

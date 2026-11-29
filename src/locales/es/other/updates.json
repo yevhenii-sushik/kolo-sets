@@ -25,7 +25,8 @@
         }
       ],
       "fixes": [
-        "Las tarjetas y el test de un set con menos de 5 palabras ya no dan un día: antes una palabra contaba lo mismo que veinte."
+        "Las tarjetas y el test de un set con menos de 5 palabras ya no dan un día: antes una palabra contaba lo mismo que veinte.",
+        "Reparar la racha ahora solo cuenta sesiones completas: antes también valían un par de palabras en «Repasar las difíciles» o «Repasar errores». Siguen dando XP."
       ]
     },
     {

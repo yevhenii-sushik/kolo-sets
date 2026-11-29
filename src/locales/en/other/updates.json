@@ -25,7 +25,8 @@
         }
       ],
       "fixes": [
-        "Flashcards and quizzes on a set with fewer than 5 words no longer give you a day: one word used to count the same as twenty."
+        "Flashcards and quizzes on a set with fewer than 5 words no longer give you a day: one word used to count the same as twenty.",
+        "Streak repair now counts full sessions only: a few words in “Repeat tough words” or “Review mistakes” used to count as a session too. They still give you XP."
       ]
     },
     {

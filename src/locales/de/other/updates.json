@@ -25,7 +25,8 @@
         }
       ],
       "fixes": [
-        "Karteikarten und Quiz in einem Set mit weniger als 5 Wörtern geben keinen Tag mehr: Bisher zählte ein Wort genauso viel wie zwanzig."
+        "Karteikarten und Quiz in einem Set mit weniger als 5 Wörtern geben keinen Tag mehr: Bisher zählte ein Wort genauso viel wie zwanzig.",
+        "Beim Reparieren der Serie zählen nur noch ganze Sessions: Bisher galten auch ein paar Wörter in „Schwierige wiederholen“ oder „Fehler üben“ als Session. XP gibt es dafür weiterhin."
       ]
     },
     {
