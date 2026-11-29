@@ -11,6 +11,7 @@ import {
   dueCount,
   duplicateDevices,
   extraDevices,
+  noLongerNeeded,
   reminderDay,
   reminderMessage,
   type PushDevice,
@@ -61,7 +62,7 @@ export interface ReminderRun {
   devices: number;
   sent: number;
   failed: number;
-  /** Забытые адреса: подписки больше нет, дубли, аккаунт удалён */
+  /** Забытые адреса: подписки больше нет, дубли, аккаунт удалён, напоминание выключено */
   forgotten: number;
 }
 
@@ -98,8 +99,8 @@ export async function sendReminders(now = new Date()): Promise<ReminderRun> {
   const due: { row: Row; day: string }[] = [];
   for (const row of live) {
     const profile = profiles.get(row.uid);
-    if (!profile) {
-      // Профиля нет — аккаунт удалён, а подписка осталась: забываем
+    if (!profile || noLongerNeeded(profile.prefs, row.updatedAt, now)) {
+      // Профиля нет — аккаунт удалён, а подписка осталась; или напоминание выключили на другом устройстве: забываем
       await row.ref.delete();
       run.forgotten++;
       continue;

@@ -50,9 +50,14 @@
                   "Contrat"
                 ],
                 [
-                  "**Données d'apprentissage :** sets de mots et cartes, calendrier de révision, historique, statistiques, séries, succès et objectif quotidien ; XP et niveau, orbites hebdomadaires et boucliers, capsules, objets virtuels, poussière d'étoiles et médailles.",
+                  "**Données d'apprentissage :** sets de mots et cartes, calendrier de révision, historique, statistiques, séries, succès, réglages d'apprentissage (nouveaux mots par jour, objectif quotidien, son, heure du rappel) et fuseau horaire ; XP et niveau, orbites hebdomadaires et boucliers, capsules, objets virtuels, poussière d'étoiles et médailles.",
                   "Faire fonctionner les modes d'entraînement, planifier les révisions et synchroniser ta progression entre appareils.",
                   "Contrat"
+                ],
+                [
+                  "**Rappels, si tu les actives :** l'adresse de notification et les clés de chiffrement que ton navigateur crée pour l'appareil, le fuseau horaire et la langue d'interface de cet appareil, et le jour du dernier rappel.",
+                  "Envoyer un rappel sur l'appareil à l'heure choisie, uniquement les jours où tu n'as pas encore pratiqué.",
+                  "Consentement (art. 6(1)(a) du RGPD)"
                 ],
                 [
                   "**Scores du jeu du jour** avec ton nom d'utilisateur.",
@@ -105,6 +110,7 @@
               "**Google** (Firebase Authentication, Cloud Firestore, Cloud Storage) — comptes, base de données et photos de profil. [Confidentialité Firebase](https://firebase.google.com/support/privacy)",
               "**Netlify** — hébergement et diffusion du site, ainsi que les fonctions serveur qui enregistrent ta progression et tes récompenses. [Confidentialité Netlify](https://www.netlify.com/privacy/)",
               "**Telegram** — transmet les messages du formulaire d'assistance au chat privé de notre équipe. [Confidentialité Telegram](https://telegram.org/privacy)",
+              "**Service push de ton navigateur** (Google, Apple, Mozilla ou Microsoft, selon le navigateur) — uniquement si tu actives les rappels : il les transmet à ton appareil. Le texte est chiffré, le service ne peut pas le lire.",
               "**Connexion avec Google** — uniquement si tu choisis de te connecter avec Google.",
               "**Le moteur vocal de ton navigateur** — la prononciation utilise la synthèse vocale intégrée à ton navigateur. Selon le navigateur, le texte peut être traité par l'éditeur du navigateur ou du système d'exploitation (certaines voix de Chrome sont des voix Google en ligne). Kolo ne reçoit aucun son."
             ]
@@ -146,6 +152,7 @@
               "Quand tu supprimes ton compte dans l'appli (« Plus → Réglages »), ta connexion, ton profil, tes sets et ton nom d'utilisateur sont supprimés immédiatement.",
               "Comptes d'essai (sans Google ni e-mail connecté) : supprimés automatiquement avec toutes leurs données 30 jours après leur dernière ouverture. Quitter le mode essai dans l'appli (« Plus → Réglages ») supprime le compte d'essai immédiatement.",
               "Comptes créés à partir du 28 novembre 2026 dont l'adresse e-mail n'a jamais été confirmée : supprimés automatiquement avec toutes leurs données 30 jours après leur dernière ouverture.",
+              "Adresses pour les rappels : jusqu'à ce que tu désactives les rappels, te déconnectes sur cet appareil ou supprimes ton compte. Si tu les désactives sur un appareil, les adresses de tes autres appareils sont supprimées en un jour environ. Les adresses qui ne fonctionnent plus sont supprimées après des envois échoués.",
               "Les scores du jeu du jour et une photo de profil ajoutée **ne sont pas encore supprimés automatiquement** avec le compte. Écris à {email.privacy} et nous les supprimerons sous 30 jours.",
               "Messages à l'assistance : le temps nécessaire pour traiter ta demande. Tu peux nous demander de les supprimer.",
               "Journaux techniques chez nos prestataires : selon leurs durées de conservation.",
@@ -166,7 +173,7 @@
               "effacer tes données — tu peux supprimer ton compte dans « Plus → Réglages » ;",
               "emporter tes données — tu peux exporter tes sets dans « Plus → Réglages » ;",
               "limiter un traitement ou t'opposer à un traitement fondé sur nos intérêts légitimes ;",
-              "retirer ton consentement à tout moment lorsque nous nous fondons dessus, par exemple dans les paramètres des cookies."
+              "retirer ton consentement à tout moment lorsque nous nous fondons dessus, par exemple dans les paramètres des cookies ou en désactivant les rappels dans « Plus → Réglages »."
             ]
           },
           "Utilise les outils de l'appli ou écris à {email.privacy}. Nous répondons sous un mois.",
@@ -410,9 +417,14 @@
                   "Jusqu'à ce que tu l'effaces"
                 ],
                 [
-                  "`kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Objectif quotidien, rappels, son et préférences d'affichage.",
+                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Nouveaux mots par jour, objectif quotidien, rappels, son et préférences d'affichage.",
                   "Jusqu'à ce que tu l'effaces"
+                ],
+                [
+                  "Abonnement push (conservé par le navigateur)",
+                  "Transmet les rappels à cet appareil, si tu les actives.",
+                  "Jusqu'à la désactivation des rappels ou la déconnexion"
                 ],
                 [
                   "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",

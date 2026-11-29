@@ -50,9 +50,14 @@
                   "Contrato"
                 ],
                 [
-                  "**Datos de aprendizaje:** sets de palabras y tarjetas, calendario de repasos, historial de estudio, estadísticas, rachas, logros y objetivo diario; XP y nivel, órbitas semanales y escudos, cápsulas, objetos virtuales, polvo de estrellas y medallas.",
+                  "**Datos de aprendizaje:** sets de palabras y tarjetas, calendario de repasos, historial de estudio, estadísticas, rachas, logros, ajustes de aprendizaje (palabras nuevas al día, objetivo diario, sonido, hora del recordatorio) y zona horaria; XP y nivel, órbitas semanales y escudos, cápsulas, objetos virtuales, polvo de estrellas y medallas.",
                   "Hacer funcionar los modos de práctica, programar repasos y sincronizar tu progreso entre dispositivos.",
                   "Contrato"
+                ],
+                [
+                  "**Recordatorios, si los activas:** la dirección de notificaciones y las claves de cifrado que tu navegador crea para el dispositivo, la zona horaria y el idioma de la interfaz de ese dispositivo, y el día del último recordatorio.",
+                  "Enviar un recordatorio al dispositivo a la hora que elijas, solo los días en que todavía no has practicado.",
+                  "Consentimiento (art. 6.1.a del RGPD)"
                 ],
                 [
                   "**Puntuaciones del juego del día** junto con tu nombre de usuario.",
@@ -105,6 +110,7 @@
               "**Google** (Firebase Authentication, Cloud Firestore, Cloud Storage): cuentas, base de datos y fotos de perfil. [Privacidad de Firebase](https://firebase.google.com/support/privacy)",
               "**Netlify**: alojamiento y entrega del sitio web, y las funciones de servidor que registran tu progreso y tus recompensas. [Privacidad de Netlify](https://www.netlify.com/privacy/)",
               "**Telegram**: entrega los mensajes que envías desde el formulario de soporte al chat privado de nuestro equipo. [Privacidad de Telegram](https://telegram.org/privacy)",
+              "**Servicio push de tu navegador** (Google, Apple, Mozilla o Microsoft, según el navegador): solo si activas los recordatorios; los entrega en tu dispositivo. El texto va cifrado, así que el servicio no puede leerlo.",
               "**Inicio de sesión con Google**: solo si eliges entrar con Google.",
               "**El motor de voz de tu navegador**: la pronunciación usa la síntesis de voz integrada en tu navegador. Según el navegador, el texto puede ser tratado por el fabricante del navegador o del sistema operativo (algunas voces de Chrome son voces en línea de Google). Kolo no recibe ningún audio."
             ]
@@ -146,6 +152,7 @@
               "Cuando eliminas tu cuenta en la app («Más → Ajustes»), tu acceso, perfil, sets y nombre de usuario se eliminan de inmediato.",
               "Cuentas de prueba (sin Google ni correo conectados): se eliminan automáticamente con todos sus datos 30 días después de la última vez que se abrieron. Si sales del modo de prueba en la app («Más → Ajustes»), la cuenta de prueba se elimina de inmediato.",
               "Cuentas creadas a partir del 28 de noviembre de 2026 cuyo correo nunca se confirmó: se eliminan automáticamente con todos sus datos 30 días después de la última vez que se abrieron.",
+              "Direcciones para recordatorios: hasta que desactives los recordatorios, cierres sesión en ese dispositivo o elimines tu cuenta. Si los desactivas en un dispositivo, las direcciones de los demás se eliminan en un día aproximadamente. Las direcciones que dejan de funcionar se eliminan tras entregas fallidas.",
               "Las puntuaciones del juego del día y la foto de perfil que hayas subido **todavía no se eliminan automáticamente** al borrar la cuenta. Escribe a {email.privacy} y las eliminaremos en un plazo de 30 días.",
               "Mensajes al soporte: el tiempo necesario para atender tu solicitud. Puedes pedirnos que los eliminemos.",
               "Registros técnicos de nuestros proveedores: según sus plazos de conservación.",
@@ -166,7 +173,7 @@
               "Suprimir tus datos: puedes eliminar tu cuenta en «Más → Ajustes».",
               "Llevarte tus datos: puedes exportar tus sets en «Más → Ajustes».",
               "Limitar el tratamiento u oponerte al que se basa en nuestro interés legítimo.",
-              "Retirar tu consentimiento en cualquier momento cuando nos basemos en él, por ejemplo en la configuración de cookies."
+              "Retirar tu consentimiento en cualquier momento cuando nos basemos en él, por ejemplo en la configuración de cookies o desactivando los recordatorios en «Más → Ajustes»."
             ]
           },
           "Usa las herramientas de la app o escribe a {email.privacy}. Responderemos en el plazo de un mes.",
@@ -410,9 +417,14 @@
                   "Hasta que lo borres"
                 ],
                 [
-                  "`kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Tu objetivo diario, recordatorios, sonido y preferencias de diseño.",
+                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Tus palabras nuevas al día, objetivo diario, recordatorios, sonido y preferencias de diseño.",
                   "Hasta que lo borres"
+                ],
+                [
+                  "Suscripción push (la guarda el navegador)",
+                  "Entrega los recordatorios en este dispositivo, si los activas.",
+                  "Hasta que desactives los recordatorios o cierres sesión"
                 ],
                 [
                   "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",

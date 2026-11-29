@@ -50,9 +50,14 @@
                   "Avtale"
                 ],
                 [
-                  "**Læringsdata:** ordsett og kort, repetisjonsplan, studiehistorikk, statistikk, rekker, prestasjoner og dagsmål; XP og nivå, ukentlige baner og skjold, kapsler, virtuelle gjenstander, stjernestøv og medaljer.",
+                  "**Læringsdata:** ordsett og kort, repetisjonsplan, studiehistorikk, statistikk, rekker, prestasjoner, læringsinnstillinger (nye ord per dag, dagsmål, lyd, tidspunkt for påminnelse) og tidssone; XP og nivå, ukentlige baner og skjold, kapsler, virtuelle gjenstander, stjernestøv og medaljer.",
                   "Drive treningsmodusene, planlegge repetisjoner og synkronisere fremgangen mellom enheter.",
                   "Avtale"
+                ],
+                [
+                  "**Påminnelser, hvis du slår dem på:** varseladressen og krypteringsnøklene nettleseren lager for enheten, enhetens tidssone og grensesnittspråk, og dagen for siste påminnelse.",
+                  "Sende en påminnelse til enheten på tidspunktet du har valgt, bare på dager du ikke har øvd ennå.",
+                  "Samtykke (personvernforordningen art. 6(1)(a))"
                 ],
                 [
                   "**Resultater i dagens spill** sammen med brukernavnet ditt.",
@@ -105,6 +110,7 @@
               "**Google** (Firebase Authentication, Cloud Firestore, Cloud Storage) — kontoer, database og profilbilder. [Personvern hos Firebase](https://firebase.google.com/support/privacy)",
               "**Netlify** — hosting og levering av nettstedet, og serverfunksjonene som registrerer fremgang og belønninger. [Personvern hos Netlify](https://www.netlify.com/privacy/)",
               "**Telegram** — leverer meldinger du sender via støtteskjemaet til teamets private chat. [Personvern hos Telegram](https://telegram.org/privacy)",
+              "**Nettleserens push-tjeneste** (Google, Apple, Mozilla eller Microsoft, avhengig av nettleseren) — bare hvis du slår på påminnelser: den leverer dem til enheten din. Teksten er kryptert, så tjenesten kan ikke lese den.",
               "**Google-innlogging** — bare hvis du velger å logge inn med Google.",
               "**Nettleserens talemotor** — opplesning bruker talesyntesen som er innebygd i nettleseren din. Avhengig av nettleseren kan teksten behandles av nettleser- eller operativsystemleverandøren (noen stemmer i Chrome er nettbaserte Google-stemmer). Kolo mottar ingen lyd."
             ]
@@ -146,6 +152,7 @@
               "Når du sletter kontoen i appen («Mer → Innstillinger»), slettes innlogging, profil, ordsett og brukernavn med en gang.",
               "Prøvekontoer (uten Google eller e-post): slettes automatisk med alle data 30 dager etter at de sist ble åpnet. Avslutter du prøvemodus i appen («Mer → Innstillinger»), slettes prøvekontoen med en gang.",
               "Kontoer opprettet fra 28. november 2026 der e-posten aldri ble bekreftet: slettes automatisk med alle data 30 dager etter at de sist ble åpnet.",
+              "Adresser for påminnelser: til du slår av påminnelser, logger ut på enheten eller sletter kontoen. Når du slår av påminnelser på én enhet, slettes adressene til de andre enhetene dine i løpet av omtrent et døgn. Adresser som slutter å virke, slettes etter mislykkede leveringer.",
               "Resultater i dagens spill og et opplastet profilbilde **fjernes ennå ikke automatisk** når du sletter kontoen. Send e-post til {email.privacy}, så sletter vi dem innen 30 dager.",
               "Henvendelser til støtte: så lenge det trengs for å håndtere saken din. Du kan be oss slette dem.",
               "Tekniske logger hos leverandørene: etter deres lagringstider.",
@@ -166,7 +173,7 @@
               "Slette dataene dine — kontoen sletter du under «Mer → Innstillinger».",
               "Ta med deg dataene — ordsettene eksporterer du under «Mer → Innstillinger».",
               "Begrense eller protestere mot behandling som bygger på vår berettigede interesse.",
-              "Trekke tilbake samtykke når som helst der vi bygger på det, for eksempel i innstillingene for informasjonskapsler."
+              "Trekke tilbake samtykke når som helst der vi bygger på det, for eksempel i innstillingene for informasjonskapsler eller ved å slå av påminnelser under «Mer → Innstillinger»."
             ]
           },
           "Bruk verktøyene i appen eller send e-post til {email.privacy}. Vi svarer innen én måned.",
@@ -410,9 +417,14 @@
                   "Til du sletter det"
                 ],
                 [
-                  "`kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Dagsmål, påminnelser, lyd og oppsett.",
+                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Nye ord per dag, dagsmål, påminnelser, lyd og oppsett.",
                   "Til du sletter det"
+                ],
+                [
+                  "Push-abonnement (lagres av nettleseren)",
+                  "Leverer påminnelser til denne enheten, hvis du slår dem på.",
+                  "Til du slår av påminnelser eller logger ut"
                 ],
                 [
                   "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",

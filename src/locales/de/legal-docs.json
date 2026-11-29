@@ -50,9 +50,14 @@
                   "Vertrag"
                 ],
                 [
-                  "**Lerndaten:** Wortsets und Karten, Wiederholungsplan, Lernverlauf, Statistiken, Serien, Erfolge und Tagesziel; XP und Level, wöchentliche Orbits und Schilde, Kapseln, virtuelle Gegenstände, Sternenstaub und Medaillen.",
+                  "**Lerndaten:** Wortsets und Karten, Wiederholungsplan, Lernverlauf, Statistiken, Serien, Erfolge, Lerneinstellungen (neue Wörter pro Tag, Tagesziel, Ton, Uhrzeit der Erinnerung) und Zeitzone; XP und Level, wöchentliche Orbits und Schilde, Kapseln, virtuelle Gegenstände, Sternenstaub und Medaillen.",
                   "Die Trainingsmodi betreiben, Wiederholungen planen und deinen Fortschritt zwischen Geräten synchronisieren.",
                   "Vertrag"
+                ],
+                [
+                  "**Erinnerungen, wenn du sie einschaltest:** die Benachrichtigungsadresse und die Schlüssel zur Verschlüsselung, die dein Browser für das Gerät erzeugt, Zeitzone und Oberflächensprache des Geräts sowie der Tag der letzten Erinnerung.",
+                  "Dir zur gewählten Uhrzeit eine Erinnerung auf das Gerät schicken – nur an Tagen, an denen du noch nicht geübt hast.",
+                  "Einwilligung (Art. 6 Abs. 1 lit. a DSGVO)"
                 ],
                 [
                   "**Ergebnisse im Spiel des Tages** zusammen mit deinem Benutzernamen.",
@@ -105,6 +110,7 @@
               "**Google** (Firebase Authentication, Cloud Firestore, Cloud Storage) – Konten, Datenbank und Profilbilder. [Datenschutz bei Firebase](https://firebase.google.com/support/privacy)",
               "**Netlify** – Hosting und Auslieferung der Website sowie die Serverfunktionen, die deinen Fortschritt und deine Belohnungen speichern. [Datenschutz bei Netlify](https://www.netlify.com/privacy/)",
               "**Telegram** – leitet Nachrichten aus dem Support-Formular an den privaten Chat unseres Teams weiter. [Datenschutz bei Telegram](https://telegram.org/privacy)",
+              "**Push-Dienst deines Browsers** (Google, Apple, Mozilla oder Microsoft, je nach Browser) – nur, wenn du Erinnerungen einschaltest: Er stellt sie auf deinem Gerät zu. Der Text ist verschlüsselt, der Dienst kann ihn nicht lesen.",
               "**Google-Anmeldung** – nur, wenn du dich mit Google anmeldest.",
               "**Die Sprachausgabe deines Browsers** – die Aussprache nutzt die im Browser eingebaute Sprachsynthese. Je nach Browser kann der Text vom Browser- oder Betriebssystemhersteller verarbeitet werden (einige Stimmen in Chrome sind Online-Stimmen von Google). Kolo erhält keine Audiodaten."
             ]
@@ -146,6 +152,7 @@
               "Wenn du dein Konto in der App löschst („Mehr → Einstellungen“), werden Anmeldung, Profil, Wortsets und Benutzername sofort gelöscht.",
               "Testkonten (ohne verbundenes Google-Konto oder E-Mail-Adresse): werden 30 Tage nach dem letzten Öffnen automatisch mit allen Daten gelöscht. Wenn du den Testmodus in der App beendest („Mehr → Einstellungen“), wird das Testkonto sofort gelöscht.",
               "Ab dem 28. November 2026 erstellte Konten mit nie bestätigter E-Mail-Adresse: werden 30 Tage nach dem letzten Öffnen automatisch mit allen Daten gelöscht.",
+              "Adressen für Erinnerungen: bis du die Erinnerungen ausschaltest, dich auf dem Gerät abmeldest oder dein Konto löschst. Schaltest du sie auf einem Gerät aus, werden die Adressen deiner anderen Geräte innerhalb von etwa einem Tag gelöscht. Adressen, die nicht mehr funktionieren, werden nach fehlgeschlagenen Zustellungen gelöscht.",
               "Ergebnisse im Spiel des Tages und ein hochgeladenes Profilbild werden beim Löschen des Kontos **noch nicht automatisch entfernt**. Schreib an {email.privacy}, dann löschen wir sie innerhalb von 30 Tagen.",
               "Support-Nachrichten: so lange, wie es zur Bearbeitung deiner Anfrage nötig ist. Du kannst uns bitten, sie zu löschen.",
               "Technische Protokolle bei unseren Dienstleistern: gemäß deren Aufbewahrungsfristen.",
@@ -166,7 +173,7 @@
               "deine Daten löschen zu lassen – dein Konto löschst du unter „Mehr → Einstellungen“;",
               "deine Daten mitzunehmen – deine Wortsets exportierst du unter „Mehr → Einstellungen“;",
               "die Verarbeitung einzuschränken oder einer Verarbeitung auf Grundlage unserer berechtigten Interessen zu widersprechen;",
-              "eine Einwilligung jederzeit zu widerrufen, wo wir uns darauf stützen, etwa in den Cookie-Einstellungen."
+              "eine Einwilligung jederzeit zu widerrufen, wo wir uns darauf stützen, etwa in den Cookie-Einstellungen oder indem du Erinnerungen unter „Mehr → Einstellungen“ ausschaltest."
             ]
           },
           "Nutze die Funktionen in der App oder schreib an {email.privacy}. Wir antworten innerhalb eines Monats.",
@@ -410,9 +417,14 @@
                   "Bis du es löschst"
                 ],
                 [
-                  "`kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Tagesziel, Erinnerungen, Ton und Layout-Einstellungen.",
+                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Neue Wörter pro Tag, Tagesziel, Erinnerungen, Ton und Layout-Einstellungen.",
                   "Bis du es löschst"
+                ],
+                [
+                  "Push-Abonnement (speichert der Browser)",
+                  "Stellt Erinnerungen auf diesem Gerät zu, wenn du sie einschaltest.",
+                  "Bis du Erinnerungen ausschaltest oder dich abmeldest"
                 ],
                 [
                   "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",

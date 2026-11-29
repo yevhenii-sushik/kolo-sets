@@ -8,6 +8,7 @@ import {
   duplicateDevices,
   extraDevices,
   isPushEndpoint,
+  noLongerNeeded,
   parseDevice,
   reminderDay,
   reminderMessage,
@@ -169,6 +170,17 @@ describe("уборка адресов", () => {
   it("сверх лимита устройств забываем самые давние", () => {
     const rows = Array.from({ length: MAX_DEVICES + 2 }, (_, i) => ({ updatedAt: i }));
     expect(extraDevices(rows).map((r) => r.updatedAt)).toEqual([1, 0]);
+  });
+
+  it("напоминание выключено — адрес старше суток забываем, свежий и при включённом оставляем", () => {
+    const now = new Date("2026-12-02T12:00:00Z");
+    const hoursAgo = (h: number) => now.getTime() - h * 3_600_000;
+    const off = { reminder: { enabled: false, hour: 20, minute: 0 } };
+    const on = { reminder: { enabled: true, hour: 20, minute: 0 } };
+    expect(noLongerNeeded(off, hoursAgo(25), now)).toBe(true);
+    expect(noLongerNeeded(undefined, hoursAgo(25), now)).toBe(true);
+    expect(noLongerNeeded(off, hoursAgo(1), now)).toBe(false);
+    expect(noLongerNeeded(on, hoursAgo(24 * 90), now)).toBe(false);
   });
 
   it("404 и 410 — забыть сразу; прочие отказы — после недели подряд", () => {

@@ -50,9 +50,14 @@
                   "Contract"
                 ],
                 [
-                  "**Learning data:** word sets and cards, review schedule, study history, statistics, streaks, achievements and daily goal; XP and level, weekly orbits and shields, capsules, virtual items, stardust and medals.",
+                  "**Learning data:** word sets and cards, review schedule, study history, statistics, streaks, achievements, learning settings (new words a day, daily goal, sound, reminder time) and time zone; XP and level, weekly orbits and shields, capsules, virtual items, stardust and medals.",
                   "Run the training modes, schedule reviews and sync your progress between devices.",
                   "Contract"
+                ],
+                [
+                  "**Reminders, if you turn them on:** the notification address and encryption keys your browser creates for the device, the device's time zone and interface language, and the day of the last reminder.",
+                  "Send a reminder to the device at the time you chose, only on days you haven't practiced yet.",
+                  "Consent (GDPR Art. 6(1)(a))"
                 ],
                 [
                   "**Daily puzzle scores** with your username.",
@@ -105,6 +110,7 @@
               "**Google** (Firebase Authentication, Cloud Firestore, Cloud Storage) — accounts, database and profile photos. [Firebase privacy](https://firebase.google.com/support/privacy)",
               "**Netlify** — hosting and delivery of the website, and the server functions that record your progress and rewards. [Netlify privacy](https://www.netlify.com/privacy/)",
               "**Telegram** — delivers messages you send through the support form to our team's private chat. [Telegram privacy](https://telegram.org/privacy)",
+              "**Your browser's push service** (Google, Apple, Mozilla or Microsoft, depending on the browser) — only if you turn reminders on: it delivers them to your device. The text is encrypted, so the service can't read it.",
               "**Google Sign-In** — only if you choose to sign in with Google.",
               "**Your browser's speech engine** — pronunciation uses the speech synthesis built into your browser. Depending on the browser, the text may be processed by your browser or operating system vendor (some voices in Chrome are online Google voices). Kolo receives no audio."
             ]
@@ -146,6 +152,7 @@
               "When you delete your account in the app (More → Settings), your login, profile, word sets and username are deleted right away.",
               "Trial accounts (no Google or email linked): deleted automatically with all their data 30 days after they were last opened. Leaving trial mode in the app (More → Settings) deletes the trial account right away.",
               "Accounts created from 28 November 2026 whose email was never confirmed: deleted automatically with all their data 30 days after they were last opened.",
+              "Reminder addresses: until you turn reminders off, sign out on that device or delete your account. When you turn reminders off on one device, the addresses of your other devices are deleted within about a day. Addresses that stop working are deleted after failed deliveries.",
               "Daily puzzle scores and an uploaded profile photo are **not yet removed automatically** when you delete your account. Email {email.privacy} and we will delete them within 30 days.",
               "Support messages: as long as needed to handle your request. You can ask us to delete them.",
               "Technical logs at our providers: according to their retention periods.",
@@ -166,7 +173,7 @@
               "Delete your data — you can delete your account in More → Settings.",
               "Take your data with you — you can export your word sets in More → Settings.",
               "Restrict or object to processing based on our legitimate interests.",
-              "Withdraw consent at any time where we rely on it, for example in Cookie settings."
+              "Withdraw consent at any time where we rely on it, for example in Cookie settings or by turning reminders off in More → Settings."
             ]
           },
           "Use the tools in the app or email {email.privacy}. We reply within one month.",
@@ -410,9 +417,14 @@
                   "Until you clear it"
                 ],
                 [
-                  "`kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Your daily goal, reminder, sound and layout preferences.",
+                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Your new words a day, daily goal, reminder, sound and layout preferences.",
                   "Until you clear it"
+                ],
+                [
+                  "Push subscription (kept by the browser)",
+                  "Delivers reminders to this device, if you turn them on.",
+                  "Until you turn reminders off or sign out"
                 ],
                 [
                   "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",

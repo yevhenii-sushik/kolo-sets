@@ -50,9 +50,14 @@
                   "Contrato"
                 ],
                 [
-                  "**Dados de aprendizado:** sets de palavras e cartões, agenda de revisões, histórico de estudo, estatísticas, sequências, conquistas e meta diária; XP e nível, órbitas semanais e escudos, cápsulas, itens virtuais, poeira estelar e medalhas.",
+                  "**Dados de aprendizado:** sets de palavras e cartões, agenda de revisões, histórico de estudo, estatísticas, sequências, conquistas, ajustes de aprendizado (palavras novas por dia, meta diária, som, horário do lembrete) e fuso horário; XP e nível, órbitas semanais e escudos, cápsulas, itens virtuais, poeira estelar e medalhas.",
                   "Fazer os modos de treino funcionarem, agendar revisões e sincronizar seu progresso entre dispositivos.",
                   "Contrato"
+                ],
+                [
+                  "**Lembretes, se você ativar:** o endereço de notificação e as chaves de criptografia que seu navegador cria para o aparelho, o fuso horário e o idioma da interface desse aparelho, e o dia do último lembrete.",
+                  "Enviar um lembrete ao aparelho no horário escolhido, só nos dias em que você ainda não praticou.",
+                  "Consentimento (art. 6(1)(a) do GDPR)"
                 ],
                 [
                   "**Pontuações do jogo do dia** com seu nome de usuário.",
@@ -105,6 +110,7 @@
               "**Google** (Firebase Authentication, Cloud Firestore, Cloud Storage) — contas, banco de dados e fotos de perfil. [Privacidade do Firebase](https://firebase.google.com/support/privacy)",
               "**Netlify** — hospedagem e entrega do site, e as funções de servidor que registram seu progresso e suas recompensas. [Privacidade da Netlify](https://www.netlify.com/privacy/)",
               "**Telegram** — entrega as mensagens do formulário de suporte ao chat privado da nossa equipe. [Privacidade do Telegram](https://telegram.org/privacy)",
+              "**Serviço de push do seu navegador** (Google, Apple, Mozilla ou Microsoft, dependendo do navegador) — só se você ativar os lembretes: ele os entrega no seu aparelho. O texto é criptografado, então o serviço não consegue lê-lo.",
               "**Login com Google** — só se você escolher entrar com o Google.",
               "**O mecanismo de voz do seu navegador** — a pronúncia usa a síntese de voz embutida no navegador. Dependendo do navegador, o texto pode ser tratado pelo fabricante do navegador ou do sistema operacional (algumas vozes do Chrome são vozes on-line do Google). O Kolo não recebe nenhum áudio."
             ]
@@ -146,6 +152,7 @@
               "Quando você exclui sua conta no app (“Mais → Ajustes”), seu login, perfil, sets e nome de usuário são apagados na hora.",
               "Contas de teste (sem Google nem e-mail conectado): apagadas automaticamente com todos os dados 30 dias depois da última vez que foram abertas. Sair do modo de teste no app (“Mais → Ajustes”) apaga a conta de teste na hora.",
               "Contas criadas a partir de 28 de novembro de 2026 com e-mail nunca confirmado: apagadas automaticamente com todos os dados 30 dias depois da última vez que foram abertas.",
+              "Endereços para lembretes: até você desativar os lembretes, sair da conta nesse aparelho ou excluir sua conta. Se você desativar em um aparelho, os endereços dos outros são apagados em cerca de um dia. Endereços que param de funcionar são apagados depois de entregas que falham.",
               "Pontuações do jogo do dia e uma foto de perfil enviada **ainda não são removidas automaticamente** quando você exclui a conta. Escreva para {email.privacy} e as apagaremos em até 30 dias.",
               "Mensagens ao suporte: pelo tempo necessário para atender seu pedido. Você pode pedir que as apaguemos.",
               "Registros técnicos dos fornecedores: conforme os prazos de retenção deles.",
@@ -166,7 +173,7 @@
               "Apagar seus dados — você pode excluir sua conta em “Mais → Ajustes”.",
               "Levar seus dados com você — você pode exportar seus sets em “Mais → Ajustes”.",
               "Restringir ou se opor ao tratamento baseado em nossos interesses legítimos.",
-              "Retirar seu consentimento a qualquer momento quando nos baseamos nele, por exemplo nas configurações de cookies."
+              "Retirar seu consentimento a qualquer momento quando nos baseamos nele, por exemplo nas configurações de cookies ou desativando os lembretes em “Mais → Ajustes”."
             ]
           },
           "Use as ferramentas do app ou escreva para {email.privacy}. Respondemos em até um mês.",
@@ -410,9 +417,14 @@
                   "Até você limpar"
                 ],
                 [
-                  "`kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
-                  "Meta diária, lembretes, som e preferências de layout.",
+                  "`kolo_daily_new` `kolo_daily_goal` `kolo_reminder_v1` `soundEnabled` `sidebar-open`",
+                  "Palavras novas por dia, meta diária, lembretes, som e preferências de layout.",
                   "Até você limpar"
+                ],
+                [
+                  "Assinatura de push (guardada pelo navegador)",
+                  "Entrega os lembretes neste aparelho, se você ativar.",
+                  "Até você desativar os lembretes ou sair da conta"
                 ],
                 [
                   "`kolo_onboarding_v1` `kolo_install_prompt_dismissed` `verify_email_dismissed` `kolo_trial_banner_dismissed`",

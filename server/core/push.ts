@@ -32,6 +32,10 @@ export const MAX_DEVICES = 10;
 // 404 и 410 значат «подписки больше нет» — такие забываем сразу
 export const MAX_FAILURES = 7;
 
+// Напоминание в аккаунте выключено — адреса всех устройств больше не нужны, и Политика обещает их не хранить. Сутки —
+// запас: включая напоминание, устройство присылает адрес сразу, а сама настройка без сети доходит до базы позже
+export const OFF_GRACE_MS = 24 * 60 * 60 * 1000;
+
 // Окно после времени напоминания: если запуск раз в 15 минут опоздал или пропал, напомнит следующий. Через
 // полночь окно не переходит: напоминание на 23:45 иначе пришло бы в 00:15 уже за новый день
 export const WINDOW_MINUTES = 45;
@@ -94,6 +98,11 @@ export function reminderDay(c: ReminderCheck): string | null {
   const studyTz = typeof c.accountTz === "string" && c.accountTz ? safeTimeZone(c.accountTz) : tz;
   if (c.lastStudyDay === dayKey(c.now, studyTz)) return null;
   return day;
+}
+
+/** Напоминание в аккаунте выключено (или его нет), и адрес старше суток — забыть */
+export function noLongerNeeded(prefs: unknown, updatedAt: number, now: Date): boolean {
+  return !parsePrefs(prefs).reminder?.enabled && now.getTime() - updatedAt > OFF_GRACE_MS;
 }
 
 /** Сколько слов ждёт повторения сегодня по всем наборам — как isDueAt в src/utils/srs.ts, но по дням пояса устройства */
