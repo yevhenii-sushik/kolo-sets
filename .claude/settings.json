@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Bash(npm test)",
+      "Bash(npx vitest run *)",
+      "Bash(npm run check:design)",
+      "Bash(npm run build)",
+      "Bash(npm run test:emu)",
+      "Bash(npx tsc -b)",
+      "Bash(npx tsc -p tsconfig.server.json)"
+    ],
+    "ask": [
+      "Bash(git push *)",
+      "Bash(git push)",
+      "Bash(npx netlify-cli deploy *)",
+      "Bash(npx netlify-cli dev:exec *)",
+      "Bash(npx netlify-cli api createEnvVars *)",
+      "Bash(firebase deploy *)",
+      "Bash(npx firebase-tools deploy *)",
+      "Bash(npx --yes firebase-tools deploy *)",
+      "Bash(npx netlify-cli env:set *)",
+      "Bash(npx netlify-cli env:unset *)",
+      "Bash(npx netlify-cli env:import *)",
+      "Bash(npx netlify-cli env:get *)",
+      "Bash(npx netlify-cli env:list *)"
+    ],
+    "deny": [
+      "Bash(git add -A *)",
+      "Bash(git add -A)",
+      "Bash(git add --all *)",
+      "Bash(git add --all)",
+      "Bash(git add .)",
+      "Bash(git commit -a *)",
+      "Bash(git commit -am *)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/check-design.sh",
+            "timeout": 15,
+            "statusMessage": "Design check"
+          }
+        ]
+      }
+    ]
+  }
+}
