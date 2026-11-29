@@ -38,3 +38,12 @@ scripts/sounds/out
 
 # Кэш инкрементальной сборки tsc -b — меняется при каждой сборке
 *.tsbuildinfo
+
+# Скиллы со стороны и следы их установщиков — только на этой машине (больше 80 МБ, ставятся заново).
+# Свой скилл проекта остаётся в git.
+.agents/
+.aider-desk/
+.claude/skills/*
+!.claude/skills/live-check/
+skills-lock.json*
+.playwright-cli/

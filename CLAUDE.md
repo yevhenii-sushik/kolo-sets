@@ -105,6 +105,7 @@ Read `src/design/README.md` before UI work. Core rules (checked by `scripts/chec
 - Text sizes and border radii come only from the scale; arbitrary `text-[13px]` and `rounded-[…]` are not allowed. `font-black` and `font-serif` are not allowed.
 - Use the kit in `src/ui` (`Button`, `Card`, `Heading`, `Text`, `Field`, `Modal`, `Ring`, `Badge`, `Alert`…) via `import { … } from "../ui"`. `src/components/other/SettingsList.tsx` provides grouped settings rows.
 - Item artwork colors (`src/progression/looks.ts`) are the exception: they are illustrations, not UI colors. Third-party brand hex values go in `BRAND_HEX` in the checker.
+- After a UI change, run the `live-check` skill before committing: rules, a review of the changed files, and a look at the running app in both themes, at 360 px and in long languages. Orbita wins over any installed design skill.
 - A new token needs three changes: an `@theme` value and a `.dark` value in `tokens.css`, contrast of at least 4.5:1, and an entry in `COLOR_GROUPS` in `src/pages/design/DesignPage.tsx`.
 
 ## Conventions
