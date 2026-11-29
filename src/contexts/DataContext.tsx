@@ -21,11 +21,10 @@ import {
 } from '../firebase/firestore';
 import { getCollections, deleteCollection, updateCollection, updateCollectionMeta } from '../utils/storage';
 import { saveInBackground } from '../utils/backgroundSave';
-import { getDisplayStreak } from '../utils/streak';
 import { Achievement, AchievementType, Collection, Course, Folder } from '../types';
 import { COURSES_VERSION, planCourses } from '../courses/plan';
 import { courseCodeFromLanguage, defaultVoice } from '../courses/languages';
-import { ALL_ACHIEVEMENTS } from '../utils/achievements';
+import { getAchievement } from '../utils/achievements';
 import {
   flushPendingSessions,
   recheckAchievements,
@@ -186,12 +185,8 @@ export function DataProvider({ children }: { children: ReactNode }) {
 
   const setProfile = useCallback((p: any, uid: string) => {
     if (!p) return;
-    const normalized = {
-      ...p,
-      currentStreak: getDisplayStreak(p.currentStreak ?? 0, p.lastStudyDate),
-    };
-    setProfileState(normalized);
-    writeProfileCache(uid, normalized);
+    setProfileState(p);
+    writeProfileCache(uid, p);
   }, []);
 
   // Точечно меняет поля профиля в памяти и кэше (после записи курсов и папок)
@@ -289,7 +284,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const showUnlocks = useCallback((ids: AchievementType[]) => {
-    const unlocked = ids.map(id => ALL_ACHIEVEMENTS.find(a => a.id === id)).filter(Boolean) as Achievement[];
+    const unlocked = ids.map(id => getAchievement(id)).filter(Boolean) as Achievement[];
     if (unlocked.length > 0) setPendingUnlocks(prev => [...prev, ...unlocked]);
   }, []);
 

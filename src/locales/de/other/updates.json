@@ -26,6 +26,10 @@
         {
           "title": "Ein Ring: dein Wochen-Orbit",
           "text": "Der Ring auf der Startseite zeigt dasselbe wie der oben: die Tage deiner Woche und ob heute schon zählt. Das Tagesziel in Karten ist weg: Es brachte nichts und stand dem Wochenziel im Weg."
+        },
+        {
+          "title": "Eine Serie: Orbits",
+          "text": "Medaillen gibt es jetzt für Orbits in Folge: 2, 4, 8, 12, 26 und 52. Tagesserien gibt es nicht mehr: Bei einem Ziel von 3 Tagen pro Woche waren „7 Tage in Folge“ nie vorgesehen. Deine Tagesmedaillen behältst du, und für Orbits, die du schon in Folge geschlossen hast, kommen die neuen Medaillen mit der nächsten Session."
         }
       ],
       "fixes": [

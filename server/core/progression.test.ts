@@ -47,7 +47,9 @@ describe("опыт и уровни", () => {
   it("опыт за достижения по размеру", () => {
     expect(achievementXp(AchievementType.FIRST_STUDY)).toBe(25);
     expect(achievementXp(AchievementType.CARDS_100)).toBe(50);
-    expect(achievementXp(AchievementType.STREAK_100)).toBe(100);
+    expect(achievementXp(AchievementType.ORBITS_2)).toBe(25);
+    expect(achievementXp(AchievementType.ORBITS_4)).toBe(50);
+    expect(achievementXp(AchievementType.ORBITS_52)).toBe(100);
   });
 });
 

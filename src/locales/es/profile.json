@@ -98,6 +98,30 @@
       "name": "Empieza el viaje",
       "description": "Completa tu primera sesión de práctica"
     },
+    "orbits_2": {
+      "name": "Segunda vuelta",
+      "description": "Cierra 2 órbitas seguidas"
+    },
+    "orbits_4": {
+      "name": "Un mes en órbita",
+      "description": "Cierra 4 órbitas seguidas"
+    },
+    "orbits_8": {
+      "name": "Dos meses en órbita",
+      "description": "Cierra 8 órbitas seguidas"
+    },
+    "orbits_12": {
+      "name": "Una estación en órbita",
+      "description": "Cierra 12 órbitas seguidas"
+    },
+    "orbits_26": {
+      "name": "Medio año en órbita",
+      "description": "Cierra 26 órbitas seguidas"
+    },
+    "orbits_52": {
+      "name": "Vuelta completa",
+      "description": "Cierra 52 órbitas seguidas"
+    },
     "streak_3": {
       "name": "Tres seguidos",
       "description": "Practica 3 días seguidos"

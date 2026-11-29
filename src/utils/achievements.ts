@@ -5,13 +5,13 @@ export const ALL_ACHIEVEMENTS: Achievement[] = [
   // --- First steps ---
   { id: AchievementType.FIRST_COLLECTION, icon: '📚' },
   { id: AchievementType.FIRST_STUDY, icon: '🎯' },
-  // --- Streak milestones ---
-  { id: AchievementType.STREAK_3, icon: '🔥' },
-  { id: AchievementType.STREAK_7, icon: '💪' },
-  { id: AchievementType.STREAK_14, icon: '💎' },
-  { id: AchievementType.STREAK_30, icon: '👑' },
-  { id: AchievementType.STREAK_60, icon: '🌙' },
-  { id: AchievementType.STREAK_100, icon: '🏆' },
+  // --- Орбиты подряд: серия в Kolo одна — недели (docs/specs/02-progression.md) ---
+  { id: AchievementType.ORBITS_2, icon: '🛰️' },
+  { id: AchievementType.ORBITS_4, icon: '🌙' },
+  { id: AchievementType.ORBITS_8, icon: '☄️' },
+  { id: AchievementType.ORBITS_12, icon: '🪐' },
+  { id: AchievementType.ORBITS_26, icon: '🌍' },
+  { id: AchievementType.ORBITS_52, icon: '☀️' },
   // --- Card count milestones ---
   { id: AchievementType.CARDS_10, icon: '📖' },
   { id: AchievementType.CARDS_25, icon: '🌱' },
@@ -46,6 +46,39 @@ export const ALL_ACHIEVEMENTS: Achievement[] = [
   { id: AchievementType.COMEBACK, icon: '🔄' },
 ];
 
+// Медали за дни подряд: с недельными орбитами они спорили и при цели 3 дня были недостижимы (находка Л1, шаг 13 в
+// docs/specs/06-audit-fixes.md). Новых не выдаём; кто успел получить, у того они остаются — в профиле и на витрине
+export const RETIRED_ACHIEVEMENTS: Achievement[] = [
+  { id: AchievementType.STREAK_3, icon: '🔥' },
+  { id: AchievementType.STREAK_7, icon: '💪' },
+  { id: AchievementType.STREAK_14, icon: '💎' },
+  { id: AchievementType.STREAK_30, icon: '👑' },
+  { id: AchievementType.STREAK_60, icon: '🌙' },
+  { id: AchievementType.STREAK_100, icon: '🏆' },
+];
+
+/** Что показывать человеку: все нынешние и те из прежних, что у него уже есть */
+export const achievementsFor = (unlocked: readonly string[]): Achievement[] => [
+  ...ALL_ACHIEVEMENTS,
+  ...RETIRED_ACHIEVEMENTS.filter((a) => unlocked.includes(a.id)),
+];
+
+// Сколько орбит подряд нужно для медали
+export const ORBIT_MEDALS: [AchievementType, number][] = [
+  [AchievementType.ORBITS_2, 2],
+  [AchievementType.ORBITS_4, 4],
+  [AchievementType.ORBITS_8, 8],
+  [AchievementType.ORBITS_12, 12],
+  [AchievementType.ORBITS_26, 26],
+  [AchievementType.ORBITS_52, 52],
+];
+
+/** Серия орбит: сейчас и рекорд (OrbitState) */
+export interface OrbitRun {
+  streak: number;
+  longest: number;
+}
+
 // «Скоростной демон» в Блице: столько ответов за минутный раунд (в среднем быстрее 2 с на ответ)
 export const BLITZ_DEMON_ANSWERS = 30;
 
@@ -56,7 +89,8 @@ export const checkAndUnlockAchievements = (
   totalCards: number,
   // collectionsCount и totalCards сервер считает по начатым словам; hasCollection — есть хоть один набор
   // (server/core/cards.ts, docs/specs/05-ready-sets.md)
-  options: { collectionsCount?: number; hasCollection?: boolean; session?: SessionExtras } = {}
+  // orbit — только у тренировки: медали за орбиты, как и всё остальное, приносит практика
+  options: { collectionsCount?: number; hasCollection?: boolean; session?: SessionExtras; orbit?: OrbitRun } = {}
 ): AchievementType[] => {
   const newAchievements: AchievementType[] = [];
   const unlockedSet = new Set<string>(profile.achievements ?? []);
@@ -69,7 +103,6 @@ export const checkAndUnlockAchievements = (
   };
 
   const collectionsCount = options.collectionsCount ?? 0;
-  const streak = profile.currentStreak ?? 0;
   const flashcardSessions = stats.flashcardSessions ?? 0;
   const quizzesTaken = stats.quizzesTaken ?? 0;
   const perfectQuizzes = stats.perfectQuizzes ?? 0;
@@ -81,13 +114,9 @@ export const checkAndUnlockAchievements = (
   // Первая тренировка — любая, и раунд Блица тоже: он засчитывается в орбиту наравне с остальными
   check(AchievementType.FIRST_STUDY, flashcardSessions > 0 || quizzesTaken > 0 || gamesPlayed > 0);
 
-  // Streaks
-  check(AchievementType.STREAK_3, streak >= 3);
-  check(AchievementType.STREAK_7, streak >= 7);
-  check(AchievementType.STREAK_14, streak >= 14);
-  check(AchievementType.STREAK_30, streak >= 30);
-  check(AchievementType.STREAK_60, streak >= 60);
-  check(AchievementType.STREAK_100, streak >= 100);
+  // Орбиты подряд — по рекорду: серия могла прерваться до того, как медали появились
+  const longest = options.orbit?.longest ?? 0;
+  for (const [id, n] of ORBIT_MEDALS) check(id, longest >= n);
 
   // Card counts
   check(AchievementType.CARDS_10, totalCards >= 10);
@@ -153,7 +182,7 @@ export const checkAndUnlockAchievements = (
 };
 
 export const getAchievement = (id: AchievementType): Achievement | undefined =>
-  ALL_ACHIEVEMENTS.find(a => a.id === id);
+  ALL_ACHIEVEMENTS.find(a => a.id === id) ?? RETIRED_ACHIEVEMENTS.find(a => a.id === id);
 
 export const getUnlockedAchievements = (profile: any): Achievement[] =>
   (profile.achievements ?? [])
@@ -168,10 +197,9 @@ export const getAchievementProgress = (
   achievement: Achievement,
   profile: any,
   totalCards: number,
-  options: { collectionsCount?: number; hasCollection?: boolean } = {}
+  options: { collectionsCount?: number; hasCollection?: boolean; orbit?: OrbitRun } = {}
 ): { current: number; target: number; percentage: number } => {
   const stats = profile.stats ?? {};
-  const streak = profile.currentStreak ?? 0;
   const flashcardSessions = stats.flashcardSessions ?? 0;
   const quizzesTaken = stats.quizzesTaken ?? 0;
   const perfectQuizzes = stats.perfectQuizzes ?? 0;
@@ -189,12 +217,18 @@ export const getAchievementProgress = (
       current = flashcardSessions + quizzesTaken + gamesPlayed > 0 ? 1 : 0;
       break;
 
-    case AchievementType.STREAK_3:   current = Math.min(streak, 3);   target = 3;   break;
-    case AchievementType.STREAK_7:   current = Math.min(streak, 7);   target = 7;   break;
-    case AchievementType.STREAK_14:  current = Math.min(streak, 14);  target = 14;  break;
-    case AchievementType.STREAK_30:  current = Math.min(streak, 30);  target = 30;  break;
-    case AchievementType.STREAK_60:  current = Math.min(streak, 60);  target = 60;  break;
-    case AchievementType.STREAK_100: current = Math.min(streak, 100); target = 100; break;
+    case AchievementType.ORBITS_2:
+    case AchievementType.ORBITS_4:
+    case AchievementType.ORBITS_8:
+    case AchievementType.ORBITS_12:
+    case AchievementType.ORBITS_26:
+    case AchievementType.ORBITS_52: {
+      target = ORBIT_MEDALS.find(([id]) => id === achievement.id)![1];
+      // Открывает рекорд, а копится нынешняя серия: «3 из 4» по старому рекорду обещало бы медаль за одну неделю
+      const { streak = 0, longest = 0 } = options.orbit ?? {};
+      current = longest >= target ? target : Math.min(streak, target);
+      break;
+    }
 
     case AchievementType.CARDS_10:   current = Math.min(totalCards, 10);   target = 10;   break;
     case AchievementType.CARDS_25:   current = Math.min(totalCards, 25);   target = 25;   break;

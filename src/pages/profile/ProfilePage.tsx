@@ -5,7 +5,7 @@ import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
 import { useToast } from "../../hooks/useToast";
 import { UserProfile, Achievement } from "../../types";
-import { ALL_ACHIEVEMENTS, getAchievementProgress } from "../../utils/achievements";
+import { ALL_ACHIEVEMENTS, achievementsFor, getAchievement, getAchievementProgress } from "../../utils/achievements";
 import { formatDuration, getWeekStats } from "../../utils/progress";
 import { updateUserProfile, claimUsername } from "../../firebase/firestore";
 import { isValidUsername, normalizeUsername } from "../../utils/username";
@@ -106,8 +106,6 @@ export default function ProfilePage() {
         perfectQuizzes: 0,
         gamesPlayed: 0,
       },
-      currentStreak: rawProfile.currentStreak ?? 0,
-      longestStreak: rawProfile.longestStreak ?? 0,
       lastStudyDate,
       achievements: rawProfile.achievements ?? [],
       studyHistory: rawProfile.studyHistory ?? [],
@@ -210,8 +208,8 @@ export default function ProfilePage() {
   const started = useMemo(() => countCards(collections), [collections]);
   const progressOf = useCallback(
     (a: Achievement) =>
-      getAchievementProgress(a, profile, started.startedCards, { collectionsCount: started.startedSets, hasCollection: collections.length > 0 }),
-    [profile, started, collections.length],
+      getAchievementProgress(a, profile, started.startedCards, { collectionsCount: started.startedSets, hasCollection: collections.length > 0, orbit }),
+    [profile, started, collections.length, orbit],
   );
 
   const [achievementsOpen, setAchievementsOpen] = useState(false);
@@ -222,10 +220,9 @@ export default function ProfilePage() {
   // чтобы превью никогда не выглядело пустым.
   const previewAchievements = useMemo<Achievement[]>(() => {
     if (!profile) return [];
-    const byId = new Map(ALL_ACHIEVEMENTS.map((a) => [a.id, a]));
     const unlocked = [...profile.achievements]
       .reverse()
-      .map((id) => byId.get(id))
+      .map((id) => getAchievement(id))
       .filter((a): a is Achievement => !!a);
 
     if (unlocked.length >= ACHIEVEMENTS_PREVIEW_COUNT) {
@@ -247,8 +244,8 @@ export default function ProfilePage() {
   // а не переключается свапом всего грида
   const restAchievements = useMemo(() => {
     const previewIds = new Set(previewAchievements.map((a) => a.id));
-    return ALL_ACHIEVEMENTS.filter((a) => !previewIds.has(a.id));
-  }, [previewAchievements]);
+    return achievementsFor(profile?.achievements ?? []).filter((a) => !previewIds.has(a.id));
+  }, [previewAchievements, profile?.achievements]);
 
   // Скелетон — только при первом входе с устройства: дальше профиль сразу берётся из копии
   if (profileLoading && !profile)

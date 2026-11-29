@@ -99,6 +99,30 @@
       "name": "Reisen begynner",
       "description": "Fullfør din første økt"
     },
+    "orbits_2": {
+      "name": "Andre runde",
+      "description": "Lukk 2 baner på rad"
+    },
+    "orbits_4": {
+      "name": "En måned i bane",
+      "description": "Lukk 4 baner på rad"
+    },
+    "orbits_8": {
+      "name": "To måneder i bane",
+      "description": "Lukk 8 baner på rad"
+    },
+    "orbits_12": {
+      "name": "En årstid i bane",
+      "description": "Lukk 12 baner på rad"
+    },
+    "orbits_26": {
+      "name": "Et halvt år i bane",
+      "description": "Lukk 26 baner på rad"
+    },
+    "orbits_52": {
+      "name": "En hel omdreining",
+      "description": "Lukk 52 baner på rad"
+    },
     "streak_3": {
       "name": "Tre på rad",
       "description": "Øv 3 dager på rad"

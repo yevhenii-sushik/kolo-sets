@@ -61,9 +61,9 @@ export function levelFromXp(xp: number): { level: number; into: number; next: nu
 
 // Достижения: крупные — 100, средние — 50, остальные — 25
 const BIG = new Set<AchievementType>([
-  AchievementType.STREAK_30,
-  AchievementType.STREAK_60,
-  AchievementType.STREAK_100,
+  AchievementType.ORBITS_12,
+  AchievementType.ORBITS_26,
+  AchievementType.ORBITS_52,
   AchievementType.CARDS_500,
   AchievementType.CARDS_1000,
   AchievementType.FLASHCARDS_100,
@@ -72,8 +72,8 @@ const BIG = new Set<AchievementType>([
   AchievementType.PERFECT_QUIZZES_10,
 ]);
 const MID = new Set<AchievementType>([
-  AchievementType.STREAK_7,
-  AchievementType.STREAK_14,
+  AchievementType.ORBITS_4,
+  AchievementType.ORBITS_8,
   AchievementType.CARDS_100,
   AchievementType.CARDS_200,
   AchievementType.FLASHCARDS_50,

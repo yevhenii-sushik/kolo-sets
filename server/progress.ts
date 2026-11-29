@@ -47,7 +47,6 @@ const isRecord = (v: unknown): v is Record<string, unknown> => !!v && typeof v =
 function progressState(data: FirebaseFirestore.DocumentData | undefined): ProgressState & LootState {
   return {
     stats: data?.stats,
-    currentStreak: data?.currentStreak,
     longestStreak: data?.longestStreak,
     lastStudyDate: toDate(data?.lastStudyDate),
     lastStudyDay: typeof data?.lastStudyDay === "string" ? data.lastStudyDay : null,

@@ -98,6 +98,30 @@
       "name": "A jornada começa",
       "description": "Conclua sua primeira sessão de prática"
     },
+    "orbits_2": {
+      "name": "Segunda volta",
+      "description": "Feche 2 órbitas seguidas"
+    },
+    "orbits_4": {
+      "name": "Um mês em órbita",
+      "description": "Feche 4 órbitas seguidas"
+    },
+    "orbits_8": {
+      "name": "Dois meses em órbita",
+      "description": "Feche 8 órbitas seguidas"
+    },
+    "orbits_12": {
+      "name": "Uma estação em órbita",
+      "description": "Feche 12 órbitas seguidas"
+    },
+    "orbits_26": {
+      "name": "Meio ano em órbita",
+      "description": "Feche 26 órbitas seguidas"
+    },
+    "orbits_52": {
+      "name": "Volta completa",
+      "description": "Feche 52 órbitas seguidas"
+    },
     "streak_3": {
       "name": "Três seguidos",
       "description": "Pratique 3 dias seguidos"

@@ -97,6 +97,30 @@
       "name": "Die Reise beginnt",
       "description": "Schließe deine erste Übungssession ab"
     },
+    "orbits_2": {
+      "name": "Zweite Runde",
+      "description": "Schließe 2 Orbits in Folge"
+    },
+    "orbits_4": {
+      "name": "Ein Monat im Orbit",
+      "description": "Schließe 4 Orbits in Folge"
+    },
+    "orbits_8": {
+      "name": "Zwei Monate im Orbit",
+      "description": "Schließe 8 Orbits in Folge"
+    },
+    "orbits_12": {
+      "name": "Eine Jahreszeit im Orbit",
+      "description": "Schließe 12 Orbits in Folge"
+    },
+    "orbits_26": {
+      "name": "Ein halbes Jahr im Orbit",
+      "description": "Schließe 26 Orbits in Folge"
+    },
+    "orbits_52": {
+      "name": "Volle Umdrehung",
+      "description": "Schließe 52 Orbits in Folge"
+    },
     "streak_3": {
       "name": "Drei in Folge",
       "description": "Übe 3 Tage in Folge"

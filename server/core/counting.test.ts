@@ -88,12 +88,11 @@ describe("решение сервера", () => {
   });
 
   it("extra: опыт и слова дня растут, счётчики, дни и починка — нет", () => {
-    const { patch, result } = applySession(studied, session({ id: "session-0002", cards: 3, durationSec: 20 }), info, NOON);
+    const { patch } = applySession(studied, session({ id: "session-0002", cards: 3, durationSec: 20 }), info, NOON);
     expect(patch.xp).toBeGreaterThan(studied.xp!);
     expect(patch.stats.flashcardSessions).toBe(studied.stats.flashcardSessions);
     expect(patch.studyHistory).toEqual([{ date: "2026-11-06", sessions: 1, cardsStudied: 23, timeSpent: 140 }]);
     expect(patch.orbit).toEqual(studied.orbit);
-    expect(result.streak).toEqual({ current: 1, longest: 1, extendedToday: false });
   });
 
   it("закрепление из пары слов не двигает починку серии, полная тренировка — двигает", () => {
@@ -103,9 +102,8 @@ describe("решение сервера", () => {
     expect(applySession(state, session({ id: "session-0003" }), info, NOON).patch.orbit?.repair?.sessions).toBe(2);
   });
 
-  it("брошенная с десятью ответами: день, серия и счётчик", () => {
-    const { patch, result } = applySession({}, session({ kind: "perigee", cards: 14, correct: 12, partial: true }), info, NOON);
-    expect(result.streak.current).toBe(1);
+  it("брошенная с десятью ответами: день и счётчик", () => {
+    const { patch } = applySession({}, session({ kind: "perigee", cards: 14, correct: 12, partial: true }), info, NOON);
     expect(patch.stats.flashcardSessions).toBe(1);
     expect(patch.orbit?.days).toEqual(["2026-11-06"]);
   });

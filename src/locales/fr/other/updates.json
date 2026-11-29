@@ -26,6 +26,10 @@
         {
           "title": "Un seul anneau : ton orbite de la semaine",
           "text": "L'anneau de l'accueil montre la même chose que celui du haut : les jours de ta semaine et si aujourd'hui compte déjà. L'objectif quotidien en cartes disparaît : il n'apportait rien et concurrençait ton objectif de la semaine."
+        },
+        {
+          "title": "Une seule série : les orbites",
+          "text": "Les médailles récompensent désormais les orbites d'affilée : 2, 4, 8, 12, 26 et 52. Les séries quotidiennes disparaissent : avec un objectif de 3 jours par semaine, « 7 jours d'affilée » n'avait pas lieu d'être. Tu gardes les médailles de jours déjà obtenues, et pour les orbites déjà bouclées d'affilée, les nouvelles arrivent avec ta prochaine séance."
         }
       ],
       "fixes": [

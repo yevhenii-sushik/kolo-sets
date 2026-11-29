@@ -26,6 +26,10 @@
         {
           "title": "Um só anel: sua órbita semanal",
           "text": "O anel da tela inicial mostra o mesmo que o do topo: os dias da sua semana e se hoje já conta. A meta diária de cards saiu: não trazia nada e competia com a meta da semana."
+        },
+        {
+          "title": "Uma só sequência: órbitas",
+          "text": "As medalhas agora são por órbitas seguidas: 2, 4, 8, 12, 26 e 52. As sequências diárias saíram: com uma meta de 3 dias por semana, “7 dias seguidos” nunca era para acontecer. As medalhas de dias que você já tem continuam suas, e, pelas órbitas que você já fechou em sequência, as novas chegam com a próxima sessão."
         }
       ],
       "fixes": [

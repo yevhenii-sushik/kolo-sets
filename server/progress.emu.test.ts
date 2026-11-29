@@ -60,7 +60,7 @@ beforeEach(async () => {
     const snap = await user.collection(sub).get();
     await Promise.all(snap.docs.map((d) => d.ref.delete()));
   }
-  await user.set({ username: "qa", currentStreak: 0, longestStreak: 0, achievements: [], studyHistory: [], stats: {} });
+  await user.set({ username: "qa", achievements: [], studyHistory: [], stats: {} });
   await user.collection("collections").doc("set-a").set({ name: "A", cards: cards(6) });
   await user.collection("collections").doc("set-b").set({ name: "B", cards: cards(6) });
 });
@@ -71,15 +71,15 @@ describe("POST /api/session", () => {
     expect((await call(sessionFn, { kind: "cheat" })).status).toBe(400);
   });
 
-  it("засчитывает тренировку: серия, история, счётчики, журнал", async () => {
+  it("засчитывает тренировку: орбита, история, счётчики, журнал", async () => {
     const res = await call(sessionFn, session());
     expect(res.status).toBe(200);
     const body = await res.json();
-    expect(body.streak).toEqual({ current: 1, longest: 1, extendedToday: true });
+    expect(body.progression.orbit.days).toHaveLength(1);
     expect(body.newAchievements).toContain(AchievementType.FIRST_STUDY);
 
     const profile = (await db().doc(`users/${UID}`).get()).data()!;
-    expect(profile.currentStreak).toBe(1);
+    expect(profile).not.toHaveProperty("currentStreak"); // дневной серии больше нет
     expect(profile.stats.flashcardSessions).toBe(1);
     expect(profile.studyHistory).toHaveLength(1);
     expect(profile.lastStudyDate).toBeInstanceOf(Timestamp);
@@ -102,7 +102,7 @@ describe("POST /api/session", () => {
     expect((await call(sessionFn, session({ cards: 5, durationSec: 1 }))).status).toBe(422);
     expect((await call(sessionFn, session({ collectionIds: ["nope"] }))).status).toBe(422);
     const profile = (await db().doc(`users/${UID}`).get()).data()!;
-    expect(profile.currentStreak).toBe(0);
+    expect(profile.studyHistory).toEqual([]);
   });
 
   it("не больше шести тренировок в минуту", async () => {
@@ -113,12 +113,12 @@ describe("POST /api/session", () => {
   it("раунд игры меньше чем из 10 ответов — 422: минута ожидания не даёт день в орбиту", async () => {
     expect((await call(sessionFn, session({ kind: "speed", cards: 3, correct: 3, durationSec: 60 }))).status).toBe(422);
     const profile = (await db().doc(`users/${UID}`).get()).data()!;
-    expect(profile.currentStreak).toBe(0);
+    expect(profile.studyHistory).toEqual([]);
   });
 
-  it("игра продлевает серию и не трогает счётчик флэшкарт", async () => {
+  it("игра даёт день в орбиту и не трогает счётчик флэшкарт", async () => {
     const body = await (await call(sessionFn, session({ kind: "speed", cards: 12, correct: 10, durationSec: 60 }))).json();
-    expect(body.streak.extendedToday).toBe(true);
+    expect(body.progression.orbit.days).toHaveLength(1);
     expect(body.stats.gamesPlayed).toBe(1);
     expect(body.stats.flashcardSessions).toBe(0);
   });
@@ -132,7 +132,6 @@ describe("начатое засчитывается", () => {
   it("ушёл с середины с десятью ответами — день, опыт и запись в журнале", async () => {
     const s = session({ kind: "perigee", cards: 14, correct: 12, partial: true });
     const body = await (await call(sessionFn, s)).json();
-    expect(body.streak.current).toBe(1);
     expect(body.progression.orbit.days).toHaveLength(1);
     expect((await profile()).xpDay.amount).toBe(26);
     expect((await db().doc(`users/${UID}/sessions/${s.id}`).get()).data()).toMatchObject({ partial: true, cards: 14 });
@@ -160,7 +159,7 @@ describe("начатое засчитывается", () => {
 
   it("короткая сессия Perigee, пройденная до конца, засчитывается: её длину выбирает Kolo", async () => {
     expect((await call(sessionFn, session({ kind: "perigee", cards: 2, correct: 2 }))).status).toBe(200);
-    expect((await profile()).currentStreak).toBe(1);
+    expect((await profile()).orbit.days).toHaveLength(1);
   });
 });
 

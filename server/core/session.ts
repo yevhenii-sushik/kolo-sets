@@ -3,7 +3,7 @@
 
 import { AchievementType } from "../../src/types";
 import { checkAndUnlockAchievements } from "../../src/utils/achievements";
-import { addDays, dayKey, daysBetween, hourIn, safeTimeZone } from "./time";
+import { dayKey, daysBetween, hourIn, safeTimeZone } from "./time";
 import { isCounted } from "./counting";
 import { achievementXp, capDaily, FIRST_SESSION_BONUS, GAME_MIN_ANSWERS, isPerfectQuiz, ORBIT_BONUS, sessionXp } from "./xp";
 import { recordSession, type OrbitEvent } from "./orbit";
@@ -50,8 +50,6 @@ export interface Stats {
 // Профиль — только поля, которые считает сервер (этап 0 + опыт и орбиты этапа 2)
 export interface ProgressState extends Omit<ProgressionState, "studyHistory"> {
   stats?: Partial<Stats>;
-  currentStreak?: number;
-  longestStreak?: number;
   lastStudyDate?: Date | null;
   lastStudyDay?: string | null;
   studyHistory?: StudyDay[];
@@ -68,7 +66,6 @@ export interface CollectionsInfo {
 }
 
 export interface SessionResult {
-  streak: { current: number; longest: number; extendedToday: boolean };
   newAchievements: AchievementType[];
   day: string;
   progression: ProgressionView;
@@ -77,8 +74,6 @@ export interface SessionResult {
 export interface ProgressPatch extends ProgressionPatch {
   xpDay: { day: string; amount: number };
   stats: Stats;
-  currentStreak: number;
-  longestStreak: number;
   lastStudyDate: Date;
   lastStudyDay: string;
   studyHistory: StudyDay[];
@@ -182,22 +177,6 @@ export function applySession(
   const prep = prepare(state, today);
   const events: OrbitEvent[] = [...prep.events];
 
-  // ── Серия: тот же день — без изменений; вчера — +1; раньше или никогда — 1.
-  // Если «последний день» позже сегодняшнего (человек улетел на запад), серию не трогаем.
-  const prevStreak = state.currentStreak ?? 0;
-  let current: number;
-  let extendedToday: boolean;
-  if (lastDay && lastDay >= today) {
-    current = Math.max(prevStreak, 1);
-    extendedToday = false;
-  } else if (lastDay === addDays(today, -1)) {
-    current = prevStreak + 1;
-    extendedToday = true;
-  } else {
-    current = 1;
-    extendedToday = true;
-  }
-  const longest = Math.max(state.longestStreak ?? 0, current);
   const isComeback = lastDay !== null && daysBetween(lastDay, today) > 7;
 
   // ── История дней
@@ -224,9 +203,14 @@ export function applySession(
   }
   if (GAMES.includes(s.kind)) stats.gamesPlayed += 1;
 
+  // ── Орбита недели — до достижений: медали за орбиты подряд считаются вместе с неделей, которую замкнула эта тренировка.
+  // Дневной серии больше нет: серия в Kolo одна — орбиты (шаг 13 в docs/specs/06-audit-fixes.md)
+  const orbit = training ? recordSession(prep.orbit, today, events) : prep.orbit;
+
   // ── Достижения — по уже обновлённым цифрам
   const achievements = state.achievements ?? [];
-  const newAchievements = checkAndUnlockAchievements({ achievements, stats, currentStreak: current }, info.totalCards, {
+  const newAchievements = checkAndUnlockAchievements({ achievements, stats }, info.totalCards, {
+    orbit,
     collectionsCount: info.collectionsCount,
     hasCollection: info.hasCollection,
     session: {
@@ -243,8 +227,7 @@ export function applySession(
     },
   });
 
-  // ── Орбита недели и опыт: тренировка (до дневного потолка) + бонусы сверх потолка; капсулы
-  const orbit = training ? recordSession(prep.orbit, today, events) : prep.orbit;
+  // ── Опыт: тренировка (до дневного потолка) + бонусы сверх потолка; капсулы
   const capped = capDaily(sessionXp(s.kind, s.cards, s.correct, s.practice || s.partial), state.xpDay, today);
   const gained =
     capped.gained +
@@ -258,8 +241,6 @@ export function applySession(
       ...progression.patch,
       xpDay: capped.xpDay,
       stats,
-      currentStreak: current,
-      longestStreak: longest,
       lastStudyDate: now,
       lastStudyDay: today,
       studyHistory: history,
@@ -267,7 +248,6 @@ export function applySession(
       timezone: tz,
     },
     result: {
-      streak: { current, longest, extendedToday },
       newAchievements,
       day: today,
       progression: progression.view,
@@ -278,7 +258,7 @@ export function applySession(
 // Достижения за наборы и слова (не за тренировку) — после создания набора или добавления слов
 export function collectionAchievements(state: ProgressState, info: CollectionsInfo): AchievementType[] {
   return checkAndUnlockAchievements(
-    { achievements: state.achievements ?? [], stats: { ...STAT_DEFAULTS, ...state.stats }, currentStreak: state.currentStreak ?? 0 },
+    { achievements: state.achievements ?? [], stats: { ...STAT_DEFAULTS, ...state.stats } },
     info.totalCards,
     { collectionsCount: info.collectionsCount, hasCollection: info.hasCollection },
   );

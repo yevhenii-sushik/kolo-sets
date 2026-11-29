@@ -98,6 +98,30 @@
       "name": "Le voyage commence",
       "description": "Termine ta première séance d'entraînement"
     },
+    "orbits_2": {
+      "name": "Deuxième tour",
+      "description": "Boucle 2 orbites d'affilée"
+    },
+    "orbits_4": {
+      "name": "Un mois en orbite",
+      "description": "Boucle 4 orbites d'affilée"
+    },
+    "orbits_8": {
+      "name": "Deux mois en orbite",
+      "description": "Boucle 8 orbites d'affilée"
+    },
+    "orbits_12": {
+      "name": "Une saison en orbite",
+      "description": "Boucle 12 orbites d'affilée"
+    },
+    "orbits_26": {
+      "name": "Six mois en orbite",
+      "description": "Boucle 26 orbites d'affilée"
+    },
+    "orbits_52": {
+      "name": "Révolution complète",
+      "description": "Boucle 52 orbites d'affilée"
+    },
     "streak_3": {
       "name": "Trois d'affilée",
       "description": "Entraîne-toi 3 jours d'affilée"

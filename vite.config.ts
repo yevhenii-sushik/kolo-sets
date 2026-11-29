@@ -100,6 +100,9 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff2,mp3}'],
         // Картинка превью ссылок нужна только мессенджерам — не тянем её в кэш каждому пользователю
         globIgnores: ['**/og-image.png'],
+        // Основной файл в 0.5.3 перевалил за 2 МБ (предел по умолчанию): в нём переводы всех 8 языков. Без него приложение
+        // не открылось бы офлайн. Вернуть предел после шага 18 (переводы по языку, docs/specs/06-audit-fixes.md)
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         skipWaiting: true,

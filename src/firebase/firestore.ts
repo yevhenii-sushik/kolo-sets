@@ -264,8 +264,6 @@ export const getUserProfile = async (userId: string) => {
 
   return createProfileWithUniqueUsername(userId, (username) => ({
     createdAt: Timestamp.now(),
-    currentStreak: 0,
-    longestStreak: 0,
     lastStudyDate: null,
     achievements: [],
     studyHistory: [],

@@ -4,7 +4,8 @@ import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
 import { Alert, Button, Modal, cx } from "../../ui";
 import { saveShowcase } from "../../api/progress";
-import { ALL_ACHIEVEMENTS } from "../../utils/achievements";
+import type { AchievementType } from "../../types";
+import { getAchievement } from "../../utils/achievements";
 import { COLLECTIONS, ITEMS, itemById } from "../../../server/core/items";
 import { BETA_MEDAL, LEGACY_MEDAL, SHOWCASE_MAX } from "../../../server/core/loot";
 import { ItemArt } from "./ItemArt";
@@ -44,7 +45,7 @@ function useEntry() {
           </span>
         ),
       };
-    const achievement = ALL_ACHIEVEMENTS.find((a) => a.id === id);
+    const achievement = getAchievement(id as AchievementType); // и прежние медали за дни подряд
     if (achievement)
       return {
         name: t.profile.achievementsList[achievement.id].name,

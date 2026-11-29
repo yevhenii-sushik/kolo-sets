@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { AchievementType } from "../../src/types";
-import { applySession, checkPlausibility, collectionAchievements, parseSession, type SessionInput } from "./session";
+import { applyCollectionUnlocks, applySession, checkPlausibility, collectionAchievements, parseSession, type SessionInput } from "./session";
 import { addDays, dayKey, hourIn, safeTimeZone } from "./time";
 
 const info = { cardsInSession: 10, totalCards: 20, collectionsCount: 2 };
@@ -35,48 +35,80 @@ describe("время", () => {
   });
 });
 
-describe("серия и история дней", () => {
-  it("первая тренировка: серия 1, запись в истории, «Начало пути»", () => {
+describe("история дней", () => {
+  it("первая тренировка: запись в истории, «Начало пути»", () => {
     const { patch, result } = applySession({}, session(), info, NOON);
-    expect(result.streak).toEqual({ current: 1, longest: 1, extendedToday: true });
     expect(patch.studyHistory).toEqual([{ date: "2026-11-06", sessions: 1, cardsStudied: 8, timeSpent: 120 }]);
     expect(patch.stats.flashcardSessions).toBe(1);
     expect(result.newAchievements).toContain(AchievementType.FIRST_STUDY);
   });
 
-  it("вторая тренировка в тот же день не продлевает серию и копит историю", () => {
+  it("вторая тренировка в тот же день копит историю", () => {
     const first = applySession({}, session(), info, NOON).patch;
     const { patch, result } = applySession(first, session({ id: "session-0002" }), info, new Date("2026-11-06T18:00:00Z"));
-    expect(result.streak.extendedToday).toBe(false);
-    expect(patch.currentStreak).toBe(1);
     expect(patch.studyHistory).toEqual([{ date: "2026-11-06", sessions: 2, cardsStudied: 16, timeSpent: 240 }]);
     expect(result.newAchievements).not.toContain(AchievementType.FIRST_STUDY);
   });
 
-  it("на следующий день серия +1, после пропуска — заново", () => {
+  it("дневная серия больше не считается: прежние поля профиля тренировка не трогает", () => {
     const state = { currentStreak: 4, longestStreak: 9, lastStudyDay: "2026-11-05" };
-    expect(applySession(state, session(), info, NOON).result.streak).toEqual({ current: 5, longest: 9, extendedToday: true });
-    const gap = { ...state, lastStudyDay: "2026-11-03" };
-    expect(applySession(gap, session(), info, NOON).result.streak).toEqual({ current: 1, longest: 9, extendedToday: true });
+    const { patch, result } = applySession(state, session(), info, NOON);
+    expect(patch).not.toHaveProperty("currentStreak");
+    expect(patch).not.toHaveProperty("longestStreak");
+    expect(result).not.toHaveProperty("streak");
   });
 
   it("полночь в Осло — уже новый день, хотя по UTC ещё вчера", () => {
-    const state = { currentStreak: 2, lastStudyDay: "2026-11-06" };
-    const { result } = applySession(state, session(), info, new Date("2026-11-06T23:30:00Z"));
+    const { patch, result } = applySession({ lastStudyDay: "2026-11-06" }, session(), info, new Date("2026-11-06T23:30:00Z"));
     expect(result.day).toBe("2026-11-07");
-    expect(result.streak.current).toBe(3);
+    expect(patch.studyHistory).toEqual([{ date: "2026-11-07", sessions: 1, cardsStudied: 8, timeSpent: 120 }]);
   });
 
-  it("старый профиль без lastStudyDay: день берётся из lastStudyDate в часовом поясе", () => {
-    // 23:30 UTC 5 ноября = 00:30 6 ноября в Осло — занятие было «сегодня»
-    const state = { currentStreak: 3, lastStudyDate: new Date("2026-11-05T23:30:00Z") };
-    expect(applySession(state, session(), info, NOON).result.streak).toEqual({ current: 3, longest: 3, extendedToday: false });
+  it("старый профиль без lastStudyDay: перерыв считается от lastStudyDate в часовом поясе", () => {
+    // 23:30 UTC 29 октября = 00:30 30 октября в Осло: до 6 ноября прошло ровно 7 дней — ещё не «возвращение»
+    const comeback = (at: string) => applySession({ lastStudyDate: new Date(at) }, session(), info, NOON).result.newAchievements;
+    expect(comeback("2026-10-29T23:30:00Z")).not.toContain(AchievementType.COMEBACK);
+    expect(comeback("2026-10-28T12:00:00Z")).toContain(AchievementType.COMEBACK);
+  });
+});
+
+// Серия в Kolo одна — орбиты (docs/specs/06-audit-fixes.md, шаг 13)
+describe("медали за орбиты подряд", () => {
+  const { ORBITS_2, ORBITS_4, ORBITS_8, STREAK_3 } = AchievementType;
+  // Пятница 6 ноября; на неделе уже два дня, третий — эта тренировка
+  const orbit = { goal: 3, goalSet: true, week: "2026-11-02", days: ["2026-11-02", "2026-11-04"], closed: false, streak: 0, longest: 0, shields: 0 };
+  const unlocked = (o: Partial<typeof orbit>, s = session(), achievements: AchievementType[] = []) =>
+    applySession({ orbit: { ...orbit, ...o }, achievements }, s, info, NOON).result.newAchievements;
+
+  it("тренировка замкнула вторую орбиту подряд — медаль сразу же", () => {
+    expect(unlocked({ streak: 1, longest: 1 })).toContain(ORBITS_2);
+    expect(unlocked({ streak: 1, longest: 1 })).not.toContain(ORBITS_4);
+    expect(unlocked({ streak: 0, longest: 0 })).not.toContain(ORBITS_2);
   });
 
-  it("перелёт на запад: «последний день» позже сегодняшнего — серию не трогаем", () => {
-    const state = { currentStreak: 6, lastStudyDay: "2026-11-07" };
-    const { result } = applySession(state, session({ timezone: "America/Los_Angeles" }), info, NOON);
-    expect(result.streak).toEqual({ current: 6, longest: 6, extendedToday: false });
+  it("рекорд, набранный до появления медалей, приходит с ближайшей тренировкой — и один раз", () => {
+    const old = { streak: 1, longest: 9, days: [] };
+    expect(unlocked(old)).toEqual(expect.arrayContaining([ORBITS_2, ORBITS_4, ORBITS_8]));
+    expect(unlocked(old, session(), [ORBITS_2, ORBITS_4])).not.toContain(ORBITS_2);
+  });
+
+  it("создание набора медалей за орбиты не даёт: они — за практику", () => {
+    expect(applyCollectionUnlocks({ orbit: { ...orbit, longest: 9 } }, info, "2026-11-06")?.result.newAchievements ?? []).not.toContain(ORBITS_2);
+  });
+
+  it("медали за дни подряд больше не выдаются", () => {
+    const state = { currentStreak: 200, longestStreak: 200, lastStudyDay: "2026-11-05" };
+    expect(applySession(state, session(), info, NOON).result.newAchievements).not.toContain(STREAK_3);
+  });
+
+  it("за медаль — опыт, но не капсула: капсула за 4 орбиты подряд уже есть", () => {
+    const closing = { streak: 3, longest: 3 };
+    const { result } = applySession({ orbit: { ...orbit, ...closing }, capsules: 0, achievements: [ORBITS_2] }, session(), info, NOON);
+    expect(result.newAchievements).toContain(ORBITS_4);
+    const { level, total } = result.progression.xp;
+    // Орбита + веха четырёх орбит + новые уровни
+    expect(result.progression.capsules.gained).toBe(2 + (level - 1));
+    expect(total).toBeGreaterThan(50);
   });
 });
 
@@ -121,9 +153,8 @@ describe("счётчики и достижения", () => {
     expect(fast.newAchievements).toContain(AchievementType.SPEED_DEMON);
   });
 
-  it("игра продлевает серию, но не трогает счётчики флэшкарт и тестов", () => {
+  it("игра не трогает счётчики флэшкарт и тестов", () => {
     const { patch, result } = applySession({}, session({ kind: "speed", cards: 40, durationSec: 60 }), info, NOON);
-    expect(result.streak.extendedToday).toBe(true);
     expect(patch.stats.gamesPlayed).toBe(1);
     expect(patch.stats.flashcardSessions).toBe(0);
     expect(patch.stats.quizzesTaken).toBe(0);

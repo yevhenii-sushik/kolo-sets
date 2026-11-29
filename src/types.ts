@@ -23,7 +23,14 @@ export enum AchievementType {
   // First steps
   FIRST_COLLECTION = 'first_collection',
   FIRST_STUDY = 'first_study',
-  // Streak milestones
+  // Орбиты подряд
+  ORBITS_2 = 'orbits_2',
+  ORBITS_4 = 'orbits_4',
+  ORBITS_8 = 'orbits_8',
+  ORBITS_12 = 'orbits_12',
+  ORBITS_26 = 'orbits_26',
+  ORBITS_52 = 'orbits_52',
+  // Дни подряд — больше не выдаются, остались у тех, кто успел получить (шаг 13 в 06-audit-fixes.md)
   STREAK_3 = 'streak_3',
   STREAK_7 = 'streak_7',
   STREAK_14 = 'streak_14',
@@ -167,8 +174,6 @@ export interface UserProfile {
   username: string;
   createdAt: Date;
   stats: UserStats;
-  currentStreak: number;
-  longestStreak: number;
   lastStudyDate?: Date;
   achievements: AchievementType[];
   studyHistory: StudyDay[];

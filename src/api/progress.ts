@@ -28,7 +28,6 @@ export interface SessionPayload {
 }
 
 export interface SessionReply {
-  streak: { current: number; longest: number; extendedToday: boolean };
   newAchievements: AchievementType[];
   progression?: Progression; // нет у тренировок, записанных до этапа 2
   duplicate?: boolean;

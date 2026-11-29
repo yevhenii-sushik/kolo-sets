@@ -21,6 +21,11 @@ describe("medalCount", () => {
     expect(res).toEqual({ unlocked: 2 + 1 + 1 + 1, total: N + C + 2 });
   });
 
+  it("прежняя медаль за дни подряд в счёте только у того, кто её получил", () => {
+    const res = medalCount({ achievements: ["streak_7"], medals: [], legacyFlames: null });
+    expect(res).toEqual({ unlocked: 1, total: N + C + 1 });
+  });
+
   it("неизвестные id не считаются: открытых не больше, чем всего", () => {
     const res = medalCount({ achievements: ["gone_achievement"], medals: ["future_medal"], legacyFlames: 0 });
     expect(res).toEqual({ unlocked: 0, total: N + C });

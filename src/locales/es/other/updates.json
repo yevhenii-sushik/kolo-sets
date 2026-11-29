@@ -26,6 +26,10 @@
         {
           "title": "Un solo anillo: tu órbita semanal",
           "text": "El anillo del inicio muestra lo mismo que el de arriba: los días de tu semana y si hoy ya cuenta. La meta diaria de tarjetas desaparece: no aportaba nada y competía con tu meta semanal."
+        },
+        {
+          "title": "Una sola racha: órbitas",
+          "text": "Ahora las medallas se dan por órbitas seguidas: 2, 4, 8, 12, 26 y 52. Las rachas diarias desaparecen: con una meta de 3 días por semana, «7 días seguidos» nunca iba a pasar. Las medallas de días que ya tienes se quedan contigo, y por las órbitas que ya cerraste seguidas, las nuevas llegarán con tu próxima sesión."
         }
       ],
       "fixes": [

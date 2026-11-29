@@ -99,6 +99,30 @@
       "name": "The journey begins",
       "description": "Finish your first practice session"
     },
+    "orbits_2": {
+      "name": "Second lap",
+      "description": "Close 2 orbits in a row"
+    },
+    "orbits_4": {
+      "name": "A month in orbit",
+      "description": "Close 4 orbits in a row"
+    },
+    "orbits_8": {
+      "name": "Two months in orbit",
+      "description": "Close 8 orbits in a row"
+    },
+    "orbits_12": {
+      "name": "A season in orbit",
+      "description": "Close 12 orbits in a row"
+    },
+    "orbits_26": {
+      "name": "Half a year in orbit",
+      "description": "Close 26 orbits in a row"
+    },
+    "orbits_52": {
+      "name": "Full revolution",
+      "description": "Close 52 orbits in a row"
+    },
     "streak_3": {
       "name": "Three in a row",
       "description": "Practise 3 days in a row"

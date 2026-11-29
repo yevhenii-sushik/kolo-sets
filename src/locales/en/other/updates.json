@@ -26,6 +26,10 @@
         {
           "title": "One ring: your weekly orbit",
           "text": "The ring on Home shows the same thing as the one at the top: the days of your week and whether today counts. The daily card goal is gone: it gave you nothing and competed with your weekly goal."
+        },
+        {
+          "title": "One streak: orbits",
+          "text": "Medals are now given for orbits in a row: 2, 4, 8, 12, 26 and 52. Daily streaks are gone: with a goal of 3 days a week, “7 days in a row” was never meant to happen. The day medals you already have stay yours, and for orbits you've already closed in a row, the new medals arrive with your next session."
         }
       ],
       "fixes": [
