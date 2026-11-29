@@ -40,16 +40,19 @@
     "unsupported": "Your browser doesn't support notifications.",
     "blockedTitle": "Notifications are blocked",
     "blockedText": "Allow notifications for Kolo in your browser or system settings to get reminders.",
-    "intro": "A short daily nudge to review your words.",
+    "intro": "A short nudge at the time you choose. If you’ve already practiced today, Kolo stays quiet.",
+    "install": "On iPhone and iPad, reminders work only when Kolo is on your Home Screen. In Safari, tap {share} and choose {add} “Add to Home Screen”, then open Kolo from there and turn reminders on.",
     "enable": "Turn on notifications",
     "toggle": "Remind me every day",
     "time": "Time",
     "hour": "Hour",
     "minute": "Minutes",
+    "failed": "Couldn’t turn on reminders on this device. Try again a bit later.",
     "status": {
       "blocked": "Blocked",
       "enable": "Turn on",
-      "unsupported": "Unavailable"
+      "unsupported": "Unavailable",
+      "install": "Install first"
     },
     "notify": {
       "due": [

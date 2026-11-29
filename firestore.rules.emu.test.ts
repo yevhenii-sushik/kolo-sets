@@ -89,6 +89,19 @@ describe("журнал тренировок", () => {
   });
 });
 
+describe("подписки на push", () => {
+  it("только сервер: владелец не читает, не пишет и не удаляет", async () => {
+    await env.withSecurityRulesDisabled((ctx) =>
+      setDoc(doc(ctx.firestore(), "users/alice/push/d1"), { endpoint: "https://fcm.googleapis.com/fcm/send/x" }),
+    );
+    const me = as("alice");
+    await assertFails(getDoc(doc(me, "users/alice/push/d1")));
+    await assertFails(setDoc(doc(me, "users/alice/push/d2"), { endpoint: "https://evil.example/" }));
+    await assertFails(updateDoc(doc(me, "users/alice/push/d1"), { endpoint: "https://evil.example/" }));
+    await assertFails(deleteDoc(doc(me, "users/alice/push/d1")));
+  });
+});
+
 describe("наборы", () => {
   it("владелец полностью управляет своими наборами", async () => {
     const me = as("alice");

@@ -12,9 +12,13 @@
     {
       "number": "0.5.1",
       "date": "Novembro de 2026",
-      "title": "Seus ajustes em qualquer aparelho",
-      "intro": "O Kolo lembra como você gosta de aprender: seus ajustes de aprendizado agora ficam na sua conta e vão com você para qualquer aparelho.",
+      "title": "O Kolo te lembra",
+      "intro": "Os lembretes agora chegam mesmo com o Kolo fechado, e seus ajustes de aprendizado vão com você para qualquer aparelho.",
       "features": [
+        {
+          "title": "Lembretes que chegam de verdade",
+          "text": "Antes, o lembrete diário só funcionava enquanto o Kolo ficava aberto numa aba do navegador, então quase nunca chegava a ninguém. Agora ele aparece como uma notificação normal no seu celular ou computador no horário que você escolher, mesmo com o app fechado. Ele só chega nos dias em que você ainda não praticou e diz quantas palavras estão esperando revisão. Ative em Ajustes → Notificações em cada aparelho onde quiser recebê-lo. No iPhone e no iPad, primeiro adicione o Kolo à Tela de Início: o Safari só permite notificações para apps instalados."
+        },
         {
           "title": "Ajustes de aprendizado na sua conta",
           "text": "Palavras novas por dia, meta do dia, efeitos sonoros e o horário do lembrete ficavam só no navegador onde você os escolheu — num celular novo, tudo começava do zero. Agora eles ficam salvos na sua conta e são iguais em qualquer lugar onde você entrar no Kolo. O que já está configurado neste aparelho vai para a sua conta sozinho na primeira vez que você abrir o Kolo. O tema continua sendo escolhido separadamente em cada aparelho."

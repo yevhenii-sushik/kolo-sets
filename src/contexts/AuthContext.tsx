@@ -27,6 +27,7 @@ function factsOf(user: User): AccountFacts {
 }
 import { deleteUserData } from '../firebase/firestore';
 import { cleanupAccount } from '../api/progress';
+import { forgetDevicePush } from '../push/device';
 import { getUserProfile } from '../firebase/firestore';
 import { hasCachedProfile, hadSignInOnDevice } from '../utils/profileCache';
 
@@ -137,6 +138,8 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
   };
 
   const logout = async () => {
+    // Напоминания этого устройства — аккаунту, из которого выходят: подписку убираем, пока токен ещё действует
+    await forgetDevicePush();
     await firebaseLogout();
   };
 
@@ -145,6 +148,8 @@ export const AuthProvider = ({ children }: AuthProviderProps) => {
     // Журнал тренировок пишет только сервер — он его и удаляет; не вышло — пробуем сами
     const sessionsCleared = await cleanupAccount();
     await deleteUserData(user.uid, { sessionsCleared });
+    // Подписки на push сервер стёр вместе с журналом (account-cleanup) — здесь только отписка в браузере
+    await forgetDevicePush({ tellServer: false });
     try {
       await firebaseDeleteAccount();
     } catch (err) {

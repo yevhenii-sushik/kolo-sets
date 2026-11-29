@@ -18,6 +18,8 @@ import {
   Monitor,
   Moon,
   Palette,
+  Share,
+  SquarePlus,
   Sun,
   Target,
   Trash2,
@@ -33,13 +35,9 @@ import { useToast } from "../../hooks/useToast";
 import { getCollections, getThemePref, setTheme as saveTheme } from "../../utils/storage";
 import { exportCollectionsToJSON, downloadJSON, importCollectionsFromJSON, readJSONFile } from "../../utils/exportImport";
 import { saveUserCollection } from "../../firebase/firestore";
-import {
-  getNotificationAccess,
-  requestNotificationPermission,
-  scheduleReminder,
-  type ReminderSettings,
-  type NotificationAccess,
-} from "../../utils/notifications";
+import { getPushAccess, requestPushPermission, syncDevicePush, type PushAccess } from "../../push/device";
+import type { ReminderPrefs } from "../../prefs/learning";
+import { withIcons } from "../../components/InstallPrompt";
 import { playSound } from "../../utils/sounds";
 import { APP_LANGUAGES, getLanguageInfo } from "../../locales/languages";
 import { courseFlag, courseName } from "../../courses/languages";
@@ -84,7 +82,7 @@ export default function SettingsPage() {
   const { success, error, toastState, hideToast } = useToast();
 
   const [currentTheme, setCurrentTheme] = useState<Theme>(getThemePref());
-  const [notifAccess, setNotifAccess] = useState<NotificationAccess>(getNotificationAccess);
+  const [notifAccess, setNotifAccess] = useState<PushAccess>(getPushAccess);
   const [busy, setBusy] = useState<"export" | "import" | "password" | "delete" | null>(null);
   const [picker, setPicker] = useState<"language" | "goal" | null>(null);
   const [activeSection, setActiveSection] = useState<string>("account");
@@ -119,15 +117,27 @@ export default function SettingsPage() {
     if (next) playSound("answer-correct");
   };
 
-  const handleEnableNotifications = async () => {
-    const granted = await requestNotificationPermission();
-    setNotifAccess(granted ? "granted" : "denied");
-    // Напоминание могли включить на другом устройстве — теперь оно сработает и здесь
-    if (granted) scheduleReminder(reminder);
+  // Время и включение — в аккаунте; подписку этого устройства держит PushSync в App (src/push/device.ts)
+  const updateReminder = (patch: Partial<ReminderPrefs>) => setPrefs({ reminder: { ...reminder, ...patch } });
+
+  // Подписываем устройство сразу, а не ждём PushSync: если не вышло, человек видит это здесь же
+  const subscribeDevice = () => {
+    if (user) syncDevicePush(user.uid, language).catch(() => error(s.reminder.failed));
   };
 
-  // Планирует ReminderScheduler в App: он следит за настройкой из аккаунта
-  const updateReminder = (patch: Partial<ReminderSettings>) => setPrefs({ reminder: { ...reminder, ...patch } });
+  // «Включить» на строке напоминания: разрешение на этом устройстве и сразу включённое напоминание — ради него и нажимали
+  const handleEnableNotifications = async () => {
+    const granted = await requestPushPermission();
+    setNotifAccess(granted ? "granted" : getPushAccess());
+    if (!granted) return;
+    updateReminder({ enabled: true });
+    subscribeDevice();
+  };
+
+  const handleReminderToggle = (enabled: boolean) => {
+    updateReminder({ enabled });
+    if (enabled) subscribeDevice();
+  };
 
   const handleGoalChange = (n: number) => {
     if (!Number.isFinite(n)) return;
@@ -396,7 +406,13 @@ export default function SettingsPage() {
           id="notifications"
           title={s.groups.notifications}
           footnote={
-            notifAccess === "denied" ? s.reminder.blockedText : notifAccess === "unsupported" ? s.reminder.unsupported : s.reminder.intro
+            notifAccess === "denied"
+              ? s.reminder.blockedText
+              : notifAccess === "unsupported"
+                ? s.reminder.unsupported
+                : notifAccess === "install"
+                  ? withIcons(s.reminder.install, { share: <Share size={13} />, add: <SquarePlus size={13} /> })
+                  : s.reminder.intro
           }
         >
           {notifAccess === "granted" ? (
@@ -405,7 +421,7 @@ export default function SettingsPage() {
                 icon={<Bell size={16} />}
                 tone="danger"
                 title={s.reminder.toggle}
-                control={<Switch checked={reminder.enabled} onChange={(enabled) => updateReminder({ enabled })} label={s.reminder.toggle} />}
+                control={<Switch checked={reminder.enabled} onChange={handleReminderToggle} label={s.reminder.toggle} />}
               />
               {reminder.enabled && (
                 <SettingsRow
@@ -444,8 +460,8 @@ export default function SettingsPage() {
               )}
             </>
           ) : (
-            // Разрешения ещё нет — строка спрашивает его; запрещено или не поддерживается — короткий статус,
-            // подробности в пояснении под группой
+            // Разрешения ещё нет — строка спрашивает его; запрещено, нужна установка на экран «Домой» (iPhone, iPad)
+            // или не поддерживается — короткий статус, подробности в пояснении под группой
             <SettingsRow
               icon={<Bell size={16} />}
               tone="danger"
@@ -455,7 +471,9 @@ export default function SettingsPage() {
                   ? s.reminder.status.enable
                   : notifAccess === "denied"
                     ? s.reminder.status.blocked
-                    : s.reminder.status.unsupported
+                    : notifAccess === "install"
+                      ? s.reminder.status.install
+                      : s.reminder.status.unsupported
               }
               onClick={notifAccess === "default" ? handleEnableNotifications : undefined}
             />

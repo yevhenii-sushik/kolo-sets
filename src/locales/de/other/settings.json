@@ -40,16 +40,19 @@
     "unsupported": "Dein Browser unterstützt keine Benachrichtigungen.",
     "blockedTitle": "Benachrichtigungen sind blockiert",
     "blockedText": "Erlaube Benachrichtigungen für Kolo in den Browser- oder Systemeinstellungen, um Erinnerungen zu bekommen.",
-    "intro": "Ein kurzer täglicher Anstoß, deine Wörter zu wiederholen.",
+    "intro": "Eine kurze Erinnerung zur gewählten Uhrzeit. Hast du heute schon geübt, bleibt Kolo still.",
+    "install": "Auf iPhone und iPad funktionieren Erinnerungen nur, wenn Kolo auf dem Home-Bildschirm liegt. Tippe in Safari auf {share} und wähle {add} „Zum Home-Bildschirm“, öffne Kolo dann von dort und schalte die Erinnerung ein.",
     "enable": "Benachrichtigungen einschalten",
     "toggle": "Jeden Tag erinnern",
     "time": "Uhrzeit",
     "hour": "Stunde",
     "minute": "Minuten",
+    "failed": "Erinnerungen ließen sich auf diesem Gerät nicht einschalten. Versuch es etwas später noch einmal.",
     "status": {
       "blocked": "Blockiert",
       "enable": "Einschalten",
-      "unsupported": "Nicht verfügbar"
+      "unsupported": "Nicht verfügbar",
+      "install": "Erst installieren"
     },
     "notify": {
       "due": [

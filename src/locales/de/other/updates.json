@@ -12,9 +12,13 @@
     {
       "number": "0.5.1",
       "date": "November 2026",
-      "title": "Deine Einstellungen auf jedem Gerät",
-      "intro": "Kolo merkt sich, wie du gern lernst: Deine Lerneinstellungen liegen jetzt in deinem Konto und ziehen mit dir auf jedes Gerät um.",
+      "title": "Kolo erinnert dich",
+      "intro": "Erinnerungen kommen jetzt auch, wenn Kolo geschlossen ist, und deine Lerneinstellungen ziehen mit dir auf jedes Gerät um.",
       "features": [
+        {
+          "title": "Erinnerungen, die wirklich ankommen",
+          "text": "Die tägliche Erinnerung funktionierte bisher nur, solange Kolo in einem Browser-Tab offen war – sie kam also kaum bei jemandem an. Jetzt erscheint sie als normale Benachrichtigung auf deinem Handy oder Computer zur gewählten Uhrzeit, auch wenn die App geschlossen ist. Sie kommt nur an Tagen, an denen du noch nicht geübt hast, und sagt dir, wie viele Wörter auf die Wiederholung warten. Schalte sie unter Einstellungen → Benachrichtigungen auf jedem Gerät ein, auf dem du sie haben möchtest. Auf iPhone und iPad lege Kolo zuerst auf den Home-Bildschirm: Safari erlaubt Benachrichtigungen nur für installierte Apps."
+        },
         {
           "title": "Lerneinstellungen im Konto",
           "text": "Neue Wörter pro Tag, Tagesziel, Soundeffekte und die Uhrzeit der Erinnerung lagen bisher nur in dem Browser, in dem du sie gewählt hast – auf einem neuen Handy ging alles von vorn los. Jetzt sind sie in deinem Konto gespeichert und überall gleich, wo du dich bei Kolo anmeldest. Was auf diesem Gerät schon eingestellt ist, wandert beim ersten Start von selbst in dein Konto. Das Design wählst du weiterhin für jedes Gerät einzeln."

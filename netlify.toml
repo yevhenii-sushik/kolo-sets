@@ -2,10 +2,11 @@
   command = "npm run build"
   publish = "dist"
 
-# Серверные функции (netlify/functions). firebase-admin не собираем в бандл — он ставится как зависимость
+# Серверные функции (netlify/functions). firebase-admin и web-push не собираем в бандл — они ставятся как зависимости:
+# web-push написан на CommonJS, и вшитый в модуль ESM он не нашёл бы встроенные модули Node (crypto, https)
 [functions]
   directory = "netlify/functions"
   node_bundler = "esbuild"
-  external_node_modules = ["firebase-admin"]
+  external_node_modules = ["firebase-admin", "web-push"]
 
 # Перенаправления (/api/* → функции и SPA) — в public/_redirects: Netlify применяет его раньше этого файла

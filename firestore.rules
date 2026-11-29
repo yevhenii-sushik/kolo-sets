@@ -62,6 +62,9 @@ service cloud.firestore {
       match /sessions/{sessionId} {
         allow read, delete: if isOwner(userId);
       }
+
+      // Подписки устройств на push-напоминания (users/{uid}/push) — только сервер (server/push.ts): своего правила
+      // нет, клиента не пускает общий запрет внизу. Адрес push клиент передаёт через /api/push-subscribe
     }
 
     // Daily game leaderboard:

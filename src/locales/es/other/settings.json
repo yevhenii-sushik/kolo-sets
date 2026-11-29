@@ -40,16 +40,19 @@
     "unsupported": "Tu navegador no admite notificaciones.",
     "blockedTitle": "Las notificaciones están bloqueadas",
     "blockedText": "Permite las notificaciones de Kolo en los ajustes del navegador o del sistema para recibir recordatorios.",
-    "intro": "Un pequeño aviso diario para repasar tus palabras.",
+    "intro": "Un aviso breve a la hora que elijas. Si hoy ya practicaste, Kolo no te molesta.",
+    "install": "En iPhone y iPad, los recordatorios solo funcionan si Kolo está en la pantalla de inicio. En Safari, toca {share} y elige {add} «Añadir a pantalla de inicio»; después abre Kolo desde ahí y activa el recordatorio.",
     "enable": "Activar notificaciones",
     "toggle": "Recordármelo cada día",
     "time": "Hora",
     "hour": "Hora",
     "minute": "Minutos",
+    "failed": "No se pudieron activar los recordatorios en este dispositivo. Inténtalo de nuevo en un rato.",
     "status": {
       "blocked": "Bloqueadas",
       "enable": "Activar",
-      "unsupported": "No disponible"
+      "unsupported": "No disponible",
+      "install": "Hay que instalarla"
     },
     "notify": {
       "due": [

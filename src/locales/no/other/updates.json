@@ -12,9 +12,13 @@
     {
       "number": "0.5.1",
       "date": "November 2026",
-      "title": "Innstillingene dine på alle enheter",
-      "intro": "Kolo husker hvordan du liker å lære: læringsinnstillingene lagres nå i kontoen din og følger deg til alle enheter.",
+      "title": "Kolo minner deg på det",
+      "intro": "Påminnelser kommer nå selv når Kolo er lukket, og læringsinnstillingene følger deg til alle enheter.",
       "features": [
+        {
+          "title": "Påminnelser som faktisk kommer frem",
+          "text": "Den daglige påminnelsen virket før bare mens Kolo var åpen i en nettleserfane, så den nådde nesten aldri frem. Nå kommer den som et vanlig varsel på telefonen eller datamaskinen til tiden du velger, selv når appen er lukket. Den kommer bare på dager du ikke har øvd ennå, og forteller hvor mange ord som venter på repetisjon. Slå den på under Innstillinger → Varsler på hver enhet der du vil ha den. På iPhone og iPad må du først legge Kolo til på Hjem-skjermen: Safari tillater bare varsler for installerte apper."
+        },
         {
           "title": "Læringsinnstillinger i kontoen",
           "text": "Nye ord om dagen, dagsmålet, lydeffekter og tidspunktet for påminnelsen lå før bare i nettleseren der du valgte dem, så en ny telefon betydde å begynne på nytt. Nå lagres de i kontoen din og er like overalt der du logger inn i Kolo. Det som allerede er stilt inn på denne enheten, flyttes til kontoen av seg selv første gang du åpner Kolo. Temaet velges fortsatt for hver enhet for seg."

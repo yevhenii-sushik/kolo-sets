@@ -1,16 +1,10 @@
-import { lazy, Suspense, useEffect, useRef } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { BrowserRouter, Routes, Route, Navigate, useParams, useLocation } from "react-router-dom";
 import { AuthProvider, useAuth } from "./contexts/AuthContext";
 import { I18nProvider, useI18n } from "./contexts/I18nContext";
 import { DataProvider, useData } from "./contexts/DataContext";
-import { Collection } from "./types";
 import ErrorBoundary from "./components/ErrorBoundary";
-import { isDueCard } from "./utils/storage";
-import { scheduleReminder, cancelReminder, registerDueCountGetter, registerReminderText } from "./utils/notifications";
-import { plural } from "./utils/plural";
-import { localDateKey } from "./utils/progress";
-import { genericIndex } from "./motivation/nudge";
-import { getLanguageInfo } from "./locales/languages";
+import { forgetDevicePush, getPushAccess, syncDevicePush } from "./push/device";
 import { applyPendingUpdate } from "./utils/registerServiceWorker";
 import { afterSignInPath } from "./sharedSets/pending";
 
@@ -68,40 +62,20 @@ function SetRedirect({ to }: { to: "speed" | "learn" }) {
   return <Navigate to={to === "learn" ? `/learn?set=${id}` : `/collection/${id}/${to}`} replace />;
 }
 
-function ReminderScheduler() {
-  // Напоминание считает карточки всех курсов; время и включение — из аккаунта (src/prefs/learning.ts)
-  const { allCollections: collections, prefs } = useData();
-  const { enabled, hour, minute } = prefs.reminder;
-  // Ref, чтобы не пересоздавать таймер на каждое изменение коллекций:
-  // dueCount вычисляется в момент срабатывания из актуального снапшота
-  const collectionsRef = useRef<Collection[]>(collections);
-  collectionsRef.current = collections;
-  // Текст — на текущем языке интерфейса, тоже через ref
-  const { t, language } = useI18n();
-  const notify = t.settings.reminder.notify;
-  const locale = getLanguageInfo(language).htmlLang;
-  // Вариантов текста несколько, каждый день — следующий: одно и то же напоминание быстро перестают читать
-  // (docs/roadmap.md, «Живой Kolo»)
-  const reminderLine = (due: number) => {
-    const today = localDateKey(new Date());
-    return due > 0
-      ? plural(locale, due, notify.due[genericIndex(today, notify.due.length)])
-      : notify.idle[genericIndex(today, notify.idle.length)];
-  };
-  const textRef = useRef(reminderLine);
-  textRef.current = reminderLine;
-
+// Push-напоминания (src/push/device.ts): пока напоминание включено в аккаунте и уведомления разрешены на этом
+// устройстве, сервер знает подписку устройства, его пояс и язык; выключили — подписку убираем
+function PushSync() {
+  const { user } = useAuth();
+  const { prefs, coursesReady } = useData();
+  const { language } = useI18n();
+  const uid = user?.uid;
+  const enabled = prefs.reminder.enabled;
   useEffect(() => {
-    registerDueCountGetter(() =>
-      collectionsRef.current.reduce((n, col) => n + col.cards.filter(isDueCard).length, 0)
-    );
-    registerReminderText((due) => textRef.current(due));
-    return cancelReminder;
-  }, []);
-  // Перепланируем, когда настройка меняется здесь или приходит из аккаунта (поменяли на другом устройстве)
-  useEffect(() => {
-    scheduleReminder({ enabled, hour, minute });
-  }, [enabled, hour, minute]);
+    // Ждём ответа аккаунта: до него настройки — умолчание («выключено»), и подписка была бы зря убрана
+    if (!uid || !coursesReady || getPushAccess() !== "granted") return;
+    if (enabled) syncDevicePush(uid, language).catch(() => {});
+    else void forgetDevicePush();
+  }, [uid, coursesReady, enabled, language]);
   return null;
 }
 
@@ -145,7 +119,7 @@ function AppContent() {
   return (
     <ErrorBoundary>
     <UpdateOnNavigate />
-    <ReminderScheduler />
+    <PushSync />
     <AchievementUnlockBanner />
     <ProgressMomentsHost />
     <ShareOrbitHost />

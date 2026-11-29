@@ -40,16 +40,19 @@
     "unsupported": "Nettleseren støtter ikke varsler.",
     "blockedTitle": "Varsler er blokkert",
     "blockedText": "Tillat varsler for Kolo i nettleser- eller systeminnstillingene for å få påminnelser.",
-    "intro": "En kort påminnelse hver dag om å repetere ordene.",
+    "intro": "En kort påminnelse når du vil. Har du allerede øvd i dag, holder Kolo seg stille.",
+    "install": "På iPhone og iPad fungerer påminnelser bare når Kolo ligger på Hjem-skjermen. Trykk på {share} i Safari og velg {add} «Legg til på Hjem-skjerm», åpne så Kolo derfra og slå på påminnelsen.",
     "enable": "Slå på varsler",
     "toggle": "Påminn meg hver dag",
     "time": "Tidspunkt",
     "hour": "Timer",
     "minute": "Minutter",
+    "failed": "Klarte ikke å slå på påminnelser på denne enheten. Prøv igjen litt senere.",
     "status": {
       "blocked": "Blokkert",
       "enable": "Slå på",
-      "unsupported": "Ikke tilgjengelig"
+      "unsupported": "Ikke tilgjengelig",
+      "install": "Må installeres"
     },
     "notify": {
       "due": [

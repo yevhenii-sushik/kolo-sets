@@ -12,9 +12,13 @@
     {
       "number": "0.5.1",
       "date": "Noviembre de 2026",
-      "title": "Tus ajustes en cualquier dispositivo",
-      "intro": "Kolo recuerda cómo te gusta aprender: tus ajustes de aprendizaje ahora se guardan en tu cuenta y te acompañan a cualquier dispositivo.",
+      "title": "Kolo te lo recuerda",
+      "intro": "Los recordatorios ahora llegan aunque Kolo esté cerrado, y tus ajustes de aprendizaje te acompañan a cualquier dispositivo.",
       "features": [
+        {
+          "title": "Recordatorios que sí llegan",
+          "text": "Antes, el recordatorio diario solo funcionaba mientras Kolo seguía abierto en una pestaña del navegador, así que casi nunca llegaba a nadie. Ahora aparece como una notificación normal en tu móvil o tu ordenador a la hora que elijas, aunque la app esté cerrada. Solo llega los días en que todavía no has practicado y te dice cuántas palabras esperan repaso. Actívalo en Ajustes → Notificaciones en cada dispositivo donde lo quieras. En iPhone y iPad, primero añade Kolo a la pantalla de inicio: Safari solo permite notificaciones a las apps instaladas."
+        },
         {
           "title": "Ajustes de aprendizaje en tu cuenta",
           "text": "Las palabras nuevas al día, la meta del día, los efectos de sonido y la hora del recordatorio antes vivían solo en el navegador donde los elegiste: con un teléfono nuevo, todo empezaba de cero. Ahora se guardan en tu cuenta y son iguales dondequiera que inicies sesión en Kolo. Lo que ya está configurado en este dispositivo pasa a tu cuenta por sí solo la primera vez que abres Kolo. El tema se sigue eligiendo por separado en cada dispositivo."

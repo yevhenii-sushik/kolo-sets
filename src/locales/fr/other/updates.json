@@ -12,9 +12,13 @@
     {
       "number": "0.5.1",
       "date": "Novembre 2026",
-      "title": "Tes réglages sur tous tes appareils",
-      "intro": "Kolo se souvient de ta façon d’apprendre : tes réglages d’apprentissage sont désormais enregistrés dans ton compte et te suivent sur tous tes appareils.",
+      "title": "Kolo te le rappelle",
+      "intro": "Les rappels arrivent maintenant même quand Kolo est fermé, et tes réglages d’apprentissage te suivent sur tous tes appareils.",
       "features": [
+        {
+          "title": "Des rappels qui arrivent vraiment",
+          "text": "Avant, le rappel quotidien ne fonctionnait que tant que Kolo restait ouvert dans un onglet du navigateur : il n’atteignait presque personne. Désormais, il arrive comme une notification normale sur ton téléphone ou ton ordinateur à l’heure choisie, même quand l’app est fermée. Il n’arrive que les jours où tu n’as pas encore pratiqué et te dit combien de mots attendent une révision. Active-le dans Réglages → Notifications sur chaque appareil où tu le veux. Sur iPhone et iPad, ajoute d’abord Kolo à l’écran d’accueil : Safari n’autorise les notifications que pour les apps installées."
+        },
         {
           "title": "Réglages d’apprentissage dans ton compte",
           "text": "Le nombre de nouveaux mots par jour, l’objectif du jour, les effets sonores et l’heure du rappel ne vivaient jusqu’ici que dans le navigateur où tu les avais choisis : sur un nouveau téléphone, tout recommençait à zéro. Désormais, ils sont enregistrés dans ton compte et restent les mêmes partout où tu te connectes à Kolo. Ce qui est déjà réglé sur cet appareil passe tout seul dans ton compte au premier lancement. Le thème se choisit toujours séparément sur chaque appareil."

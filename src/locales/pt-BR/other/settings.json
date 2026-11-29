@@ -40,16 +40,19 @@
     "unsupported": "Seu navegador não suporta notificações.",
     "blockedTitle": "As notificações estão bloqueadas",
     "blockedText": "Permita as notificações do Kolo nos ajustes do navegador ou do sistema para receber lembretes.",
-    "intro": "Um lembrete rápido por dia para revisar suas palavras.",
+    "intro": "Um lembrete rápido no horário que você escolher. Se você já praticou hoje, o Kolo fica quieto.",
+    "install": "No iPhone e no iPad, os lembretes só funcionam com o Kolo na Tela de Início. No Safari, toque em {share} e escolha {add} “Adicionar à Tela de Início”; depois abra o Kolo por lá e ative o lembrete.",
     "enable": "Ativar notificações",
     "toggle": "Me lembrar todo dia",
     "time": "Horário",
     "hour": "Hora",
     "minute": "Minutos",
+    "failed": "Não foi possível ativar os lembretes neste dispositivo. Tente de novo daqui a pouco.",
     "status": {
       "blocked": "Bloqueadas",
       "enable": "Ativar",
-      "unsupported": "Indisponível"
+      "unsupported": "Indisponível",
+      "install": "Instale primeiro"
     },
     "notify": {
       "due": [

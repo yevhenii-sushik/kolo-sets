@@ -12,9 +12,13 @@
     {
       "number": "0.5.1",
       "date": "November 2026",
-      "title": "Your settings on every device",
-      "intro": "Kolo remembers how you like to learn: your learning settings are now stored in your account and follow you to any device.",
+      "title": "Kolo reminds you",
+      "intro": "Reminders now arrive even when Kolo is closed, and your learning settings follow you to any device.",
       "features": [
+        {
+          "title": "Reminders that actually arrive",
+          "text": "The daily reminder used to work only while Kolo stayed open in a browser tab, so it hardly ever reached anyone. Now it comes as a regular notification on your phone or computer at the time you pick, even when the app is closed. It comes only on days you haven’t practiced yet and says how many words are waiting for review. Turn it on in Settings → Notifications on every device where you want it. On iPhone and iPad, add Kolo to your Home Screen first: Safari only allows notifications for installed apps."
+        },
         {
           "title": "Learning settings in your account",
           "text": "New words a day, your daily goal, sound effects and reminder time used to live only in the browser where you picked them, so a new phone meant starting over. Now they're stored in your account and stay the same wherever you sign in to Kolo. Whatever is already set up on this device moves to your account by itself the first time you open Kolo. The theme is still chosen separately on each device."

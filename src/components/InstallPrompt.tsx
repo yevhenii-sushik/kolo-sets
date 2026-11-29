@@ -20,7 +20,7 @@ function isIOS(): boolean {
 }
 
 // «Нажми {share} и выбери {add} …» → текст со значками на местах {share} и {add}
-function withIcons(template: string, icons: Record<string, ReactNode>) {
+export function withIcons(template: string, icons: Record<string, ReactNode>) {
   return template.split(/(\{\w+\})/).map((part, i) => {
     const key = part.match(/^\{(\w+)\}$/)?.[1];
     return key && icons[key] ? (

@@ -106,6 +106,8 @@ export default defineConfig({
         // Firebase (Auth/Firestore) не проксируем через SW — только статика
         // robots.txt и sitemap.xml — настоящие файлы, а не страницы приложения
         navigateFallbackDenylist: [/^\/__/, /^\/api\//, /^\/(robots\.txt|sitemap\.xml)$/],
+        // Показ push-напоминаний и переход по нажатию (public/push-sw.js, шаг 10 в docs/specs/06-audit-fixes.md)
+        importScripts: ['push-sw.js'],
       },
       devOptions: {
         // Не включаем SW в dev-режиме — избегаем кэш-сюрпризов при разработке
