@@ -49,17 +49,23 @@ function keyBytes(base64url: string): Uint8Array<ArrayBuffer> {
 const sameKey = (current: ArrayBuffer | null, expected: Uint8Array) =>
   !!current && current.byteLength === expected.length && new Uint8Array(current).every((b, i) => b === expected[i]);
 
-// Что уже отправлено серверу в этом запуске (аккаунт и язык) и что отправляется сейчас: PushSync и настройки могут
-// позвать одновременно — запрос уходит один
+// Подписка и отписка идут строго по очереди: иначе после быстрого «выключил — включил» отписка заканчивалась позже
+// новой подписки и оставляла устройство без неё при включённом напоминании
+let queue: Promise<unknown> = Promise.resolve();
+function inTurn(run: () => Promise<void>): Promise<void> {
+  const turn = queue.then(run);
+  queue = turn.catch(() => {});
+  return turn;
+}
+
+// Что уже отправлено серверу в этом запуске (аккаунт и язык): PushSync и настройки зовут вместе — запрос уходит один
 let synced: string | null = null;
-let running: { key: string; promise: Promise<void> } | null = null;
 
 /** Подписать устройство или освежить у сервера его пояс и язык. Ошибка — подписаться не вышло */
 export function syncDevicePush(uid: string, lang: string): Promise<void> {
   const key = `${uid}|${lang}`;
-  if (synced === key) return Promise.resolve();
-  if (running?.key === key) return running.promise;
-  const promise = (async () => {
+  return inTurn(async () => {
+    if (synced === key) return;
     const registration = await within(navigator.serviceWorker.ready, READY_TIMEOUT_MS);
     const appKey = keyBytes(VAPID_PUBLIC_KEY);
     let subscription = await registration.pushManager.getSubscription();
@@ -71,11 +77,7 @@ export function syncDevicePush(uid: string, lang: string): Promise<void> {
     subscription ??= await registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: appKey });
     await savePushDevice(subscription.toJSON(), Intl.DateTimeFormat().resolvedOptions().timeZone, lang);
     synced = key;
-  })().finally(() => {
-    if (running?.promise === promise) running = null;
   });
-  running = { key, promise };
-  return promise;
 }
 
 /**
@@ -83,22 +85,16 @@ export function syncDevicePush(uid: string, lang: string): Promise<void> {
  * tellServer: false — при удалении аккаунта сервер стирает все подписки сам (account-cleanup)
  */
 export async function forgetDevicePush({ tellServer = true } = {}): Promise<void> {
-  synced = null;
   if (!pushSupported()) return;
-  try {
-    await within(
-      (async () => {
-        const registration = await navigator.serviceWorker.getRegistration();
-        const subscription = await registration?.pushManager.getSubscription();
-        if (!subscription) return;
-        // Сервер не ответил — не страшно: после отписки адрес мёртв, и сервер забудет его по ответу службы push
-        if (tellServer) await removePushDevice(subscription.endpoint).catch(() => {});
-        await subscription.unsubscribe();
-      })(),
-      FORGET_TIMEOUT_MS,
-    );
-  } catch {
-    // Браузер не ответил за 3 секунды. Если и сервер не услышал, запись останется, пока на этом устройстве не войдёт
-    // другой аккаунт (дубль адреса уберёт плановая функция) или пока не выключат напоминание
-  }
+  const forget = inTurn(async () => {
+    synced = null;
+    const registration = await navigator.serviceWorker.getRegistration();
+    const subscription = await registration?.pushManager.getSubscription();
+    if (!subscription) return;
+    // Сервер не ответил — не страшно: после отписки адрес мёртв, и сервер забудет его по ответу службы push
+    if (tellServer) await within(removePushDevice(subscription.endpoint), FORGET_TIMEOUT_MS).catch(() => {});
+    await subscription.unsubscribe();
+  });
+  // Дольше не ждём: выход из аккаунта не должен зависнуть. Отписка в браузере закончится сама
+  await within(forget, 2 * FORGET_TIMEOUT_MS).catch(() => {});
 }
