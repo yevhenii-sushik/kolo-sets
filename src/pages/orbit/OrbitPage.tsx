@@ -16,7 +16,8 @@ import { openOrbitShare } from "../../components/progress/ShareOrbitModal";
 import { Button, Card, Heading, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
 
 // Страница орбиты (docs/specs/08-profile-orbit-motion.md → «Страница орбиты»): эта неделя крупно, итоги серии,
-// календарь орбит по неделям и календарь дней. Открывается из окошка орбиты в шапке и из профиля; вкладки в меню нет
+// календарь орбит по неделям и календарь дней. Открывается из окошка орбиты в шапке и из профиля; вкладки в меню нет,
+// поэтому макет — NavLayout со стрелкой «назад»
 export default function OrbitPage() {
   const { t, language } = useI18n();
   const o = t.orbit;

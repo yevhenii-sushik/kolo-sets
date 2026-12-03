@@ -195,8 +195,6 @@ function AppContent() {
         <Route path="/" element={<HomePage />} />
         <Route path="/words" element={<WordsPage />} />
         <Route path="/profile" element={<ProfilePage />} />
-        <Route path="/rewards" element={<RewardsPage />} />
-        <Route path="/orbit" element={<OrbitPage />} />
         <Route path="/other" element={<OtherPage />} />
       </Route>
 
@@ -226,6 +224,9 @@ function AppContent() {
         }
       >
         <Route path="/collection/:id/edit" element={<CollectionEditPage />} />
+        {/* Награды и орбита — подстраницы без своей вкладки: открываются из профиля, шапки и праздников, назад — стрелкой */}
+        <Route path="/rewards" element={<RewardsPage />} />
+        <Route path="/orbit" element={<OrbitPage />} />
         <Route path="/courses" element={<CoursesPage />} />
         <Route path="/courses/new" element={<AddCoursePage />} />
 

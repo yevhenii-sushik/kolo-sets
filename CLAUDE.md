@@ -62,9 +62,9 @@ Client side: `src/api/progress.ts` posts with a Bearer token. If the network or 
 ### Client
 
 - `src/App.tsx`: provider order `I18nProvider → AuthProvider → DataProvider`. Pages are lazy-loaded. Layouts:
-  - `MainLayout`: tabs `/`, `/words`, `/profile`, `/other` (shown as «More»), listed in `src/navigation.ts`. `/rewards` uses the same layout but has no tab: it opens from the profile and from capsule celebrations.
+  - `MainLayout`: tabs `/`, `/words`, `/profile`, `/other` (shown as «More»), listed in `src/navigation.ts`.
   - `EmptyLayout`: full-screen study modes: `/learn` (Perigee session; `?set=<id>` for one set) and `/collection/:id/{flashcards,quiz,speed}`. `speed` is the Blitz game (`src/blitz/`, `pages/games/BlitzPage.tsx`); the internal name stays `speed` because the server and the offline queue know it. Old `/review`, `survival` and `match` routes only redirect.
-  - `NavLayout`: sub-pages with a back bar.
+  - `NavLayout`: sub-pages with a back bar, including `/rewards` (opens from the profile and capsule celebrations) and `/orbit` (the orbit page, from the header's orbit card and the profile; docs/specs/08-profile-orbit-motion.md). Pages without a tab of their own go here, not into `MainLayout`.
   - `LegalLayout`: public legal pages.
   - `/design`: design-system showcase, available in dev only.
 - Courses (docs/specs/01-courses.md): one course per language. `courses: Course[]`, `activeCourseId` and `coursesVersion` live on the profile. The catalog is in `src/courses/languages.ts`. `src/courses/plan.ts` handles migration and self-healing and is tested. The Norwegian course id is `nb`, but the Norwegian UI language code is `no`.
