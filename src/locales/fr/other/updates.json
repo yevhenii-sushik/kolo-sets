@@ -10,8 +10,29 @@
   },
   "versions": [
     {
+      "number": "0.5.4",
+      "date": "Décembre 2026",
+      "title": "Un profil tourné vers l'apprentissage",
+      "intro": "Ton profil montre maintenant ce qui t'aide à apprendre : niveau, orbite de la semaine, collections et médailles. Et la page des récompenses explique d'où elles viennent.",
+      "features": [
+        {
+          "title": "La vitrine et le @pseudo sont masqués pour l'instant",
+          "text": "Il n'y avait personne à qui les montrer : Kolo n'a pas encore d'amis ni de classements partagés. Ta vitrine et ton pseudo sont conservés et reviendront avec les amis."
+        },
+        {
+          "title": "D'où viennent les récompenses",
+          "text": "La page des récompenses a un petit schéma : XP et niveaux, orbites de la semaine, grandes médailles et ce que deviennent les doublons des capsules."
+        }
+      ],
+      "fixes": [
+        "Sans nom, le profil et les réglages affichent « Invité », comme l'accueil, au lieu d'un nom technique comme user_4f8k2.",
+        "Au choix du cours, les langues que le navigateur ne sait pas nommer ne s'affichent plus dans une autre langue ni sous forme de code.",
+        "Sur les écrans étroits, le titre « Collections » du profil ne déborde plus de sa carte."
+      ]
+    },
+    {
       "number": "0.5.3",
-      "date": "Novembre 2026",
+      "date": "Décembre 2026",
       "title": "Une séance, pas une montagne",
       "intro": "Kolo ne te fait plus peur avec des chiffres : l'accueil montre une séance de quelques minutes et ce que tu sais vraiment.",
       "features": [

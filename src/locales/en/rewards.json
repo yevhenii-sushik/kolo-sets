@@ -8,7 +8,7 @@
       "one": "{n} capsule",
       "other": "{n} capsules"
     },
-    "none": "No capsules yet. You get them for new levels, closed orbits, streaks of 4, 12 and 26 orbits and big achievements.",
+    "none": "No capsules yet. See below how to get them.",
     "open": "Open a capsule",
     "openMore": "Open another",
     "opening": "Opening…",
@@ -160,5 +160,24 @@
   "special": {
     "title": "Special rewards",
     "hint": "For completing collections and for beta testers. They never come from capsules."
+  },
+  "how": {
+    "title": "How rewards work",
+    "xp": {
+      "title": "Practice → levels",
+      "text": "Every answer gives XP. Each new level brings a capsule."
+    },
+    "orbit": {
+      "title": "Weekly orbit",
+      "text": "A closed orbit brings a capsule. Streaks of {list} orbits bring one more each."
+    },
+    "medals": {
+      "title": "Big medals",
+      "text": "500 and 1000 words, 50 and 100 quizzes: a capsule for each."
+    },
+    "capsule": {
+      "title": "An item in every capsule",
+      "text": "Duplicates turn into stardust, which you can trade for a shield or a missing item."
+    }
   }
 }

@@ -78,7 +78,7 @@ export default function CoursesPage() {
                   {active && <Badge tone="accent">{c.current}</Badge>}
                 </div>
                 <p className="text-sm text-muted" aria-busy={collectionsLoading || undefined}>
-                  {endonym !== name && (
+                  {endonym && endonym !== name && (
                     <span lang={course.id} dir="auto">
                       {endonym} ·{" "}
                     </span>

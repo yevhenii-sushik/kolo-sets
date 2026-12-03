@@ -8,7 +8,7 @@
       "one": "{n} kapsel",
       "other": "{n} kapsler"
     },
-    "none": "Ingen kapsler ennå. Du får dem for nye nivåer, lukkede baner, rekker på 4, 12 og 26 baner og store prestasjoner.",
+    "none": "Ingen kapsler ennå. Se under hvordan du får dem.",
     "open": "Åpne en kapsel",
     "openMore": "Åpne en til",
     "opening": "Åpner …",
@@ -160,5 +160,24 @@
   "special": {
     "title": "Spesielle belønninger",
     "hint": "For komplette samlinger og for betatestere. De kommer aldri fra kapsler."
+  },
+  "how": {
+    "title": "Slik får du belønninger",
+    "xp": {
+      "title": "Øving → nivåer",
+      "text": "Hvert svar gir XP. Hvert nye nivå gir en kapsel."
+    },
+    "orbit": {
+      "title": "Ukens bane",
+      "text": "En lukket bane gir en kapsel. Rekker på {list} baner gir én til hver."
+    },
+    "medals": {
+      "title": "Store medaljer",
+      "text": "500 og 1000 ord, 50 og 100 quizer: en kapsel for hver."
+    },
+    "capsule": {
+      "title": "En gjenstand i hver kapsel",
+      "text": "Duplikater blir til stjernestøv, som du kan bytte mot et skjold eller en gjenstand du mangler."
+    }
   }
 }

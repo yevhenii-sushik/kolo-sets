@@ -94,35 +94,39 @@ export function courseCodeFromLanguage(language: string | undefined): string {
 
 const capitalize = (s: string, locale: string) => (s ? s.charAt(0).toLocaleUpperCase(locale) + s.slice(1) : s);
 
+// Браузер знает названия не всех языков. Chrome без своих данных, например, об албанском отдаёт самоназвание на
+// языке устройства («Albansk» на норвежском компьютере), а без названия на языке интерфейса — сам код («Se» вместо
+// «северносаамский»). fallback: "none" даёт undefined вместо кода — тогда берём английское название
+const displayName = (locale: string, code: string): string | undefined => {
+  try {
+    return new Intl.DisplayNames([locale], { type: "language", fallback: "none" }).of(code);
+  } catch {
+    return undefined;
+  }
+};
+const nameIn = (uiLocale: string, code: string) => displayName(uiLocale, code) ?? displayName("en", code) ?? code;
+
 // «Норвежский», «Английский» — на языке интерфейса
 // Название языка внутри фразы — так, как его пишет сам язык интерфейса: «на изучаемом языке (норвежский)»,
 // «auf Norwegisch», «en noruego». courseName — с заглавной буквы, для заголовков и списков
 export function courseNameInline(code: string, uiLocale: string): string {
-  const nameCode = getCourseLanguage(code)?.nameCode ?? code;
-  try {
-    return new Intl.DisplayNames([uiLocale], { type: "language" }).of(nameCode) ?? code;
-  } catch {
-    return code;
-  }
+  return nameIn(uiLocale, getCourseLanguage(code)?.nameCode ?? code);
 }
 
 export function courseName(code: string, uiLocale: string): string {
-  const nameCode = getCourseLanguage(code)?.nameCode ?? code;
-  try {
-    return capitalize(new Intl.DisplayNames([uiLocale], { type: "language" }).of(nameCode) ?? code, uiLocale);
-  } catch {
-    return code;
-  }
+  return capitalize(courseNameInline(code, uiLocale), uiLocale);
 }
 
-// «Norsk», «English», «日本語» — самоназвание
+// «Norsk», «English», «日本語» — самоназвание. Пусто, если браузер этого языка не знает: иначе он назвал бы язык
+// на языке устройства, а не на нём самом
 export function courseEndonym(code: string): string {
   const nameCode = getCourseLanguage(code)?.nameCode ?? code;
   try {
-    return capitalize(new Intl.DisplayNames([nameCode], { type: "language" }).of(nameCode) ?? code, nameCode);
+    if (Intl.DisplayNames.supportedLocalesOf([nameCode]).length === 0) return "";
   } catch {
-    return code;
+    return "";
   }
+  return capitalize(displayName(nameCode, nameCode) ?? "", nameCode);
 }
 
 // «США», «Великобритания» — для выбора варианта произношения

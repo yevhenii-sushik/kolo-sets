@@ -20,7 +20,7 @@ export const BETA_MEDAL = "beta_tester";
 const BETA_ITEMS = ["title_beta_tester", "ring_beta"];
 
 // Капсулы за события
-const ORBIT_MILESTONES = [4, 12, 26];
+export const ORBIT_MILESTONES = [4, 12, 26]; // их показывает и схема на странице наград
 const BIG_ACHIEVEMENTS = new Set<AchievementType>([
   AchievementType.CARDS_500,
   AchievementType.CARDS_1000,

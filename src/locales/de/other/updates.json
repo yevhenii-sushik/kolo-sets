@@ -10,8 +10,29 @@
   },
   "versions": [
     {
+      "number": "0.5.4",
+      "date": "Dezember 2026",
+      "title": "Ein Profil fürs Lernen",
+      "intro": "Dein Profil zeigt jetzt, was beim Lernen hilft: Level, Wochen-Orbit, Sammlungen und Medaillen. Und die Belohnungsseite zeigt, wofür es sie gibt.",
+      "features": [
+        {
+          "title": "Vitrine und @Nutzername sind vorerst ausgeblendet",
+          "text": "Es gab niemanden, dem man sie zeigen konnte: Kolo hat noch keine Freunde und keine gemeinsamen Ranglisten. Vitrine und Nutzername bleiben gespeichert und kommen mit den Freunden zurück."
+        },
+        {
+          "title": "Wofür es Belohnungen gibt",
+          "text": "Auf der Belohnungsseite steht eine kurze Übersicht: XP und Level, Wochen-Orbits, große Medaillen und was mit doppelten Gegenständen aus Kapseln passiert."
+        }
+      ],
+      "fixes": [
+        "Ohne Namen steht in Profil und Einstellungen «Gast», wie auf der Startseite, statt eines Systemnamens wie user_4f8k2.",
+        "Bei der Kurswahl stehen Sprachen, die der Browser nicht benennen kann, nicht mehr in einer fremden Sprache oder als Code da.",
+        "Auf schmalen Bildschirmen ragt die Überschrift «Sammlungen» im Profil nicht mehr aus der Karte."
+      ]
+    },
+    {
       "number": "0.5.3",
-      "date": "November 2026",
+      "date": "Dezember 2026",
       "title": "Eine Session statt eines Bergs",
       "intro": "Kolo erschreckt dich nicht mehr mit Wortzahlen: Die Startseite zeigt eine Session von ein paar Minuten und das, was du wirklich kannst.",
       "features": [

@@ -10,8 +10,29 @@
   },
   "versions": [
     {
+      "number": "0.5.4",
+      "date": "Desember 2026",
+      "title": "En profil om læring",
+      "intro": "Profilen viser nå det som hjelper deg å lære: nivå, ukens bane, samlinger og medaljer. Og belønningssiden viser hva de kommer for.",
+      "features": [
+        {
+          "title": "Utstillingen og @brukernavn er skjult foreløpig",
+          "text": "Det var ingen å vise dem til: Kolo har ennå ikke venner eller felles rangeringer. Utstillingen og brukernavnet er lagret og kommer tilbake sammen med venner."
+        },
+        {
+          "title": "Slik får du belønninger",
+          "text": "Belønningssiden har en kort oversikt: XP og nivåer, ukens baner, store medaljer og hva som skjer med duplikater fra kapsler."
+        }
+      ],
+      "fixes": [
+        "Uten navn står det «Gjest» i profilen og innstillingene, som på Hjem, i stedet for et systemnavn som user_4f8k2.",
+        "Når du velger kurs, står språk nettleseren ikke kan navngi ikke lenger på et annet språk eller som en kode.",
+        "På smale skjermer går ikke overskriften «Samlinger» i profilen lenger utenfor kortet."
+      ]
+    },
+    {
       "number": "0.5.3",
-      "date": "November 2026",
+      "date": "Desember 2026",
       "title": "En økt, ikke et fjell",
       "intro": "Kolo skremmer deg ikke lenger med antall ord: forsiden viser én økt på noen minutter og det du faktisk kan.",
       "features": [

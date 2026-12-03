@@ -114,7 +114,7 @@ export default function LanguagePicker({
           {added ? (
             <span className="truncate text-sm font-medium text-accent-ink">{c.added}</span>
           ) : (
-            fold(item.endonym) !== fold(item.name) && (
+            item.endonym && fold(item.endonym) !== fold(item.name) && (
               <span lang={item.lang.code} dir="auto" className="truncate text-sm text-muted">
                 {item.endonym}
               </span>

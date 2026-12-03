@@ -8,7 +8,7 @@
       "one": "{n} cápsula",
       "other": "{n} cápsulas"
     },
-    "none": "Aún no tienes cápsulas. Las consigues por subir de nivel, cerrar órbitas, rachas de 4, 12 y 26 órbitas y grandes logros.",
+    "none": "Aún no tienes cápsulas. Abajo ves cómo conseguirlas.",
     "open": "Abrir una cápsula",
     "openMore": "Abrir otra",
     "opening": "Abriendo…",
@@ -160,5 +160,24 @@
   "special": {
     "title": "Recompensas especiales",
     "hint": "Por completar colecciones y para los beta testers. Nunca salen de las cápsulas."
+  },
+  "how": {
+    "title": "Cómo se ganan las recompensas",
+    "xp": {
+      "title": "Práctica → niveles",
+      "text": "Cada respuesta da XP. Cada nivel nuevo trae una cápsula."
+    },
+    "orbit": {
+      "title": "Órbita semanal",
+      "text": "Cerrar una órbita trae una cápsula. Las rachas de {list} órbitas traen una más cada una."
+    },
+    "medals": {
+      "title": "Grandes medallas",
+      "text": "500 y 1000 palabras, 50 y 100 tests: una cápsula por cada una."
+    },
+    "capsule": {
+      "title": "Un objeto en cada cápsula",
+      "text": "Los repetidos se convierten en polvo de estrellas, que cambias por un escudo o un objeto que te falte."
+    }
   }
 }

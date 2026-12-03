@@ -10,8 +10,29 @@
   },
   "versions": [
     {
+      "number": "0.5.4",
+      "date": "Diciembre de 2026",
+      "title": "Un perfil para aprender",
+      "intro": "Tu perfil muestra ahora lo que te ayuda a aprender: nivel, órbita semanal, colecciones y medallas. Y la página de recompensas explica por qué llegan.",
+      "features": [
+        {
+          "title": "La vitrina y el @usuario se ocultan por ahora",
+          "text": "No había a quién mostrarlos: Kolo aún no tiene amigos ni clasificaciones compartidas. Tu vitrina y tu nombre de usuario se guardan y volverán junto con los amigos."
+        },
+        {
+          "title": "Cómo se ganan las recompensas",
+          "text": "La página de recompensas tiene un esquema breve: XP y niveles, órbitas semanales, grandes medallas y qué pasa con los objetos repetidos de las cápsulas."
+        }
+      ],
+      "fixes": [
+        "Sin nombre, el perfil y los ajustes dicen «Invitado», como el Inicio, en vez de un nombre interno como user_4f8k2.",
+        "Al elegir un curso, los idiomas que el navegador no sabe nombrar ya no aparecen en otro idioma ni como un código.",
+        "En pantallas estrechas, el título «Colecciones» del perfil ya no se sale de la tarjeta."
+      ]
+    },
+    {
       "number": "0.5.3",
-      "date": "Noviembre de 2026",
+      "date": "Diciembre de 2026",
       "title": "Una sesión, no una montaña",
       "intro": "Kolo ya no te asusta con números: el inicio muestra una sesión de unos minutos y lo que sabes de verdad.",
       "features": [

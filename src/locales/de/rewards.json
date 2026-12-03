@@ -8,7 +8,7 @@
       "one": "{n} Kapsel",
       "other": "{n} Kapseln"
     },
-    "none": "Noch keine Kapseln. Du bekommst sie für neue Level, geschlossene Orbits, Serien von 4, 12 und 26 Orbits und große Erfolge.",
+    "none": "Noch keine Kapseln. Wie du sie bekommst, steht unten.",
     "open": "Kapsel öffnen",
     "openMore": "Noch eine öffnen",
     "opening": "Wird geöffnet…",
@@ -160,5 +160,24 @@
   "special": {
     "title": "Besondere Belohnungen",
     "hint": "Für vollständige Sammlungen und für Beta-Tester. Sie kommen nie aus Kapseln."
+  },
+  "how": {
+    "title": "Wofür es Belohnungen gibt",
+    "xp": {
+      "title": "Üben → Level",
+      "text": "Jede Antwort bringt XP. Jedes neue Level bringt eine Kapsel."
+    },
+    "orbit": {
+      "title": "Wochen-Orbit",
+      "text": "Ein geschlossener Orbit bringt eine Kapsel. Serien von {list} Orbits bringen je eine weitere."
+    },
+    "medals": {
+      "title": "Große Medaillen",
+      "text": "500 und 1000 Wörter, 50 und 100 Quizze: je eine Kapsel."
+    },
+    "capsule": {
+      "title": "In jeder Kapsel ein Gegenstand",
+      "text": "Doppelte werden zu Sternenstaub. Den tauschst du gegen einen Schild oder einen fehlenden Gegenstand."
+    }
   }
 }

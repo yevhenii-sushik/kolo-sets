@@ -10,8 +10,29 @@
   },
   "versions": [
     {
+      "number": "0.5.4",
+      "date": "December 2026",
+      "title": "A profile about learning",
+      "intro": "Your profile now shows what helps you learn: level, weekly orbit, collections and medals. And the rewards page shows what they come for.",
+      "features": [
+        {
+          "title": "Showcase and @username are hidden for now",
+          "text": "There was no one to show them to: Kolo has no friends or shared rankings yet. Your showcase and username are saved and will come back together with friends."
+        },
+        {
+          "title": "How rewards work",
+          "text": "The rewards page has a short guide: XP and levels, weekly orbits, big medals and what happens to duplicates from capsules."
+        }
+      ],
+      "fixes": [
+        "Without a name, the profile and settings say «Guest», like Home, instead of a system name such as user_4f8k2.",
+        "When you pick a course, languages the browser cannot name are no longer labelled in another language or by a code.",
+        "On narrow screens, the «Collections» heading in the profile no longer spills out of its card."
+      ]
+    },
+    {
       "number": "0.5.3",
-      "date": "November 2026",
+      "date": "December 2026",
       "title": "A session, not a mountain",
       "intro": "Kolo no longer scares you with a word count: Home shows one session of a few minutes and what you really know.",
       "features": [

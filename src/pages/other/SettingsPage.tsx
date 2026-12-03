@@ -88,7 +88,8 @@ export default function SettingsPage() {
 
   const hasPassword = !!user?.providerData.some((p) => p.providerId === "password");
   const hasGoogle = !!user?.providerData.some((p) => p.providerId === "google.com");
-  const name = user?.displayName || profile?.displayName || (profile?.username ? `@${profile.username}` : "");
+  // Без имени — «Гость», как на главной и в профиле: @имя спрятано до соцфункций (06-audit-fixes.md, шаг 15)
+  const name = user?.displayName || profile?.displayName || t.home.guest;
   const photo = user?.photoURL || profile?.photoURL || "";
 
   // Оглавление подсвечивает раздел, который сейчас в верхней части экрана
@@ -282,7 +283,7 @@ export default function SettingsPage() {
         <SettingsGroup id="account" title={s.groups.account}>
           <div className="flex items-center gap-4 px-4 py-4">
             <span className="grid h-14 w-14 shrink-0 place-items-center overflow-hidden rounded-full bg-accent-soft font-display text-2xl font-extrabold text-accent-ink">
-              {photo ? <img src={photo} alt="" className="h-full w-full object-cover" /> : (name || "?").replace("@", "").charAt(0).toUpperCase()}
+              {photo ? <img src={photo} alt="" className="h-full w-full object-cover" /> : name.charAt(0).toUpperCase()}
             </span>
             <span className="grid min-w-0 gap-0.5">
               <span className="truncate font-semibold text-fg">{name}</span>

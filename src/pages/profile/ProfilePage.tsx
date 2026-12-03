@@ -7,8 +7,7 @@ import { useToast } from "../../hooks/useToast";
 import { UserProfile, Achievement } from "../../types";
 import { ALL_ACHIEVEMENTS, achievementsFor, getAchievement, getAchievementProgress } from "../../utils/achievements";
 import { formatDuration, getWeekStats } from "../../utils/progress";
-import { updateUserProfile, claimUsername } from "../../firebase/firestore";
-import { isValidUsername, normalizeUsername } from "../../utils/username";
+import { updateUserProfile } from "../../firebase/firestore";
 import { uploadAvatar, AvatarUploadError } from "../../utils/avatarUpload";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
@@ -24,14 +23,12 @@ import { BackgroundArt, TitleBadge } from "../../components/rewards/ItemArt";
 import { TeamBadges } from "../../components/profile/TeamBadges";
 import { CapsuleArt } from "../../components/rewards/CapsuleArt";
 import { CapsuleOpenModal } from "../../components/rewards/CapsuleOpenModal";
-import { ShowcaseModal, ShowcaseTile } from "../../components/rewards/Showcase";
 import { COLLECTIONS, collectionItems } from "../../../server/core/items";
-import { BETA_MEDAL, SHOWCASE_MAX, satellitesOf } from "../../../server/core/loot";
+import { BETA_MEDAL, satellitesOf } from "../../../server/core/loot";
 import { countCards } from "../../../server/core/cards";
 import { medalCount } from "../../progression/medals";
 import Toast from "../../components/ui/Toast";
 import {
-  AtSign,
   BookOpen,
   Camera,
   ChevronDown,
@@ -54,7 +51,9 @@ import { Badge, Button, ButtonLink, Card, Field, Heading, IconButton, Input, Loa
 
 const ACHIEVEMENTS_PREVIEW_COUNT = 3;
 
-// Профиль (docs/specs/02-progression.md): кто ты и твой уровень → орбита недели → медали | статистика
+// Профиль (docs/specs/02-progression.md): кто ты и твой уровень → орбита недели → коллекции → медали | статистика.
+// Витрина и @имя спрятаны до соцфункций (docs/specs/06-audit-fixes.md, шаг 15): показывать их некому. Данные остаются
+// в профиле и в usernames/, компонент витрины — components/rewards/Showcase.tsx
 export default function ProfilePage() {
   const { t, language } = useI18n();
   const p = t.profile;
@@ -72,7 +71,6 @@ export default function ProfilePage() {
     loot,
   } = useData();
   const [capsuleOpen, setCapsuleOpen] = useState(false);
-  const [showcaseOpen, setShowcaseOpen] = useState(false);
   const r = t.rewards;
   const orbit = progression?.orbit;
   const level = progression?.xp ?? null;
@@ -92,8 +90,9 @@ export default function ProfilePage() {
           : null;
     return {
       uid: user.uid,
-      // Без имени (пробный аккаунт, регистрация без имени с 0.5.0) — имя пользователя, оно есть у всех
-      displayName: user.displayName || rawProfile.displayName || rawProfile.username || "Kolo",
+      // Без имени (пробный аккаунт, регистрация без имени с 0.5.0) — «Гость», как на главной: авто-имя вида
+      // user_omfc58ri выглядело как ошибка, а @имя спрятано до соцфункций
+      displayName: user.displayName || rawProfile.displayName || t.home.guest,
       email: user.email || "",
       username: rawProfile.username ?? "",
       createdAt: rawProfile.createdAt?.toDate?.() ?? new Date(rawProfile.createdAt ?? Date.now()),
@@ -110,11 +109,11 @@ export default function ProfilePage() {
       achievements: rawProfile.achievements ?? [],
       studyHistory: rawProfile.studyHistory ?? [],
     };
-  }, [rawProfile, user]);
+  }, [rawProfile, user, t.home.guest]);
 
   const [isEditing, setIsEditing] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
-  const [editForm, setEditForm] = useState({ displayName: "", username: "", photoURL: "" });
+  const [editForm, setEditForm] = useState({ displayName: "", photoURL: "" });
   const [isUploadingAvatar, setIsUploadingAvatar] = useState(false);
   const avatarInputRef = useRef<HTMLInputElement>(null);
 
@@ -123,7 +122,6 @@ export default function ProfilePage() {
     if (rawProfile && user) {
       setEditForm({
         displayName: user.displayName || rawProfile.displayName || "",
-        username: rawProfile.username || "",
         photoURL: user.photoURL || rawProfile.photoURL || "",
       });
     }
@@ -145,13 +143,12 @@ export default function ProfilePage() {
     }
   };
 
-  // Отмена возвращает имя и username к сохранённым; фото уже лежит в Storage
+  // Отмена возвращает имя к сохранённому; фото уже лежит в Storage
   // по тому же пути, поэтому его оставляем как есть
   const cancelEditing = () => {
     setEditForm((prev) => ({
       ...prev,
       displayName: user?.displayName || rawProfile?.displayName || "",
-      username: rawProfile?.username || "",
     }));
     setIsEditing(false);
   };
@@ -160,20 +157,6 @@ export default function ProfilePage() {
     e.preventDefault();
     if (!user || !profile) return;
 
-    // username обязателен и уникален — валидируем формат до записи,
-    // а фактическую уникальность гарантирует транзакция claimUsername
-    const trimmedUsername = editForm.username.trim();
-    const normalizedNew = normalizeUsername(trimmedUsername);
-
-    if (!trimmedUsername) {
-      error(p.errors.usernameRequired);
-      return;
-    }
-    if (!isValidUsername(normalizedNew)) {
-      error(p.errors.usernameInvalid);
-      return;
-    }
-
     setIsSaving(true);
     try {
       await updateProfile(user, {
@@ -181,21 +164,15 @@ export default function ProfilePage() {
         photoURL: editForm.photoURL || null,
       });
 
-      const normalizedOld = normalizeUsername(profile.username);
-      if (normalizedNew !== normalizedOld) {
-        await claimUsername(user.uid, trimmedUsername, normalizedOld || undefined);
-      }
-
       await updateUserProfile(user.uid, {
         displayName: editForm.displayName,
-        username: trimmedUsername,
         photoURL: editForm.photoURL,
       });
       await refreshProfile();
       setIsEditing(false);
       success(p.toast.success);
-    } catch (err) {
-      error(err instanceof Error && err.message === "USERNAME_TAKEN" ? p.errors.usernameTaken : p.toast.error);
+    } catch {
+      error(p.toast.error);
     } finally {
       setIsSaving(false);
     }
@@ -354,11 +331,7 @@ export default function ProfilePage() {
                   <TeamBadges />
                   {loot.equipped.title && <TitleBadge id={loot.equipped.title} />}
                 </div>
-                <p className="mt-1 truncate text-sm text-muted">
-                  {editForm.username && <span className="font-semibold text-fg">@{editForm.username}</span>}
-                  {editForm.username && profile.email && " · "}
-                  {profile.email}
-                </p>
+                {profile.email && <p className="mt-1 truncate text-sm text-muted">{profile.email}</p>}
                 <p className="mt-0.5 text-sm text-faint">{p.memberSince.replace("{date}", memberSince)}</p>
               </>
             )}
@@ -408,7 +381,7 @@ export default function ProfilePage() {
         )}
 
         {isEditing && (
-          <form onSubmit={handleSaveProfile} className="grid gap-4 sm:grid-cols-2">
+          <form onSubmit={handleSaveProfile} className="grid gap-4">
             <Field label={p.nameLabel} htmlFor="profile-name">
               <Input
                 id="profile-name"
@@ -417,34 +390,14 @@ export default function ProfilePage() {
                 onChange={(e) => setEditForm({ ...editForm, displayName: e.target.value })}
               />
             </Field>
-            <Field label={p.usernameLabel} hint={p.usernameHint} htmlFor="profile-username">
-              <Input
-                id="profile-username"
-                required
-                autoCapitalize="none"
-                autoCorrect="off"
-                spellCheck={false}
-                iconLeft={<AtSign size={16} />}
-                placeholder={p.usernamePlaceholder}
-                value={editForm.username}
-                onChange={(e) =>
-                  setEditForm({
-                    ...editForm,
-                    // Только допустимые символы, сразу в нижнем регистре —
-                    // меньше шансов словить ошибку валидации при сохранении
-                    username: e.target.value.toLowerCase().replace(/[^a-z0-9_]/g, ""),
-                  })
-                }
-              />
-            </Field>
-            <div className="flex flex-wrap justify-end gap-3 sm:col-span-2">
+            <div className="flex flex-wrap justify-end gap-3">
               <Button variant="secondary" onClick={cancelEditing} disabled={isSaving}>
                 {p.cancel}
               </Button>
               <Button
                 type="submit"
                 loading={isSaving}
-                disabled={isSaving || isUploadingAvatar || !isValidUsername(normalizeUsername(editForm.username))}
+                disabled={isSaving || isUploadingAvatar}
               >
                 {p.save}
               </Button>
@@ -508,73 +461,53 @@ export default function ProfilePage() {
         </Card>
       )}
 
-      {/* ── Витрина и коллекции ── */}
-      <div className="grid grid-cols-1 items-start gap-4 sm:gap-5 lg:grid-cols-[3fr_2fr]">
-        <Card padding="lg" className="grid content-start gap-4">
-          <div className="flex items-start justify-between gap-3">
-            <div>
-              <Heading size={4} as="h2">
-                {r.showcase.title}
-              </Heading>
-              <p className="text-sm text-muted">{r.showcase.hint}</p>
-            </div>
-            <Button variant="secondary" size="sm" iconLeft={<Pencil size={15} />} onClick={() => setShowcaseOpen(true)}>
-              {r.showcase.edit}
-            </Button>
-          </div>
-          <div className="grid grid-cols-3 gap-2 sm:gap-3">
-            {Array.from({ length: SHOWCASE_MAX }, (_, i) => (
-              <ShowcaseTile key={i} id={loot.equipped.showcase[i]} />
-            ))}
-          </div>
-        </Card>
-
-        <Card padding="lg" className="grid content-start gap-4">
-          <div className="flex items-center justify-between gap-3">
-            <Heading size={4} as="h2">
-              {r.collections.title}
-            </Heading>
-            <ButtonLink to="/rewards" variant="ghost" size="sm">
-              {r.collections.all}
-            </ButtonLink>
-          </div>
-          <ul className="grid gap-3">
-            {COLLECTIONS.map((c) => {
-              const items = collectionItems(c.id);
-              const owned = items.filter((i) => loot.inventory[i.id]).length;
-              return (
-                <li key={c.id} className="grid gap-1.5">
-                  <div className="flex items-baseline justify-between gap-3 text-sm">
-                    <span className="flex items-center gap-1.5 font-semibold text-fg">
-                      {r.collections.names[c.id]}
-                      {loot.medals.includes(c.medal) && <Medal size={14} className="text-accent" aria-label={r.collections.complete} />}
-                    </span>
-                    <span className="tabular-nums text-muted">
-                      {r.collections.progress.replace("{n}", String(owned)).replace("{total}", String(items.length))}
-                    </span>
-                  </div>
-                  <div className="h-1.5 overflow-hidden rounded-full bg-track">
-                    <div className="h-full rounded-full bg-accent" style={{ width: `${(owned / items.length) * 100}%` }} />
-                  </div>
-                </li>
-              );
-            })}
-          </ul>
-          {loot.capsules > 0 && (
-            <button
-              type="button"
-              onClick={() => setCapsuleOpen(true)}
-              className="flex items-center gap-3 rounded-2xl bg-fg p-3 text-left text-on-inverse transition-opacity hover:opacity-90"
-            >
-              <CapsuleArt size={44} glow />
-              <span className="grid">
-                <span className="font-semibold">{r.capsules.open}</span>
-                <span className="text-sm text-on-inverse/70">{plural(locale, loot.capsules, r.capsules.count)}</span>
-              </span>
-            </button>
-          )}
-        </Card>
-      </div>
+      {/* ── Коллекции ── */}
+      <Card padding="lg" className="grid content-start gap-4">
+        {/* flex-wrap: на французском при 360px «Collections» и «Toutes les récompenses» не помещались в строку */}
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+          <Heading size={4} as="h2">
+            {r.collections.title}
+          </Heading>
+          <ButtonLink to="/rewards" variant="ghost" size="sm" className="-mx-4">
+            {r.collections.all}
+          </ButtonLink>
+        </div>
+        <ul className="grid gap-3 sm:grid-cols-2 sm:gap-x-8">
+          {COLLECTIONS.map((c) => {
+            const items = collectionItems(c.id);
+            const owned = items.filter((i) => loot.inventory[i.id]).length;
+            return (
+              <li key={c.id} className="grid gap-1.5">
+                <div className="flex items-baseline justify-between gap-3 text-sm">
+                  <span className="flex items-center gap-1.5 font-semibold text-fg">
+                    {r.collections.names[c.id]}
+                    {loot.medals.includes(c.medal) && <Medal size={14} className="text-accent" aria-label={r.collections.complete} />}
+                  </span>
+                  <span className="tabular-nums text-muted">
+                    {r.collections.progress.replace("{n}", String(owned)).replace("{total}", String(items.length))}
+                  </span>
+                </div>
+                <div className="h-1.5 overflow-hidden rounded-full bg-track">
+                  <div className="h-full rounded-full bg-accent" style={{ width: `${(owned / items.length) * 100}%` }} />
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+        {loot.capsules > 0 && (
+          <button
+            type="button"
+            onClick={() => setCapsuleOpen(true)}
+            className="flex items-center gap-3 rounded-2xl bg-fg p-3 text-left text-on-inverse transition-opacity hover:opacity-90 sm:justify-self-start sm:pr-6"
+          >
+            <CapsuleArt size={44} glow />
+            <span className="grid">
+              <span className="font-semibold">{r.capsules.open}</span>
+              <span className="text-sm text-on-inverse/70">{plural(locale, loot.capsules, r.capsules.count)}</span>
+            </span>
+          </button>
+        )}
+      </Card>
 
       {/* ── Медали | Статистика ── */}
       <div className="mt-2 flex items-center justify-between gap-3">
@@ -737,7 +670,6 @@ export default function ProfilePage() {
 
       <OrbitGoalModal open={goalOpen} onClose={() => setGoalOpen(false)} />
       <CapsuleOpenModal open={capsuleOpen} onClose={() => setCapsuleOpen(false)} />
-      <ShowcaseModal open={showcaseOpen} onClose={() => setShowcaseOpen(false)} />
 
       <Toast {...toastState} onClose={hideToast} />
     </div>

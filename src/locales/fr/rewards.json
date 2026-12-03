@@ -8,7 +8,7 @@
       "one": "{n} capsule",
       "other": "{n} capsules"
     },
-    "none": "Pas encore de capsules. Tu en gagnes avec les nouveaux niveaux, les orbites bouclées, les séries de 4, 12 et 26 orbites et les grands succès.",
+    "none": "Pas encore de capsules. Tu vois plus bas comment en gagner.",
     "open": "Ouvrir une capsule",
     "openMore": "En ouvrir une autre",
     "opening": "Ouverture…",
@@ -160,5 +160,24 @@
   "special": {
     "title": "Récompenses spéciales",
     "hint": "Pour les collections complètes et pour les bêta-testeurs. Elles ne sortent jamais des capsules."
+  },
+  "how": {
+    "title": "D'où viennent les récompenses",
+    "xp": {
+      "title": "Entraînement → niveaux",
+      "text": "Chaque réponse donne de l'XP. Chaque nouveau niveau apporte une capsule."
+    },
+    "orbit": {
+      "title": "Orbite de la semaine",
+      "text": "Une orbite bouclée apporte une capsule. Les séries de {list} orbites en apportent une de plus chacune."
+    },
+    "medals": {
+      "title": "Grandes médailles",
+      "text": "500 et 1000 mots, 50 et 100 quiz : une capsule pour chacune."
+    },
+    "capsule": {
+      "title": "Un objet dans chaque capsule",
+      "text": "Les doublons deviennent de la poussière d'étoiles, à échanger contre un bouclier ou un objet manquant."
+    }
   }
 }

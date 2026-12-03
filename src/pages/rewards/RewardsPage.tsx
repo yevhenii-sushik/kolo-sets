@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ChevronDown, Medal, Shield, Sparkles } from "lucide-react";
+import { ChevronDown, Medal, Orbit, Shield, Sparkles, TrendingUp } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
@@ -16,7 +16,7 @@ import { CapsuleArt } from "../../components/rewards/CapsuleArt";
 import { CapsuleOpenModal } from "../../components/rewards/CapsuleOpenModal";
 import { ItemArt, RarityChip } from "../../components/rewards/ItemArt";
 import { COLLECTIONS, RARITIES, REWARD_ITEMS, collectionItems, type Item } from "../../../server/core/items";
-import { CRAFT_COST, ODDS, PITY_AT, SATELLITE_LEVELS, SHIELD_COST, satelliteSlots, satellitesOf } from "../../../server/core/loot";
+import { CRAFT_COST, ODDS, ORBIT_MILESTONES, PITY_AT, SATELLITE_LEVELS, SHIELD_COST, satelliteSlots, satellitesOf } from "../../../server/core/loot";
 import { MAX_SHIELDS } from "../../../server/core/orbit";
 
 // Награды (docs/specs/02-progression.md → «2b»): капсулы, звёздная пыль, коллекции. Всё пишет сервер
@@ -197,6 +197,32 @@ export default function RewardsPage() {
           </div>
         </Card>
       </div>
+
+      {/* ── За что приходят награды: одна схема вместо правил, разбросанных по подсказкам (06-audit-fixes.md, шаг 15).
+          Числа — из тех же констант, что считает сервер (server/core/loot.ts, capsulesEarned) ── */}
+      <Card padding="lg" className="grid grid-cols-1 gap-5">
+        <Heading size={3} as="h2">
+          {r.how.title}
+        </Heading>
+        <ol className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            { icon: <TrendingUp size={18} />, ...r.how.xp },
+            { icon: <Orbit size={18} />, title: r.how.orbit.title, text: r.how.orbit.text.replace("{list}", new Intl.ListFormat(locale, { type: "conjunction" }).format(ORBIT_MILESTONES.map(String))) },
+            { icon: <Medal size={18} />, ...r.how.medals },
+            { icon: <Sparkles size={18} />, ...r.how.capsule },
+          ].map((step) => (
+            <li key={step.title} className="flex gap-3 sm:grid sm:content-start">
+              <span aria-hidden className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-accent-soft text-accent-ink">
+                {step.icon}
+              </span>
+              <div className="grid gap-1">
+                <p className="font-semibold leading-snug text-fg">{step.title}</p>
+                <p className="text-sm leading-relaxed text-muted">{step.text}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </Card>
 
       {/* ── Коллекции ── */}
       <Heading size={2} className="mt-4">

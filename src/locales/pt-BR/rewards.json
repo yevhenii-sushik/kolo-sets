@@ -8,7 +8,7 @@
       "one": "{n} cápsula",
       "other": "{n} cápsulas"
     },
-    "none": "Ainda não há cápsulas. Você ganha por novos níveis, órbitas fechadas, sequências de 4, 12 e 26 órbitas e grandes conquistas.",
+    "none": "Ainda não há cápsulas. Veja abaixo como ganhar.",
     "open": "Abrir uma cápsula",
     "openMore": "Abrir outra",
     "opening": "Abrindo…",
@@ -160,5 +160,24 @@
   "special": {
     "title": "Recompensas especiais",
     "hint": "Por completar coleções e para beta testers. Nunca saem das cápsulas."
+  },
+  "how": {
+    "title": "Como as recompensas chegam",
+    "xp": {
+      "title": "Prática → níveis",
+      "text": "Cada resposta dá XP. Cada nível novo traz uma cápsula."
+    },
+    "orbit": {
+      "title": "Órbita semanal",
+      "text": "Fechar uma órbita traz uma cápsula. Sequências de {list} órbitas trazem mais uma cada."
+    },
+    "medals": {
+      "title": "Grandes medalhas",
+      "text": "500 e 1000 palavras, 50 e 100 quizzes: uma cápsula para cada."
+    },
+    "capsule": {
+      "title": "Um item em cada cápsula",
+      "text": "Repetidos viram poeira estelar, que você troca por um escudo ou um item que falta."
+    }
   }
 }
