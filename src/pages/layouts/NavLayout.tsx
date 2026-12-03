@@ -25,7 +25,7 @@ export default function NavLayout() {
       <main className="mx-auto max-w-5xl px-5 pb-16 pt-24 sm:px-6 lg:px-8">
         {/* Своя граница: кнопка «назад» остаётся на месте, пока грузится код страницы */}
         <Suspense fallback={<PageLoading />}>
-          <AnimatedOutlet />
+          <AnimatedOutlet kind="stack" />
         </Suspense>
       </main>
 

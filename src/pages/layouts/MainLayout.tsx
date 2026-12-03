@@ -180,7 +180,7 @@ export default function MainLayout() {
           <LegalUpdateBanner />
           {/* Своя граница: шапка и меню не пропадают, пока грузится код вкладки */}
           <Suspense fallback={<PageLoading />}>
-            <AnimatedOutlet />
+            <AnimatedOutlet kind="tabs" />
           </Suspense>
         </main>
       </div>
