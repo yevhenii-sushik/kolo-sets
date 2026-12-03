@@ -13,11 +13,15 @@
       "number": "0.5.4",
       "date": "Dezember 2026",
       "title": "Neues Profil und eine Orbit-Seite",
-      "intro": "Dein Profil dreht sich jetzt um dich: Level, Medaillen und dein Look, den du direkt auf der Karte änderst. Der Wochenorbit hat eine eigene Seite, und die ganze App läuft flüssiger.",
+      "intro": "Dein Profil dreht sich jetzt um dich: Level, Auszeichnungen und dein Look, den du direkt auf der Karte änderst. Der Wochenorbit hat eine eigene Seite, und die ganze App läuft flüssiger.",
       "features": [
         {
           "title": "Profil direkt bearbeiten",
           "text": "Tippe auf «Bearbeiten»: Die Karte bleibt dieselbe, und direkt darauf kannst du Foto, Name, Hintergrund, Ring, Satelliten und Titel ändern. Alles wird sofort anprobiert und mit einem Knopf gespeichert. Neue Sammlungen erscheinen dort von selbst."
+        },
+        {
+          "title": "Alle Auszeichnungen in einem Regal",
+          "text": "Alle Auszeichnungen siehst du jetzt auf einen Blick, nach Gruppen und Farben: die, die du hast, und die, die du fast erreicht hast. Tippe auf eine, um ihre Urkunde mit Siegel zu sehen. Darüber: «Fast geschafft» und deine Sprachen – wie viele Wörter und wie fest sie sitzen."
         },
         {
           "title": "Der Orbit hat eine eigene Seite",

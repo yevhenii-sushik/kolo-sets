@@ -86,6 +86,32 @@
     "title": "Rewards and collections",
     "progress": "{n} of {total} collected"
   },
+  "shelf": {
+    "title": "Awards",
+    "near": "Almost there",
+    "certificate": "Kolo certificate",
+    "awardedTo": "Awarded to {name}",
+    "locked": "Not earned yet",
+    "groups": {
+      "keepsakes": "Keepsakes",
+      "start": "First steps",
+      "orbits": "Orbits",
+      "words": "Words",
+      "training": "Practice",
+      "quiz": "Quizzes",
+      "special": "Special"
+    }
+  },
+  "languages": {
+    "title": "My languages",
+    "legend": {
+      "strong": "Strong",
+      "growing": "Growing",
+      "learning": "Learning",
+      "new": "New"
+    }
+  },
+  "allTime": "All time",
   "stats": {
     "totalWords": "Words",
     "sessions": "Perigee & flashcards",

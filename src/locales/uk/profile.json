@@ -88,6 +88,32 @@
     "title": "Нагороди й колекції",
     "progress": "Зібрано {n} з {total}"
   },
+  "shelf": {
+    "title": "Нагороди",
+    "near": "Майже отримано",
+    "certificate": "Грамота Kolo",
+    "awardedTo": "Вручається: {name}",
+    "locked": "Поки не отримана",
+    "groups": {
+      "keepsakes": "Пам’ятні",
+      "start": "Початок",
+      "orbits": "Орбіти",
+      "words": "Слова",
+      "training": "Тренування",
+      "quiz": "Тести",
+      "special": "Особливі"
+    }
+  },
+  "languages": {
+    "title": "Мої мови",
+    "legend": {
+      "strong": "Міцні",
+      "growing": "Міцніють",
+      "learning": "Вчаться",
+      "new": "Нові"
+    }
+  },
+  "allTime": "За весь час",
   "stats": {
     "totalWords": "Слова",
     "sessions": "Perigee і флеш-картки",

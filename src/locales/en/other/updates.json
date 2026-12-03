@@ -13,11 +13,15 @@
       "number": "0.5.4",
       "date": "December 2026",
       "title": "A new profile and an orbit page",
-      "intro": "Your profile is now about you: level, medals and your look, which you change right on the card. The weekly orbit has its own page, and the whole app moves more smoothly.",
+      "intro": "Your profile is now about you: level, awards and your look, which you change right on the card. The weekly orbit has its own page, and the whole app moves more smoothly.",
       "features": [
         {
           "title": "Edit your profile in place",
           "text": "Tap «Edit»: the card stays the same, and right on it you can change your photo, name, background, ring, satellites and title. Everything is tried on at once and saved with one button. New collections will show up there by themselves."
+        },
+        {
+          "title": "All your awards on one shelf",
+          "text": "Every award is now in view at once, grouped and colour-coded: the ones you have and the ones you're close to. Tap an award to see its certificate with a seal. Above it: «Almost there» and your languages, with how many words you have and how well they've stuck."
         },
         {
           "title": "The orbit has its own page",

@@ -84,6 +84,32 @@
     "title": "Belohnungen und Sammlungen",
     "progress": "{n} von {total} gesammelt"
   },
+  "shelf": {
+    "title": "Auszeichnungen",
+    "near": "Fast geschafft",
+    "certificate": "Kolo-Urkunde",
+    "awardedTo": "Verliehen an {name}",
+    "locked": "Noch nicht erhalten",
+    "groups": {
+      "keepsakes": "Andenken",
+      "start": "Erste Schritte",
+      "orbits": "Orbits",
+      "words": "Wörter",
+      "training": "Üben",
+      "quiz": "Quizze",
+      "special": "Besondere"
+    }
+  },
+  "languages": {
+    "title": "Meine Sprachen",
+    "legend": {
+      "strong": "Sitzen",
+      "growing": "Festigen sich",
+      "learning": "Im Lernen",
+      "new": "Neu"
+    }
+  },
+  "allTime": "Insgesamt",
   "stats": {
     "totalWords": "Wörter",
     "sessions": "Perigee & Karteikarten",

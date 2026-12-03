@@ -85,6 +85,32 @@
     "title": "Récompenses et collections",
     "progress": "{n} sur {total} obtenus"
   },
+  "shelf": {
+    "title": "Distinctions",
+    "near": "Presque là",
+    "certificate": "Diplôme Kolo",
+    "awardedTo": "Décerné à {name}",
+    "locked": "Pas encore obtenue",
+    "groups": {
+      "keepsakes": "Souvenirs",
+      "start": "Premiers pas",
+      "orbits": "Orbites",
+      "words": "Mots",
+      "training": "Pratique",
+      "quiz": "Quiz",
+      "special": "Spéciales"
+    }
+  },
+  "languages": {
+    "title": "Mes langues",
+    "legend": {
+      "strong": "Solides",
+      "growing": "Se consolident",
+      "learning": "En cours",
+      "new": "Nouveaux"
+    }
+  },
+  "allTime": "Au total",
   "stats": {
     "totalWords": "Mots",
     "sessions": "Perigee et cartes mémoire",

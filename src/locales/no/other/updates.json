@@ -13,11 +13,15 @@
       "number": "0.5.4",
       "date": "Desember 2026",
       "title": "Ny profil og en egen orbitside",
-      "intro": "Profilen handler nå om deg: nivå, medaljer og utseendet ditt, som du endrer rett på kortet. Ukeorbiten har fått sin egen side, og hele appen beveger seg mykere.",
+      "intro": "Profilen handler nå om deg: nivå, utmerkelser og utseendet ditt, som du endrer rett på kortet. Ukeorbiten har fått sin egen side, og hele appen beveger seg mykere.",
       "features": [
         {
           "title": "Endre profilen på stedet",
           "text": "Trykk «Endre»: kortet er det samme, og rett på det kan du bytte bilde, navn, bakgrunn, ring, satellitter og tittel. Alt prøves med en gang og lagres med én knapp. Nye samlinger dukker opp der av seg selv."
+        },
+        {
+          "title": "Alle utmerkelser på én hylle",
+          "text": "Alle utmerkelsene vises nå samtidig, gruppert og i farger: de du har, og dem du nesten har nådd. Trykk på en utmerkelse for å se diplomet med segl. Over hylla: «Nesten der» og språkene dine – hvor mange ord du har, og hvor godt de sitter."
         },
         {
           "title": "Orbiten har sin egen side",

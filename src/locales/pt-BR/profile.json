@@ -85,6 +85,32 @@
     "title": "Recompensas e coleções",
     "progress": "{n} de {total} coletados"
   },
+  "shelf": {
+    "title": "Prêmios",
+    "near": "Quase lá",
+    "certificate": "Diploma Kolo",
+    "awardedTo": "Concedido a {name}",
+    "locked": "Ainda não conquistado",
+    "groups": {
+      "keepsakes": "Lembranças",
+      "start": "Primeiros passos",
+      "orbits": "Órbitas",
+      "words": "Palavras",
+      "training": "Prática",
+      "quiz": "Quizzes",
+      "special": "Especiais"
+    }
+  },
+  "languages": {
+    "title": "Meus idiomas",
+    "legend": {
+      "strong": "Firmes",
+      "growing": "Firmando",
+      "learning": "Aprendendo",
+      "new": "Novas"
+    }
+  },
+  "allTime": "Desde o início",
   "stats": {
     "totalWords": "Palavras",
     "sessions": "Perigee e flashcards",

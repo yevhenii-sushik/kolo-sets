@@ -1,25 +1,25 @@
-import { useState, useMemo, useCallback, type ReactNode } from "react";
+import { useState, useMemo, useCallback } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../../contexts/AuthContext";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
 import { UserProfile, Achievement } from "../../types";
-import { ALL_ACHIEVEMENTS, achievementsFor, getAchievement, getAchievementProgress } from "../../utils/achievements";
-import { formatDuration, getWeekStats } from "../../utils/progress";
+import { achievementsFor, getAchievementProgress } from "../../utils/achievements";
+import { formatDuration } from "../../utils/progress";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
-import AchievementCard from "../../components/AchievementCard";
 import { ProfileHeader } from "../../components/profile/ProfileHeader";
+import { MedalShelf, MedalSheet, NearMedals, type ShelfMedal } from "../../components/profile/MedalShelf";
+import { ProfileLanguages } from "../../components/profile/ProfileLanguages";
 import { CapsuleArt } from "../../components/rewards/CapsuleArt";
 import { CapsuleOpenModal } from "../../components/rewards/CapsuleOpenModal";
+import { ItemArt } from "../../components/rewards/ItemArt";
 import { CAPSULE_ITEMS, COLLECTIONS } from "../../../server/core/items";
 import { BETA_MEDAL } from "../../../server/core/loot";
 import { countCards } from "../../../server/core/cards";
 import { medalCount } from "../../progression/medals";
-import { DUR, tween } from "../../design/motion";
+import { closest } from "../../progression/medalShelf";
 import {
-  BookOpen,
-  ChevronDown,
   ChevronRight,
   Clock,
   Flame,
@@ -33,13 +33,13 @@ import {
   Timer,
   User,
 } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Badge, Button, Card, Heading, Loading, Segmented, Skeleton, Text, cx, useReveal } from "../../ui";
+import { Button, Card, Heading, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
 
-const ACHIEVEMENTS_PREVIEW_COUNT = 3;
+const STRIP_SLOTS = 5;
 
-// Профиль (docs/specs/02-progression.md, 08-profile-orbit-motion.md): шапка «кто ты» с правкой вида на месте →
-// строка наград → медали | статистика. Орбита — в шапке приложения и на своей странице /orbit
+// Профиль (docs/specs/02-progression.md, 08-profile-orbit-motion.md): карточка «кто ты» с правкой вида на месте →
+// капсула, если есть → «почти получено» и полка медалей → мои языки, коллекции, цифры за всё время.
+// Орбита — в шапке приложения и на своей странице /orbit.
 // Витрина и @имя спрятаны до соцфункций (docs/specs/06-audit-fixes.md, шаг 15): показывать их некому. Данные остаются
 // в профиле и в usernames/, компонент витрины — components/rewards/Showcase.tsx
 export default function ProfilePage() {
@@ -62,7 +62,6 @@ export default function ProfilePage() {
   const r = t.rewards;
   const orbit = progression?.orbit;
   const legacyFlames: number | null = typeof rawProfile?.legacyFlames === "number" ? rawProfile.legacyFlames : null;
-  const [tab, setTab] = useState<"medals" | "stats">("medals");
   const reveal = useReveal(profileLoading && !rawProfile);
 
   // Приводим сырые данные из контекста к типу UserProfile для компонента
@@ -97,7 +96,6 @@ export default function ProfilePage() {
     };
   }, [rawProfile, user, t.home.guest]);
 
-  const weekStats = useMemo(() => (profile ? getWeekStats(profile.studyHistory) : null), [profile]);
   // Медали за слова и наборы сервер считает по начатым словам (server/core/cards.ts) — прогресс считаем так же,
   // иначе после готового набора полоса «50 слов» полная, а медаль закрыта (docs/specs/06-audit-fixes.md, шаг 1)
   const started = useMemo(() => countCards(collections), [collections]);
@@ -111,40 +109,63 @@ export default function ProfilePage() {
     [profile, started, collections.length, orbit],
   );
 
-  const [achievementsOpen, setAchievementsOpen] = useState(false);
-
-  // Последние разблокированные (achievements хранится в хронологическом
-  // порядке — новые добавляются в конец, поэтому reverse даёт "последние").
-  // Если разблокировано меньше 3 — докручиваем ближайшими к завершению,
-  // чтобы превью никогда не выглядело пустым.
-  const previewAchievements = useMemo<Achievement[]>(() => {
+  // Все медали полки: памятные (бета, огоньки, собранные коллекции), нынешние достижения и прежние, если получены
+  const shelf = useMemo<ShelfMedal[]>(() => {
     if (!profile) return [];
-    const unlocked = [...profile.achievements]
-      .reverse()
-      .map((id) => getAchievement(id))
-      .filter((a): a is Achievement => !!a);
+    const list = t.profile.achievementsList;
+    const keepsakes: ShelfMedal[] = [];
+    if (loot.medals.includes(BETA_MEDAL))
+      keepsakes.push({
+        id: BETA_MEDAL,
+        icon: <FlaskConical size={26} />,
+        name: r.medal.beta.name,
+        description: r.medal.beta.description,
+        unlocked: true,
+        group: "keepsakes",
+      });
+    if (legacyFlames)
+      keepsakes.push({
+        id: "legacy_flames",
+        icon: <Flame size={26} className="fill-accent text-accent" />,
+        name: p.legacyFlames.name,
+        description: p.legacyFlames.description.replace("{days}", plural(locale, legacyFlames, t.shell.streak.days)),
+        unlocked: true,
+        group: "keepsakes",
+      });
+    for (const c of COLLECTIONS.filter((c) => loot.medals.includes(c.medal)))
+      keepsakes.push({
+        id: c.medal,
+        icon: <Medal size={26} />,
+        name: r.medal.name.replace("{name}", r.collections.names[c.id]),
+        description: r.medal.description,
+        unlocked: true,
+        group: "keepsakes",
+      });
+    const achievements = achievementsFor(profile.achievements).map<ShelfMedal>((a) => {
+      const progress = progressOf(a);
+      return {
+        id: a.id,
+        icon: a.icon,
+        name: list[a.id].name,
+        description: list[a.id].description,
+        // Как в карточке достижения: выполненным считаем и по флагу, и по дошедшему до цели прогрессу
+        unlocked: profile.achievements.includes(a.id) || progress.percentage >= 100,
+        progress,
+      };
+    });
+    return [...keepsakes, ...achievements];
+  }, [profile, loot.medals, legacyFlames, progressOf, t, p, r, locale]);
 
-    if (unlocked.length >= ACHIEVEMENTS_PREVIEW_COUNT) {
-      return unlocked.slice(0, ACHIEVEMENTS_PREVIEW_COUNT);
-    }
-
-    const lockedByProgress = ALL_ACHIEVEMENTS.filter((a) => !profile.achievements.includes(a.id))
-      .map((a) => ({
-        a,
-        pct: progressOf(a).percentage,
-      }))
-      .sort((x, y) => y.pct - x.pct)
-      .map((x) => x.a);
-
-    return [...unlocked, ...lockedByProgress].slice(0, ACHIEVEMENTS_PREVIEW_COUNT);
-  }, [profile, progressOf]);
-
-  // Всё, что не попало в превью — раскрывается плавно под ним по клику,
-  // а не переключается свапом всего грида
-  const restAchievements = useMemo(() => {
-    const previewIds = new Set(previewAchievements.map((a) => a.id));
-    return achievementsFor(profile?.achievements ?? []).filter((a) => !previewIds.has(a.id));
-  }, [previewAchievements, profile?.achievements]);
+  const near = useMemo(
+    () =>
+      closest(
+        shelf.filter((m) => m.progress),
+        shelf.filter((m) => m.unlocked).map((m) => m.id),
+        (m) => m.progress!,
+      ).map((x) => x.item),
+    [shelf],
+  );
+  const [medalOpen, setMedalOpen] = useState<ShelfMedal | null>(null);
 
   // Скелетон — только при первом входе с устройства: дальше профиль сразу берётся из копии
   if (profileLoading && !profile)
@@ -189,10 +210,11 @@ export default function ProfilePage() {
     medals: loot.medals,
     legacyFlames,
   });
-  const days = (n: number) => plural(locale, n, t.shell.streak.days);
-  const owned = CAPSULE_ITEMS.filter((i) => loot.inventory[i.id]).length;
+  const ownedItems = CAPSULE_ITEMS.filter((i) => loot.inventory[i.id]);
+  // Полоса коллекций: последние найденные предметы, пустые места — сколько ещё ждёт
+  const stripItems = ownedItems.slice(-STRIP_SLOTS).reverse();
 
-  // grid-cols-1 = minmax(0, 1fr): без него обрезаемый текст (длинный email) растягивает колонку шире экрана
+  // grid-cols-1 = minmax(0, 1fr): без него обрезаемый текст растягивает колонку шире экрана
   return (
     <div className={cx("grid grid-cols-1 gap-4 sm:gap-5", reveal)}>
       <ProfileHeader
@@ -201,7 +223,7 @@ export default function ProfilePage() {
             value: orbit?.streak ?? 0,
             label: plural(locale, orbit?.streak ?? 0, p.orbit.inRow),
           },
-          { value: medals.unlocked, label: p.tabs.medals },
+          { value: medals.unlocked, label: p.shelf.title },
           {
             value: totalCards.toLocaleString(locale),
             label: p.stats.totalWords,
@@ -209,208 +231,88 @@ export default function ProfilePage() {
         ]}
       />
 
-      {/* ── Награды и коллекции: одна строка; сами коллекции и создание предметов — на странице наград ── */}
-      <Card padding="sm" className="flex items-center gap-3 sm:gap-4">
-        <Link to="/rewards" className="flex min-w-0 flex-1 items-center gap-3 rounded-2xl sm:gap-4">
-          {loot.capsules > 0 ? (
-            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-fg">
-              <CapsuleArt size={36} glow />
-            </span>
-          ) : (
-            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent-ink">
-              <Gift size={22} aria-hidden />
-            </span>
-          )}
-          <span className="grid min-w-0">
-            <span className="font-semibold text-fg">{p.rewardsRow.title}</span>
-            <span className="truncate text-sm text-muted">
-              {loot.capsules > 0
-                ? plural(locale, loot.capsules, r.capsules.count)
-                : p.rewardsRow.progress.replace("{n}", String(owned)).replace("{total}", String(CAPSULE_ITEMS.length))}
-            </span>
-          </span>
-          {loot.capsules === 0 && <ChevronRight size={18} className="ml-auto shrink-0 text-faint" aria-hidden />}
-        </Link>
-        {loot.capsules > 0 && (
-          <Button size="sm" iconLeft={<Sparkles size={15} />} onClick={() => setCapsuleOpen(true)}>
-            {r.capsules.open}
-          </Button>
-        )}
-      </Card>
-
-      {/* ── Медали | Статистика ── */}
-      <div className="mt-2 flex items-center justify-between gap-3">
-        <Segmented
-          value={tab}
-          onChange={setTab}
-          label={p.tabs.medals}
-          options={(["medals", "stats"] as const).map((id) => ({
-            id,
-            label: p.tabs[id],
-          }))}
-        />
-        <AnimatePresence initial={false}>
-          {tab === "medals" && (
-            <motion.span key="count" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={tween(DUR.fast)}>
-              <Badge tone="accent" className="tabular-nums">
-                {medals.unlocked} / {medals.total}
-              </Badge>
-            </motion.span>
-          )}
-        </AnimatePresence>
-      </div>
-
-      <AnimatePresence mode="wait" initial={false}>
-        <motion.div
-          key={tab}
-          className="grid grid-cols-1 gap-4 sm:gap-5"
-          initial={{ opacity: 0, y: 6 }}
-          animate={{ opacity: 1, y: 0 }}
-          exit={{ opacity: 0 }}
-          transition={tween(DUR.fast)}
+      {/* ── Капсула ждёт: главный повод зайти в профиль после тренировки ── */}
+      {loot.capsules > 0 && (
+        <button
+          type="button"
+          onClick={() => setCapsuleOpen(true)}
+          className="flex w-full items-center gap-4 rounded-4xl bg-fg p-4 text-left text-on-inverse transition-transform duration-150 ease-out active:scale-[0.99] sm:px-6"
         >
-          {tab === "stats" && (
-            <>
-              {/* «Perigee и флэшкарты» — один счётчик на сервере (stats.flashcardSessions), раунды Блица — свой (gamesPlayed).
-              На телефоне слова — во всю строку, остальные четыре — двумя парами */}
-              <Card padding="lg" className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 lg:grid-cols-5">
-                <Stat icon={<BookOpen size={18} />} value={totalCards} label={p.stats.totalWords} className="max-sm:col-span-2" />
-                <Stat icon={<GalleryVerticalEnd size={18} />} value={profile.stats.flashcardSessions} label={p.stats.sessions} />
-                <Stat icon={<ListChecks size={18} />} value={profile.stats.quizzesTaken} label={p.stats.quizzes} />
-                <Stat icon={<Timer size={18} />} value={profile.stats.gamesPlayed ?? 0} label={p.stats.blitz} />
-                <Stat icon={<Clock size={18} />} value={formatDuration(locale, profile.stats.totalStudyTime)} label={p.stats.inLearning} />
-              </Card>
+          <CapsuleArt size={52} glow />
+          <span className="grid min-w-0 flex-1">
+            <span className="truncate font-display text-xl font-extrabold tabular-nums">{plural(locale, loot.capsules, r.capsules.count)}</span>
+            <span className="truncate text-sm text-on-inverse/70">{r.capsules.open}</span>
+          </span>
+          <span aria-hidden className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-accent text-on-accent">
+            <Sparkles size={20} />
+          </span>
+        </button>
+      )}
 
-              {/* Календарь дней переехал на страницу орбиты (docs/specs/08-profile-orbit-motion.md) */}
-              <Card padding="lg" className="grid content-start gap-4">
+      <div className="grid grid-cols-1 items-start gap-4 sm:gap-5 lg:grid-cols-[3fr_2fr]">
+        <div className="grid grid-cols-1 gap-4 sm:gap-5">
+          <NearMedals items={near} onOpen={setMedalOpen} />
+          <MedalShelf medals={shelf} onOpen={setMedalOpen} />
+        </div>
+
+        <div className="grid grid-cols-1 gap-4 sm:gap-5">
+          <ProfileLanguages />
+
+          {/* ── Коллекции: картинки найденного и сколько ещё ждёт; сами коллекции — на странице наград ── */}
+          <Link to="/rewards" className="group rounded-4xl">
+            <Card padding="lg" className="grid gap-4 transition-colors group-hover:border-faint/40">
+              <span className="flex items-center justify-between gap-3">
                 <Heading size={4} as="h2">
-                  {p.stats.weekTitle}
+                  {r.collections.title}
                 </Heading>
-                {weekStats && (
-                  <dl className="grid divide-y divide-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-                    {[
-                      { label: p.stats.weekSessions, value: weekStats.totalSessions },
-                      { label: p.stats.cardsStudied, value: weekStats.totalCards },
-                      { label: p.stats.studyTime, value: formatDuration(locale, weekStats.totalTime) },
-                    ].map((row) => (
-                      <div
-                        key={row.label}
-                        className="flex items-baseline justify-between gap-4 py-3 first:pt-0 last:pb-0 sm:grid sm:justify-start sm:gap-1 sm:px-5 sm:py-0 sm:first:pl-0"
-                      >
-                        <dt className="text-sm text-muted">{row.label}</dt>
-                        <dd className="font-display text-xl font-extrabold tabular-nums text-fg">{row.value}</dd>
-                      </div>
-                    ))}
-                  </dl>
+                <ChevronRight size={18} className="shrink-0 text-faint" aria-hidden />
+              </span>
+              <span className="grid grid-cols-5 gap-2">
+                {Array.from({ length: STRIP_SLOTS }, (_, i) =>
+                  stripItems[i] ? (
+                    <ItemArt key={stripItems[i].id} id={stripItems[i].id} size={56} className="aspect-square h-auto! w-full!" />
+                  ) : (
+                    <span key={i} aria-hidden className="grid aspect-square place-items-center rounded-2xl border-2 border-dashed border-line text-hint">
+                      <Gift size={18} />
+                    </span>
+                  ),
                 )}
-              </Card>
-            </>
-          )}
+              </span>
+              <span className="text-sm text-muted">
+                {p.rewardsRow.progress.replace("{n}", String(ownedItems.length)).replace("{total}", String(CAPSULE_ITEMS.length))}
+              </span>
+            </Card>
+          </Link>
 
-          {/* ── Медали: памятная за старые огоньки, превью из 3 достижений (последние или ближайшие),
-          остальные плавно раскрываются под ним ── */}
-          {tab === "medals" && (
-            <section className="grid gap-4" aria-label={p.tabs.medals}>
-              {loot.medals.includes(BETA_MEDAL) && (
-                <Card padding="sm" radius="lg" className="flex items-center gap-4 bg-special-soft">
-                  <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface text-special">
-                    <FlaskConical size={24} />
-                  </span>
-                  <div className="grid min-w-0 gap-0.5">
-                    <h3 className="font-semibold leading-snug text-fg">{r.medal.beta.name}</h3>
-                    <p className="text-sm leading-snug text-muted">{r.medal.beta.description}</p>
-                  </div>
-                </Card>
-              )}
-              {legacyFlames && (
-                <Card padding="sm" radius="lg" className="flex items-center gap-4 bg-accent-soft">
-                  <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface">
-                    <Flame size={24} className="fill-accent text-accent" />
-                  </span>
-                  <div className="grid min-w-0 gap-0.5">
-                    <h3 className="font-semibold leading-snug text-fg">{p.legacyFlames.name}</h3>
-                    <p className="text-sm leading-snug text-muted">{p.legacyFlames.description.replace("{days}", days(legacyFlames))}</p>
-                  </div>
-                </Card>
-              )}
-
-              {COLLECTIONS.filter((c) => loot.medals.includes(c.medal)).map((c) => (
-                <Card key={c.medal} padding="sm" radius="lg" className="flex items-center gap-4 bg-accent-soft">
-                  <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface text-accent-ink">
-                    <Medal size={24} />
-                  </span>
-                  <div className="grid min-w-0 gap-0.5">
-                    <h3 className="font-semibold leading-snug text-fg">{r.medal.name.replace("{name}", r.collections.names[c.id])}</h3>
-                    <p className="text-sm leading-snug text-muted">{r.medal.description}</p>
-                  </div>
-                </Card>
+          {/* ── За всё время: короткая строка цифр вместо отдельной вкладки ── */}
+          <Card padding="lg" className="grid content-start gap-4">
+            <Heading size={4} as="h2">
+              {p.allTime}
+            </Heading>
+            <dl className="grid grid-cols-2 gap-x-4 gap-y-4">
+              {[
+                { icon: <GalleryVerticalEnd size={16} />, label: p.stats.sessions, value: profile.stats.flashcardSessions },
+                { icon: <ListChecks size={16} />, label: p.stats.quizzes, value: profile.stats.quizzesTaken },
+                { icon: <Timer size={16} />, label: p.stats.blitz, value: profile.stats.gamesPlayed ?? 0 },
+                { icon: <Clock size={16} />, label: p.stats.inLearning, value: formatDuration(locale, profile.stats.totalStudyTime) },
+              ].map((row) => (
+                <div key={row.label} className="flex flex-col-reverse justify-end gap-1">
+                  <dt className="flex items-center gap-1.5 text-sm text-muted">
+                    <span aria-hidden className="text-faint">
+                      {row.icon}
+                    </span>
+                    {row.label}
+                  </dt>
+                  <dd className="font-display text-2xl font-extrabold tabular-nums text-fg">{row.value}</dd>
+                </div>
               ))}
-
-              <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
-                {previewAchievements.map((achievement) => (
-                  <AchievementCard
-                    key={achievement.id}
-                    achievement={achievement}
-                    isUnlocked={profile.achievements.includes(achievement.id)}
-                    progress={progressOf(achievement)}
-                  />
-                ))}
-              </div>
-
-              <AnimatePresence initial={false}>
-                {achievementsOpen && (
-                  <motion.div
-                    key="rest-achievements"
-                    initial={{ opacity: 0, height: 0 }}
-                    animate={{ opacity: 1, height: "auto" }}
-                    exit={{ opacity: 0, height: 0 }}
-                    transition={{ duration: 0.35, ease: [0.4, 0, 0.2, 1] }}
-                    className="-mt-1 overflow-hidden"
-                  >
-                    <div className="grid gap-3 pt-1 md:grid-cols-2 lg:grid-cols-3">
-                      {restAchievements.map((achievement) => (
-                        <AchievementCard
-                          key={achievement.id}
-                          achievement={achievement}
-                          isUnlocked={profile.achievements.includes(achievement.id)}
-                          progress={progressOf(achievement)}
-                        />
-                      ))}
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
-
-              <Button
-                variant="secondary"
-                fullWidth
-                aria-expanded={achievementsOpen}
-                onClick={() => setAchievementsOpen((o) => !o)}
-                iconRight={
-                  <motion.span animate={{ rotate: achievementsOpen ? 180 : 0 }} transition={{ duration: 0.25 }} className="flex">
-                    <ChevronDown size={16} />
-                  </motion.span>
-                }
-              >
-                {achievementsOpen ? p.showLess : p.showAll.replace("{n}", String(ALL_ACHIEVEMENTS.length))}
-              </Button>
-            </section>
-          )}
-        </motion.div>
-      </AnimatePresence>
-      <CapsuleOpenModal open={capsuleOpen} onClose={() => setCapsuleOpen(false)} />
-    </div>
-  );
-}
-
-function Stat({ icon, value, label, className }: { icon: ReactNode; value: ReactNode; label: string; className?: string }) {
-  return (
-    <div className={cx("grid content-start gap-3", className)}>
-      <span className="grid h-9 w-9 place-items-center rounded-xl bg-inset text-muted">{icon}</span>
-      <div>
-        <p className="font-display text-2xl font-extrabold leading-tight tabular-nums text-fg sm:text-3xl">{value}</p>
-        <p className="mt-1 text-sm text-muted">{label}</p>
+            </dl>
+          </Card>
+        </div>
       </div>
+
+      <MedalSheet medal={medalOpen} owner={profile.displayName} onClose={() => setMedalOpen(null)} />
+      <CapsuleOpenModal open={capsuleOpen} onClose={() => setCapsuleOpen(false)} />
     </div>
   );
 }

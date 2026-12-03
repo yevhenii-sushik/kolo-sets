@@ -86,6 +86,32 @@
     "title": "Belønninger og samlinger",
     "progress": "{n} av {total} samlet"
   },
+  "shelf": {
+    "title": "Utmerkelser",
+    "near": "Nesten der",
+    "certificate": "Kolo-diplom",
+    "awardedTo": "Tildelt {name}",
+    "locked": "Ikke fått ennå",
+    "groups": {
+      "keepsakes": "Minner",
+      "start": "Første steg",
+      "orbits": "Baner",
+      "words": "Ord",
+      "training": "Øving",
+      "quiz": "Quizer",
+      "special": "Spesielle"
+    }
+  },
+  "languages": {
+    "title": "Mine språk",
+    "legend": {
+      "strong": "Sitter",
+      "growing": "Festner seg",
+      "learning": "Læres",
+      "new": "Nye"
+    }
+  },
+  "allTime": "Totalt",
   "stats": {
     "totalWords": "Ord",
     "sessions": "Perigee og flashkort",

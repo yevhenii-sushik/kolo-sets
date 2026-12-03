@@ -13,11 +13,15 @@
       "number": "0.5.4",
       "date": "Dezembro de 2026",
       "title": "Novo perfil e uma página da órbita",
-      "intro": "Seu perfil agora é sobre você: nível, medalhas e o seu visual, que você muda direto no cartão. A órbita da semana ganhou uma página própria, e o app todo se move com mais suavidade.",
+      "intro": "Seu perfil agora é sobre você: nível, prêmios e o seu visual, que você muda direto no cartão. A órbita da semana ganhou uma página própria, e o app todo se move com mais suavidade.",
       "features": [
         {
           "title": "Edite o perfil no lugar",
           "text": "Toque em «Editar»: o cartão continua o mesmo, e nele você pode trocar foto, nome, fundo, anel, satélites e título. Tudo é experimentado na hora e salvo com um botão. Novas coleções vão aparecer ali sozinhas."
+        },
+        {
+          "title": "Todos os prêmios numa estante",
+          "text": "Agora você vê todos os prêmios de uma vez, por grupos e cores: os que já tem e os que estão quase lá. Toque em um para ver o diploma com selo. Acima: «Quase lá» e seus idiomas, com quantas palavras você tem e o quanto estão firmes."
         },
         {
           "title": "A órbita tem página própria",

@@ -13,11 +13,15 @@
       "number": "0.5.4",
       "date": "Décembre 2026",
       "title": "Un nouveau profil et une page de l’orbite",
-      "intro": "Ton profil parle maintenant de toi : niveau, médailles et ton apparence, que tu modifies directement sur la carte. L’orbite de la semaine a sa propre page, et toute l’appli bouge plus en douceur.",
+      "intro": "Ton profil parle maintenant de toi : niveau, distinctions et ton apparence, que tu modifies directement sur la carte. L’orbite de la semaine a sa propre page, et toute l’appli bouge plus en douceur.",
       "features": [
         {
           "title": "Modifie ton profil sur place",
           "text": "Touche « Modifier » : la carte reste la même, et tu peux y changer ta photo, ton nom, le fond, l’anneau, les satellites et le titre. Tout s’essaie aussitôt et s’enregistre d’un seul bouton. Les nouvelles collections y apparaîtront d’elles-mêmes."
+        },
+        {
+          "title": "Toutes tes distinctions sur une étagère",
+          "text": "Toutes les distinctions sont maintenant visibles d’un coup, par groupes et par couleurs : celles que tu as et celles que tu as presque. Touche-en une pour voir son diplôme avec un sceau. Au-dessus : «Presque là» et tes langues, avec le nombre de mots et leur solidité."
         },
         {
           "title": "L’orbite a sa page",
