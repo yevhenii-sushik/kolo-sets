@@ -10,7 +10,7 @@ import { plural } from "../../utils/plural";
 import { playSound } from "../../utils/sounds";
 import ConfirmDialog from "../../components/ConfirmDialog";
 import Toast from "../../components/ui/Toast";
-import { Badge, Button, Card, Heading, Loading, Skeleton, Text, cx } from "../../ui";
+import { Badge, Button, Card, Heading, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
 import { buyShield, craftItem, equipItem, saveSatellites } from "../../api/progress";
 import { CapsuleArt } from "../../components/rewards/CapsuleArt";
 import { CapsuleOpenModal } from "../../components/rewards/CapsuleOpenModal";
@@ -30,6 +30,7 @@ export default function RewardsPage() {
   const [opening, setOpening] = useState(false);
   const [oddsOpen, setOddsOpen] = useState(false);
   const [busy, setBusy] = useState<string | null>(null);
+  const reveal = useReveal(!profile && profileLoading);
 
   const shields = progression?.orbit.shields ?? 0;
   const name = (id: string) => r.items[id as keyof typeof r.items];
@@ -120,7 +121,7 @@ export default function RewardsPage() {
 
   // grid-cols-1 = minmax(0, 1fr): длинные названия не растягивают колонку шире экрана
   return (
-    <div className="grid grid-cols-1 gap-4 sm:gap-5">
+    <div className={cx("grid grid-cols-1 gap-4 sm:gap-5", reveal)}>
       {header}
 
       <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-[3fr_2fr]">
@@ -255,7 +256,7 @@ export default function RewardsPage() {
               )}
             </div>
             <div className="h-1.5 overflow-hidden rounded-full bg-track">
-              <div className="h-full rounded-full bg-accent transition-[width] duration-700" style={{ width: `${(owned / items.length) * 100}%` }} />
+              <div className="h-full rounded-full bg-accent transition-[width] duration-500" style={{ width: `${(owned / items.length) * 100}%` }} />
             </div>
             {c.kind === "satellite" && owned > 0 && (
               <p className="-mt-2 text-sm text-muted">

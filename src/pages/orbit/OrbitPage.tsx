@@ -13,7 +13,7 @@ import { OrbitRing } from "../../components/progress/OrbitRing";
 import { RepairLine, Shields, WeekDays, WeekStatus } from "../../components/progress/WeekOrbit";
 import { OrbitGoalModal } from "../../components/progress/OrbitGoalModal";
 import { openOrbitShare } from "../../components/progress/ShareOrbitModal";
-import { Button, Card, Heading, Loading, Skeleton, Text, cx } from "../../ui";
+import { Button, Card, Heading, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
 
 // Страница орбиты (docs/specs/08-profile-orbit-motion.md → «Страница орбиты»): эта неделя крупно, итоги серии,
 // календарь орбит по неделям и календарь дней. Открывается из окошка орбиты в шапке и из профиля; вкладки в меню нет
@@ -26,6 +26,7 @@ export default function OrbitPage() {
   const { progression, profile, profileLoading } = useData();
   const [goalOpen, setGoalOpen] = useState(false);
   const orbit = progression?.orbit;
+  const reveal = useReveal(!orbit);
   const history = useMemo(() => (Array.isArray(profile?.studyHistory) ? profile.studyHistory : []), [profile?.studyHistory]);
 
   const weeks = useMemo(
@@ -69,7 +70,7 @@ export default function OrbitPage() {
   const daysOf = o.daysOf.replace("{done}", String(Math.min(orbit.days.length, orbit.goal))).replace("{goal}", String(orbit.goal));
 
   return (
-    <div className="grid grid-cols-1 gap-4 sm:gap-5">
+    <div className={cx("grid grid-cols-1 gap-4 sm:gap-5", reveal)}>
       {header}
 
       {/* ── Эта неделя ── */}

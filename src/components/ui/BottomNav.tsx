@@ -2,6 +2,8 @@ import { NavLink } from "react-router-dom";
 import { navItems } from "../../navigation";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
+import { motion } from "framer-motion";
+import { PILL_SPRING } from "../../design/motion";
 import { cx } from "../../ui";
 
 // Нижняя навигация на телефоне
@@ -23,8 +25,10 @@ export default function BottomNav() {
         >
           {({ isActive }) => (
             <>
-              <span className={cx("relative rounded-xl px-3 py-1.5 transition-colors", isActive && "bg-accent-soft")}>
-                <Icon size={22} strokeWidth={isActive ? 2.4 : 2} />
+              <span className="relative rounded-xl px-3 py-1.5">
+                {/* Подсветка переезжает к новой вкладке, а не перескакивает */}
+                {isActive && <motion.span layoutId="bottom-nav-pill" transition={PILL_SPRING} aria-hidden className="absolute inset-0 rounded-xl bg-accent-soft" />}
+                <Icon size={22} strokeWidth={isActive ? 2.4 : 2} className="relative" />
                 {to === "/profile" && loot.capsules > 0 && (
                   <span aria-hidden className="absolute right-2 top-1 h-2.5 w-2.5 rounded-full border-2 border-bg bg-accent" />
                 )}

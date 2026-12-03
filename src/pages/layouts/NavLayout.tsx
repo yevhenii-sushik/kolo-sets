@@ -1,9 +1,10 @@
 import { Suspense } from "react";
 import { ArrowLeft } from "lucide-react";
-import { Outlet, useNavigate, Link } from "react-router-dom";
+import { useNavigate, Link } from "react-router-dom";
 import { IconButton } from "../../ui";
 import { useI18n } from "../../contexts/I18nContext";
 import PageLoading from "../../components/ui/PageLoading";
+import { AnimatedOutlet } from "../../components/ui/PageTransition";
 
 // Макет внутренних страниц (набор, настройки, поддержка, обновления…): кнопка «назад» и короткий подвал
 export default function NavLayout() {
@@ -24,7 +25,7 @@ export default function NavLayout() {
       <main className="mx-auto max-w-5xl px-5 pb-16 pt-24 sm:px-6 lg:px-8">
         {/* Своя граница: кнопка «назад» остаётся на месте, пока грузится код страницы */}
         <Suspense fallback={<PageLoading />}>
-          <Outlet />
+          <AnimatedOutlet />
         </Suspense>
       </main>
 

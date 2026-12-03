@@ -1,4 +1,4 @@
-import { ReactNode, useEffect, useState } from "react";
+import { useRef, ReactNode, useEffect, useState } from "react";
 import { Spinner } from "./Spinner";
 import { cx } from "./cx";
 
@@ -47,6 +47,14 @@ export function Skeleton({
 // индикатор виден только после delay. Место под скелетоном занято с первого кадра — когда
 // содержимое придёт, страница не прыгнет. Без children — спиннер по центру.
 // Пульсация — только если пользователь не просил уменьшить движение (motion-safe)
+// Содержимое после скелетона проявляется, а не выскакивает (docs/specs/08-profile-orbit-motion.md → «Плавность»).
+// Класс — только если на этом экране был скелетон: обычный переход и так проявляет страницу целиком
+export function useReveal(loading: boolean): string | undefined {
+  const was = useRef(loading);
+  if (loading) was.current = true;
+  return !loading && was.current ? "animate-fade-in" : undefined;
+}
+
 export function Loading({
   label,
   delay = LOADING_DELAY,

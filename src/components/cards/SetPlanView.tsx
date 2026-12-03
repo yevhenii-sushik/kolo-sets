@@ -26,7 +26,7 @@ export function SetPlanBar({ plan, thin = false, className }: { plan: SetPlan; t
   return (
     <div className={cx("flex overflow-hidden rounded-full bg-track", thin ? "h-1.5" : "h-2", className)} aria-hidden>
       {SEGMENTS.slice(0, 3).map((s) => (
-        <div key={s.key} className={cx("h-full transition-[width] duration-700", s.bar)} style={{ width: share(plan[s.key]) }} />
+        <div key={s.key} className={cx("h-full transition-[width] duration-500", s.bar)} style={{ width: share(plan[s.key]) }} />
       ))}
     </div>
   );

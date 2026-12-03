@@ -16,7 +16,7 @@ import { localDateKey } from "../../utils/progress";
 import { medalCount } from "../../progression/medals";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural, type PluralForms } from "../../utils/plural";
-import { ButtonLink, Card, Heading, IconButton, Loading, Skeleton, Text, cx } from "../../ui";
+import { ButtonLink, Card, Heading, IconButton, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
 import { OrbitRing } from "../../components/progress/OrbitRing";
 import { OrbitScene, type SceneKind } from "../../components/scenes/OrbitScene";
 import { pickNudge } from "../../motivation/nudge";
@@ -42,6 +42,7 @@ export default function HomePage() {
   // перескочила бы на «12 слов к повторению». Обычно наборы уже есть в кэше устройства и
   // скелетона не видно; он нужен при первом входе с устройства и пока наборов ещё нет
   const loading = !contentReady;
+  const reveal = useReveal(loading);
 
   // ── Что делать сейчас ──
   // Новые слова ещё не тренировались — они не «к повторению», но и «всё повторено» про них говорить нельзя
@@ -157,7 +158,7 @@ export default function HomePage() {
       {loading ? (
         <HomeSkeleton label={t.loading} />
       ) : (
-      <>
+      <div className={cx("grid gap-4 sm:gap-5", reveal)}>
       {firstSteps.mode !== "hidden" ? (
         <FirstSteps model={firstSteps} />
       ) : (
@@ -234,7 +235,7 @@ export default function HomePage() {
             <motion.div
               initial={{ width: 0 }}
               animate={{ width: `${milestonePct}%` }}
-              transition={{ duration: 0.8, ease: "easeOut" }}
+              transition={{ duration: 0.5, ease: "easeOut" }}
               className="h-full rounded-full bg-info"
             />
           </div>
@@ -252,7 +253,7 @@ export default function HomePage() {
         </Card>
       </div>
 
-      </>
+      </div>
       )}
 
       {/* ── Игра дня и совет — оба пока выключены (config/features.ts) ── */}

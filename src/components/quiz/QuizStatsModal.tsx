@@ -166,8 +166,8 @@ export default function QuizStatsModal({ isOpen, practice, total, correct, durat
               <span className="font-semibold tabular-nums text-fg">{qs.setCount.replace("{n}", String(set.right)).replace("{total}", String(set.total))}</span>
             </div>
             <div className="flex h-2 overflow-hidden rounded-full bg-track">
-              <div className="h-full bg-success transition-[width] duration-700" style={{ width: share(set.right) }} />
-              <div className="h-full bg-danger transition-[width] duration-700" style={{ width: share(set.wrong) }} />
+              <div className="h-full bg-success transition-[width] duration-500" style={{ width: share(set.right) }} />
+              <div className="h-full bg-danger transition-[width] duration-500" style={{ width: share(set.wrong) }} />
             </div>
             <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
               <span className="flex items-center gap-1.5">

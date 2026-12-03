@@ -80,6 +80,22 @@
       transform: rotate(360deg);
     }
   }
+  /* Появление страницы и блока (src/design/motion.ts → DUR.base, EASE). Только прозрачность и сдвиг — их тянут и
+     слабые телефоны. backwards, а не both: после конца на элементе не остаётся transform, иначе он стал бы
+     опорой для position: fixed внутри страницы (окна, плавающие кнопки) */
+  --animate-page-in: page-in 0.22s cubic-bezier(0.2, 0, 0, 1) backwards;
+  --animate-fade-in: fade-in 0.22s cubic-bezier(0.2, 0, 0, 1) backwards;
+  @keyframes page-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
 
   /* Тени: мягкие, с оттенком ночного синего */
   --shadow-xs: 0 1px 2px rgb(16 20 38 / 0.05);
@@ -122,4 +138,11 @@
   --color-info-soft: #12203B;
   --color-special: #A78BFA;
   --color-special-soft: #1F1734;
+}
+
+/* «Уменьшить движение»: страницы и блоки только проявляются, без сдвига */
+@media (prefers-reduced-motion: reduce) {
+  .animate-page-in {
+    animation-name: fade-in;
+  }
 }

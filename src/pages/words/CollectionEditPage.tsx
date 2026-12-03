@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, useRef } from "react";
+import { DUR, tween } from "../../design/motion";
 import { useParams, useNavigate, useSearchParams } from "react-router-dom";
 import { motion, AnimatePresence, useScroll, useTransform, useMotionValueEvent } from "framer-motion";
 import { Card, Collection } from "../../types";
@@ -26,10 +27,11 @@ import { setPlan } from "../../perigee/setPlan";
 import ReportMistakeModal, { type ReportTarget } from "../../components/presets/ReportMistakeModal";
 import Toast from "../../components/ui/Toast";
 
+// Короткое появление по шкале движения (src/design/motion.ts): страница и так проявляется при переходе
 const fadeUp = (delay = 0) => ({
-  initial: { opacity: 0, y: 20 },
+  initial: { opacity: 0, y: 6 },
   animate: { opacity: 1, y: 0 },
-  transition: { delay, duration: 0.4, ease: "easeOut" as const },
+  transition: { delay, ...tween(DUR.base) },
 });
 
 export default function CollectionEditPage() {
@@ -390,7 +392,7 @@ export default function CollectionEditPage() {
         ) : (
           <div className="grid gap-3">
             {collection.cards.map((card: Card, i: number) => (
-              <motion.div key={card.id} {...fadeUp(Math.min(i, 10) * 0.03)}>
+              <motion.div key={card.id} {...fadeUp(Math.min(i, 8) * 0.02)}>
                 <CardListItem
                   card={card}
                   highlighted={card.id === highlightId}

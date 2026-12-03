@@ -1,4 +1,6 @@
 import { lazy, Suspense, useEffect } from "react";
+import { MotionConfig } from "framer-motion";
+import { ScrollRestorer } from "./components/ui/PageTransition";
 import { BrowserRouter, Routes, Route, Navigate, useParams, useLocation } from "react-router-dom";
 import { AuthProvider, useAuth } from "./contexts/AuthContext";
 import { I18nProvider, useI18n } from "./contexts/I18nContext";
@@ -119,6 +121,9 @@ function UpdateOnNavigate() {
 function AppContent() {
   return (
     <ErrorBoundary>
+    {/* «Уменьшить движение» в системе — анимации framer-motion без сдвигов и пружин, только прозрачность */}
+    <MotionConfig reducedMotion="user">
+    <ScrollRestorer />
     <UpdateOnNavigate />
     <PushSync />
     <AchievementUnlockBanner />
@@ -257,6 +262,7 @@ function AppContent() {
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
     </Suspense>
+    </MotionConfig>
     </ErrorBoundary>
   );
 }

@@ -138,7 +138,7 @@ export function FirstSteps({ model }: { model: FirstStepsModel }) {
 
       <div className="flex items-center gap-3">
         <div className="h-2 flex-1 overflow-hidden rounded-full bg-track">
-          <div className="h-full rounded-full bg-accent transition-[width] duration-700" style={{ width: `${(doneCount / steps.length) * 100}%` }} />
+          <div className="h-full rounded-full bg-accent transition-[width] duration-500" style={{ width: `${(doneCount / steps.length) * 100}%` }} />
         </div>
         <span className="text-sm font-semibold tabular-nums text-muted">
           {f.progress.replace("{n}", String(doneCount)).replace("{total}", String(steps.length))}

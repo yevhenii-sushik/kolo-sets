@@ -49,7 +49,7 @@ export default function AchievementCard({ achievement, isUnlocked, progress }: A
           <div className="mt-2 flex items-center gap-3">
             <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-track">
               <div
-                className="h-full rounded-full bg-accent transition-[width] duration-700 ease-out"
+                className="h-full rounded-full bg-accent transition-[width] duration-500 ease-out"
                 style={{ width: `${progress.percentage}%` }}
               />
             </div>

@@ -80,7 +80,7 @@ export default function FlashcardStatsModal({ isOpen, stats, hard, onClose, onAg
       <div className="grid gap-3">
         <div className="flex h-2.5 overflow-hidden rounded-full bg-track">
           {breakdown.map((b) => (
-            <div key={b.label} className={cx("h-full transition-[width] duration-700", b.bar)} style={{ width: `${pct(b.value)}%` }} />
+            <div key={b.label} className={cx("h-full transition-[width] duration-500", b.bar)} style={{ width: `${pct(b.value)}%` }} />
           ))}
         </div>
         <ul className="grid grid-cols-2 gap-x-4 gap-y-1.5 text-sm">

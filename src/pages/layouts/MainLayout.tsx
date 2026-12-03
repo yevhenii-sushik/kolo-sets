@@ -1,7 +1,7 @@
 import Sidebar from "../../components/ui/Sidebar";
 import { IconButton, Logo, cx } from "../../ui";
 import BottomNav from "../../components/ui/BottomNav";
-import { Outlet, Link, Navigate, useLocation, useNavigate } from "react-router-dom";
+import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { Menu, ChevronRight, Share2 } from "lucide-react";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { useI18n } from "../../contexts/I18nContext";
@@ -22,6 +22,7 @@ import { WeekCard } from "../../components/progress/WeekOrbit";
 import { openOrbitShare } from "../../components/progress/ShareOrbitModal";
 import { OrbitGoalModal } from "../../components/progress/OrbitGoalModal";
 import PageLoading from "../../components/ui/PageLoading";
+import { AnimatedOutlet } from "../../components/ui/PageTransition";
 import { prefetchAppPages } from "../lazyPages";
 import { localDateKey } from "../../utils/progress";
 
@@ -179,7 +180,7 @@ export default function MainLayout() {
           <LegalUpdateBanner />
           {/* Своя граница: шапка и меню не пропадают, пока грузится код вкладки */}
           <Suspense fallback={<PageLoading />}>
-            <Outlet />
+            <AnimatedOutlet />
           </Suspense>
         </main>
       </div>

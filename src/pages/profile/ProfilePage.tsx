@@ -34,7 +34,7 @@ import {
   User,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Badge, Button, Card, Heading, Loading, Segmented, Skeleton, Text, cx } from "../../ui";
+import { Badge, Button, Card, Heading, Loading, Segmented, Skeleton, Text, cx, useReveal } from "../../ui";
 
 const ACHIEVEMENTS_PREVIEW_COUNT = 3;
 
@@ -63,6 +63,7 @@ export default function ProfilePage() {
   const orbit = progression?.orbit;
   const legacyFlames: number | null = typeof rawProfile?.legacyFlames === "number" ? rawProfile.legacyFlames : null;
   const [tab, setTab] = useState<"medals" | "stats">("medals");
+  const reveal = useReveal(profileLoading && !rawProfile);
 
   // Приводим сырые данные из контекста к типу UserProfile для компонента
   const profile = useMemo<UserProfile | null>(() => {
@@ -193,7 +194,7 @@ export default function ProfilePage() {
 
   // grid-cols-1 = minmax(0, 1fr): без него обрезаемый текст (длинный email) растягивает колонку шире экрана
   return (
-    <div className="grid grid-cols-1 gap-4 sm:gap-5">
+    <div className={cx("grid grid-cols-1 gap-4 sm:gap-5", reveal)}>
       <ProfileHeader
         stats={[
           {

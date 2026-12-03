@@ -16,7 +16,7 @@ import {
   Search,
   X,
 } from "lucide-react";
-import { Badge, Button, Card, Field, Heading, IconButton, Input, Loading, Modal, Skeleton, Text, cx } from "../../ui";
+import { Badge, Button, Card, Field, Heading, IconButton, Input, Loading, Modal, Skeleton, Text, cx, useReveal } from "../../ui";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
 import { courseName } from "../../courses/languages";
@@ -631,6 +631,7 @@ export default function WordsPage() {
   );
 
   // Искать есть в чём — только когда в курсе есть слова; среди наборов Kolo поиска нет
+  const reveal = useReveal(!contentReady);
   const canSearch = tab === "my" && contentReady && collections.some((c) => c.cards.length > 0);
   const searching = canSearch && query.trim().length > 0;
   const search = useMemo(() => (searching ? searchCards(collections, query) : null), [searching, collections, query]);
@@ -820,7 +821,7 @@ export default function WordsPage() {
         ) : search ? (
           <WordSearchResults query={query} results={search.results} total={search.total} />
         ) : (
-          <>
+          <div className={reveal}>
             {collections.length === 0 && folders.length === 0 ? (
               <Card tone="inset" padding="lg" className="grid justify-items-center gap-4 py-10 text-center">
                 {/* Пустая орбита со спутником-«плюсом»: курс ждёт первых слов (docs/roadmap.md, «Живой Kolo») */}
@@ -915,7 +916,7 @@ export default function WordsPage() {
                 {dragOverlay}
               </DndContext>
             )}
-          </>
+          </div>
         )}
       </div>
 

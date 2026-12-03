@@ -2,6 +2,8 @@ import { NavLink } from 'react-router-dom';
 import { navItems } from '../../navigation';
 import { useI18n } from '../../contexts/I18nContext';
 import { useData } from '../../contexts/DataContext';
+import { motion } from 'framer-motion';
+import { PILL_SPRING } from '../../design/motion';
 import { cx } from '../../ui';
 
 // Боковое меню на широких экранах: свёрнутое — только иконки
@@ -32,11 +34,15 @@ export default function Sidebar({ open }: { open: boolean }) {
                 title={open ? undefined : label}
                 className={({ isActive }) =>
                   cx(
-                    'flex items-center gap-3.5 rounded-2xl px-3 py-2.5 text-sm transition-colors',
-                    isActive ? 'bg-accent-soft font-semibold text-accent-ink' : 'font-medium text-muted hover:bg-inset hover:text-fg',
+                    'relative flex items-center gap-3.5 rounded-2xl px-3 py-2.5 text-sm transition-colors',
+                    isActive ? 'font-semibold text-accent-ink' : 'font-medium text-muted hover:bg-inset hover:text-fg',
                   )
                 }
               >
+                {({ isActive }) => (
+                  <>
+                {/* Подсветка переезжает к новой вкладке, а не перескакивает */}
+                {isActive && <motion.span layoutId="sidebar-pill" transition={PILL_SPRING} aria-hidden className="absolute inset-0 rounded-2xl bg-accent-soft" />}
                 <span className="relative shrink-0">
                   <Icon size={22} />
                   {to === '/profile' && loot.capsules > 0 && (
@@ -46,12 +52,14 @@ export default function Sidebar({ open }: { open: boolean }) {
                 {/* Подпись плавно исчезает, когда меню свёрнуто */}
                 <span
                   className={cx(
-                    'whitespace-nowrap overflow-hidden transition-all duration-300',
+                    'relative whitespace-nowrap overflow-hidden transition-all duration-300',
                     open ? 'opacity-100 w-auto' : 'opacity-0 w-0',
                   )}
                 >
                   {label}
                 </span>
+                  </>
+                )}
               </NavLink>
             );
           })}
