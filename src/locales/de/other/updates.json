@@ -12,9 +12,21 @@
     {
       "number": "0.5.4",
       "date": "Dezember 2026",
-      "title": "Ein Profil fürs Lernen",
-      "intro": "Dein Profil zeigt jetzt, was beim Lernen hilft: Level, Wochen-Orbit, Sammlungen und Medaillen. Und die Belohnungsseite zeigt, wofür es sie gibt.",
+      "title": "Neues Profil und eine Orbit-Seite",
+      "intro": "Dein Profil dreht sich jetzt um dich: Level, Medaillen und dein Look, den du direkt auf der Karte änderst. Der Wochenorbit hat eine eigene Seite, und die ganze App läuft flüssiger.",
       "features": [
+        {
+          "title": "Profil direkt bearbeiten",
+          "text": "Tippe auf «Bearbeiten»: Die Karte bleibt dieselbe, und direkt darauf kannst du Foto, Name, Hintergrund, Ring, Satelliten und Titel ändern. Alles wird sofort anprobiert und mit einem Knopf gespeichert. Neue Sammlungen erscheinen dort von selbst."
+        },
+        {
+          "title": "Der Orbit hat eine eigene Seite",
+          "text": "Die Orbit-Karte oben führt zu einer Seite mit Woche, Serie und Schilden. Der Orbit-Kalender zeigt jede Woche als Ring: ob sie geschlossen wurde und ob ein Schild sie gerettet hat. Auch der Kalender der Lerntage ist dort."
+        },
+        {
+          "title": "Flüssiger",
+          "text": "Seiten wechseln sanft, die Markierung des Tabs gleitet zum neuen, und «Zurück» bringt dich an dieselbe Stelle der Seite."
+        },
         {
           "title": "Vitrine und @Nutzername sind vorerst ausgeblendet",
           "text": "Es gab niemanden, dem man sie zeigen konnte: Kolo hat noch keine Freunde und keine gemeinsamen Ranglisten. Vitrine und Nutzername bleiben gespeichert und kommen mit den Freunden zurück."
@@ -26,8 +38,7 @@
       ],
       "fixes": [
         "Ohne Namen steht in Profil und Einstellungen «Gast», wie auf der Startseite, statt eines Systemnamens wie user_4f8k2.",
-        "Bei der Kurswahl stehen Sprachen, die der Browser nicht benennen kann, nicht mehr in einer fremden Sprache oder als Code da.",
-        "Auf schmalen Bildschirmen ragt die Überschrift «Sammlungen» im Profil nicht mehr aus der Karte."
+        "Bei der Kurswahl stehen Sprachen, die der Browser nicht benennen kann, nicht mehr in einer fremden Sprache oder als Code da."
       ]
     },
     {

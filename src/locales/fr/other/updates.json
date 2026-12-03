@@ -12,9 +12,21 @@
     {
       "number": "0.5.4",
       "date": "Décembre 2026",
-      "title": "Un profil tourné vers l'apprentissage",
-      "intro": "Ton profil montre maintenant ce qui t'aide à apprendre : niveau, orbite de la semaine, collections et médailles. Et la page des récompenses explique d'où elles viennent.",
+      "title": "Un nouveau profil et une page de l’orbite",
+      "intro": "Ton profil parle maintenant de toi : niveau, médailles et ton apparence, que tu modifies directement sur la carte. L’orbite de la semaine a sa propre page, et toute l’appli bouge plus en douceur.",
       "features": [
+        {
+          "title": "Modifie ton profil sur place",
+          "text": "Touche « Modifier » : la carte reste la même, et tu peux y changer ta photo, ton nom, le fond, l’anneau, les satellites et le titre. Tout s’essaie aussitôt et s’enregistre d’un seul bouton. Les nouvelles collections y apparaîtront d’elles-mêmes."
+        },
+        {
+          "title": "L’orbite a sa page",
+          "text": "La carte de l’orbite en haut mène à une page avec ta semaine, ta série et tes boucliers. Le calendrier des orbites montre chaque semaine sous forme d’anneau : bouclée ou non, sauvée ou non par un bouclier. Le calendrier des jours d’entraînement y est aussi."
+        },
+        {
+          "title": "Plus fluide",
+          "text": "Les pages changent en douceur, la surbrillance de l’onglet glisse vers le nouveau, et « Retour » te ramène au même endroit de la page."
+        },
         {
           "title": "La vitrine et le @pseudo sont masqués pour l'instant",
           "text": "Il n'y avait personne à qui les montrer : Kolo n'a pas encore d'amis ni de classements partagés. Ta vitrine et ton pseudo sont conservés et reviendront avec les amis."
@@ -26,8 +38,7 @@
       ],
       "fixes": [
         "Sans nom, le profil et les réglages affichent « Invité », comme l'accueil, au lieu d'un nom technique comme user_4f8k2.",
-        "Au choix du cours, les langues que le navigateur ne sait pas nommer ne s'affichent plus dans une autre langue ni sous forme de code.",
-        "Sur les écrans étroits, le titre « Collections » du profil ne déborde plus de sa carte."
+        "Au choix du cours, les langues que le navigateur ne sait pas nommer ne s'affichent plus dans une autre langue ni sous forme de code."
       ]
     },
     {

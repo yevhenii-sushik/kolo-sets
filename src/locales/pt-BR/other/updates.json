@@ -12,9 +12,21 @@
     {
       "number": "0.5.4",
       "date": "Dezembro de 2026",
-      "title": "Um perfil para aprender",
-      "intro": "Seu perfil agora mostra o que ajuda você a aprender: nível, órbita semanal, coleções e medalhas. E a página de recompensas mostra por que elas chegam.",
+      "title": "Novo perfil e uma página da órbita",
+      "intro": "Seu perfil agora é sobre você: nível, medalhas e o seu visual, que você muda direto no cartão. A órbita da semana ganhou uma página própria, e o app todo se move com mais suavidade.",
       "features": [
+        {
+          "title": "Edite o perfil no lugar",
+          "text": "Toque em «Editar»: o cartão continua o mesmo, e nele você pode trocar foto, nome, fundo, anel, satélites e título. Tudo é experimentado na hora e salvo com um botão. Novas coleções vão aparecer ali sozinhas."
+        },
+        {
+          "title": "A órbita tem página própria",
+          "text": "O cartão da órbita no topo leva a uma página com a semana, a sequência e os escudos. O calendário de órbitas mostra cada semana como um anel: se fechou e se um escudo a salvou. O calendário de dias de prática também está lá."
+        },
+        {
+          "title": "Mais fluido",
+          "text": "As páginas mudam com suavidade, o destaque da aba desliza até a nova, e «Voltar» leva você ao mesmo ponto da página."
+        },
         {
           "title": "A vitrine e o @usuário estão ocultos por enquanto",
           "text": "Não havia para quem mostrar: o Kolo ainda não tem amigos nem rankings compartilhados. Sua vitrine e seu nome de usuário ficam salvos e voltam junto com os amigos."
@@ -26,8 +38,7 @@
       ],
       "fixes": [
         "Sem nome, o perfil e as configurações mostram «Visitante», como o Início, em vez de um nome interno como user_4f8k2.",
-        "Ao escolher um curso, idiomas que o navegador não sabe nomear não aparecem mais em outro idioma nem como código.",
-        "Em telas estreitas, o título «Coleções» no perfil não sai mais do cartão."
+        "Ao escolher um curso, idiomas que o navegador não sabe nomear não aparecem mais em outro idioma nem como código."
       ]
     },
     {

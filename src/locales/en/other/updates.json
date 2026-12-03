@@ -12,9 +12,21 @@
     {
       "number": "0.5.4",
       "date": "December 2026",
-      "title": "A profile about learning",
-      "intro": "Your profile now shows what helps you learn: level, weekly orbit, collections and medals. And the rewards page shows what they come for.",
+      "title": "A new profile and an orbit page",
+      "intro": "Your profile is now about you: level, medals and your look, which you change right on the card. The weekly orbit has its own page, and the whole app moves more smoothly.",
       "features": [
+        {
+          "title": "Edit your profile in place",
+          "text": "Tap «Edit»: the card stays the same, and right on it you can change your photo, name, background, ring, satellites and title. Everything is tried on at once and saved with one button. New collections will show up there by themselves."
+        },
+        {
+          "title": "The orbit has its own page",
+          "text": "The orbit card in the header leads to a page with your week, streak and shields. The orbit calendar shows each week as a ring: whether it closed and whether a shield saved it. The practice-days calendar is there too."
+        },
+        {
+          "title": "Smoother",
+          "text": "Pages change softly, the tab highlight slides to the new tab, and «Back» returns you to the same spot on the page."
+        },
         {
           "title": "Showcase and @username are hidden for now",
           "text": "There was no one to show them to: Kolo has no friends or shared rankings yet. Your showcase and username are saved and will come back together with friends."
@@ -26,8 +38,7 @@
       ],
       "fixes": [
         "Without a name, the profile and settings say «Guest», like Home, instead of a system name such as user_4f8k2.",
-        "When you pick a course, languages the browser cannot name are no longer labelled in another language or by a code.",
-        "On narrow screens, the «Collections» heading in the profile no longer spills out of its card."
+        "When you pick a course, languages the browser cannot name are no longer labelled in another language or by a code."
       ]
     },
     {

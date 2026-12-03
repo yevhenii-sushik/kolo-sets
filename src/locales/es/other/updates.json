@@ -12,9 +12,21 @@
     {
       "number": "0.5.4",
       "date": "Diciembre de 2026",
-      "title": "Un perfil para aprender",
-      "intro": "Tu perfil muestra ahora lo que te ayuda a aprender: nivel, órbita semanal, colecciones y medallas. Y la página de recompensas explica por qué llegan.",
+      "title": "Un perfil nuevo y una página de la órbita",
+      "intro": "Tu perfil ahora va de ti: nivel, medallas y tu aspecto, que cambias en la misma tarjeta. La órbita semanal tiene su propia página y toda la app se mueve con más suavidad.",
       "features": [
+        {
+          "title": "Edita tu perfil en el sitio",
+          "text": "Toca «Editar»: la tarjeta sigue igual y en ella puedes cambiar la foto, el nombre, el fondo, el anillo, los satélites y el título. Todo se prueba al instante y se guarda con un botón. Las colecciones nuevas aparecerán ahí solas."
+        },
+        {
+          "title": "La órbita tiene su página",
+          "text": "La tarjeta de la órbita en la cabecera lleva a una página con la semana, la racha y los escudos. El calendario de órbitas muestra cada semana como un anillo: si se cerró y si la salvó un escudo. También está el calendario de días de práctica."
+        },
+        {
+          "title": "Más fluida",
+          "text": "Las páginas cambian con suavidad, el resalte de la pestaña se desliza a la nueva y «Atrás» te devuelve al mismo punto de la página."
+        },
         {
           "title": "La vitrina y el @usuario se ocultan por ahora",
           "text": "No había a quién mostrarlos: Kolo aún no tiene amigos ni clasificaciones compartidas. Tu vitrina y tu nombre de usuario se guardan y volverán junto con los amigos."
@@ -26,8 +38,7 @@
       ],
       "fixes": [
         "Sin nombre, el perfil y los ajustes dicen «Invitado», como el Inicio, en vez de un nombre interno como user_4f8k2.",
-        "Al elegir un curso, los idiomas que el navegador no sabe nombrar ya no aparecen en otro idioma ni como un código.",
-        "En pantallas estrechas, el título «Colecciones» del perfil ya no se sale de la tarjeta."
+        "Al elegir un curso, los idiomas que el navegador no sabe nombrar ya no aparecen en otro idioma ni como un código."
       ]
     },
     {

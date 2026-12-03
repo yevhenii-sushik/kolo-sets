@@ -12,9 +12,21 @@
     {
       "number": "0.5.4",
       "date": "Desember 2026",
-      "title": "En profil om læring",
-      "intro": "Profilen viser nå det som hjelper deg å lære: nivå, ukens bane, samlinger og medaljer. Og belønningssiden viser hva de kommer for.",
+      "title": "Ny profil og en egen orbitside",
+      "intro": "Profilen handler nå om deg: nivå, medaljer og utseendet ditt, som du endrer rett på kortet. Ukeorbiten har fått sin egen side, og hele appen beveger seg mykere.",
       "features": [
+        {
+          "title": "Endre profilen på stedet",
+          "text": "Trykk «Endre»: kortet er det samme, og rett på det kan du bytte bilde, navn, bakgrunn, ring, satellitter og tittel. Alt prøves med en gang og lagres med én knapp. Nye samlinger dukker opp der av seg selv."
+        },
+        {
+          "title": "Orbiten har sin egen side",
+          "text": "Orbitkortet i toppen fører til en side med uken, rekken og skjoldene. Orbitkalenderen viser hver uke som en ring: om den ble lukket, og om et skjold reddet den. Kalenderen over øvingsdager er der også."
+        },
+        {
+          "title": "Mykere",
+          "text": "Sidene skifter mykt, markeringen av fanen glir over til den nye, og «Tilbake» fører deg til samme sted på siden."
+        },
         {
           "title": "Utstillingen og @brukernavn er skjult foreløpig",
           "text": "Det var ingen å vise dem til: Kolo har ennå ikke venner eller felles rangeringer. Utstillingen og brukernavnet er lagret og kommer tilbake sammen med venner."
@@ -26,8 +38,7 @@
       ],
       "fixes": [
         "Uten navn står det «Gjest» i profilen og innstillingene, som på Hjem, i stedet for et systemnavn som user_4f8k2.",
-        "Når du velger kurs, står språk nettleseren ikke kan navngi ikke lenger på et annet språk eller som en kode.",
-        "På smale skjermer går ikke overskriften «Samlinger» i profilen lenger utenfor kortet."
+        "Når du velger kurs, står språk nettleseren ikke kan navngi ikke lenger på et annet språk eller som en kode."
       ]
     },
     {
