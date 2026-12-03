@@ -25,6 +25,31 @@ export interface OrbitState {
   lastRepairDay?: string;
 }
 
+// Итог прошедшей недели — для календаря орбит (docs/specs/08-profile-orbit-motion.md → «Страница орбиты»).
+// days — сколько дней засчитано, shield — неделю спас щит, repaired — серию после неё починили
+export interface WeekResult {
+  week: string;
+  goal: number;
+  days: number;
+  closed: boolean;
+  shield?: true;
+  repaired?: true;
+}
+
+export const WEEKS_KEPT = 53; // год с запасом: календарь показывает не больше
+
+// Дописать итоги к списку: по порядку недель, без повторов, последние WEEKS_KEPT
+export function addWeekResults(list: readonly WeekResult[] | undefined, added: readonly WeekResult[]): WeekResult[] {
+  const byWeek = new Map((list ?? []).map((w) => [w.week, w]));
+  for (const w of added) byWeek.set(w.week, w);
+  return [...byWeek.values()].sort((a, b) => (a.week < b.week ? -1 : 1)).slice(-WEEKS_KEPT);
+}
+
+// Серию после этой недели починили — отметка в её итоге
+export function markRepaired(list: readonly WeekResult[] | undefined, week: string): WeekResult[] {
+  return (list ?? []).map((w) => (w.week === week ? { ...w, repaired: true as const } : w));
+}
+
 export type OrbitEvent =
   | "dayCounted"
   | "orbitClosed"
@@ -60,10 +85,17 @@ function closeIfReached(o: OrbitState, events: OrbitEvent[]) {
 export const repairCooledDown = (o: OrbitState, week: string) =>
   !o.lastRepairDay || daysBetween(o.lastRepairDay, week) >= REPAIR_COOLDOWN_DAYS;
 
-// Подвести итоги всех прошедших недель до текущей
-export function rollTo(input: OrbitState, currentWeek: string, events: OrbitEvent[]): OrbitState {
+// Подвести итоги всех прошедших недель до текущей. weeks — куда сложить итог каждой недели (календарь орбит)
+export function rollTo(input: OrbitState, currentWeek: string, events: OrbitEvent[], weeks?: WeekResult[]): OrbitState {
   const o: OrbitState = { ...input, days: [...input.days] };
   while (o.week < currentWeek) {
+    weeks?.push({
+      week: o.week,
+      goal: o.goal,
+      days: o.days.length,
+      closed: o.closed,
+      ...(!o.closed && o.shields > 0 ? { shield: true as const } : {}),
+    });
     if (!o.closed) {
       if (o.shields > 0) {
         o.shields -= 1;

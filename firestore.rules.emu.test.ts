@@ -58,6 +58,7 @@ describe("профиль", () => {
       weekXp: { week: "2026-11-02", amount: 9999 },
       "orbit.streak": 99,
       "orbit.shields": 2,
+      orbitWeeks: [{ week: "2026-11-02", goal: 3, days: 7, closed: true }],
       legacyFlames: 365,
       capsules: 99,
       pity: 0,

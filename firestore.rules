@@ -16,9 +16,10 @@ service cloud.firestore {
               'studyHistory', 'achievements', 'timezone'].concat(progressionFields());
     }
 
-    // Опыт, орбиты, капсулы и предметы (docs/specs/02-progression.md) — только сервер, даже при создании
+    // Опыт, орбиты, капсулы и предметы (docs/specs/02-progression.md) — только сервер, даже при создании.
+    // orbitWeeks — итоги прошлых недель для календаря орбит (docs/specs/08-profile-orbit-motion.md)
     function progressionFields() {
-      return ['xp', 'level', 'xpDay', 'weekXp', 'orbit', 'legacyFlames',
+      return ['xp', 'level', 'xpDay', 'weekXp', 'orbit', 'orbitWeeks', 'legacyFlames',
               'capsules', 'pity', 'dust', 'inventory', 'equipped', 'medals', 'joinedAt'];
     }
 

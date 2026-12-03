@@ -19,6 +19,7 @@ export const pages = {
   speed: () => import("./games/BlitzPage"),
   profile: () => import("./profile/ProfilePage"),
   rewards: () => import("./rewards/RewardsPage"),
+  orbit: () => import("./orbit/OrbitPage"),
   other: () => import("./other/OtherPage"),
   settings: () => import("./other/SettingsPage"),
   updates: () => import("./other/UpdatesPage"),

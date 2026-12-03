@@ -150,7 +150,7 @@ export default function MainLayout() {
                           <Share2 size={16} />
                         </button>
                         <Link
-                          to="/profile"
+                          to="/orbit"
                           onClick={() => setShowWeekCard(false)}
                           className="flex items-center justify-between rounded-2xl bg-inset px-3.5 py-3 text-sm font-medium text-fg transition-colors hover:bg-track"
                         >

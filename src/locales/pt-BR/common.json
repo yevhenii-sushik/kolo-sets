@@ -110,7 +110,7 @@
       "lostNew": "Esta semana não dá mais para fechar — uma nova sequência começa na próxima semana."
     },
     "repair": "Recuperar a sequência: {done} de {total} sessões até o fim de quarta-feira",
-    "more": "Mais no seu perfil",
+    "more": "Mais sobre sua órbita",
     "today": "Hoje",
     "goal": {
       "title": "Seu ritmo semanal",
@@ -133,7 +133,7 @@
         "6": "Quase todo dia",
         "7": "Todo dia"
       },
-      "hint": "Você pode mudar isso no seu perfil — a nova meta começa na segunda-feira.",
+      "hint": "Você pode mudar isso na página da órbita — a nova meta começa na segunda-feira.",
       "nextWeek": "A nova meta começa na segunda-feira.",
       "start": "Começar",
       "save": "Salvar",
@@ -162,6 +162,33 @@
       "alt": "Sua órbita semanal como imagem",
       "closed": "A órbita desta semana está fechada",
       "progress": "{done} de {goal} dias nesta semana"
+    },
+    "page": {
+      "title": "Órbita",
+      "subtitle": "Seu ritmo semanal: quantos dias você pratica e por quantas semanas seguidas mantém isso.",
+      "thisWeek": "Esta semana",
+      "calendar": "Calendário de órbitas",
+      "calendarHint": "Cada anel é uma semana; os pontos são os dias de prática. Toque numa semana para ver os dias.",
+      "legend": {
+        "closed": "Fechada",
+        "open": "Não fechada",
+        "shield": "Salva por um escudo",
+        "repaired": "Sequência reparada",
+        "early": "Antes: só dias"
+      },
+      "status": {
+        "current": "Semana em andamento",
+        "closed": "Órbita fechada",
+        "open": "A órbita não fechou",
+        "shield": "Um escudo fechou esta semana",
+        "repaired": "Não fechou, mas a sequência foi reparada",
+        "early": "Os resultados semanais são salvos desde dezembro de 2026 — aqui aparecem só os dias de prática"
+      },
+      "days": {
+        "one": "{n} dia de prática",
+        "other": "{n} dias de prática"
+      },
+      "activity": "Dias de prática"
     }
   },
   "onboarding": {

@@ -5,7 +5,7 @@ import { applyCollectionUnlocks, applySession, checkPlausibility, verdictOf, typ
 import { countCards } from "./core/cards";
 import { applyGoal, buyShield, syncProgress } from "./core/progression";
 import { craftItem, equipItem, grantBeta, openCapsule, satellitesOf, setLook, setSatellites, setShowcase, type Equipped, type LootState, type Slot } from "./core/loot";
-import type { OrbitState } from "./core/orbit";
+import type { OrbitState, WeekResult } from "./core/orbit";
 import { dayKey, safeTimeZone } from "./core/time";
 import { adminAuth, db } from "./admin";
 
@@ -41,6 +41,15 @@ function orbitOf(v: unknown): OrbitState | undefined {
   return ok ? (o as unknown as OrbitState) : undefined;
 }
 
+// Итоги прошлых недель (календарь орбит): только целые записи
+const weeksOf = (v: unknown): WeekResult[] | undefined =>
+  Array.isArray(v)
+    ? v.filter(
+        (w): w is WeekResult =>
+          isRecord(w) && typeof w.week === "string" && num(w.goal) !== undefined && num(w.days) !== undefined && typeof w.closed === "boolean",
+      )
+    : undefined;
+
 const isRecord = (v: unknown): v is Record<string, unknown> => !!v && typeof v === "object" && !Array.isArray(v);
 
 // Поля профиля, которые считает сервер, — в виде, понятном ядру
@@ -57,6 +66,7 @@ function progressState(data: FirebaseFirestore.DocumentData | undefined): Progre
     xpDay: tally(data?.xpDay, "day"),
     weekXp: tally(data?.weekXp, "week"),
     orbit: orbitOf(data?.orbit),
+    orbitWeeks: weeksOf(data?.orbitWeeks),
     legacyFlames: num(data?.legacyFlames),
     capsules: num(data?.capsules),
     pity: num(data?.pity),

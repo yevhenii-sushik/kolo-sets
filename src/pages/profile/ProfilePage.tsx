@@ -8,12 +8,7 @@ import { ALL_ACHIEVEMENTS, achievementsFor, getAchievement, getAchievementProgre
 import { formatDuration, getWeekStats } from "../../utils/progress";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
-import ActivityCalendar from "../../components/ActivityCalendar";
 import AchievementCard from "../../components/AchievementCard";
-import { OrbitRing } from "../../components/progress/OrbitRing";
-import { RepairLine, Shields, WeekDays, WeekStatus } from "../../components/progress/WeekOrbit";
-import { OrbitGoalModal } from "../../components/progress/OrbitGoalModal";
-import { openOrbitShare } from "../../components/progress/ShareOrbitModal";
 import { ProfileHeader } from "../../components/profile/ProfileHeader";
 import { CapsuleArt } from "../../components/rewards/CapsuleArt";
 import { CapsuleOpenModal } from "../../components/rewards/CapsuleOpenModal";
@@ -34,9 +29,7 @@ import {
   ListChecks,
   Medal,
   RefreshCw,
-  Share2,
   Sparkles,
-  Target,
   Timer,
   User,
 } from "lucide-react";
@@ -46,7 +39,7 @@ import { Badge, Button, Card, Heading, Loading, Segmented, Skeleton, Text, cx } 
 const ACHIEVEMENTS_PREVIEW_COUNT = 3;
 
 // Профиль (docs/specs/02-progression.md, 08-profile-orbit-motion.md): шапка «кто ты» с правкой вида на месте →
-// орбита недели → строка наград → медали | статистика.
+// строка наград → медали | статистика. Орбита — в шапке приложения и на своей странице /orbit
 // Витрина и @имя спрятаны до соцфункций (docs/specs/06-audit-fixes.md, шаг 15): показывать их некому. Данные остаются
 // в профиле и в usernames/, компонент витрины — components/rewards/Showcase.tsx
 export default function ProfilePage() {
@@ -70,7 +63,6 @@ export default function ProfilePage() {
   const orbit = progression?.orbit;
   const legacyFlames: number | null = typeof rawProfile?.legacyFlames === "number" ? rawProfile.legacyFlames : null;
   const [tab, setTab] = useState<"medals" | "stats">("medals");
-  const [goalOpen, setGoalOpen] = useState(false);
 
   // Приводим сырые данные из контекста к типу UserProfile для компонента
   const profile = useMemo<UserProfile | null>(() => {
@@ -216,59 +208,6 @@ export default function ProfilePage() {
         ]}
       />
 
-      {/* ── Орбита недели ── */}
-      {orbit && (
-        <Card padding="lg" className="grid grid-cols-1 gap-5">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-4">
-              <OrbitRing goal={orbit.goal} done={orbit.days.length} closed={orbit.closed} size={64}>
-                <span className="font-display text-xl font-extrabold tabular-nums text-fg">{orbit.streak}</span>
-              </OrbitRing>
-              <div>
-                <Heading size={4} as="h2">
-                  {p.orbit.title}
-                </Heading>
-                <p className="text-sm text-muted">{plural(locale, orbit.streak, t.orbit.inRow)}</p>
-              </div>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-sm text-muted">
-                {p.orbit.goal}: <span className="font-semibold text-fg">{plural(locale, orbit.goal, t.orbit.goal.perWeek)}</span>
-              </span>
-              <Button variant="secondary" size="sm" iconLeft={<Target size={15} />} onClick={() => setGoalOpen(true)}>
-                {p.orbit.change}
-              </Button>
-            </div>
-          </div>
-
-          <WeekDays orbit={orbit} />
-          <RepairLine orbit={orbit} />
-          <WeekStatus orbit={orbit} />
-
-          <div className="flex flex-wrap items-end justify-between gap-4 border-t border-line pt-5">
-            <dl className="grid grid-cols-2 gap-x-10 gap-y-4">
-              <div>
-                <dt className="text-sm text-muted">{p.orbit.record}</dt>
-                <dd className="font-display text-2xl font-extrabold tabular-nums text-fg">{orbit.longest}</dd>
-              </div>
-              <div title={t.orbit.shieldsHint}>
-                <dt className="text-sm text-muted">{p.orbit.shields}</dt>
-                <dd className="mt-1.5">
-                  <Shields count={orbit.shields} label={p.orbit.shields} />
-                </dd>
-              </div>
-            </dl>
-            {/* Орбита картинкой для соцсетей (ShareOrbitModal) */}
-            <Button variant="soft" size="sm" iconLeft={<Share2 size={15} />} onClick={openOrbitShare}>
-              {t.orbit.share.action}
-            </Button>
-          </div>
-          {orbit.nextGoal !== undefined && (
-            <p className="text-sm text-faint">{p.orbit.next.replace("{value}", plural(locale, orbit.nextGoal, t.orbit.goal.perWeek))}</p>
-          )}
-        </Card>
-      )}
-
       {/* ── Награды и коллекции: одна строка; сами коллекции и создание предметов — на странице наград ── */}
       <Card padding="sm" className="flex items-center gap-3 sm:gap-4">
         <Link to="/rewards" className="flex min-w-0 flex-1 items-center gap-3 rounded-2xl sm:gap-4">
@@ -341,43 +280,29 @@ export default function ProfilePage() {
                 <Stat icon={<Clock size={18} />} value={formatDuration(locale, profile.stats.totalStudyTime)} label={p.stats.inLearning} />
               </Card>
 
-              <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-[1fr_2fr]">
-                <Card padding="lg" className="grid content-start gap-4">
-                  <Heading size={4} as="h2">
-                    {p.stats.weekTitle}
-                  </Heading>
-                  {weekStats && (
-                    <dl className="grid divide-y divide-line">
-                      {[
-                        {
-                          label: p.stats.weekSessions,
-                          value: weekStats.totalSessions,
-                        },
-                        {
-                          label: p.stats.cardsStudied,
-                          value: weekStats.totalCards,
-                        },
-                        {
-                          label: p.stats.studyTime,
-                          value: formatDuration(locale, weekStats.totalTime),
-                        },
-                      ].map((row) => (
-                        <div key={row.label} className="flex items-baseline justify-between gap-4 py-3 first:pt-0 last:pb-0">
-                          <dt className="text-sm text-muted">{row.label}</dt>
-                          <dd className="font-display text-xl font-extrabold tabular-nums text-fg">{row.value}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                  )}
-                </Card>
-
-                <Card padding="lg" className="grid content-start gap-4">
-                  <Heading size={4} as="h2">
-                    {p.activity}
-                  </Heading>
-                  <ActivityCalendar studyHistory={profile.studyHistory} />
-                </Card>
-              </div>
+              {/* Календарь дней переехал на страницу орбиты (docs/specs/08-profile-orbit-motion.md) */}
+              <Card padding="lg" className="grid content-start gap-4">
+                <Heading size={4} as="h2">
+                  {p.stats.weekTitle}
+                </Heading>
+                {weekStats && (
+                  <dl className="grid divide-y divide-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                    {[
+                      { label: p.stats.weekSessions, value: weekStats.totalSessions },
+                      { label: p.stats.cardsStudied, value: weekStats.totalCards },
+                      { label: p.stats.studyTime, value: formatDuration(locale, weekStats.totalTime) },
+                    ].map((row) => (
+                      <div
+                        key={row.label}
+                        className="flex items-baseline justify-between gap-4 py-3 first:pt-0 last:pb-0 sm:grid sm:justify-start sm:gap-1 sm:px-5 sm:py-0 sm:first:pl-0"
+                      >
+                        <dt className="text-sm text-muted">{row.label}</dt>
+                        <dd className="font-display text-xl font-extrabold tabular-nums text-fg">{row.value}</dd>
+                      </div>
+                    ))}
+                  </dl>
+                )}
+              </Card>
             </>
           )}
 
@@ -472,8 +397,6 @@ export default function ProfilePage() {
           )}
         </motion.div>
       </AnimatePresence>
-
-      <OrbitGoalModal open={goalOpen} onClose={() => setGoalOpen(false)} />
       <CapsuleOpenModal open={capsuleOpen} onClose={() => setCapsuleOpen(false)} />
     </div>
   );

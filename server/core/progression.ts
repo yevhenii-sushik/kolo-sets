@@ -3,7 +3,9 @@
 import type { AchievementType } from "../../src/types";
 import { levelFromXp, ORBIT_BONUS } from "./xp";
 import {
+  addWeekResults,
   expireRepair,
+  markRepaired,
   MAX_SHIELDS,
   orbitFromHistory,
   repairCooledDown,
@@ -13,6 +15,7 @@ import {
   weekStatus,
   type OrbitEvent,
   type OrbitState,
+  type WeekResult,
 } from "./orbit";
 import { capsulesEarned, SHIELD_COST, starterCapsules } from "./loot";
 import { addDays } from "./time";
@@ -23,6 +26,7 @@ export interface ProgressionState {
   xpDay?: { day: string; amount: number };
   weekXp?: { week: string; amount: number };
   orbit?: OrbitState;
+  orbitWeeks?: WeekResult[];
   legacyFlames?: number;
   longestStreak?: number;
   studyHistory?: { date: string; sessions: number; cardsStudied: number }[];
@@ -34,6 +38,7 @@ export interface ProgressionPatch {
   level: number;
   weekXp: { week: string; amount: number };
   orbit: OrbitState;
+  orbitWeeks?: WeekResult[]; // только когда добавился итог недели или починка
   capsules?: number; // нет — у новичка до первой тренировки: стартовая капсула ещё впереди
   legacyFlames?: number;
 }
@@ -57,6 +62,7 @@ export interface ProgressionView {
   };
   capsules: { count: number; gained: number };
   events: OrbitEvent[];
+  weeks: WeekResult[]; // итоги прошлых недель для календаря орбит
 }
 
 export type Prepared = ReturnType<typeof prepare>;
@@ -88,8 +94,23 @@ export function prepare(state: ProgressionState, today: string) {
   const starterPending = state.capsules === undefined && !studied;
   const starter = state.capsules === undefined && studied ? starterCapsules(levelFromXp(xp).level) : 0;
 
-  orbit = expireRepair(rollTo(orbit, currentWeek, events), today);
-  return { orbit, xp, legacyFlames, migrated, events, currentWeek, capsules: (state.capsules ?? 0) + starter, starter, starterPending };
+  // Итоги недель пишем только с этого выпуска: при переходе со старых огоньков прошлое не восстанавливаем
+  const rolled: WeekResult[] = [];
+  orbit = expireRepair(rollTo(orbit, currentWeek, events, migrated ? undefined : rolled), today);
+  const orbitWeeks = rolled.length > 0 ? addWeekResults(state.orbitWeeks, rolled) : state.orbitWeeks;
+  return {
+    orbit,
+    orbitWeeks,
+    weeksChanged: rolled.length > 0,
+    xp,
+    legacyFlames,
+    migrated,
+    events,
+    currentWeek,
+    capsules: (state.capsules ?? 0) + starter,
+    starter,
+    starterPending,
+  };
 }
 
 // Опыт недели (для лиг) — обнуляется в понедельник
@@ -123,16 +144,20 @@ export function settle(
   const capsules = p.capsules + earned + starterNow;
   // Новичок ещё не занимался и капсул не заработал — поле не пишем, подарок ждёт первой тренировки
   const keepPending = p.starterPending && !firstPractice && earned === 0;
+  // Серию починили — отметка в итоге сорванной недели
+  const failedWeek = change.events.includes("repaired") ? p.orbit.repair?.failedWeek : undefined;
+  const orbitWeeks = failedWeek ? markRepaired(p.orbitWeeks, failedWeek) : p.orbitWeeks;
   return {
     patch: {
       xp,
       level,
       weekXp: addWeekXp(state.weekXp, p.currentWeek, change.gained),
       orbit: change.orbit,
+      ...(p.weeksChanged || failedWeek ? { orbitWeeks: orbitWeeks ?? [] } : {}),
       ...(keepPending ? {} : { capsules }),
       ...(p.legacyFlames !== undefined ? { legacyFlames: p.legacyFlames } : {}),
     },
-    view: view(change.orbit, xp, change.gained, levelBefore, today, change.events, capsules, p.starter + earned + starterNow),
+    view: view(change.orbit, xp, change.gained, levelBefore, today, change.events, capsules, p.starter + earned + starterNow, orbitWeeks),
   };
 }
 
@@ -145,6 +170,7 @@ export function view(
   events: OrbitEvent[],
   capsules: number,
   capsulesGained: number,
+  weeks: readonly WeekResult[] = [],
 ): ProgressionView {
   const lvl = levelFromXp(totalXp);
   return {
@@ -165,6 +191,7 @@ export function view(
     },
     capsules: { count: capsules, gained: capsulesGained },
     events,
+    weeks: [...weeks],
   };
 }
 

@@ -45,6 +45,7 @@ const QuizPage = lazy(pages.quiz);
 const BlitzPage = lazy(pages.speed);
 const ProfilePage = lazy(pages.profile);
 const RewardsPage = lazy(pages.rewards);
+const OrbitPage = lazy(pages.orbit);
 const OtherPage = lazy(pages.other);
 const SettingsPage = lazy(pages.settings);
 const UpdatesPage = lazy(pages.updates);
@@ -190,6 +191,7 @@ function AppContent() {
         <Route path="/words" element={<WordsPage />} />
         <Route path="/profile" element={<ProfilePage />} />
         <Route path="/rewards" element={<RewardsPage />} />
+        <Route path="/orbit" element={<OrbitPage />} />
         <Route path="/other" element={<OtherPage />} />
       </Route>
 

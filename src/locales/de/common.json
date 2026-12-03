@@ -110,7 +110,7 @@
       "lostNew": "Diese Woche ist nicht mehr zu schaffen – nächste Woche startet eine neue Serie."
     },
     "repair": "Serie reparieren: {done} von {total} Einheiten bis Mittwochabend",
-    "more": "Mehr in deinem Profil",
+    "more": "Mehr über deinen Orbit",
     "today": "Heute",
     "goal": {
       "title": "Dein Wochenrhythmus",
@@ -133,7 +133,7 @@
         "6": "Fast täglich",
         "7": "Jeden Tag"
       },
-      "hint": "Du kannst es in deinem Profil ändern – ein neues Ziel gilt ab Montag.",
+      "hint": "Du kannst es auf der Orbit-Seite ändern – ein neues Ziel gilt ab Montag.",
       "nextWeek": "Das neue Ziel gilt ab Montag.",
       "start": "Los geht's",
       "save": "Speichern",
@@ -162,6 +162,33 @@
       "alt": "Dein Wochen-Orbit als Bild",
       "closed": "Der Orbit dieser Woche ist geschlossen",
       "progress": "{done} von {goal} Tagen diese Woche"
+    },
+    "page": {
+      "title": "Orbit",
+      "subtitle": "Dein Wochenrhythmus: an wie vielen Tagen du lernst und wie viele Wochen in Folge du dranbleibst.",
+      "thisWeek": "Diese Woche",
+      "calendar": "Orbit-Kalender",
+      "calendarHint": "Jeder Ring ist eine Woche, die Punkte sind Lerntage. Tippe auf eine Woche, um ihre Tage zu sehen.",
+      "legend": {
+        "closed": "Geschlossen",
+        "open": "Nicht geschlossen",
+        "shield": "Vom Schild gerettet",
+        "repaired": "Serie repariert",
+        "early": "Früher: nur Tage"
+      },
+      "status": {
+        "current": "Woche läuft",
+        "closed": "Orbit geschlossen",
+        "open": "Orbit nicht geschlossen",
+        "shield": "Ein Schild hat die Woche geschlossen",
+        "repaired": "Nicht geschlossen, aber die Serie wurde repariert",
+        "early": "Wochenergebnisse werden seit Dezember 2026 gespeichert – hier siehst du nur die Lerntage"
+      },
+      "days": {
+        "one": "{n} Lerntag",
+        "other": "{n} Lerntage"
+      },
+      "activity": "Lerntage"
     }
   },
   "onboarding": {

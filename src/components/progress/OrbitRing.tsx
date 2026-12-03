@@ -9,6 +9,7 @@ export function OrbitRing({
   closed,
   size = 24,
   track = "default",
+  tone = "accent",
   label,
   children,
   className,
@@ -18,6 +19,7 @@ export function OrbitRing({
   closed: boolean;
   size?: number;
   track?: "default" | "inverse"; // inverse — на bg-fg, где обычная дорожка слишком яркая (как у Ring)
+  tone?: "accent" | "muted"; // muted — неделя до календаря орбит: известны только дни, замкнута ли — нет
   label?: string; // без подписи кольцо декоративное (рядом есть текст)
   children?: ReactNode;
   className?: string;
@@ -54,7 +56,7 @@ export function OrbitRing({
           strokeDasharray={c}
           strokeDashoffset={c * (1 - arc)}
           transform={`rotate(-90 ${mid} ${mid})`}
-          className="stroke-accent"
+          className={tone === "muted" ? "stroke-faint" : "stroke-accent"}
           style={{ transition: "stroke-dashoffset 0.6s ease" }}
         />
         {Array.from({ length: goal }, (_, i) => {
@@ -69,7 +71,7 @@ export function OrbitRing({
               cy={mid + r * Math.sin(a)}
               r={hollow ? dot - stroke / 4 : dot}
               strokeWidth={hollow ? stroke / 2 : undefined}
-              className={on ? "fill-accent" : emptyDot}
+              className={on ? (tone === "muted" ? "fill-faint" : "fill-accent") : emptyDot}
               style={{ transition: "fill 0.3s ease" }}
             />
           );

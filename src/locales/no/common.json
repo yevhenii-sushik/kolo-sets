@@ -110,7 +110,7 @@
       "lostNew": "Denne uka rekker du ikke lenger – neste uke starter en ny rekke."
     },
     "repair": "Reparasjon av rekken: {done} av {total} økter innen onsdag kveld",
-    "more": "Mer i profilen",
+    "more": "Mer om orbiten",
     "today": "I dag",
     "goal": {
       "title": "Ukerytmen din",
@@ -133,7 +133,7 @@
         "6": "Nesten hver dag",
         "7": "Hver dag"
       },
-      "hint": "Du kan endre målet i profilen – et nytt mål gjelder fra mandag.",
+      "hint": "Du kan endre målet på orbitsiden – et nytt mål gjelder fra mandag.",
       "nextWeek": "Det nye målet gjelder fra mandag.",
       "start": "Start",
       "save": "Lagre",
@@ -162,6 +162,33 @@
       "alt": "Ukens bane som bilde",
       "closed": "Ukens bane er lukket",
       "progress": "{done} av {goal} dager denne uka"
+    },
+    "page": {
+      "title": "Orbit",
+      "subtitle": "Rytmen din uke for uke: hvor mange dager du øver, og hvor mange uker på rad du holder det.",
+      "thisWeek": "Denne uken",
+      "calendar": "Orbitkalender",
+      "calendarHint": "Hver ring er en uke, prikkene er dager du øvde. Trykk på en uke for å se dagene.",
+      "legend": {
+        "closed": "Lukket",
+        "open": "Ikke lukket",
+        "shield": "Reddet av et skjold",
+        "repaired": "Rekken reparert",
+        "early": "Tidligere: bare dager"
+      },
+      "status": {
+        "current": "Uken pågår",
+        "closed": "Orbiten er lukket",
+        "open": "Orbiten ble ikke lukket",
+        "shield": "Et skjold lukket uken",
+        "repaired": "Ikke lukket, men rekken ble reparert",
+        "early": "Ukeresultater lagres fra desember 2026 – her ser du bare dagene du øvde"
+      },
+      "days": {
+        "one": "{n} dag med øving",
+        "other": "{n} dager med øving"
+      },
+      "activity": "Øvingsdager"
     }
   },
   "onboarding": {

@@ -110,7 +110,7 @@
       "lostNew": "Cette semaine ne peut plus être bouclée : une nouvelle série commence la semaine prochaine."
     },
     "repair": "Réparer la série : {done} séances sur {total} d'ici la fin de mercredi",
-    "more": "Plus de détails dans ton profil",
+    "more": "Plus sur ton orbite",
     "today": "Aujourd'hui",
     "goal": {
       "title": "Ton rythme de la semaine",
@@ -133,7 +133,7 @@
         "6": "Presque tous les jours",
         "7": "Tous les jours"
       },
-      "hint": "Tu peux le changer dans ton profil : le nouvel objectif commence lundi.",
+      "hint": "Tu peux le changer sur la page de l’orbite : le nouvel objectif commence lundi.",
       "nextWeek": "Le nouvel objectif commence lundi.",
       "start": "C'est parti",
       "save": "Enregistrer",
@@ -162,6 +162,33 @@
       "alt": "Ton orbite de la semaine en image",
       "closed": "L'orbite de cette semaine est refermée",
       "progress": "{done} jours sur {goal} cette semaine"
+    },
+    "page": {
+      "title": "Orbite",
+      "subtitle": "Ton rythme semaine après semaine : combien de jours tu t’entraînes et combien de semaines d’affilée tu tiens.",
+      "thisWeek": "Cette semaine",
+      "calendar": "Calendrier des orbites",
+      "calendarHint": "Chaque anneau est une semaine, les points sont les jours d’entraînement. Touche une semaine pour voir ses jours.",
+      "legend": {
+        "closed": "Bouclée",
+        "open": "Pas bouclée",
+        "shield": "Sauvée par un bouclier",
+        "repaired": "Série réparée",
+        "early": "Avant : jours seulement"
+      },
+      "status": {
+        "current": "Semaine en cours",
+        "closed": "Orbite bouclée",
+        "open": "L’orbite n’a pas été bouclée",
+        "shield": "Un bouclier a bouclé cette semaine",
+        "repaired": "Pas bouclée, mais la série a été réparée",
+        "early": "Les résultats hebdomadaires sont enregistrés depuis décembre 2026 : ici, seulement tes jours d’entraînement"
+      },
+      "days": {
+        "one": "{n} jour d’entraînement",
+        "other": "{n} jours d’entraînement"
+      },
+      "activity": "Jours d’entraînement"
     }
   },
   "onboarding": {

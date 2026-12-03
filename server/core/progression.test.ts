@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { AchievementType } from "../../src/types";
 import { achievementXp, capDaily, DAILY_XP_CAP, levelFromXp, sessionXp } from "./xp";
-import { orbitFromHistory, recordSession, rollTo, setGoal, weekOf, weekStatus, type OrbitEvent, type OrbitState } from "./orbit";
+import { addWeekResults, orbitFromHistory, recordSession, rollTo, setGoal, weekOf, weekStatus, WEEKS_KEPT, type OrbitEvent, type OrbitState } from "./orbit";
 import { applyGoal, syncProgress } from "./progression";
 import { applySession, type SessionInput } from "./session";
 
@@ -282,6 +282,39 @@ describe("тренировка, синхронизация и цель цели�
     expect(r.patch?.orbit).toMatchObject({ week: monday, streak: 2, shields: 0 });
     expect(r.result.events).toEqual(["shieldUsed"]);
     expect(syncProgress({ ...state, ...r.patch! }, monday).patch).toBeNull();
+  });
+
+  it("итоги недель для календаря: замкнута, щит, сорвана и починена; переход со старых огоньков прошлое не пишет", () => {
+    // Две недели без входа: первая со щитом, вторая сорвана
+    const state = { orbit: orbit({ streak: 4, shields: 1, days: [day(2)] }), xp: 0 };
+    const r = syncProgress(state, "2026-11-16");
+    expect(r.patch?.orbitWeeks).toEqual([
+      { week: "2026-11-02", goal: 3, days: 1, closed: false, shield: true },
+      { week: "2026-11-09", goal: 3, days: 0, closed: false },
+    ]);
+    expect(r.result.weeks).toEqual(r.patch?.orbitWeeks);
+    // Без новых недель поле не пишется
+    expect(syncProgress({ ...state, ...r.patch! }, "2026-11-16").patch).toBeNull();
+    // Починка отмечает сорванную неделю
+    let s: Parameters<typeof applySession>[0] = {
+      ...syncProgress({ orbit: orbit({ streak: 6, days: [day(2)] }), xp: 0 }, "2026-11-09").patch!,
+      achievements: [],
+    };
+    expect(s.orbitWeeks).toEqual([{ week: "2026-11-02", goal: 3, days: 1, closed: false }]);
+    const at = (d: string) => new Date(`${d}T12:00:00Z`);
+    for (const [i, d] of ["2026-11-09", "2026-11-09", "2026-11-10"].entries()) {
+      const next = applySession(s, session({ id: `session-r${i}` }), info, at(d)).patch;
+      s = { ...s, ...next };
+    }
+    expect(s.orbit?.streak).toBe(6);
+    expect(s.orbitWeeks).toEqual([{ week: "2026-11-02", goal: 3, days: 1, closed: false, repaired: true }]);
+    // Старый профиль без орбиты: итогов прошлых недель нет
+    expect(syncProgress({ studyHistory: [{ date: "2026-10-28", sessions: 1, cardsStudied: 40 }] }, "2026-11-04").patch?.orbitWeeks).toBeUndefined();
+  });
+
+  it("итогов не больше года", () => {
+    const many = Array.from({ length: 60 }, (_, i) => ({ week: `2025-${String(i).padStart(3, "0")}`, goal: 3, days: 3, closed: true }));
+    expect(addWeekResults(many, [{ week: "2026-11-02", goal: 3, days: 0, closed: false }])).toHaveLength(WEEKS_KEPT);
   });
 
   it("синхронизация мигрирует старый профиль один раз", () => {

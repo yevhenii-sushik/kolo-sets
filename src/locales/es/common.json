@@ -110,7 +110,7 @@
       "lostNew": "Esta semana ya no se puede cerrar: la próxima empieza una racha nueva."
     },
     "repair": "Reparar la racha: {done} de {total} sesiones hasta el final del miércoles",
-    "more": "Más en tu perfil",
+    "more": "Más sobre tu órbita",
     "today": "Hoy",
     "goal": {
       "title": "Tu ritmo semanal",
@@ -133,7 +133,7 @@
         "6": "Casi a diario",
         "7": "Cada día"
       },
-      "hint": "Puedes cambiarlo en tu perfil: la nueva meta empieza el lunes.",
+      "hint": "Puedes cambiarla en la página de la órbita: la nueva meta empieza el lunes.",
       "nextWeek": "La nueva meta empieza el lunes.",
       "start": "Empezar",
       "save": "Guardar",
@@ -162,6 +162,33 @@
       "alt": "Tu órbita semanal como imagen",
       "closed": "La órbita de esta semana está cerrada",
       "progress": "{done} de {goal} días esta semana"
+    },
+    "page": {
+      "title": "Órbita",
+      "subtitle": "Tu ritmo semanal: cuántos días practicas y cuántas semanas seguidas lo mantienes.",
+      "thisWeek": "Esta semana",
+      "calendar": "Calendario de órbitas",
+      "calendarHint": "Cada anillo es una semana; los puntos, los días que practicaste. Toca una semana para ver sus días.",
+      "legend": {
+        "closed": "Cerrada",
+        "open": "Sin cerrar",
+        "shield": "La salvó un escudo",
+        "repaired": "Racha reparada",
+        "early": "Antes: solo días"
+      },
+      "status": {
+        "current": "Semana en curso",
+        "closed": "Órbita cerrada",
+        "open": "La órbita no se cerró",
+        "shield": "Un escudo cerró esta semana",
+        "repaired": "No se cerró, pero la racha se reparó",
+        "early": "Los resultados semanales se guardan desde diciembre de 2026: aquí solo ves los días que practicaste"
+      },
+      "days": {
+        "one": "{n} día de práctica",
+        "other": "{n} días de práctica"
+      },
+      "activity": "Días de práctica"
     }
   },
   "onboarding": {

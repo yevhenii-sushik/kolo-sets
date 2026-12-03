@@ -110,7 +110,7 @@
       "lostNew": "This week can't be closed any more — a new streak starts next week."
     },
     "repair": "Streak repair: {done} of {total} sessions by the end of Wednesday",
-    "more": "More in your profile",
+    "more": "More about your orbit",
     "today": "Today",
     "goal": {
       "title": "Your weekly rhythm",
@@ -133,7 +133,7 @@
         "6": "Almost daily",
         "7": "Every day"
       },
-      "hint": "You can change it in your profile — a new goal starts on Monday.",
+      "hint": "You can change it on the orbit page — a new goal starts on Monday.",
       "nextWeek": "The new goal starts on Monday.",
       "start": "Start",
       "save": "Save",
@@ -162,6 +162,33 @@
       "alt": "Your weekly orbit as an image",
       "closed": "This week's orbit is closed",
       "progress": "{done} of {goal} days this week"
+    },
+    "page": {
+      "title": "Orbit",
+      "subtitle": "Your weekly rhythm: how many days you practice and how many weeks in a row you keep it up.",
+      "thisWeek": "This week",
+      "calendar": "Orbit calendar",
+      "calendarHint": "Each ring is a week, the dots are days you practiced. Tap a week to see its days.",
+      "legend": {
+        "closed": "Closed",
+        "open": "Not closed",
+        "shield": "Saved by a shield",
+        "repaired": "Streak repaired",
+        "early": "Earlier: days only"
+      },
+      "status": {
+        "current": "Week in progress",
+        "closed": "Orbit closed",
+        "open": "Orbit not closed",
+        "shield": "A shield closed this week",
+        "repaired": "Not closed, but the streak was repaired",
+        "early": "Weekly results are recorded from December 2026 — here you see only the days you practiced"
+      },
+      "days": {
+        "one": "{n} day of practice",
+        "other": "{n} days of practice"
+      },
+      "activity": "Practice days"
     }
   },
   "onboarding": {
