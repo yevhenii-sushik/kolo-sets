@@ -10,6 +10,7 @@ import {
   equipItem,
   satelliteSlots,
   satellitesOf,
+  setLook,
   setSatellites,
   ODDS,
   openCapsule,
@@ -154,6 +155,24 @@ describe("надеть и витрина", () => {
     expect(off.ok && off.equipped).toEqual({ satellites: [], showcase: [] });
     const ring = equipItem({ ...state, equipped: { satellite: "sat_moon", showcase: [] } }, "ring", "ring_mint");
     expect(ring.ok && ring.equipped).toEqual({ ring: "ring_mint", showcase: [] });
+  });
+
+  it("весь вид разом: всё своё и нужного вида, иначе не меняется ничего", () => {
+    const state: LootState & { level?: number } = {
+      inventory: own("sat_moon", "sat_mars", "ring_mint", "bg_dawn", "title_curious"),
+      equipped: { ring: "ring_mint", title: "title_curious", satellite: "sat_moon", showcase: ["x"] },
+      level: 1,
+    };
+    const all = setLook(state, { ring: "ring_mint", background: "bg_dawn", title: null, satellites: ["sat_mars"] });
+    expect(all).toEqual({ ok: true, equipped: { ring: "ring_mint", background: "bg_dawn", satellites: ["sat_mars"], showcase: ["x"] } });
+    // Нет ключа — снять: вид приходит целиком
+    expect(setLook(state, {})).toEqual({ ok: true, equipped: { satellites: [], showcase: ["x"] } });
+    expect(setLook(state, { ring: "bg_dawn" })).toEqual({ ok: false, reason: "not-owned" });
+    expect(setLook(state, { background: "bg_meteors" })).toEqual({ ok: false, reason: "not-owned" });
+    expect(setLook(state, { satellites: ["sat_moon", "sat_mars"] })).toEqual({ ok: false, reason: "no-room" });
+    expect(setLook(state, { title: 5 })).toEqual({ ok: false, reason: "bad-request" });
+    expect(setLook(state, ["ring_mint"])).toEqual({ ok: false, reason: "bad-request" });
+    expect(setLook(state, null)).toEqual({ ok: false, reason: "bad-request" });
   });
 
   it("места для спутников: одно сразу, второе с 5 уровня, третье с 10", () => {

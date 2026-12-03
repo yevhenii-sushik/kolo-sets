@@ -9,6 +9,7 @@
   "save": "Save",
   "cancel": "Cancel",
   "edit": "Edit profile",
+  "editShort": "Edit",
   "logoutTitle": "Log out",
   "logoutConfirm": "Log out of Kolo on this device?",
   "nameLabel": "Name",
@@ -61,6 +62,29 @@
     "label": "Level {n}",
     "toNext": "{into} of {next} XP to the next level",
     "total": "Total XP"
+  },
+  "look": {
+    "label": "Profile look",
+    "tabs": {
+      "background": "Background",
+      "ring": "Ring",
+      "satellite": "Satellites",
+      "title": "Title"
+    },
+    "none": {
+      "background": "No background",
+      "ring": "Plain",
+      "satellite": "No satellites",
+      "title": "No title"
+    },
+    "pickTitle": "Choose a title",
+    "empty": "Nothing here yet: these items drop from capsules.",
+    "more": "{n} more in “{name}”",
+    "toRewards": "Go to rewards"
+  },
+  "rewardsRow": {
+    "title": "Rewards and collections",
+    "progress": "{n} of {total} collected"
   },
   "stats": {
     "totalWords": "Words",

@@ -9,6 +9,7 @@
   "save": "Сохранить",
   "cancel": "Отмена",
   "edit": "Изменить профиль",
+  "editShort": "Изменить",
   "logoutTitle": "Выйти",
   "logoutConfirm": "Выйти из Kolo на этом устройстве?",
   "nameLabel": "Имя",
@@ -63,6 +64,29 @@
     "label": "Уровень {n}",
     "toNext": "{into} из {next} опыта до следующего уровня",
     "total": "Всего опыта"
+  },
+  "look": {
+    "label": "Вид профиля",
+    "tabs": {
+      "background": "Фон",
+      "ring": "Кольцо",
+      "satellite": "Спутники",
+      "title": "Титул"
+    },
+    "none": {
+      "background": "Без фона",
+      "ring": "Обычное",
+      "satellite": "Без спутников",
+      "title": "Без титула"
+    },
+    "pickTitle": "Выбрать титул",
+    "empty": "Пока пусто: такие предметы выпадают из капсул.",
+    "more": "Ещё {n} в коллекции «{name}»",
+    "toRewards": "К наградам"
+  },
+  "rewardsRow": {
+    "title": "Награды и коллекции",
+    "progress": "Собрано {n} из {total}"
   },
   "stats": {
     "totalWords": "Слова",

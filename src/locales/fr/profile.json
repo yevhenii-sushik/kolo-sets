@@ -9,6 +9,7 @@
   "save": "Enregistrer",
   "cancel": "Annuler",
   "edit": "Modifier le profil",
+  "editShort": "Modifier",
   "logoutTitle": "Se déconnecter",
   "logoutConfirm": "Te déconnecter de Kolo sur cet appareil ?",
   "nameLabel": "Nom",
@@ -60,6 +61,29 @@
     "label": "Niveau {n}",
     "toNext": "{into} XP sur {next} avant le niveau suivant",
     "total": "XP au total"
+  },
+  "look": {
+    "label": "Apparence du profil",
+    "tabs": {
+      "background": "Fond",
+      "ring": "Anneau",
+      "satellite": "Satellites",
+      "title": "Titre"
+    },
+    "none": {
+      "background": "Sans fond",
+      "ring": "Simple",
+      "satellite": "Sans satellites",
+      "title": "Sans titre"
+    },
+    "pickTitle": "Choisir un titre",
+    "empty": "Encore vide : ces objets sortent des capsules.",
+    "more": "Encore {n} dans « {name} »",
+    "toRewards": "Vers les récompenses"
+  },
+  "rewardsRow": {
+    "title": "Récompenses et collections",
+    "progress": "{n} sur {total} obtenus"
   },
   "stats": {
     "totalWords": "Mots",

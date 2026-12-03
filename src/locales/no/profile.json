@@ -9,6 +9,7 @@
   "save": "Lagre",
   "cancel": "Avbryt",
   "edit": "Rediger profilen",
+  "editShort": "Endre",
   "logoutTitle": "Logg ut",
   "logoutConfirm": "Logge ut av Kolo på denne enheten?",
   "nameLabel": "Navn",
@@ -61,6 +62,29 @@
     "label": "Nivå {n}",
     "toNext": "{into} av {next} XP til neste nivå",
     "total": "XP totalt"
+  },
+  "look": {
+    "label": "Profilutseende",
+    "tabs": {
+      "background": "Bakgrunn",
+      "ring": "Ring",
+      "satellite": "Satellitter",
+      "title": "Tittel"
+    },
+    "none": {
+      "background": "Ingen bakgrunn",
+      "ring": "Vanlig",
+      "satellite": "Ingen satellitter",
+      "title": "Ingen tittel"
+    },
+    "pickTitle": "Velg en tittel",
+    "empty": "Tomt foreløpig: slike ting kommer fra kapsler.",
+    "more": "{n} til i «{name}»",
+    "toRewards": "Til belønninger"
+  },
+  "rewardsRow": {
+    "title": "Belønninger og samlinger",
+    "progress": "{n} av {total} samlet"
   },
   "stats": {
     "totalWords": "Ord",

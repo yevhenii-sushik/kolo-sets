@@ -5,7 +5,7 @@ import { ApiError, post } from "./http";
 import type { AchievementType } from "../types";
 import type { ProgressionView } from "../../server/core/progression";
 import type { Rarity } from "../../server/core/items";
-import type { CollectionDone, Equipped, Slot } from "../../server/core/loot";
+import type { CollectionDone, Equipped, Look, Slot } from "../../server/core/loot";
 
 // Опыт и орбита недели — как их отдаёт сервер (docs/specs/02-progression.md)
 export type Progression = ProgressionView;
@@ -171,6 +171,9 @@ export const buyShield = () =>
 export const equipItem = (slot: Slot, item: string | null) => post<{ loot: Loot }>("/api/equip", { slot, item });
 // Спутники на орбите целиком (сколько мест открыто — satelliteSlots в server/core/loot.ts)
 export const saveSatellites = (satellites: string[]) => post<{ loot: Loot }>("/api/equip", { satellites });
+
+// Весь вид профиля одной записью — из правки профиля (setLook в server/core/loot.ts)
+export const saveLook = (look: Look) => post<{ loot: Loot }>("/api/equip", { look });
 
 export const saveShowcase = (showcase: string[]) => post<{ loot: Loot }>("/api/equip", { showcase });
 

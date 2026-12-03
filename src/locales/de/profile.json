@@ -9,6 +9,7 @@
   "save": "Speichern",
   "cancel": "Abbrechen",
   "edit": "Profil bearbeiten",
+  "editShort": "Bearbeiten",
   "logoutTitle": "Abmelden",
   "logoutConfirm": "Auf diesem Gerät von Kolo abmelden?",
   "nameLabel": "Name",
@@ -59,6 +60,29 @@
   "level": {
     "toNext": "{into} von {next} XP bis zum nächsten Level",
     "total": "XP gesamt"
+  },
+  "look": {
+    "label": "Profil-Look",
+    "tabs": {
+      "background": "Hintergrund",
+      "ring": "Ring",
+      "satellite": "Satelliten",
+      "title": "Titel"
+    },
+    "none": {
+      "background": "Kein Hintergrund",
+      "ring": "Schlicht",
+      "satellite": "Keine Satelliten",
+      "title": "Kein Titel"
+    },
+    "pickTitle": "Titel wählen",
+    "empty": "Noch leer: Solche Gegenstände gibt es in Kapseln.",
+    "more": "Noch {n} in „{name}“",
+    "toRewards": "Zu den Belohnungen"
+  },
+  "rewardsRow": {
+    "title": "Belohnungen und Sammlungen",
+    "progress": "{n} von {total} gesammelt"
   },
   "stats": {
     "totalWords": "Wörter",

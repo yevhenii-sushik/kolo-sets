@@ -4,7 +4,7 @@ import { Timestamp } from "firebase-admin/firestore";
 import { applyCollectionUnlocks, applySession, checkPlausibility, verdictOf, type ProgressState, type SessionInput } from "./core/session";
 import { countCards } from "./core/cards";
 import { applyGoal, buyShield, syncProgress } from "./core/progression";
-import { craftItem, equipItem, grantBeta, openCapsule, satellitesOf, setSatellites, setShowcase, type Equipped, type LootState, type Slot } from "./core/loot";
+import { craftItem, equipItem, grantBeta, openCapsule, satellitesOf, setLook, setSatellites, setShowcase, type Equipped, type LootState, type Slot } from "./core/loot";
 import type { OrbitState } from "./core/orbit";
 import { dayKey, safeTimeZone } from "./core/time";
 import { adminAuth, db } from "./admin";
@@ -278,10 +278,11 @@ export async function spendDust(uid: string, body: { kind?: unknown; item?: unkn
 
 const SLOTS: readonly Slot[] = ["satellite", "ring", "title", "background"];
 
-// POST /api/equip — { slot, item | null }, { satellites: [...] } или { showcase: [...] }
+// POST /api/equip — { slot, item | null }, { satellites: [...] }, { showcase: [...] } или { look: {...} } — весь вид
+// из правки профиля (docs/specs/08-profile-orbit-motion.md)
 export async function equipUserItem(
   uid: string,
-  body: { slot?: unknown; item?: unknown; satellites?: unknown; showcase?: unknown },
+  body: { slot?: unknown; item?: unknown; satellites?: unknown; showcase?: unknown; look?: unknown },
 ): Promise<Reply> {
   const store = db();
   const userRef = store.doc(`users/${uid}`);
@@ -290,7 +291,9 @@ export async function equipUserItem(
     if (!profile.exists) return { status: 409, body: { error: "no-profile" } };
     const state = progressState(profile.data());
     let done: { ok: true; equipped: Equipped } | { ok: false; reason?: string };
-    if (body.satellites !== undefined) {
+    if (body.look !== undefined) {
+      done = setLook(state, body.look);
+    } else if (body.satellites !== undefined) {
       done = setSatellites(state, body.satellites);
     } else if (body.showcase !== undefined) {
       done = setShowcase({ ...state, achievements: state.achievements as string[] | undefined }, body.showcase);

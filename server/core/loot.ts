@@ -203,6 +203,36 @@ export function setSatellites(
   return { ok: true, equipped: { ...copyEquipped(state), satellites: unique } };
 }
 
+// Слоты с одним предметом. Спутники — отдельно: их несколько (setSatellites)
+export const SINGLE_SLOTS = ["ring", "title", "background"] as const;
+export type SingleSlot = (typeof SINGLE_SLOTS)[number];
+// Весь вид профиля разом — из правки профиля (docs/specs/08-profile-orbit-motion.md): null или нет ключа — снять
+export type Look = Partial<Record<SingleSlot, string | null>> & { satellites?: string[] };
+
+// Надеть весь вид одной записью: каждый предмет свой и нужного вида, спутников не больше открытых мест.
+// Не прошёл проверку хоть один — не меняется ничего. Витрина не трогается
+export function setLook(
+  state: LootState & { level?: number },
+  look: unknown,
+): { ok: true; equipped: Equipped } | { ok: false; reason: "bad-request" | "not-owned" | "no-room" } {
+  if (typeof look !== "object" || look === null || Array.isArray(look)) return { ok: false, reason: "bad-request" };
+  const l = look as Record<string, unknown>;
+  const sats = setSatellites(state, l.satellites ?? []);
+  if (!sats.ok) return sats;
+  const equipped = sats.equipped;
+  for (const slot of SINGLE_SLOTS) {
+    const id = l[slot];
+    if (id === undefined || id === null) {
+      delete equipped[slot];
+      continue;
+    }
+    if (typeof id !== "string") return { ok: false, reason: "bad-request" };
+    if (itemById(id)?.kind !== slot || !state.inventory?.[id]) return { ok: false, reason: "not-owned" };
+    equipped[slot] = id;
+  }
+  return { ok: true, equipped };
+}
+
 export const LEGACY_MEDAL = "legacy_flames"; // памятная медаль за рекорд старых огоньков
 
 // Витрина: до трёх своих предметов, медалей или достижений

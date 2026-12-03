@@ -1,37 +1,31 @@
-import { useState, useEffect, useMemo, useRef, useCallback, type FormEvent, type ReactNode } from "react";
-import { useNavigate } from "react-router-dom";
+import { useState, useMemo, useCallback, type ReactNode } from "react";
+import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../../contexts/AuthContext";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
-import { useToast } from "../../hooks/useToast";
 import { UserProfile, Achievement } from "../../types";
 import { ALL_ACHIEVEMENTS, achievementsFor, getAchievement, getAchievementProgress } from "../../utils/achievements";
 import { formatDuration, getWeekStats } from "../../utils/progress";
-import { updateUserProfile } from "../../firebase/firestore";
-import { uploadAvatar, AvatarUploadError } from "../../utils/avatarUpload";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
-import { updateProfile } from "firebase/auth";
 import ActivityCalendar from "../../components/ActivityCalendar";
 import AchievementCard from "../../components/AchievementCard";
 import { OrbitRing } from "../../components/progress/OrbitRing";
 import { RepairLine, Shields, WeekDays, WeekStatus } from "../../components/progress/WeekOrbit";
 import { OrbitGoalModal } from "../../components/progress/OrbitGoalModal";
 import { openOrbitShare } from "../../components/progress/ShareOrbitModal";
-import { AvatarFrame } from "../../components/rewards/AvatarFrame";
-import { BackgroundArt, TitleBadge } from "../../components/rewards/ItemArt";
-import { TeamBadges } from "../../components/profile/TeamBadges";
+import { ProfileHeader } from "../../components/profile/ProfileHeader";
 import { CapsuleArt } from "../../components/rewards/CapsuleArt";
 import { CapsuleOpenModal } from "../../components/rewards/CapsuleOpenModal";
-import { COLLECTIONS, collectionItems } from "../../../server/core/items";
-import { BETA_MEDAL, satellitesOf } from "../../../server/core/loot";
+import { CAPSULE_ITEMS, COLLECTIONS } from "../../../server/core/items";
+import { BETA_MEDAL } from "../../../server/core/loot";
 import { countCards } from "../../../server/core/cards";
 import { medalCount } from "../../progression/medals";
-import Toast from "../../components/ui/Toast";
+import { DUR, tween } from "../../design/motion";
 import {
   BookOpen,
-  Camera,
   ChevronDown,
+  ChevronRight,
   Clock,
   Flame,
   FlaskConical,
@@ -39,19 +33,20 @@ import {
   Gift,
   ListChecks,
   Medal,
-  Pencil,
   RefreshCw,
   Share2,
+  Sparkles,
   Target,
   Timer,
   User,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Badge, Button, ButtonLink, Card, Field, Heading, IconButton, Input, Loading, Skeleton, Spinner, Text, cx } from "../../ui";
+import { Badge, Button, Card, Heading, Loading, Segmented, Skeleton, Text, cx } from "../../ui";
 
 const ACHIEVEMENTS_PREVIEW_COUNT = 3;
 
-// Профиль (docs/specs/02-progression.md): кто ты и твой уровень → орбита недели → коллекции → медали | статистика.
+// Профиль (docs/specs/02-progression.md, 08-profile-orbit-motion.md): шапка «кто ты» с правкой вида на месте →
+// орбита недели → строка наград → медали | статистика.
 // Витрина и @имя спрятаны до соцфункций (docs/specs/06-audit-fixes.md, шаг 15): показывать их некому. Данные остаются
 // в профиле и в usernames/, компонент витрины — components/rewards/Showcase.tsx
 export default function ProfilePage() {
@@ -73,11 +68,9 @@ export default function ProfilePage() {
   const [capsuleOpen, setCapsuleOpen] = useState(false);
   const r = t.rewards;
   const orbit = progression?.orbit;
-  const level = progression?.xp ?? null;
   const legacyFlames: number | null = typeof rawProfile?.legacyFlames === "number" ? rawProfile.legacyFlames : null;
   const [tab, setTab] = useState<"medals" | "stats">("medals");
   const [goalOpen, setGoalOpen] = useState(false);
-  const { success, error, toastState, hideToast } = useToast();
 
   // Приводим сырые данные из контекста к типу UserProfile для компонента
   const profile = useMemo<UserProfile | null>(() => {
@@ -111,81 +104,17 @@ export default function ProfilePage() {
     };
   }, [rawProfile, user, t.home.guest]);
 
-  const [isEditing, setIsEditing] = useState(false);
-  const [isSaving, setIsSaving] = useState(false);
-  const [editForm, setEditForm] = useState({ displayName: "", photoURL: "" });
-  const [isUploadingAvatar, setIsUploadingAvatar] = useState(false);
-  const avatarInputRef = useRef<HTMLInputElement>(null);
-
-  // Синхронизируем editForm когда данные профиля появляются
-  useEffect(() => {
-    if (rawProfile && user) {
-      setEditForm({
-        displayName: user.displayName || rawProfile.displayName || "",
-        photoURL: user.photoURL || rawProfile.photoURL || "",
-      });
-    }
-  }, [rawProfile, user]);
-
-  const handleAvatarFileSelect = async (e: React.ChangeEvent<HTMLInputElement>) => {
-    const file = e.target.files?.[0];
-    e.target.value = ""; // сброс — иначе повторный выбор того же файла не сработает
-    if (!file || !user) return;
-
-    setIsUploadingAvatar(true);
-    try {
-      const url = await uploadAvatar(user.uid, file);
-      setEditForm((prev) => ({ ...prev, photoURL: url }));
-    } catch (err) {
-      error(err instanceof AvatarUploadError ? p.errors[err.code] : p.errors.avatarGeneric);
-    } finally {
-      setIsUploadingAvatar(false);
-    }
-  };
-
-  // Отмена возвращает имя к сохранённому; фото уже лежит в Storage
-  // по тому же пути, поэтому его оставляем как есть
-  const cancelEditing = () => {
-    setEditForm((prev) => ({
-      ...prev,
-      displayName: user?.displayName || rawProfile?.displayName || "",
-    }));
-    setIsEditing(false);
-  };
-
-  const handleSaveProfile = async (e: FormEvent) => {
-    e.preventDefault();
-    if (!user || !profile) return;
-
-    setIsSaving(true);
-    try {
-      await updateProfile(user, {
-        displayName: editForm.displayName,
-        photoURL: editForm.photoURL || null,
-      });
-
-      await updateUserProfile(user.uid, {
-        displayName: editForm.displayName,
-        photoURL: editForm.photoURL,
-      });
-      await refreshProfile();
-      setIsEditing(false);
-      success(p.toast.success);
-    } catch {
-      error(p.toast.error);
-    } finally {
-      setIsSaving(false);
-    }
-  };
-
-
   const weekStats = useMemo(() => (profile ? getWeekStats(profile.studyHistory) : null), [profile]);
   // Медали за слова и наборы сервер считает по начатым словам (server/core/cards.ts) — прогресс считаем так же,
   // иначе после готового набора полоса «50 слов» полная, а медаль закрыта (docs/specs/06-audit-fixes.md, шаг 1)
   const started = useMemo(() => countCards(collections), [collections]);
   const progressOf = useCallback(
     (a: Achievement) =>
-      getAchievementProgress(a, profile, started.startedCards, { collectionsCount: started.startedSets, hasCollection: collections.length > 0, orbit }),
+      getAchievementProgress(a, profile, started.startedCards, {
+        collectionsCount: started.startedSets,
+        hasCollection: collections.length > 0,
+        orbit,
+      }),
     [profile, started, collections.length, orbit],
   );
 
@@ -229,7 +158,7 @@ export default function ProfilePage() {
     return (
       <Loading label={t.loading}>
         <div className="grid gap-4 sm:gap-5">
-          <Skeleton tone="surface" className="h-40 rounded-4xl" />
+          <Skeleton tone="surface" className="h-96 rounded-4xl" />
           <div className="grid gap-4 sm:gap-5 md:grid-cols-[7fr_5fr]">
             <Skeleton className="h-64 rounded-4xl" />
             <Skeleton tone="surface" className="h-64 rounded-4xl" />
@@ -262,149 +191,30 @@ export default function ProfilePage() {
   if (!profile) return null;
 
   // Тот же счёт, что у кубка на главной
-  const medals = medalCount({ achievements: profile.achievements, medals: loot.medals, legacyFlames });
+  const medals = medalCount({
+    achievements: profile.achievements,
+    medals: loot.medals,
+    legacyFlames,
+  });
   const days = (n: number) => plural(locale, n, t.shell.streak.days);
-  const memberSince = new Date(profile.createdAt).toLocaleDateString(locale, { day: "numeric", month: "long", year: "numeric" });
+  const owned = CAPSULE_ITEMS.filter((i) => loot.inventory[i.id]).length;
 
   // grid-cols-1 = minmax(0, 1fr): без него обрезаемый текст (длинный email) растягивает колонку шире экрана
   return (
     <div className="grid grid-cols-1 gap-4 sm:gap-5">
-      {/* ── Кто ты ── */}
-      <Card padding="lg" className="relative grid grid-cols-1 gap-6 overflow-hidden">
-        {/* Фон профиля — полоса сверху; аватар заходит на неё снизу */}
-        {!isEditing && (
-          <div aria-hidden className={cx("absolute inset-x-0 top-0 h-24 sm:h-28", !loot.equipped.background && "bg-linear-to-br from-accent-soft to-special-soft")}>
-            {loot.equipped.background && <BackgroundArt id={loot.equipped.background} />}
-          </div>
-        )}
-        {/* На телефоне: аватар и кнопки — первой строкой, имя и данные — второй во всю ширину */}
-        <div className={cx("relative flex flex-wrap items-center gap-x-4 gap-y-5 sm:flex-nowrap sm:gap-6", !isEditing && "pt-12 sm:pt-14")}>
-          <div className="relative shrink-0">
-            <AvatarFrame ring={loot.equipped.ring} satellites={isEditing ? [] : satellitesOf(loot.equipped)} label={profile.displayName}>
-            <div className="h-full w-full overflow-hidden rounded-full bg-accent-soft">
-              {editForm.photoURL ? (
-                <img src={editForm.photoURL} alt="" draggable={false} className="h-full w-full object-cover" />
-              ) : (
-                <div className="grid h-full w-full place-items-center font-display text-4xl font-extrabold text-accent-ink">
-                  {profile.displayName.charAt(0).toUpperCase()}
-                </div>
-              )}
-            </div>
-            </AvatarFrame>
-
-            {/* Затемнение + спиннер поверх аватара во время загрузки/сжатия */}
-            {isUploadingAvatar && (
-              <div className="absolute inset-2 grid place-items-center rounded-full bg-scrim/50 text-on-accent">
-                <Spinner size={22} />
-              </div>
-            )}
-
-            {isEditing && (
-              <>
-                <input ref={avatarInputRef} type="file" accept="image/*" className="hidden" onChange={handleAvatarFileSelect} />
-                <IconButton
-                  size="sm"
-                  variant="surface"
-                  label={p.changePhoto}
-                  onClick={() => avatarInputRef.current?.click()}
-                  disabled={isUploadingAvatar}
-                  className="absolute -bottom-1 -right-1 shadow-md"
-                >
-                  <Camera size={16} />
-                </IconButton>
-              </>
-            )}
-          </div>
-
-          <div className={cx("min-w-0 flex-1", !isEditing && "order-last basis-full sm:order-none sm:basis-auto")}>
-            {isEditing ? (
-              <Heading size={3} as="h1">
-                {p.edit}
-              </Heading>
-            ) : (
-              <>
-                <Heading size={1} className="break-words">
-                  {profile.displayName}
-                </Heading>
-                {/* Значки команды и титул — одной строкой; без них строки нет совсем (empty:hidden) */}
-                <div className="mt-1.5 flex flex-wrap gap-1.5 empty:hidden">
-                  <TeamBadges />
-                  {loot.equipped.title && <TitleBadge id={loot.equipped.title} />}
-                </div>
-                {profile.email && <p className="mt-1 truncate text-sm text-muted">{profile.email}</p>}
-                <p className="mt-0.5 text-sm text-faint">{p.memberSince.replace("{date}", memberSince)}</p>
-              </>
-            )}
-          </div>
-
-          {!isEditing && (
-            <div className="ml-auto flex shrink-0 items-center gap-1">
-              {/* На телефоне к наградам ведут точка в нижнем меню и карточка «Коллекции» */}
-              <ButtonLink to="/rewards" variant="soft" size="sm" iconLeft={<Gift size={15} />} className="mr-1 hidden sm:inline-flex">
-                {r.link}
-                {loot.capsules > 0 && (
-                  <span className="rounded-full bg-accent px-1.5 text-2xs font-bold tabular-nums text-on-accent">{loot.capsules}</span>
-                )}
-              </ButtonLink>
-              <span className="hidden sm:contents">
-                <Button variant="secondary" size="sm" iconLeft={<Pencil size={15} />} onClick={() => setIsEditing(true)}>
-                  {p.edit}
-                </Button>
-              </span>
-              <span className="sm:hidden">
-                <IconButton variant="surface" label={p.edit} onClick={() => setIsEditing(true)}>
-                  <Pencil size={18} />
-                </IconButton>
-              </span>
-            </div>
-          )}
-        </div>
-
-        {level && !isEditing && (
-          <div className="grid gap-2">
-            <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-              <p className="font-display text-xl font-extrabold text-fg">{p.level.label.replace("{n}", String(level.level))}</p>
-              <p className="text-sm text-muted">
-                {p.level.total}: <span className="font-semibold tabular-nums text-fg">{level.total.toLocaleString(locale)}</span>
-              </p>
-            </div>
-            <div className="h-2 overflow-hidden rounded-full bg-track">
-              <div
-                className="h-full rounded-full bg-special transition-[width] duration-700 ease-out"
-                style={{ width: `${Math.round((level.into / level.next) * 100)}%` }}
-              />
-            </div>
-            <p className="text-sm text-muted">
-              {p.level.toNext.replace("{into}", String(level.into)).replace("{next}", String(level.next))}
-            </p>
-          </div>
-        )}
-
-        {isEditing && (
-          <form onSubmit={handleSaveProfile} className="grid gap-4">
-            <Field label={p.nameLabel} htmlFor="profile-name">
-              <Input
-                id="profile-name"
-                autoComplete="name"
-                value={editForm.displayName}
-                onChange={(e) => setEditForm({ ...editForm, displayName: e.target.value })}
-              />
-            </Field>
-            <div className="flex flex-wrap justify-end gap-3">
-              <Button variant="secondary" onClick={cancelEditing} disabled={isSaving}>
-                {p.cancel}
-              </Button>
-              <Button
-                type="submit"
-                loading={isSaving}
-                disabled={isSaving || isUploadingAvatar}
-              >
-                {p.save}
-              </Button>
-            </div>
-          </form>
-        )}
-      </Card>
+      <ProfileHeader
+        stats={[
+          {
+            value: orbit?.streak ?? 0,
+            label: plural(locale, orbit?.streak ?? 0, p.orbit.inRow),
+          },
+          { value: medals.unlocked, label: p.tabs.medals },
+          {
+            value: totalCards.toLocaleString(locale),
+            label: p.stats.totalWords,
+          },
+        ]}
+      />
 
       {/* ── Орбита недели ── */}
       {orbit && (
@@ -454,192 +264,164 @@ export default function ProfilePage() {
             </Button>
           </div>
           {orbit.nextGoal !== undefined && (
-            <p className="text-sm text-faint">
-              {p.orbit.next.replace("{value}", plural(locale, orbit.nextGoal, t.orbit.goal.perWeek))}
-            </p>
+            <p className="text-sm text-faint">{p.orbit.next.replace("{value}", plural(locale, orbit.nextGoal, t.orbit.goal.perWeek))}</p>
           )}
         </Card>
       )}
 
-      {/* ── Коллекции ── */}
-      <Card padding="lg" className="grid content-start gap-4">
-        {/* flex-wrap: на французском при 360px «Collections» и «Toutes les récompenses» не помещались в строку */}
-        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
-          <Heading size={4} as="h2">
-            {r.collections.title}
-          </Heading>
-          <ButtonLink to="/rewards" variant="ghost" size="sm" className="-mx-4">
-            {r.collections.all}
-          </ButtonLink>
-        </div>
-        <ul className="grid gap-3 sm:grid-cols-2 sm:gap-x-8">
-          {COLLECTIONS.map((c) => {
-            const items = collectionItems(c.id);
-            const owned = items.filter((i) => loot.inventory[i.id]).length;
-            return (
-              <li key={c.id} className="grid gap-1.5">
-                <div className="flex items-baseline justify-between gap-3 text-sm">
-                  <span className="flex items-center gap-1.5 font-semibold text-fg">
-                    {r.collections.names[c.id]}
-                    {loot.medals.includes(c.medal) && <Medal size={14} className="text-accent" aria-label={r.collections.complete} />}
-                  </span>
-                  <span className="tabular-nums text-muted">
-                    {r.collections.progress.replace("{n}", String(owned)).replace("{total}", String(items.length))}
-                  </span>
-                </div>
-                <div className="h-1.5 overflow-hidden rounded-full bg-track">
-                  <div className="h-full rounded-full bg-accent" style={{ width: `${(owned / items.length) * 100}%` }} />
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-        {loot.capsules > 0 && (
-          <button
-            type="button"
-            onClick={() => setCapsuleOpen(true)}
-            className="flex items-center gap-3 rounded-2xl bg-fg p-3 text-left text-on-inverse transition-opacity hover:opacity-90 sm:justify-self-start sm:pr-6"
-          >
-            <CapsuleArt size={44} glow />
-            <span className="grid">
-              <span className="font-semibold">{r.capsules.open}</span>
-              <span className="text-sm text-on-inverse/70">{plural(locale, loot.capsules, r.capsules.count)}</span>
+      {/* ── Награды и коллекции: одна строка; сами коллекции и создание предметов — на странице наград ── */}
+      <Card padding="sm" className="flex items-center gap-3 sm:gap-4">
+        <Link to="/rewards" className="flex min-w-0 flex-1 items-center gap-3 rounded-2xl sm:gap-4">
+          {loot.capsules > 0 ? (
+            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-fg">
+              <CapsuleArt size={36} glow />
             </span>
-          </button>
+          ) : (
+            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent-ink">
+              <Gift size={22} aria-hidden />
+            </span>
+          )}
+          <span className="grid min-w-0">
+            <span className="font-semibold text-fg">{p.rewardsRow.title}</span>
+            <span className="truncate text-sm text-muted">
+              {loot.capsules > 0
+                ? plural(locale, loot.capsules, r.capsules.count)
+                : p.rewardsRow.progress.replace("{n}", String(owned)).replace("{total}", String(CAPSULE_ITEMS.length))}
+            </span>
+          </span>
+          {loot.capsules === 0 && <ChevronRight size={18} className="ml-auto shrink-0 text-faint" aria-hidden />}
+        </Link>
+        {loot.capsules > 0 && (
+          <Button size="sm" iconLeft={<Sparkles size={15} />} onClick={() => setCapsuleOpen(true)}>
+            {r.capsules.open}
+          </Button>
         )}
       </Card>
 
       {/* ── Медали | Статистика ── */}
       <div className="mt-2 flex items-center justify-between gap-3">
-        <div role="tablist" aria-label={p.tabs.medals} className="flex w-fit gap-1 rounded-full bg-inset p-1">
-          {(["medals", "stats"] as const).map((id) => (
-            <button
-              key={id}
-              type="button"
-              role="tab"
-              aria-selected={tab === id}
-              onClick={() => setTab(id)}
-              className={cx(
-                "rounded-full px-4 py-2 text-sm font-semibold transition-colors",
-                tab === id ? "bg-surface text-fg shadow-sm" : "text-muted hover:text-fg",
-              )}
-            >
-              {p.tabs[id]}
-            </button>
-          ))}
-        </div>
-        {tab === "medals" && (
-          <Badge tone="accent" className="tabular-nums">
-            {medals.unlocked} / {medals.total}
-          </Badge>
-        )}
+        <Segmented
+          value={tab}
+          onChange={setTab}
+          label={p.tabs.medals}
+          options={(["medals", "stats"] as const).map((id) => ({
+            id,
+            label: p.tabs[id],
+          }))}
+        />
+        <AnimatePresence initial={false}>
+          {tab === "medals" && (
+            <motion.span key="count" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={tween(DUR.fast)}>
+              <Badge tone="accent" className="tabular-nums">
+                {medals.unlocked} / {medals.total}
+              </Badge>
+            </motion.span>
+          )}
+        </AnimatePresence>
       </div>
 
-      {tab === "stats" && (
-        <>
-          {/* «Perigee и флэшкарты» — один счётчик на сервере (stats.flashcardSessions), раунды Блица — свой (gamesPlayed).
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.div
+          key={tab}
+          className="grid grid-cols-1 gap-4 sm:gap-5"
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0 }}
+          transition={tween(DUR.fast)}
+        >
+          {tab === "stats" && (
+            <>
+              {/* «Perigee и флэшкарты» — один счётчик на сервере (stats.flashcardSessions), раунды Блица — свой (gamesPlayed).
               На телефоне слова — во всю строку, остальные четыре — двумя парами */}
-          <Card padding="lg" className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 lg:grid-cols-5">
-            <Stat icon={<BookOpen size={18} />} value={totalCards} label={p.stats.totalWords} className="max-sm:col-span-2" />
-            <Stat icon={<GalleryVerticalEnd size={18} />} value={profile.stats.flashcardSessions} label={p.stats.sessions} />
-            <Stat icon={<ListChecks size={18} />} value={profile.stats.quizzesTaken} label={p.stats.quizzes} />
-            <Stat icon={<Timer size={18} />} value={profile.stats.gamesPlayed ?? 0} label={p.stats.blitz} />
-            <Stat icon={<Clock size={18} />} value={formatDuration(locale, profile.stats.totalStudyTime)} label={p.stats.inLearning} />
-          </Card>
+              <Card padding="lg" className="grid grid-cols-2 gap-x-4 gap-y-6 sm:grid-cols-3 lg:grid-cols-5">
+                <Stat icon={<BookOpen size={18} />} value={totalCards} label={p.stats.totalWords} className="max-sm:col-span-2" />
+                <Stat icon={<GalleryVerticalEnd size={18} />} value={profile.stats.flashcardSessions} label={p.stats.sessions} />
+                <Stat icon={<ListChecks size={18} />} value={profile.stats.quizzesTaken} label={p.stats.quizzes} />
+                <Stat icon={<Timer size={18} />} value={profile.stats.gamesPlayed ?? 0} label={p.stats.blitz} />
+                <Stat icon={<Clock size={18} />} value={formatDuration(locale, profile.stats.totalStudyTime)} label={p.stats.inLearning} />
+              </Card>
 
-          <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-[1fr_2fr]">
-            <Card padding="lg" className="grid content-start gap-4">
-              <Heading size={4} as="h2">
-                {p.stats.weekTitle}
-              </Heading>
-              {weekStats && (
-                <dl className="grid divide-y divide-line">
-                  {[
-                    { label: p.stats.weekSessions, value: weekStats.totalSessions },
-                    { label: p.stats.cardsStudied, value: weekStats.totalCards },
-                    { label: p.stats.studyTime, value: formatDuration(locale, weekStats.totalTime) },
-                  ].map((row) => (
-                    <div key={row.label} className="flex items-baseline justify-between gap-4 py-3 first:pt-0 last:pb-0">
-                      <dt className="text-sm text-muted">{row.label}</dt>
-                      <dd className="font-display text-xl font-extrabold tabular-nums text-fg">{row.value}</dd>
-                    </div>
-                  ))}
-                </dl>
-              )}
-            </Card>
+              <div className="grid grid-cols-1 gap-4 sm:gap-5 lg:grid-cols-[1fr_2fr]">
+                <Card padding="lg" className="grid content-start gap-4">
+                  <Heading size={4} as="h2">
+                    {p.stats.weekTitle}
+                  </Heading>
+                  {weekStats && (
+                    <dl className="grid divide-y divide-line">
+                      {[
+                        {
+                          label: p.stats.weekSessions,
+                          value: weekStats.totalSessions,
+                        },
+                        {
+                          label: p.stats.cardsStudied,
+                          value: weekStats.totalCards,
+                        },
+                        {
+                          label: p.stats.studyTime,
+                          value: formatDuration(locale, weekStats.totalTime),
+                        },
+                      ].map((row) => (
+                        <div key={row.label} className="flex items-baseline justify-between gap-4 py-3 first:pt-0 last:pb-0">
+                          <dt className="text-sm text-muted">{row.label}</dt>
+                          <dd className="font-display text-xl font-extrabold tabular-nums text-fg">{row.value}</dd>
+                        </div>
+                      ))}
+                    </dl>
+                  )}
+                </Card>
 
-            <Card padding="lg" className="grid content-start gap-4">
-              <Heading size={4} as="h2">
-                {p.activity}
-              </Heading>
-              <ActivityCalendar studyHistory={profile.studyHistory} />
-            </Card>
-          </div>
-        </>
-      )}
+                <Card padding="lg" className="grid content-start gap-4">
+                  <Heading size={4} as="h2">
+                    {p.activity}
+                  </Heading>
+                  <ActivityCalendar studyHistory={profile.studyHistory} />
+                </Card>
+              </div>
+            </>
+          )}
 
-      {/* ── Медали: памятная за старые огоньки, превью из 3 достижений (последние или ближайшие),
+          {/* ── Медали: памятная за старые огоньки, превью из 3 достижений (последние или ближайшие),
           остальные плавно раскрываются под ним ── */}
-      {tab === "medals" && (
-      <section className="grid gap-4" aria-label={p.tabs.medals}>
-        {loot.medals.includes(BETA_MEDAL) && (
-          <Card padding="sm" radius="lg" className="flex items-center gap-4 bg-special-soft">
-            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface text-special">
-              <FlaskConical size={24} />
-            </span>
-            <div className="grid min-w-0 gap-0.5">
-              <h3 className="font-semibold leading-snug text-fg">{r.medal.beta.name}</h3>
-              <p className="text-sm leading-snug text-muted">{r.medal.beta.description}</p>
-            </div>
-          </Card>
-        )}
-        {legacyFlames && (
-          <Card padding="sm" radius="lg" className="flex items-center gap-4 bg-accent-soft">
-            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface">
-              <Flame size={24} className="fill-accent text-accent" />
-            </span>
-            <div className="grid min-w-0 gap-0.5">
-              <h3 className="font-semibold leading-snug text-fg">{p.legacyFlames.name}</h3>
-              <p className="text-sm leading-snug text-muted">{p.legacyFlames.description.replace("{days}", days(legacyFlames))}</p>
-            </div>
-          </Card>
-        )}
+          {tab === "medals" && (
+            <section className="grid gap-4" aria-label={p.tabs.medals}>
+              {loot.medals.includes(BETA_MEDAL) && (
+                <Card padding="sm" radius="lg" className="flex items-center gap-4 bg-special-soft">
+                  <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface text-special">
+                    <FlaskConical size={24} />
+                  </span>
+                  <div className="grid min-w-0 gap-0.5">
+                    <h3 className="font-semibold leading-snug text-fg">{r.medal.beta.name}</h3>
+                    <p className="text-sm leading-snug text-muted">{r.medal.beta.description}</p>
+                  </div>
+                </Card>
+              )}
+              {legacyFlames && (
+                <Card padding="sm" radius="lg" className="flex items-center gap-4 bg-accent-soft">
+                  <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface">
+                    <Flame size={24} className="fill-accent text-accent" />
+                  </span>
+                  <div className="grid min-w-0 gap-0.5">
+                    <h3 className="font-semibold leading-snug text-fg">{p.legacyFlames.name}</h3>
+                    <p className="text-sm leading-snug text-muted">{p.legacyFlames.description.replace("{days}", days(legacyFlames))}</p>
+                  </div>
+                </Card>
+              )}
 
-        {COLLECTIONS.filter((c) => loot.medals.includes(c.medal)).map((c) => (
-          <Card key={c.medal} padding="sm" radius="lg" className="flex items-center gap-4 bg-accent-soft">
-            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface text-accent-ink">
-              <Medal size={24} />
-            </span>
-            <div className="grid min-w-0 gap-0.5">
-              <h3 className="font-semibold leading-snug text-fg">{r.medal.name.replace("{name}", r.collections.names[c.id])}</h3>
-              <p className="text-sm leading-snug text-muted">{r.medal.description}</p>
-            </div>
-          </Card>
-        ))}
+              {COLLECTIONS.filter((c) => loot.medals.includes(c.medal)).map((c) => (
+                <Card key={c.medal} padding="sm" radius="lg" className="flex items-center gap-4 bg-accent-soft">
+                  <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-surface text-accent-ink">
+                    <Medal size={24} />
+                  </span>
+                  <div className="grid min-w-0 gap-0.5">
+                    <h3 className="font-semibold leading-snug text-fg">{r.medal.name.replace("{name}", r.collections.names[c.id])}</h3>
+                    <p className="text-sm leading-snug text-muted">{r.medal.description}</p>
+                  </div>
+                </Card>
+              ))}
 
-        <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
-          {previewAchievements.map((achievement) => (
-            <AchievementCard
-              key={achievement.id}
-              achievement={achievement}
-              isUnlocked={profile.achievements.includes(achievement.id)}
-              progress={progressOf(achievement)}
-            />
-          ))}
-        </div>
-
-        <AnimatePresence initial={false}>
-          {achievementsOpen && (
-            <motion.div
-              key="rest-achievements"
-              initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: "auto" }}
-              exit={{ opacity: 0, height: 0 }}
-              transition={{ duration: 0.35, ease: [0.4, 0, 0.2, 1] }}
-              className="-mt-1 overflow-hidden"
-            >
-              <div className="grid gap-3 pt-1 md:grid-cols-2 lg:grid-cols-3">
-                {restAchievements.map((achievement) => (
+              <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+                {previewAchievements.map((achievement) => (
                   <AchievementCard
                     key={achievement.id}
                     achievement={achievement}
@@ -648,30 +430,51 @@ export default function ProfilePage() {
                   />
                 ))}
               </div>
-            </motion.div>
-          )}
-        </AnimatePresence>
 
-        <Button
-          variant="secondary"
-          fullWidth
-          aria-expanded={achievementsOpen}
-          onClick={() => setAchievementsOpen((o) => !o)}
-          iconRight={
-            <motion.span animate={{ rotate: achievementsOpen ? 180 : 0 }} transition={{ duration: 0.25 }} className="flex">
-              <ChevronDown size={16} />
-            </motion.span>
-          }
-        >
-          {achievementsOpen ? p.showLess : p.showAll.replace("{n}", String(ALL_ACHIEVEMENTS.length))}
-        </Button>
-      </section>
-      )}
+              <AnimatePresence initial={false}>
+                {achievementsOpen && (
+                  <motion.div
+                    key="rest-achievements"
+                    initial={{ opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: "auto" }}
+                    exit={{ opacity: 0, height: 0 }}
+                    transition={{ duration: 0.35, ease: [0.4, 0, 0.2, 1] }}
+                    className="-mt-1 overflow-hidden"
+                  >
+                    <div className="grid gap-3 pt-1 md:grid-cols-2 lg:grid-cols-3">
+                      {restAchievements.map((achievement) => (
+                        <AchievementCard
+                          key={achievement.id}
+                          achievement={achievement}
+                          isUnlocked={profile.achievements.includes(achievement.id)}
+                          progress={progressOf(achievement)}
+                        />
+                      ))}
+                    </div>
+                  </motion.div>
+                )}
+              </AnimatePresence>
+
+              <Button
+                variant="secondary"
+                fullWidth
+                aria-expanded={achievementsOpen}
+                onClick={() => setAchievementsOpen((o) => !o)}
+                iconRight={
+                  <motion.span animate={{ rotate: achievementsOpen ? 180 : 0 }} transition={{ duration: 0.25 }} className="flex">
+                    <ChevronDown size={16} />
+                  </motion.span>
+                }
+              >
+                {achievementsOpen ? p.showLess : p.showAll.replace("{n}", String(ALL_ACHIEVEMENTS.length))}
+              </Button>
+            </section>
+          )}
+        </motion.div>
+      </AnimatePresence>
 
       <OrbitGoalModal open={goalOpen} onClose={() => setGoalOpen(false)} />
       <CapsuleOpenModal open={capsuleOpen} onClose={() => setCapsuleOpen(false)} />
-
-      <Toast {...toastState} onClose={hideToast} />
     </div>
   );
 }

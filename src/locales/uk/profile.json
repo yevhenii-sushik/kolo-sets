@@ -9,6 +9,7 @@
   "save": "Зберегти",
   "cancel": "Скасувати",
   "edit": "Редагувати профіль",
+  "editShort": "Змінити",
   "logoutTitle": "Вийти",
   "logoutConfirm": "Вийти з Kolo на цьому пристрої?",
   "nameLabel": "Ім'я",
@@ -63,6 +64,29 @@
     "label": "Рівень {n}",
     "toNext": "{into} з {next} досвіду до наступного рівня",
     "total": "Усього досвіду"
+  },
+  "look": {
+    "label": "Вигляд профілю",
+    "tabs": {
+      "background": "Фон",
+      "ring": "Кільце",
+      "satellite": "Супутники",
+      "title": "Титул"
+    },
+    "none": {
+      "background": "Без фону",
+      "ring": "Звичайне",
+      "satellite": "Без супутників",
+      "title": "Без титулу"
+    },
+    "pickTitle": "Вибрати титул",
+    "empty": "Поки порожньо: такі предмети випадають із капсул.",
+    "more": "Ще {n} у колекції «{name}»",
+    "toRewards": "До нагород"
+  },
+  "rewardsRow": {
+    "title": "Нагороди й колекції",
+    "progress": "Зібрано {n} з {total}"
   },
   "stats": {
     "totalWords": "Слова",

@@ -8,6 +8,7 @@ export { Badge } from "./Badge";
 export type { BadgeTone } from "./Badge";
 export { Ring } from "./Ring";
 export { Modal } from "./Modal";
+export { Segmented } from "./Segmented";
 export { Spinner } from "./Spinner";
 export { Loading, Skeleton, useDelayed, LOADING_DELAY } from "./Loading";
 export { Alert } from "./Alert";
