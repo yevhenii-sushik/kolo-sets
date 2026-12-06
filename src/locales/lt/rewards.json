@@ -1,0 +1,187 @@
+{
+  "title": "Apdovanojimai",
+  "subtitle": "Kapsulės, kolekcijos ir žvaigždžių dulkės. Uždirbamos tik mokantis – niekada neparduodamos.",
+  "link": "Apdovanojimai",
+  "capsules": {
+    "title": "Kapsulės",
+    "count": {
+      "one": "{n} kapsulė",
+      "few": "{n} kapsulės",
+      "other": "{n} kapsulių"
+    },
+    "none": "Kapsulių dar nėra. Žemiau rasi, kaip jų gauti.",
+    "open": "Atidaryti kapsulę",
+    "openMore": "Atidaryti dar vieną",
+    "opening": "Atidaroma…",
+    "pity": {
+      "one": "Epinis ar geresnis – ne vėliau nei po {n} kapsulės",
+      "few": "Epinis ar geresnis – ne vėliau nei po {n} kapsulių",
+      "other": "Epinis ar geresnis – ne vėliau nei po {n} kapsulių"
+    },
+    "pityNow": "Kita tavo kapsulė – epinė ar geresnė",
+    "odds": "Tikimybės",
+    "oddsText": "Kiekvienoje kapsulėje – vienas daiktas; to paties retumo daiktai iškrenta vienodai dažnai. Jei 9 kapsulės iš eilės neatneša nieko epinio ar legendinio, 10-oji bus epinė. Pasikartojantys daiktai virsta žvaigždžių dulkėmis.",
+    "new": "Nauja!",
+    "duplicate": "Jau turi – +{n} žvaigždžių dulkių",
+    "completed": "Kolekcija „{name}“ surinkta!",
+    "done": "Gerai",
+    "error": "Nepavyko atidaryti kapsulės. Patikrink ryšį ir pabandyk dar kartą."
+  },
+  "rarity": {
+    "common": "Įprastas",
+    "rare": "Retas",
+    "epic": "Epinis",
+    "legendary": "Legendinis"
+  },
+  "kinds": {
+    "satellite": "Palydovas",
+    "ring": "Žiedas",
+    "title": "Titulas",
+    "background": "Profilio fonas"
+  },
+  "dust": {
+    "title": "Žvaigždžių dulkės",
+    "hint": "Lieka iš pasikartojančių daiktų. Iškeisk jas į skydą arba trūkstamą įprastą ar retą kolekcijos daiktą.",
+    "shield": "Skydas už {n}",
+    "shieldHint": "Skydas uždaro savaitę už tave, jei nepasieki tikslo. Gali turėti du.",
+    "shieldFull": "Jau turi du skydus",
+    "shieldDone": "Skydas pridėtas",
+    "craft": "Sukurti už {n}",
+    "crafted": "{item} jau tavo kolekcijoje",
+    "notEnough": "Neužtenka žvaigždžių dulkių",
+    "error": "Nepavyko. Patikrink ryšį ir pabandyk dar kartą.",
+    "craftConfirm": "Išleisti {n} žvaigždžių dulkių daiktui „{item}“?"
+  },
+  "collections": {
+    "title": "Kolekcijos",
+    "progress": "{n} iš {total}",
+    "reward": "Surink ją ir gausi medalį bei titulą „{title}“",
+    "rewardMedal": "Surink ją ir gausi medalį",
+    "complete": "Surinkta",
+    "names": {
+      "planets": "Planetos",
+      "orbits": "Orbitos",
+      "sky": "Dangus",
+      "voices": "Balsai"
+    },
+    "missing": "Dar nerasta",
+    "all": "Visi apdovanojimai"
+  },
+  "equip": {
+    "on": "Užsidėti",
+    "off": "Nusiimti",
+    "equipped": "Užsidėta",
+    "error": "Nepavyko. Pabandyk dar kartą."
+  },
+  "satellites": {
+    "slots": "Tavo orbitoje: {n} iš {max}",
+    "next": "dar viena vieta {level} lygyje",
+    "noRoom": "Nėra vietos",
+    "instead": "Užsidėti vietoj „{item}“"
+  },
+  "showcase": {
+    "title": "Vitrina",
+    "hint": "Iki trijų apdovanojimų, kuriais nori pasigirti.",
+    "edit": "Keisti",
+    "empty": "Tuščia",
+    "pick": "Pasirink iki trijų apdovanojimų",
+    "save": "Išsaugoti",
+    "items": "Daiktai",
+    "medals": "Medaliai ir pasiekimai",
+    "nothing": "Kol kas nėra kuo pasigirti: atidaryk kapsulę arba uždirbk pasiekimą."
+  },
+  "medal": {
+    "name": "Kolekcija „{name}“",
+    "description": "Surinkta",
+    "beta": {
+      "name": "Kolo beta testuotojas",
+      "description": "Prisijungė iki 2026 m. pabaigos – čia nuo beta laikų"
+    }
+  },
+  "moment": {
+    "title": {
+      "one": "Gauta kapsulė",
+      "few": "+{n} kapsulės",
+      "other": "+{n} kapsulių"
+    },
+    "text": "Viduje – palydovas, žiedas, fonas arba titulas. Atidaryk ją skiltyje „Apdovanojimai“.",
+    "open": "Atidaryti",
+    "medalTitle": "Naujas medalis",
+    "betaText": "Ačiū, kad esi čia nuo beta laikų! Beta testuotojo titulas ir žiedas „Pirmoji orbita“ laukia skiltyje „Apdovanojimai“.",
+    "welcomeTitle": "Tavo pirmieji apdovanojimai",
+    "welcomeCapsule": {
+      "one": "Už pirmą pamoką – kapsulė. Viduje – daiktas tavo profiliui: palydovas, žiedas, fonas arba titulas.",
+      "few": "Už pirmą pamoką – {n} kapsulės. Viduje – daiktai tavo profiliui: palydovai, žiedai, fonai arba titulai.",
+      "other": "Už pirmą pamoką – {n} kapsulių. Viduje – daiktai tavo profiliui: palydovai, žiedai, fonai arba titulai."
+    },
+    "welcomeMedals": "Pirmieji medaliai",
+    "welcomeBeta": "Ir beta testuotojo medalis su titulu ir žiedu – ačiū, kad su Kolo nuo pat pradžių."
+  },
+  "items": {
+    "sat_moon": "Mėnulis",
+    "sat_mars": "Marsas",
+    "sat_mercury": "Merkurijus",
+    "sat_venus": "Venera",
+    "sat_neptune": "Neptūnas",
+    "sat_uranus": "Uranas",
+    "sat_jupiter": "Jupiteris",
+    "sat_saturn": "Saturnas",
+    "sat_supernova": "Supernova",
+    "ring_mint": "Mėta",
+    "ring_lavender": "Levanda",
+    "ring_sky": "Žydrynė",
+    "ring_coral": "Koralas",
+    "ring_sunset": "Saulėlydis",
+    "ring_ocean": "Vandenynas",
+    "ring_aurora": "Aurora",
+    "ring_constellation": "Žvaigždynas",
+    "ring_neon": "Neonas",
+    "ring_corona": "Vainikas",
+    "bg_dawn": "Aušra",
+    "bg_dusk": "Prieblanda",
+    "bg_mist": "Rūkas",
+    "bg_starry": "Žvaigždėta naktis",
+    "bg_northern": "Šiaurės pašvaistė",
+    "bg_milkyway": "Paukščių Takas",
+    "bg_nebula": "Ūkas",
+    "bg_meteors": "Meteorų lietus",
+    "title_curious": "Žodžių ieškotojas",
+    "title_persistent": "Orbitos mokinys",
+    "title_bookworm": "Knygų graužikas",
+    "title_early_bird": "Ankstyvas paukštis",
+    "title_polyglot": "Poliglotas",
+    "title_wordsmith": "Žodžio meistras",
+    "title_review_master": "Kartojimo valdovas",
+    "title_word_keeper": "Žodžių saugotojas",
+    "title_kolo_legend": "Kolo legenda",
+    "title_system_master": "Sistemos šeimininkas",
+    "title_orbit_cartographer": "Orbitų kartografas",
+    "title_stargazer": "Žvaigždžių stebėtojas",
+    "title_beta_tester": "Beta testuotojas",
+    "ring_beta": "Pirmoji orbita"
+  },
+  "exclusive": "Išskirtinis",
+  "special": {
+    "title": "Ypatingi apdovanojimai",
+    "hint": "Už surinktas kolekcijas ir beta testuotojams. Iš kapsulių jie niekada neiškrenta."
+  },
+  "how": {
+    "title": "Kaip veikia apdovanojimai",
+    "xp": {
+      "title": "Mokymasis → lygiai",
+      "text": "Kiekvienas atsakymas duoda XP. Kiekvienas naujas lygis atneša kapsulę."
+    },
+    "orbit": {
+      "title": "Savaitės orbita",
+      "text": "Uždaryta orbita atneša kapsulę. {list} orbitų serijos atneša dar po vieną."
+    },
+    "medals": {
+      "title": "Dideli medaliai",
+      "text": "500 ir 1000 žodžių, 50 ir 100 testų: už kiekvieną – kapsulė."
+    },
+    "capsule": {
+      "title": "Daiktas kiekvienoje kapsulėje",
+      "text": "Pasikartojantys daiktai virsta žvaigždžių dulkėmis, kurias gali iškeisti į skydą arba trūkstamą daiktą."
+    }
+  }
+}

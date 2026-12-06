@@ -1,0 +1,61 @@
+{
+  "settings": "Nustatymai",
+  "updates": "Kas naujo",
+  "support": "Pagalba",
+  "groups": {
+    "app": "Programėlė",
+    "docs": "Dokumentai"
+  },
+  "hints": {
+    "settings": "Paskyra, išvaizda, priminimai, atsarginė kopija",
+    "updates": "Visos Kolo versijos",
+    "support": "Pranešk apie problemą, užduok klausimą ar pasidalyk idėja",
+    "privacy": "Kaip tvarkome tavo duomenis",
+    "terms": "Kolo naudojimo taisyklės",
+    "cookies": "Ką saugome tavo naršyklėje",
+    "courses": "Kalbos, kurių mokaisi"
+  },
+  "version": "Versija {v}",
+  "updateCheck": {
+    "build": "Versijos data {d}",
+    "check": "Tikrinti atnaujinimus",
+    "checking": "Tikrinama…",
+    "updating": "Atnaujinama…",
+    "latest": "Turi naujausią versiją",
+    "offline": "Nėra interneto. Pabandyk, kai atsiras ryšys."
+  },
+  "supportPage": {
+    "title": "Pagalba",
+    "subtitle": "Kažkas neveikia, turi klausimą ar idėją? Parašyk mums – žinutė keliauja tiesiai Kolo komandai.",
+    "topicTitle": "Apie ką žinutė?",
+    "topics": {
+      "problem": "Problema",
+      "question": "Klausimas",
+      "idea": "Idėja",
+      "feedback": "Atsiliepimas"
+    },
+    "topicRequired": "Pasirink, apie ką tavo žinutė.",
+    "message": "Žinutė",
+    "messagePlaceholder": "Kuo daugiau detalių, tuo greičiau padėsime",
+    "placeholders": {
+      "problem": "Kas nutiko? Papasakok, ką darei prieš tai",
+      "question": "Klausk ko nori apie Kolo",
+      "idea": "Ką pridėtum ar pakeistum – ir kodėl?",
+      "feedback": "Kas patinka, o kas trukdo?"
+    },
+    "reply": "Atsakyti į mano el. paštą",
+    "send": "Siųsti",
+    "sendError": "Nepavyko išsiųsti žinutės. Pabandyk kiek vėliau.",
+    "limit": "Šiandien žinučių jau užtenka. Parašyk rytoj arba el. paštu {email}.",
+    "sentTitle": "Ačiū!",
+    "sentText": "Tavo žinutė pas Kolo komandą. Skaitome kiekvieną.",
+    "sentReply": "Atsakysime adresu {email}.",
+    "sentHome": "Į pradžią",
+    "sentAgain": "Parašyti dar",
+    "otherTitle": "Kiti būdai",
+    "mail": "Parašyk el. paštu",
+    "mailHint": "{email} – patogu, jei nori pridėti ekrano nuotrauką",
+    "updatesHint": "Gal jau pataisyta ar pridėta"
+  },
+  "courses": "Kursai"
+}

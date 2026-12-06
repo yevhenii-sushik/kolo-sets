@@ -1,0 +1,145 @@
+{
+  "title": "Nustatymai",
+  "subtitle": "Paskyra, išvaizda, mokymasis ir duomenys",
+  "groups": {
+    "account": "Paskyra",
+    "appearance": "Išvaizda",
+    "learning": "Mokymasis",
+    "notifications": "Pranešimai",
+    "data": "Duomenys",
+    "help": "Pagalba"
+  },
+  "appearance": {
+    "title": "Išvaizda",
+    "light": "Šviesi",
+    "system": "Kaip sistemoje",
+    "dark": "Tamsi",
+    "theme": "Tema",
+    "auto": "Auto"
+  },
+  "language": {
+    "title": "Sąsajos kalba",
+    "hint": "Keičia tik programėlės kalbą – tavo žodžių rinkiniai lieka tokie patys."
+  },
+  "reminder": {
+    "title": "Kasdienis priminimas",
+    "unsupported": "Tavo naršyklė nepalaiko pranešimų.",
+    "blockedTitle": "Pranešimai užblokuoti",
+    "blockedText": "Kad gautum priminimus, leisk Kolo pranešimus naršyklės arba sistemos nustatymuose.",
+    "intro": "Trumpas priminimas tavo pasirinktu laiku. Jei šiandien jau mokeisi, Kolo tylės.",
+    "install": "iPhone ir iPad priminimai veikia tik tada, kai Kolo yra pagrindiniame ekrane. Safari naršyklėje bakstelk {share}, pasirink {add} „Į pagrindinį ekraną“, tada atidaryk Kolo iš ten ir įjunk priminimus.",
+    "enable": "Įjungti pranešimus",
+    "toggle": "Priminti kasdien",
+    "time": "Laikas",
+    "hour": "Valanda",
+    "minute": "Minutės",
+    "failed": "Nepavyko įjungti priminimų šiame įrenginyje. Pabandyk kiek vėliau.",
+    "status": {
+      "blocked": "Užblokuota",
+      "enable": "Įjungti",
+      "unsupported": "Nepasiekiama",
+      "install": "Pirma įdiek"
+    },
+    "notify": {
+      "due": [
+        {
+          "one": "{n} žodis laukia kartojimo. Porą minučių – ir baigta.",
+          "few": "{n} žodžiai laukia kartojimo. Porą minučių – ir baigta.",
+          "other": "{n} žodžių laukia kartojimo. Porą minučių – ir baigta."
+        },
+        {
+          "one": "{n} žodis slysta nuo orbitos. Pagauk jį, kol nedingo.",
+          "few": "{n} žodžiai slysta nuo orbitos. Pagauk juos, kol nedingo.",
+          "other": "{n} žodžių slysta nuo orbitos. Pagauk juos, kol nedingo."
+        },
+        {
+          "one": "Skambino tavo atmintis: {n} žodis nori greito kartojimo.",
+          "few": "Skambino tavo atmintis: {n} žodžiai nori greito kartojimo.",
+          "other": "Skambino tavo atmintis: {n} žodžių nori greito kartojimo."
+        },
+        {
+          "one": "{n} žodis, dvi minutės, jokių pasiteisinimų.",
+          "few": "{n} žodžiai, dvi minutės, jokių pasiteisinimų.",
+          "other": "{n} žodžių, dvi minutės, jokių pasiteisinimų."
+        }
+      ],
+      "many": [
+        "Trumpa sesija: žodžiai, kurie laukė ilgiausiai. Kiti palauks.",
+        "Ne viskas iš karto: viena sesija, kelios minutės – ir ši diena įskaityta.",
+        "Skambino tavo atmintis: ji nori vienos trumpos sesijos. Tik vienos.",
+        "Viena sesija, kelios minutės, jokių pasiteisinimų."
+      ],
+      "idle": [
+        "Laikas trumpai sesijai: kelios minutės priartins tavo savaitės tikslą.",
+        "Penkios minutės tavo ateičiai. Sutarta?",
+        "Tavo žodžiai tavęs pasiilgo. Tiesiog sakau.",
+        "Šiandiena dar įskaitoma – užtenka vienos trumpos sesijos."
+      ]
+    }
+  },
+  "sound": {
+    "title": "Garsas",
+    "effects": "Garso efektai",
+    "effectsDesc": "Garsai atsakymams, kortelėms, žaidimams ir apdovanojimams"
+  },
+  "data": {
+    "backup": "Atsarginė kopija",
+    "export": "Atsisiųsti atsarginę kopiją",
+    "exportDesc": "Visi tavo rinkiniai ir žodžiai viename .json faile",
+    "exportButton": "Atsisiųsti",
+    "import": "Atkurti iš failo",
+    "importDesc": "Nauji rinkiniai pridedami, o jau turimi pakeičiami versija iš failo",
+    "importButton": "Pasirinkti failą",
+    "importNote": "Tinka tik Kolo atsarginių kopijų failai (.json).",
+    "exportSuccess": "Atsarginė kopija atsisiųsta",
+    "exportError": "Nepavyko sukurti atsarginės kopijos",
+    "importSuccess": {
+      "one": "Atkurtas {n} rinkinys",
+      "few": "Atkurti {n} rinkiniai",
+      "other": "Atkurta {n} rinkinių"
+    },
+    "importError": "Šis failas nėra Kolo atsarginė kopija",
+    "noCollections": "Kol kas neturi rinkinių, kuriuos galėtum išsaugoti",
+    "signInToImport": "Prisijunk, kad atkurtum rinkinius"
+  },
+  "account": {
+    "title": "Paskyra",
+    "delete": "Ištrinti paskyrą",
+    "deleteDesc": "Tavo paskyra, rinkiniai, pažanga ir pasiekimai bus ištrinti visam laikui. To atšaukti negalima.",
+    "confirmTitle": "Ištrinti paskyrą?",
+    "confirmMessage": "Tavo paskyra, visi rinkiniai ir pažanga bus ištrinti visam laikui.",
+    "deleteError": "Nepavyko ištrinti paskyros. Atsijunk, vėl prisijunk ir pabandyk dar kartą.",
+    "deleting": "Trinama…",
+    "email": "El. paštas",
+    "method": "Prisijungimas",
+    "methods": {
+      "password": "El. paštas ir slaptažodis",
+      "google": "Google"
+    },
+    "trial": {
+      "method": "Bandomoji versija – pažanga tik šiame įrenginyje",
+      "save": "Išsaugoti pažangą",
+      "saveDesc": "Pridėk Google arba el. paštą – išsaugosi žodžius ir galėsi prisijungti bet kuriame įrenginyje.",
+      "leaveRow": "Išeiti iš bandomosios versijos",
+      "leaveTitle": "Išeiti iš bandomosios versijos?",
+      "leaveText": "Tavo rinkiniai ir pažanga bus ištrinti – į bandomąją paskyrą grįžti nebegalėsi. Jei nori juos išlaikyti, pirma išsaugok pažangą.",
+      "leave": "Ištrinti ir išeiti"
+    },
+    "changePassword": "Keisti slaptažodį",
+    "changePasswordDesc": "Atsiųsime el. laišką su nuoroda naujam slaptažodžiui nustatyti.",
+    "send": "Siųsti nuorodą",
+    "passwordSent": "Laiškas išsiųstas adresu {email}",
+    "passwordError": "Nepavyko išsiųsti laiško. Pabandyk kiek vėliau.",
+    "logout": "Atsijungti",
+    "logoutDesc": "Tavo rinkiniai ir pažanga lieka – prisijunk vėl, kada tik norėsi.",
+    "dangerTitle": "Paskyros ištrynimas"
+  },
+  "tour": {
+    "title": "Programėlės apžvalga",
+    "hint": "Trumpai apie svarbiausia: rinkiniai, mokymasis ir savaitės orbitos. Atsidaro pradžios ekrane.",
+    "button": "Rodyti dar kartą"
+  },
+  "courses": {
+    "title": "Kursai ir balsai"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Daugiau iš",
+  "titleAccent": "Dakuta",
+  "subtitle": "Viena kalba, išmokta iš visų pusių. Atrask kitus mūsų įrankius norvegų kalbai mokytis.",
+  "visit": "Aplankyti",
+  "preProduction": "Kuriama",
+  "woky": {
+    "category": "Norvegų kalbos gramatika",
+    "tagline": "Interaktyvus norvegų kalbos gramatikos vadovėlis su pratimais ir greitu atsakymų tikrinimu.",
+    "sections": "skyriai",
+    "exercises": "pratimai"
+  },
+  "boey": {
+    "tagline": "Interaktyvus norvegų kalbos žodžių formų, giminių ir asmenavimo žodynas.",
+    "tags": [
+      "Vyriškoji",
+      "Moteriškoji",
+      "Bevardė",
+      "Veiksmažodžiai"
+    ]
+  },
+  "footer": "Nauji įrankiai pasirodo reguliariai – tai tik pradžia.",
+  "promo": {
+    "title": "Atrask daugiau",
+    "subtitle": "Kitos mūsų programėlės norvegų kalbai išmokti.",
+    "cta": "Žiūrėti"
+  }
+}

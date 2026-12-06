@@ -1,0 +1,308 @@
+{
+  "guestStub": {
+    "title": "Profilis nepasiekiamas",
+    "description": "Prisijunk arba susikurk paskyrą, kad matytum savo pažangą ir statistiką",
+    "retry": "Bandyti dar kartą",
+    "toLogin": "Prisijungti"
+  },
+  "usernamePlaceholder": "slapyvardis",
+  "save": "Išsaugoti",
+  "cancel": "Atšaukti",
+  "edit": "Redaguoti profilį",
+  "editShort": "Keisti",
+  "logoutTitle": "Atsijungti",
+  "logoutConfirm": "Atsijungti nuo Kolo šiame įrenginyje?",
+  "nameLabel": "Vardas",
+  "usernameLabel": "Slapyvardis",
+  "usernameHint": "3–20 simbolių: lotyniškos raidės, skaitmenys, _",
+  "changePhoto": "Keisti nuotrauką",
+  "memberSince": "Su Kolo nuo {date}",
+  "team": {
+    "staff": "Dakuta komanda",
+    "staffHint": "Kuria Kolo",
+    "admin": "Administratorius",
+    "adminHint": "Turi prieigą prie administravimo skydelio"
+  },
+  "toast": {
+    "success": "Profilis atnaujintas",
+    "error": "Nepavyko išsaugoti profilio – pabandyk dar kartą"
+  },
+  "errors": {
+    "usernameRequired": "Pasirink slapyvardį – jis būtinas",
+    "usernameInvalid": "Slapyvardis: 3–20 simbolių – lotyniškos raidės, skaitmenys arba _",
+    "usernameTaken": "Šis slapyvardis jau užimtas",
+    "avatarType": "Pasirink paveikslėlio failą",
+    "avatarSize": "Failas per didelis (daugiausia 8 MB)",
+    "avatarDecode": "Nepavyko apdoroti paveikslėlio. Pabandyk JPEG arba PNG.",
+    "avatarUnsupported": "Tavo naršyklė negali apdoroti paveikslėlių",
+    "avatarCompress": "Nepavyko suspausti paveikslėlio",
+    "avatarGeneric": "Nepavyko įkelti nuotraukos – pabandyk dar kartą"
+  },
+  "legacyFlames": {
+    "name": "Liepsnos",
+    "description": "Tavo kasdienės serijos rekordas iki orbitų: {days}."
+  },
+  "tabs": {
+    "medals": "Medaliai",
+    "stats": "Statistika"
+  },
+  "orbit": {
+    "title": "Savaitės orbita",
+    "inRow": {
+      "one": "orbita iš eilės",
+      "few": "orbitos iš eilės",
+      "other": "orbitų iš eilės"
+    },
+    "record": "Rekordas",
+    "shields": "Skydai",
+    "goal": "Tikslas",
+    "change": "Keisti",
+    "next": "Nuo pirmadienio: {value}"
+  },
+  "level": {
+    "label": "{n} lygis",
+    "toNext": "{into} iš {next} XP iki kito lygio",
+    "total": "Iš viso XP"
+  },
+  "look": {
+    "label": "Profilio išvaizda",
+    "tabs": {
+      "background": "Fonas",
+      "ring": "Žiedas",
+      "satellite": "Palydovai",
+      "title": "Titulas"
+    },
+    "none": {
+      "background": "Be fono",
+      "ring": "Paprastas",
+      "satellite": "Be palydovų",
+      "title": "Be titulo"
+    },
+    "pickTitle": "Pasirink titulą",
+    "empty": "Kol kas tuščia: šie daiktai iškrenta iš kapsulių.",
+    "more": "Dar {n} kolekcijoje „{name}“",
+    "toRewards": "Į apdovanojimus"
+  },
+  "rewardsRow": {
+    "title": "Apdovanojimai ir kolekcijos",
+    "progress": "Surinkta {n} iš {total}"
+  },
+  "shelf": {
+    "title": "Apdovanojimai",
+    "near": "Jau netoli",
+    "certificate": "Kolo pažymėjimas",
+    "awardedTo": "Įteikiama: {name}",
+    "locked": "Dar neuždirbta",
+    "groups": {
+      "keepsakes": "Atminimui",
+      "start": "Pirmi žingsniai",
+      "orbits": "Orbitos",
+      "words": "Žodžiai",
+      "training": "Mokymasis",
+      "quiz": "Testai",
+      "special": "Ypatingi"
+    }
+  },
+  "languages": {
+    "title": "Mano kalbos",
+    "legend": {
+      "strong": "Tvirti",
+      "growing": "Auga",
+      "learning": "Mokomi",
+      "new": "Nauji"
+    }
+  },
+  "allTime": "Per visą laiką",
+  "stats": {
+    "totalWords": "Žodžiai",
+    "sessions": "Perigee ir kortelės",
+    "quizzes": "Testai",
+    "blitz": "Blitz raundai",
+    "inLearning": "Mokymosi laikas",
+    "weekTitle": "Paskutinės 7 dienos",
+    "weekSessions": "Sesijos",
+    "cardsStudied": "Kortelės",
+    "studyTime": "Laikas"
+  },
+  "activity": "Aktyvumas",
+  "calendar": {
+    "less": "Mažiau",
+    "more": "Daugiau",
+    "sessions": {
+      "one": "{n} sesija",
+      "few": "{n} sesijos",
+      "other": "{n} sesijų"
+    },
+    "cards": {
+      "one": "{n} kortelė",
+      "few": "{n} kortelės",
+      "other": "{n} kortelių"
+    }
+  },
+  "achievements": "Pasiekimai",
+  "showAll": "Rodyti visus ({n})",
+  "showLess": "Rodyti mažiau",
+  "unlocked": "Atrakinta",
+  "achievementsList": {
+    "first_collection": {
+      "name": "Pirmas žingsnis",
+      "description": "Susikurk pirmą rinkinį"
+    },
+    "first_study": {
+      "name": "Kelionės pradžia",
+      "description": "Užbaik pirmą mokymosi sesiją"
+    },
+    "orbits_2": {
+      "name": "Antras ratas",
+      "description": "Uždaryk 2 orbitas iš eilės"
+    },
+    "orbits_4": {
+      "name": "Mėnuo orbitoje",
+      "description": "Uždaryk 4 orbitas iš eilės"
+    },
+    "orbits_8": {
+      "name": "Du mėnesiai orbitoje",
+      "description": "Uždaryk 8 orbitas iš eilės"
+    },
+    "orbits_12": {
+      "name": "Sezonas orbitoje",
+      "description": "Uždaryk 12 orbitų iš eilės"
+    },
+    "orbits_26": {
+      "name": "Pusmetis orbitoje",
+      "description": "Uždaryk 26 orbitas iš eilės"
+    },
+    "orbits_52": {
+      "name": "Pilnas apsisukimas",
+      "description": "Uždaryk 52 orbitas iš eilės"
+    },
+    "streak_3": {
+      "name": "Trys iš eilės",
+      "description": "Mokykis 3 dienas iš eilės"
+    },
+    "streak_7": {
+      "name": "Stiprybės savaitė",
+      "description": "Mokykis 7 dienas iš eilės"
+    },
+    "streak_14": {
+      "name": "Dvi savaitės",
+      "description": "Mokykis 14 dienų iš eilės"
+    },
+    "streak_30": {
+      "name": "Atkaklumo mėnuo",
+      "description": "Mokykis 30 dienų iš eilės"
+    },
+    "streak_60": {
+      "name": "Du mėnesiai",
+      "description": "Mokykis 60 dienų iš eilės"
+    },
+    "streak_100": {
+      "name": "Šimtas dienų",
+      "description": "Mokykis 100 dienų iš eilės"
+    },
+    "cards_10": {
+      "name": "Pirmieji žodžiai",
+      "description": "Pradėk mokytis 10 žodžių"
+    },
+    "cards_25": {
+      "name": "Žinių daigas",
+      "description": "Pradėk mokytis 25 žodžių"
+    },
+    "cards_50": {
+      "name": "Kolekcija auga",
+      "description": "Pradėk mokytis 50 žodžių"
+    },
+    "cards_100": {
+      "name": "Kortelių meistrystė",
+      "description": "Pradėk mokytis 100 žodžių"
+    },
+    "cards_200": {
+      "name": "Enciklopedija",
+      "description": "Pradėk mokytis 200 žodžių"
+    },
+    "cards_500": {
+      "name": "Legenda",
+      "description": "Pradėk mokytis 500 žodžių"
+    },
+    "cards_1000": {
+      "name": "Vaikščiojantis žodynas",
+      "description": "Pradėk mokytis 1 000 žodžių"
+    },
+    "flashcards_1": {
+      "name": "Pirmoji pažintis",
+      "description": "Užbaik pirmą Perigee arba kortelių sesiją"
+    },
+    "flashcards_10": {
+      "name": "Kortelių pradžia",
+      "description": "Užbaik 10 Perigee arba kortelių sesijų"
+    },
+    "flashcards_50": {
+      "name": "Kortelių įgūdis",
+      "description": "Užbaik 50 Perigee arba kortelių sesijų"
+    },
+    "flashcards_100": {
+      "name": "Kortelių tūzas",
+      "description": "Užbaik 100 Perigee arba kortelių sesijų"
+    },
+    "quiz_1": {
+      "name": "Pirmasis egzaminas",
+      "description": "Atlik pirmą testą"
+    },
+    "quiz_10": {
+      "name": "Testų ritmas",
+      "description": "Atlik 10 testų"
+    },
+    "quiz_50": {
+      "name": "Testų meistrystė",
+      "description": "Atlik 50 testų"
+    },
+    "quiz_100": {
+      "name": "Testų čempionatas",
+      "description": "Atlik 100 testų"
+    },
+    "perfect_quiz": {
+      "name": "Tobula!",
+      "description": "Atlik 10+ klausimų testą be nė vienos klaidos"
+    },
+    "perfect_quizzes_3": {
+      "name": "Tobulumas",
+      "description": "Atlik 3 testus po 10+ klausimų be klaidų"
+    },
+    "perfect_quizzes_10": {
+      "name": "Mašina",
+      "description": "Atlik 10 testų po 10+ klausimų be klaidų"
+    },
+    "collections_3": {
+      "name": "Biblioteka",
+      "description": "Pradėk mokytis 3 rinkinių"
+    },
+    "collections_5": {
+      "name": "Archyvas",
+      "description": "Pradėk mokytis 5 rinkinių"
+    },
+    "night_owl": {
+      "name": "Naktinė pelėda",
+      "description": "Mokykis po vidurnakčio"
+    },
+    "early_bird": {
+      "name": "Ankstyvas paukštis",
+      "description": "Mokykis iki 7 val. ryto"
+    },
+    "marathon": {
+      "name": "Maratonas",
+      "description": "Mokykis ilgiau nei 30 minučių vienoje sesijoje"
+    },
+    "speed_demon": {
+      "name": "Greičio demonas",
+      "description": "Atsakyk į testo klausimus greičiau nei per 5 sekundes kiekvieną arba duok 30 atsakymų per vieną Blitz raundą – ir bent 80 % teisingai"
+    },
+    "all_know": {
+      "name": "Viską žinau!",
+      "description": "Perigee sesijoje atsakyk teisingai į visus žodžius iš pirmo karto – kiekvienas patikrintas atsakymu, o ne tavo vertinimu"
+    },
+    "comeback": {
+      "name": "Sugrįžimas",
+      "description": "Grįžk prie mokymosi po 7+ dienų pertraukos"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "docs": {
+    "privacy": "Privatumo politika",
+    "terms": "Naudojimo sąlygos",
+    "cookies": "Slapukų politika",
+    "refund": "Pinigų grąžinimo politika"
+  },
+  "cookies": {
+    "title": "Slapukai ir tavo privatumas",
+    "text": "Kolo tavo įrenginyje saugo tik tai, ko reikia: prisijungimą, nustatymus ir rinkinių kopiją darbui be interneto. Jokių reklamų, jokio sekimo.",
+    "more": "Plačiau: {cookies}.",
+    "acceptAll": "Priimti visus",
+    "necessaryOnly": "Tik būtinus",
+    "customize": "Pasirinkti",
+    "save": "Išsaugoti pasirinkimą",
+    "necessary": "Būtini",
+    "necessaryDesc": "Prisijungimas, kalba, tema, darbas be interneto ir pažanga šiame įrenginyje. Be jų Kolo neveikia.",
+    "alwaysOn": "Visada įjungti",
+    "analytics": "Analitika",
+    "analyticsDesc": "Anoniminė naudojimo statistika, padedanti tobulinti Kolo. Kol kas nenaudojama – įsijungs tik gavus tavo leidimą.",
+    "settings": "Slapukų nustatymai"
+  },
+  "consent": {
+    "register": "Kuriant paskyrą tu sutinki su {terms} ir patvirtini, kad perskaitei {privacy}.",
+    "labels": {
+      "terms": "Naudojimo sąlygomis",
+      "privacy": "Privatumo politiką"
+    },
+    "google": "Tęsiant su Google tu sutinki su {terms} ir patvirtini, kad perskaitei {privacy}.",
+    "trial": "Tęsiant tu sutinki su {terms} ir patvirtini, kad perskaitei {privacy}.",
+    "support": "Tavo žinutė per Telegram keliauja Kolo komandai. Plačiau: {privacy}."
+  },
+  "page": {
+    "effective": "Galioja nuo {date}",
+    "shortVersion": "Trumpai",
+    "contents": "Turinys",
+    "docsNav": "Teisiniai dokumentai",
+    "signUp": "Užsiregistruoti",
+    "openApp": "Atidaryti programėlę",
+    "translationNote": "Tai vertimas tavo patogumui. Jei jis skiriasi nuo originalo anglų kalba, galioja angliškas tekstas.",
+    "originalNote": "Skaitai originalą anglų kalba.",
+    "showOriginal": "Rodyti originalą anglų kalba",
+    "showTranslation": "Grįžti prie vertimo",
+    "linkToSection": "Nuoroda į šį skyrių",
+    "questionsTitle": "Turi klausimų apie šį dokumentą?",
+    "questionsText": "Parašyk mums, ir mes atsakysime.",
+    "alsoRead": "Taip pat skaityk",
+    "support": "Pagalba",
+    "backToTop": "Į viršų"
+  },
+  "tabs": {
+    "privacy": "Privatumas",
+    "terms": "Sąlygos",
+    "cookies": "Slapukai",
+    "refund": "Grąžinimas"
+  }
+}
