@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "monday",
@@ -7,7 +7,7 @@
       "partOfSpeech": "noun",
       "explanation": "The first day of the week.",
       "example": "On Monday I start my English course.",
-      "translation": { "ru": "понедельник", "uk": "понеділок", "no": "mandag", "de": "der Montag", "es": "el lunes", "fr": "le lundi", "pt-BR": "a segunda-feira" }
+      "translation": { "ru": "понедельник", "uk": "понеділок", "no": "mandag", "de": "der Montag", "es": "el lunes", "fr": "le lundi", "pt-BR": "a segunda-feira", "lt": "pirmadienis" }
     },
     {
       "id": "tuesday",
@@ -15,7 +15,7 @@
       "partOfSpeech": "noun",
       "explanation": "The day after Monday.",
       "example": "I go to the gym every Tuesday.",
-      "translation": { "ru": "вторник", "uk": "вівторок", "no": "tirsdag", "de": "der Dienstag", "es": "el martes", "fr": "le mardi", "pt-BR": "a terça-feira" }
+      "translation": { "ru": "вторник", "uk": "вівторок", "no": "tirsdag", "de": "der Dienstag", "es": "el martes", "fr": "le mardi", "pt-BR": "a terça-feira", "lt": "antradienis" }
     },
     {
       "id": "wednesday",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "The day in the middle of the week.",
       "example": "We have a meeting on Wednesday.",
-      "translation": { "ru": "среда", "uk": "середа", "no": "onsdag", "de": "der Mittwoch", "es": "el miércoles", "fr": "le mercredi", "pt-BR": "a quarta-feira" }
+      "translation": { "ru": "среда", "uk": "середа", "no": "onsdag", "de": "der Mittwoch", "es": "el miércoles", "fr": "le mercredi", "pt-BR": "a quarta-feira", "lt": "trečiadienis" }
     },
     {
       "id": "thursday",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "The day before Friday.",
       "example": "On Thursday the shop is open until nine.",
-      "translation": { "ru": "четверг", "uk": "четвер", "no": "torsdag", "de": "der Donnerstag", "es": "el jueves", "fr": "le jeudi", "pt-BR": "a quinta-feira" }
+      "translation": { "ru": "четверг", "uk": "четвер", "no": "torsdag", "de": "der Donnerstag", "es": "el jueves", "fr": "le jeudi", "pt-BR": "a quinta-feira", "lt": "ketvirtadienis" }
     },
     {
       "id": "friday",
@@ -39,7 +39,7 @@
       "partOfSpeech": "noun",
       "explanation": "The last work day of the week.",
       "example": "It's Friday at last!",
-      "translation": { "ru": "пятница", "uk": "п'ятниця", "no": "fredag", "de": "der Freitag", "es": "el viernes", "fr": "le vendredi", "pt-BR": "a sexta-feira" }
+      "translation": { "ru": "пятница", "uk": "п'ятниця", "no": "fredag", "de": "der Freitag", "es": "el viernes", "fr": "le vendredi", "pt-BR": "a sexta-feira", "lt": "penktadienis" }
     },
     {
       "id": "saturday",
@@ -47,7 +47,7 @@
       "partOfSpeech": "noun",
       "explanation": "The first day of the weekend.",
       "example": "On Saturday we go for a long walk.",
-      "translation": { "ru": "суббота", "uk": "субота", "no": "lørdag", "de": "der Samstag", "es": "el sábado", "fr": "le samedi", "pt-BR": "o sábado" }
+      "translation": { "ru": "суббота", "uk": "субота", "no": "lørdag", "de": "der Samstag", "es": "el sábado", "fr": "le samedi", "pt-BR": "o sábado", "lt": "šeštadienis" }
     },
     {
       "id": "sunday",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "The last day of the week.",
       "example": "Many shops are closed on Sunday.",
-      "translation": { "ru": "воскресенье", "uk": "неділя", "no": "søndag", "de": "der Sonntag", "es": "el domingo", "fr": "le dimanche", "pt-BR": "o domingo" }
+      "translation": { "ru": "воскресенье", "uk": "неділя", "no": "søndag", "de": "der Sonntag", "es": "el domingo", "fr": "le dimanche", "pt-BR": "o domingo", "lt": "sekmadienis" }
     },
     {
       "id": "day",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "24 hours.",
       "example": "It was a nice day.",
-      "translation": { "ru": "день", "uk": "день", "no": "dag", "de": "der Tag", "es": "el día", "fr": "le jour", "pt-BR": "o dia" }
+      "translation": { "ru": "день", "uk": "день", "no": "dag", "de": "der Tag", "es": "el día", "fr": "le jour", "pt-BR": "o dia", "lt": "diena" }
     },
     {
       "id": "week",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "Seven days, from Monday to Sunday.",
       "example": "I'm in London for a week.",
-      "translation": { "ru": "неделя", "uk": "тиждень", "no": "uke", "de": "die Woche", "es": "la semana", "fr": "la semaine", "pt-BR": "a semana" }
+      "translation": { "ru": "неделя", "uk": "тиждень", "no": "uke", "de": "die Woche", "es": "la semana", "fr": "la semaine", "pt-BR": "a semana", "lt": "savaitė" }
     },
     {
       "id": "weekend",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "Saturday and Sunday.",
       "example": "What are you doing at the weekend?",
-      "translation": { "ru": "выходные", "uk": "вихідні", "no": "helg", "de": "das Wochenende", "es": "el fin de semana", "fr": "le week-end", "pt-BR": "o fim de semana" }
+      "translation": { "ru": "выходные", "uk": "вихідні", "no": "helg", "de": "das Wochenende", "es": "el fin de semana", "fr": "le week-end", "pt-BR": "o fim de semana", "lt": "savaitgalis" }
     },
     {
       "id": "hour",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "60 minutes.",
       "example": "The trip takes one hour.",
-      "translation": { "ru": "час", "uk": "година", "no": "time", "de": "die Stunde", "es": "la hora", "fr": "l'heure", "pt-BR": "a hora" }
+      "translation": { "ru": "час", "uk": "година", "no": "time", "de": "die Stunde", "es": "la hora", "fr": "l'heure", "pt-BR": "a hora", "lt": "valanda" }
     },
     {
       "id": "minute",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "60 seconds.",
       "example": "Wait a minute, please.",
-      "translation": { "ru": "минута", "uk": "хвилина", "no": "minutt", "de": "die Minute", "es": "el minuto", "fr": "la minute", "pt-BR": "o minuto" }
+      "translation": { "ru": "минута", "uk": "хвилина", "no": "minutt", "de": "die Minute", "es": "el minuto", "fr": "la minute", "pt-BR": "o minuto", "lt": "minutė" }
     },
     {
       "id": "today",
@@ -103,7 +103,7 @@
       "partOfSpeech": "adverb",
       "explanation": "This day.",
       "example": "Today is Monday.",
-      "translation": { "ru": "сегодня", "uk": "сьогодні", "no": "i dag", "de": "heute", "es": "hoy", "fr": "aujourd'hui", "pt-BR": "hoje" }
+      "translation": { "ru": "сегодня", "uk": "сьогодні", "no": "i dag", "de": "heute", "es": "hoy", "fr": "aujourd'hui", "pt-BR": "hoje", "lt": "šiandien" }
     },
     {
       "id": "tomorrow",
@@ -111,7 +111,7 @@
       "partOfSpeech": "adverb",
       "explanation": "The day after today.",
       "example": "See you tomorrow!",
-      "translation": { "ru": "завтра", "uk": "завтра", "no": "i morgen", "de": "morgen", "es": "mañana", "fr": "demain", "pt-BR": "amanhã" }
+      "translation": { "ru": "завтра", "uk": "завтра", "no": "i morgen", "de": "morgen", "es": "mañana", "fr": "demain", "pt-BR": "amanhã", "lt": "rytoj" }
     },
     {
       "id": "yesterday",
@@ -119,7 +119,7 @@
       "partOfSpeech": "adverb",
       "explanation": "The day before today.",
       "example": "Yesterday it was very cold.",
-      "translation": { "ru": "вчера", "uk": "вчора", "no": "i går", "de": "gestern", "es": "ayer", "fr": "hier", "pt-BR": "ontem" }
+      "translation": { "ru": "вчера", "uk": "вчора", "no": "i går", "de": "gestern", "es": "ayer", "fr": "hier", "pt-BR": "ontem", "lt": "vakar" }
     },
     {
       "id": "now",
@@ -127,7 +127,7 @@
       "partOfSpeech": "adverb",
       "explanation": "At this moment.",
       "example": "I'm busy now.",
-      "translation": { "ru": "сейчас", "uk": "зараз", "no": "nå", "de": "jetzt", "es": "ahora", "fr": "maintenant", "pt-BR": "agora" }
+      "translation": { "ru": "сейчас", "uk": "зараз", "no": "nå", "de": "jetzt", "es": "ahora", "fr": "maintenant", "pt-BR": "agora", "lt": "dabar" }
     },
     {
       "id": "morning",
@@ -135,7 +135,7 @@
       "partOfSpeech": "noun",
       "explanation": "The first part of the day.",
       "example": "I drink coffee in the morning.",
-      "translation": { "ru": "утро", "uk": "ранок", "no": "morgen", "de": "der Morgen", "es": "la mañana", "fr": "le matin", "pt-BR": "a manhã" }
+      "translation": { "ru": "утро", "uk": "ранок", "no": "morgen", "de": "der Morgen", "es": "la mañana", "fr": "le matin", "pt-BR": "a manhã", "lt": "rytas" }
     },
     {
       "id": "evening",
@@ -143,7 +143,7 @@
       "partOfSpeech": "noun",
       "explanation": "The part of the day after work, before night.",
       "example": "I'm usually at home in the evening.",
-      "translation": { "ru": "вечер", "uk": "вечір", "no": "kveld", "de": "der Abend", "es": "la noche (antes de dormir)", "fr": "le soir", "pt-BR": "a noite (antes de dormir)" }
+      "translation": { "ru": "вечер", "uk": "вечір", "no": "kveld", "de": "der Abend", "es": "la noche (antes de dormir)", "fr": "le soir", "pt-BR": "a noite (antes de dormir)", "lt": "vakaras" }
     },
     {
       "id": "night",
@@ -151,7 +151,7 @@
       "partOfSpeech": "noun",
       "explanation": "The time when it is dark and we sleep.",
       "example": "I sleep eight hours every night.",
-      "translation": { "ru": "ночь", "uk": "ніч", "no": "natt", "de": "die Nacht", "es": "la noche (cuando dormimos)", "fr": "la nuit", "pt-BR": "a noite (quando dormimos)" }
+      "translation": { "ru": "ночь", "uk": "ніч", "no": "natt", "de": "die Nacht", "es": "la noche (cuando dormimos)", "fr": "la nuit", "pt-BR": "a noite (quando dormimos)", "lt": "naktis" }
     },
     {
       "id": "what-time-is-it",
@@ -159,7 +159,7 @@
       "partOfSpeech": "phrase",
       "explanation": "We ask it when we want to know the time.",
       "example": "Excuse me, what time is it?",
-      "translation": { "ru": "Который час?", "uk": "Котра година?", "no": "Hva er klokka?", "de": "Wie spät ist es?", "es": "¿Qué hora es?", "fr": "Quelle heure est-il ?", "pt-BR": "Que horas são?" }
+      "translation": { "ru": "Который час?", "uk": "Котра година?", "no": "Hva er klokka?", "de": "Wie spät ist es?", "es": "¿Qué hora es?", "fr": "Quelle heure est-il ?", "pt-BR": "Que horas são?", "lt": "Kiek valandų?" }
     }
   ]
 }

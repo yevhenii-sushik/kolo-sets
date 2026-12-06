@@ -13,6 +13,7 @@ const loaders: Record<Exclude<Language, 'en'>, () => Promise<{ default: Translat
   de: () => import('./packs/de'),
   es: () => import('./packs/es'),
   fr: () => import('./packs/fr'),
+  lt: () => import('./packs/lt'),
   no: () => import('./packs/no'),
   'pt-BR': () => import('./packs/pt-BR'),
   ru: () => import('./packs/ru'),

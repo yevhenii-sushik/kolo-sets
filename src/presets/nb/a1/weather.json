@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "hvordan-er-vaeret",
@@ -7,7 +7,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi spør om det er sol, regn eller kaldt.",
       "example": "Jeg skal gå ut. Hvordan er været?",
-      "translation": { "en": "What's the weather like?", "ru": "Какая погода?", "uk": "Яка погода?", "de": "Wie ist das Wetter?", "es": "¿Qué tiempo hace?", "fr": "Quel temps fait-il ?", "pt-BR": "Como está o tempo?" }
+      "translation": { "en": "What's the weather like?", "ru": "Какая погода?", "uk": "Яка погода?", "de": "Wie ist das Wetter?", "es": "¿Qué tiempo hace?", "fr": "Quel temps fait-il ?", "pt-BR": "Como está o tempo?", "lt": "Koks oras?" }
     },
     {
       "id": "sol",
@@ -15,7 +15,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den gir lys og varme på dagen.",
       "example": "I dag skinner solen.",
-      "translation": { "en": "sun", "ru": "солнце", "uk": "сонце", "de": "die Sonne", "es": "el sol", "fr": "le soleil", "pt-BR": "o sol" }
+      "translation": { "en": "sun", "ru": "солнце", "uk": "сонце", "de": "die Sonne", "es": "el sol", "fr": "le soleil", "pt-BR": "o sol", "lt": "saulė" }
     },
     {
       "id": "regn",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "Vann som faller fra himmelen.",
       "example": "Det kommer regn i morgen.",
-      "translation": { "en": "rain", "ru": "дождь", "uk": "дощ", "de": "der Regen", "es": "la lluvia", "fr": "la pluie", "pt-BR": "a chuva" }
+      "translation": { "en": "rain", "ru": "дождь", "uk": "дощ", "de": "der Regen", "es": "la lluvia", "fr": "la pluie", "pt-BR": "a chuva", "lt": "lietus" }
     },
     {
       "id": "sno",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "Hvit og kald. Den faller om vinteren.",
       "example": "Barna leker i snøen.",
-      "translation": { "en": "snow", "ru": "снег", "uk": "сніг", "de": "der Schnee", "es": "la nieve", "fr": "la neige", "pt-BR": "a neve" }
+      "translation": { "en": "snow", "ru": "снег", "uk": "сніг", "de": "der Schnee", "es": "la nieve", "fr": "la neige", "pt-BR": "a neve", "lt": "sniegas" }
     },
     {
       "id": "kald",
@@ -39,7 +39,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Motsatt av varm.",
       "example": "Vannet er kaldt.",
-      "translation": { "en": "cold", "ru": "холодный", "uk": "холодний", "de": "kalt", "es": "frío", "fr": "froid", "pt-BR": "frio" }
+      "translation": { "en": "cold", "ru": "холодный", "uk": "холодний", "de": "kalt", "es": "frío", "fr": "froid", "pt-BR": "frio", "lt": "šaltas" }
     },
     {
       "id": "varm",
@@ -47,7 +47,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Motsatt av kald.",
       "example": "Det er varmt i dag.",
-      "translation": { "en": "warm, hot", "ru": "тёплый, жаркий", "uk": "теплий, жаркий", "de": "warm", "es": "cálido, caliente", "fr": "chaud", "pt-BR": "quente" }
+      "translation": { "en": "warm, hot", "ru": "тёплый, жаркий", "uk": "теплий, жаркий", "de": "warm", "es": "cálido, caliente", "fr": "chaud", "pt-BR": "quente", "lt": "šiltas, karštas" }
     },
     {
       "id": "vinter",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den kalde tiden av året, med snø.",
       "example": "Om vinteren går vi på ski.",
-      "translation": { "en": "winter", "ru": "зима", "uk": "зима", "de": "der Winter", "es": "el invierno", "fr": "l'hiver", "pt-BR": "o inverno" }
+      "translation": { "en": "winter", "ru": "зима", "uk": "зима", "de": "der Winter", "es": "el invierno", "fr": "l'hiver", "pt-BR": "o inverno", "lt": "žiema" }
     },
     {
       "id": "var",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "Tiden etter vinteren, når alt blir grønt.",
       "example": "Om våren blir dagene lengre.",
-      "translation": { "en": "spring", "ru": "весна", "uk": "весна", "de": "der Frühling", "es": "la primavera", "fr": "le printemps", "pt-BR": "a primavera" }
+      "translation": { "en": "spring", "ru": "весна", "uk": "весна", "de": "der Frühling", "es": "la primavera", "fr": "le printemps", "pt-BR": "a primavera", "lt": "pavasaris" }
     },
     {
       "id": "sommer",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den varmeste tiden av året.",
       "example": "Om sommeren er det lyst hele natten.",
-      "translation": { "en": "summer", "ru": "лето", "uk": "літо", "de": "der Sommer", "es": "el verano", "fr": "l'été", "pt-BR": "o verão" }
+      "translation": { "en": "summer", "ru": "лето", "uk": "літо", "de": "der Sommer", "es": "el verano", "fr": "l'été", "pt-BR": "o verão", "lt": "vasara" }
     },
     {
       "id": "host",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "Tiden etter sommeren, når bladene blir gule og røde.",
       "example": "Om høsten faller bladene.",
-      "translation": { "en": "autumn", "ru": "осень", "uk": "осінь", "de": "der Herbst", "es": "el otoño", "fr": "l'automne", "pt-BR": "o outono" }
+      "translation": { "en": "autumn", "ru": "осень", "uk": "осінь", "de": "der Herbst", "es": "el otoño", "fr": "l'automne", "pt-BR": "o outono", "lt": "ruduo" }
     },
     {
       "id": "januar",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den første måneden i året.",
       "example": "I januar er det mye snø.",
-      "translation": { "en": "January", "ru": "январь", "uk": "січень", "de": "der Januar", "es": "enero", "fr": "janvier", "pt-BR": "janeiro" }
+      "translation": { "en": "January", "ru": "январь", "uk": "січень", "de": "der Januar", "es": "enero", "fr": "janvier", "pt-BR": "janeiro", "lt": "sausis" }
     },
     {
       "id": "februar",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter januar.",
       "example": "Februar har bare 28 dager.",
-      "translation": { "en": "February", "ru": "февраль", "uk": "лютий", "de": "der Februar", "es": "febrero", "fr": "février", "pt-BR": "fevereiro" }
+      "translation": { "en": "February", "ru": "февраль", "uk": "лютий", "de": "der Februar", "es": "febrero", "fr": "février", "pt-BR": "fevereiro", "lt": "vasaris" }
     },
     {
       "id": "mars",
@@ -103,7 +103,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter februar.",
       "example": "I mars kommer våren.",
-      "translation": { "en": "March", "ru": "март", "uk": "березень", "de": "der März", "es": "marzo", "fr": "mars", "pt-BR": "março" }
+      "translation": { "en": "March", "ru": "март", "uk": "березень", "de": "der März", "es": "marzo", "fr": "mars", "pt-BR": "março", "lt": "kovas" }
     },
     {
       "id": "april",
@@ -111,7 +111,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter mars.",
       "example": "Bursdagen min er i april.",
-      "translation": { "en": "April", "ru": "апрель", "uk": "квітень", "de": "der April", "es": "abril", "fr": "avril", "pt-BR": "abril" }
+      "translation": { "en": "April", "ru": "апрель", "uk": "квітень", "de": "der April", "es": "abril", "fr": "avril", "pt-BR": "abril", "lt": "balandis" }
     },
     {
       "id": "mai",
@@ -119,7 +119,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter april.",
       "example": "Den 17. mai er Norges nasjonaldag.",
-      "translation": { "en": "May", "ru": "май", "uk": "травень", "de": "der Mai", "es": "mayo", "fr": "mai", "pt-BR": "maio" }
+      "translation": { "en": "May", "ru": "май", "uk": "травень", "de": "der Mai", "es": "mayo", "fr": "mai", "pt-BR": "maio", "lt": "gegužė" }
     },
     {
       "id": "juni",
@@ -127,7 +127,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter mai.",
       "example": "Skolen slutter i juni.",
-      "translation": { "en": "June", "ru": "июнь", "uk": "червень", "de": "der Juni", "es": "junio", "fr": "juin", "pt-BR": "junho" }
+      "translation": { "en": "June", "ru": "июнь", "uk": "червень", "de": "der Juni", "es": "junio", "fr": "juin", "pt-BR": "junho", "lt": "birželis" }
     },
     {
       "id": "juli",
@@ -135,7 +135,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter juni.",
       "example": "Mange har ferie i juli.",
-      "translation": { "en": "July", "ru": "июль", "uk": "липень", "de": "der Juli", "es": "julio", "fr": "juillet", "pt-BR": "julho" }
+      "translation": { "en": "July", "ru": "июль", "uk": "липень", "de": "der Juli", "es": "julio", "fr": "juillet", "pt-BR": "julho", "lt": "liepa" }
     },
     {
       "id": "august",
@@ -143,7 +143,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter juli.",
       "example": "I august begynner skolen igjen.",
-      "translation": { "en": "August", "ru": "август", "uk": "серпень", "de": "der August", "es": "agosto", "fr": "août", "pt-BR": "agosto" }
+      "translation": { "en": "August", "ru": "август", "uk": "серпень", "de": "der August", "es": "agosto", "fr": "août", "pt-BR": "agosto", "lt": "rugpjūtis" }
     },
     {
       "id": "september",
@@ -151,7 +151,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter august.",
       "example": "I september blir det kaldere.",
-      "translation": { "en": "September", "ru": "сентябрь", "uk": "вересень", "de": "der September", "es": "septiembre", "fr": "septembre", "pt-BR": "setembro" }
+      "translation": { "en": "September", "ru": "сентябрь", "uk": "вересень", "de": "der September", "es": "septiembre", "fr": "septembre", "pt-BR": "setembro", "lt": "rugsėjis" }
     },
     {
       "id": "oktober",
@@ -159,7 +159,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter september.",
       "example": "Det regner mye i oktober.",
-      "translation": { "en": "October", "ru": "октябрь", "uk": "жовтень", "de": "der Oktober", "es": "octubre", "fr": "octobre", "pt-BR": "outubro" }
+      "translation": { "en": "October", "ru": "октябрь", "uk": "жовтень", "de": "der Oktober", "es": "octubre", "fr": "octobre", "pt-BR": "outubro", "lt": "spalis" }
     },
     {
       "id": "november",
@@ -167,7 +167,7 @@
       "partOfSpeech": "noun",
       "explanation": "Måneden etter oktober.",
       "example": "November er mørk og grå.",
-      "translation": { "en": "November", "ru": "ноябрь", "uk": "листопад", "de": "der November", "es": "noviembre", "fr": "novembre", "pt-BR": "novembro" }
+      "translation": { "en": "November", "ru": "ноябрь", "uk": "листопад", "de": "der November", "es": "noviembre", "fr": "novembre", "pt-BR": "novembro", "lt": "lapkritis" }
     },
     {
       "id": "desember",
@@ -175,7 +175,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den siste måneden i året.",
       "example": "Julen er i desember.",
-      "translation": { "en": "December", "ru": "декабрь", "uk": "грудень", "de": "der Dezember", "es": "diciembre", "fr": "décembre", "pt-BR": "dezembro" }
+      "translation": { "en": "December", "ru": "декабрь", "uk": "грудень", "de": "der Dezember", "es": "diciembre", "fr": "décembre", "pt-BR": "dezembro", "lt": "gruodis" }
     }
   ]
 }

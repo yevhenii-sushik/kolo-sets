@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "job",
@@ -7,7 +7,7 @@
       "partOfSpeech": "noun",
       "explanation": "The work you do for money.",
       "example": "I have a new job.",
-      "translation": { "ru": "работа", "uk": "робота", "no": "jobb", "de": "die Arbeit, der Job", "es": "el trabajo", "fr": "le travail, l'emploi", "pt-BR": "o trabalho, o emprego" }
+      "translation": { "ru": "работа", "uk": "робота", "no": "jobb", "de": "die Arbeit, der Job", "es": "el trabajo", "fr": "le travail, l'emploi", "pt-BR": "o trabalho, o emprego", "lt": "darbas" }
     },
     {
       "id": "work",
@@ -15,7 +15,7 @@
       "partOfSpeech": "verb",
       "explanation": "She works. Past: worked.",
       "example": "I work in an office.",
-      "translation": { "ru": "работать", "uk": "працювати", "no": "å jobbe, å arbeide", "de": "arbeiten", "es": "trabajar", "fr": "travailler", "pt-BR": "trabalhar" }
+      "translation": { "ru": "работать", "uk": "працювати", "no": "å jobbe, å arbeide", "de": "arbeiten", "es": "trabajar", "fr": "travailler", "pt-BR": "trabalhar", "lt": "dirbti" }
     },
     {
       "id": "what-do-you-do",
@@ -23,7 +23,7 @@
       "partOfSpeech": "phrase",
       "explanation": "We ask it when we want to know a person's job.",
       "example": "“What do you do?” “I'm a teacher.”",
-      "translation": { "ru": "Кем ты работаешь?", "uk": "Ким ти працюєш?", "no": "Hva jobber du med?", "de": "Was machst du beruflich?", "es": "¿En qué trabajas?", "fr": "Tu fais quoi dans la vie ?", "pt-BR": "Você trabalha com quê?" }
+      "translation": { "ru": "Кем ты работаешь?", "uk": "Ким ти працюєш?", "no": "Hva jobber du med?", "de": "Was machst du beruflich?", "es": "¿En qué trabajas?", "fr": "Tu fais quoi dans la vie ?", "pt-BR": "Você trabalha com quê?", "lt": "Kuo tu dirbi?" }
     },
     {
       "id": "office",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "A room or a building where people work at desks.",
       "example": "Our office is in the city centre.",
-      "translation": { "ru": "офис", "uk": "офіс", "no": "kontor", "de": "das Büro", "es": "la oficina", "fr": "le bureau", "pt-BR": "o escritório" }
+      "translation": { "ru": "офис", "uk": "офіс", "no": "kontor", "de": "das Büro", "es": "la oficina", "fr": "le bureau", "pt-BR": "o escritório", "lt": "biuras" }
     },
     {
       "id": "colleague",
@@ -39,7 +39,7 @@
       "partOfSpeech": "noun",
       "explanation": "A person you work with.",
       "example": "My colleagues are very nice.",
-      "translation": { "ru": "коллега", "uk": "колега", "no": "kollega", "de": "der Kollege, die Kollegin", "es": "el compañero de trabajo", "fr": "le collègue", "pt-BR": "o colega de trabalho" }
+      "translation": { "ru": "коллега", "uk": "колега", "no": "kollega", "de": "der Kollege, die Kollegin", "es": "el compañero de trabajo", "fr": "le collègue", "pt-BR": "o colega de trabalho", "lt": "kolega" }
     },
     {
       "id": "boss",
@@ -47,7 +47,7 @@
       "partOfSpeech": "noun",
       "explanation": "The person who tells you what to do at work.",
       "example": "My boss is on holiday.",
-      "translation": { "ru": "начальник", "uk": "начальник", "no": "sjef", "de": "der Chef", "es": "el jefe", "fr": "le chef, le patron", "pt-BR": "o chefe" }
+      "translation": { "ru": "начальник", "uk": "начальник", "no": "sjef", "de": "der Chef", "es": "el jefe", "fr": "le chef, le patron", "pt-BR": "o chefe", "lt": "viršininkas" }
     },
     {
       "id": "meeting",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "People come together to talk about work.",
       "example": "I have a meeting at ten.",
-      "translation": { "ru": "встреча, совещание", "uk": "зустріч, нарада", "no": "møte", "de": "das Treffen, die Besprechung", "es": "la reunión", "fr": "la réunion", "pt-BR": "a reunião" }
+      "translation": { "ru": "встреча, совещание", "uk": "зустріч, нарада", "no": "møte", "de": "das Treffen, die Besprechung", "es": "la reunión", "fr": "la réunion", "pt-BR": "a reunião", "lt": "susitikimas, pasitarimas" }
     },
     {
       "id": "break",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "A short time to rest.",
       "example": "Let's have a coffee break.",
-      "translation": { "ru": "перерыв", "uk": "перерва", "no": "pause", "de": "die Pause", "es": "el descanso", "fr": "la pause", "pt-BR": "o intervalo, a pausa" }
+      "translation": { "ru": "перерыв", "uk": "перерва", "no": "pause", "de": "die Pause", "es": "el descanso", "fr": "la pause", "pt-BR": "o intervalo, a pausa", "lt": "pertrauka" }
     },
     {
       "id": "salary",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "The money you get every month for your work.",
       "example": "She has a good salary.",
-      "translation": { "ru": "зарплата", "uk": "зарплата", "no": "lønn", "de": "das Gehalt", "es": "el sueldo, el salario", "fr": "le salaire", "pt-BR": "o salário" }
+      "translation": { "ru": "зарплата", "uk": "зарплата", "no": "lønn", "de": "das Gehalt", "es": "el sueldo, el salario", "fr": "le salaire", "pt-BR": "o salário", "lt": "atlyginimas" }
     },
     {
       "id": "computer",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "We write, read and play games on it.",
       "example": "I work on a computer all day.",
-      "translation": { "ru": "компьютер", "uk": "комп'ютер", "no": "datamaskin, PC", "de": "der Computer", "es": "el ordenador, la computadora", "fr": "l'ordinateur", "pt-BR": "o computador" }
+      "translation": { "ru": "компьютер", "uk": "комп'ютер", "no": "datamaskin, PC", "de": "der Computer", "es": "el ordenador, la computadora", "fr": "l'ordinateur", "pt-BR": "o computador", "lt": "kompiuteris" }
     },
     {
       "id": "phone",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "We call people and send messages with it.",
       "example": "Can I use your phone?",
-      "translation": { "ru": "телефон", "uk": "телефон", "no": "telefon", "de": "das Telefon, das Handy", "es": "el teléfono, el móvil", "fr": "le téléphone", "pt-BR": "o telefone, o celular" }
+      "translation": { "ru": "телефон", "uk": "телефон", "no": "telefon", "de": "das Telefon, das Handy", "es": "el teléfono, el móvil", "fr": "le téléphone", "pt-BR": "o telefone, o celular", "lt": "telefonas" }
     },
     {
       "id": "school",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "Children go there to learn.",
       "example": "My son walks to school.",
-      "translation": { "ru": "школа", "uk": "школа", "no": "skole", "de": "die Schule", "es": "la escuela", "fr": "l'école", "pt-BR": "a escola" }
+      "translation": { "ru": "школа", "uk": "школа", "no": "skole", "de": "die Schule", "es": "la escuela", "fr": "l'école", "pt-BR": "a escola", "lt": "mokykla" }
     },
     {
       "id": "university",
@@ -103,7 +103,7 @@
       "partOfSpeech": "noun",
       "explanation": "A place where students study after school.",
       "example": "My sister is at university.",
-      "translation": { "ru": "университет", "uk": "університет", "no": "universitet", "de": "die Universität", "es": "la universidad", "fr": "l'université", "pt-BR": "a universidade" }
+      "translation": { "ru": "университет", "uk": "університет", "no": "universitet", "de": "die Universität", "es": "la universidad", "fr": "l'université", "pt-BR": "a universidade", "lt": "universitetas" }
     },
     {
       "id": "teacher",
@@ -111,7 +111,7 @@
       "partOfSpeech": "noun",
       "explanation": "A person who teaches at a school.",
       "example": "Our teacher is from Scotland.",
-      "translation": { "ru": "учитель, преподаватель", "uk": "учитель, викладач", "no": "lærer", "de": "der Lehrer, die Lehrerin", "es": "el profesor, el maestro", "fr": "le professeur", "pt-BR": "o professor" }
+      "translation": { "ru": "учитель, преподаватель", "uk": "учитель, викладач", "no": "lærer", "de": "der Lehrer, die Lehrerin", "es": "el profesor, el maestro", "fr": "le professeur", "pt-BR": "o professor", "lt": "mokytojas, dėstytojas" }
     },
     {
       "id": "student",
@@ -119,7 +119,7 @@
       "partOfSpeech": "noun",
       "explanation": "A person who studies at a school or a university.",
       "example": "There are twenty students in my class.",
-      "translation": { "ru": "студент, ученик", "uk": "студент, учень", "no": "student, elev", "de": "der Student, der Schüler", "es": "el estudiante, el alumno", "fr": "l'étudiant, l'élève", "pt-BR": "o estudante, o aluno" }
+      "translation": { "ru": "студент, ученик", "uk": "студент, учень", "no": "student, elev", "de": "der Student, der Schüler", "es": "el estudiante, el alumno", "fr": "l'étudiant, l'élève", "pt-BR": "o estudante, o aluno", "lt": "studentas, mokinys" }
     },
     {
       "id": "lesson",
@@ -127,7 +127,7 @@
       "partOfSpeech": "noun",
       "explanation": "A time when a teacher teaches something.",
       "example": "The English lesson starts at nine.",
-      "translation": { "ru": "урок", "uk": "урок", "no": "time, leksjon", "de": "die Unterrichtsstunde, die Lektion", "es": "la clase, la lección", "fr": "le cours, la leçon", "pt-BR": "a aula" }
+      "translation": { "ru": "урок", "uk": "урок", "no": "time, leksjon", "de": "die Unterrichtsstunde, die Lektion", "es": "la clase, la lección", "fr": "le cours, la leçon", "pt-BR": "a aula", "lt": "pamoka" }
     },
     {
       "id": "learn",
@@ -135,7 +135,7 @@
       "partOfSpeech": "verb",
       "explanation": "To get to know something new. Past: learned, learnt.",
       "example": "I want to learn English.",
-      "translation": { "ru": "учить, учиться", "uk": "вчити, вчитися", "no": "å lære", "de": "lernen", "es": "aprender", "fr": "apprendre", "pt-BR": "aprender" }
+      "translation": { "ru": "учить, учиться", "uk": "вчити, вчитися", "no": "å lære", "de": "lernen", "es": "aprender", "fr": "apprendre", "pt-BR": "aprender", "lt": "mokytis" }
     },
     {
       "id": "study",
@@ -143,7 +143,7 @@
       "partOfSpeech": "verb",
       "explanation": "To learn at school or at university. She studies.",
       "example": "He studies medicine in Oslo.",
-      "translation": { "ru": "учиться, изучать", "uk": "навчатися, вивчати", "no": "å studere", "de": "studieren", "es": "estudiar", "fr": "étudier", "pt-BR": "estudar" }
+      "translation": { "ru": "учиться, изучать", "uk": "навчатися, вивчати", "no": "å studere", "de": "studieren", "es": "estudiar", "fr": "étudier", "pt-BR": "estudar", "lt": "studijuoti, mokytis" }
     },
     {
       "id": "homework",
@@ -151,7 +151,7 @@
       "partOfSpeech": "noun",
       "explanation": "Work from school that you do at home.",
       "example": "Did you do your homework?",
-      "translation": { "ru": "домашнее задание", "uk": "домашнє завдання", "no": "lekser", "de": "die Hausaufgaben", "es": "los deberes, la tarea", "fr": "les devoirs", "pt-BR": "a lição de casa" }
+      "translation": { "ru": "домашнее задание", "uk": "домашнє завдання", "no": "lekser", "de": "die Hausaufgaben", "es": "los deberes, la tarea", "fr": "les devoirs", "pt-BR": "a lição de casa", "lt": "namų darbai" }
     },
     {
       "id": "book",
@@ -159,7 +159,7 @@
       "partOfSpeech": "noun",
       "explanation": "We read it. It has many pages.",
       "example": "I'm reading a good book.",
-      "translation": { "ru": "книга", "uk": "книга, книжка", "no": "bok", "de": "das Buch", "es": "el libro", "fr": "le livre", "pt-BR": "o livro" }
+      "translation": { "ru": "книга", "uk": "книга, книжка", "no": "bok", "de": "das Buch", "es": "el libro", "fr": "le livre", "pt-BR": "o livro", "lt": "knyga" }
     },
     {
       "id": "pen",
@@ -167,7 +167,7 @@
       "partOfSpeech": "noun",
       "explanation": "We write with it.",
       "example": "Can I borrow your pen?",
-      "translation": { "ru": "ручка", "uk": "ручка", "no": "penn", "de": "der Kugelschreiber, der Stift", "es": "el bolígrafo", "fr": "le stylo", "pt-BR": "a caneta" }
+      "translation": { "ru": "ручка", "uk": "ручка", "no": "penn", "de": "der Kugelschreiber, der Stift", "es": "el bolígrafo", "fr": "le stylo", "pt-BR": "a caneta", "lt": "rašiklis" }
     }
   ]
 }

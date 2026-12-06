@@ -10,6 +10,7 @@ import type { Language } from './languages';
 // поэтому держим и старые, и новые.
 const ZONES: Partial<Record<Language, readonly string[]>> = {
   no: ['Europe/Oslo', 'Arctic/Longyearbyen', 'Atlantic/Jan_Mayen'],
+  lt: ['Europe/Vilnius'],
   uk: ['Europe/Kyiv', 'Europe/Kiev', 'Europe/Uzhgorod', 'Europe/Zaporozhye', 'Europe/Simferopol'],
   // Россия, а ещё Беларусь, Казахстан и Кыргызстан, где русский — официальный язык
   ru: [

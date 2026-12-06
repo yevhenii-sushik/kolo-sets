@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "big",
@@ -7,7 +7,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not small.",
       "example": "They have a big house.",
-      "translation": { "ru": "большой", "uk": "великий", "no": "stor", "de": "groß", "es": "grande", "fr": "grand", "pt-BR": "grande" }
+      "translation": { "ru": "большой", "uk": "великий", "no": "stor", "de": "groß", "es": "grande", "fr": "grand", "pt-BR": "grande", "lt": "didelis" }
     },
     {
       "id": "small",
@@ -15,7 +15,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not big. Also: little.",
       "example": "I live in a small town.",
-      "translation": { "ru": "маленький", "uk": "маленький", "no": "liten", "de": "klein", "es": "pequeño", "fr": "petit", "pt-BR": "pequeno" }
+      "translation": { "ru": "маленький", "uk": "маленький", "no": "liten", "de": "klein", "es": "pequeño", "fr": "petit", "pt-BR": "pequeno", "lt": "mažas" }
     },
     {
       "id": "good",
@@ -23,7 +23,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Nice, not bad.",
       "example": "This is a good book.",
-      "translation": { "ru": "хороший", "uk": "хороший", "no": "god, bra", "de": "gut", "es": "bueno", "fr": "bon", "pt-BR": "bom" }
+      "translation": { "ru": "хороший", "uk": "хороший", "no": "god, bra", "de": "gut", "es": "bueno", "fr": "bon", "pt-BR": "bom", "lt": "geras" }
     },
     {
       "id": "bad",
@@ -31,7 +31,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not good.",
       "example": "The weather is bad today.",
-      "translation": { "ru": "плохой", "uk": "поганий", "no": "dårlig", "de": "schlecht", "es": "malo", "fr": "mauvais", "pt-BR": "ruim" }
+      "translation": { "ru": "плохой", "uk": "поганий", "no": "dårlig", "de": "schlecht", "es": "malo", "fr": "mauvais", "pt-BR": "ruim", "lt": "blogas" }
     },
     {
       "id": "new",
@@ -39,7 +39,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not old. Just made or bought.",
       "example": "I have a new phone.",
-      "translation": { "ru": "новый", "uk": "новий", "no": "ny", "de": "neu", "es": "nuevo", "fr": "nouveau, neuf", "pt-BR": "novo" }
+      "translation": { "ru": "новый", "uk": "новий", "no": "ny", "de": "neu", "es": "nuevo", "fr": "nouveau, neuf", "pt-BR": "novo", "lt": "naujas" }
     },
     {
       "id": "old",
@@ -47,7 +47,7 @@
       "partOfSpeech": "adjective",
       "explanation": "1. Not new. 2. Not young.",
       "example": "My car is very old.",
-      "translation": { "ru": "старый", "uk": "старий", "no": "gammel", "de": "alt", "es": "viejo", "fr": "vieux", "pt-BR": "velho" }
+      "translation": { "ru": "старый", "uk": "старий", "no": "gammel", "de": "alt", "es": "viejo", "fr": "vieux", "pt-BR": "velho", "lt": "senas" }
     },
     {
       "id": "young",
@@ -55,7 +55,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not old.",
       "example": "My parents are still young.",
-      "translation": { "ru": "молодой", "uk": "молодий", "no": "ung", "de": "jung", "es": "joven", "fr": "jeune", "pt-BR": "jovem" }
+      "translation": { "ru": "молодой", "uk": "молодий", "no": "ung", "de": "jung", "es": "joven", "fr": "jeune", "pt-BR": "jovem", "lt": "jaunas" }
     },
     {
       "id": "long",
@@ -63,7 +63,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not short.",
       "example": "She has long hair.",
-      "translation": { "ru": "длинный, долгий", "uk": "довгий", "no": "lang", "de": "lang", "es": "largo", "fr": "long", "pt-BR": "longo, comprido" }
+      "translation": { "ru": "длинный, долгий", "uk": "довгий", "no": "lang", "de": "lang", "es": "largo", "fr": "long", "pt-BR": "longo, comprido", "lt": "ilgas" }
     },
     {
       "id": "short",
@@ -71,7 +71,7 @@
       "partOfSpeech": "adjective",
       "explanation": "1. Not long. 2. Not tall.",
       "example": "It's a short film.",
-      "translation": { "ru": "короткий, невысокий", "uk": "короткий, невисокий", "no": "kort, lav", "de": "kurz", "es": "corto, bajo", "fr": "court", "pt-BR": "curto, baixo" }
+      "translation": { "ru": "короткий, невысокий", "uk": "короткий, невисокий", "no": "kort, lav", "de": "kurz", "es": "corto, bajo", "fr": "court", "pt-BR": "curto, baixo", "lt": "trumpas, žemas" }
     },
     {
       "id": "tall",
@@ -79,7 +79,7 @@
       "partOfSpeech": "adjective",
       "explanation": "High. We say it about people, trees and buildings.",
       "example": "My brother is very tall.",
-      "translation": { "ru": "высокий", "uk": "високий", "no": "høy", "de": "groß (Mensch), hoch", "es": "alto", "fr": "grand (personne)", "pt-BR": "alto" }
+      "translation": { "ru": "высокий", "uk": "високий", "no": "høy", "de": "groß (Mensch), hoch", "es": "alto", "fr": "grand (personne)", "pt-BR": "alto", "lt": "aukštas" }
     },
     {
       "id": "easy",
@@ -87,7 +87,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not difficult.",
       "example": "This test is easy.",
-      "translation": { "ru": "лёгкий, простой", "uk": "легкий, простий", "no": "lett, enkel", "de": "leicht, einfach", "es": "fácil", "fr": "facile", "pt-BR": "fácil" }
+      "translation": { "ru": "лёгкий, простой", "uk": "легкий, простий", "no": "lett, enkel", "de": "leicht, einfach", "es": "fácil", "fr": "facile", "pt-BR": "fácil", "lt": "lengvas, paprastas" }
     },
     {
       "id": "difficult",
@@ -95,7 +95,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not easy.",
       "example": "English grammar can be difficult.",
-      "translation": { "ru": "трудный, сложный", "uk": "складний, важкий", "no": "vanskelig", "de": "schwierig, schwer", "es": "difícil", "fr": "difficile", "pt-BR": "difícil" }
+      "translation": { "ru": "трудный, сложный", "uk": "складний, важкий", "no": "vanskelig", "de": "schwierig, schwer", "es": "difícil", "fr": "difficile", "pt-BR": "difícil", "lt": "sunkus, sudėtingas" }
     },
     {
       "id": "fast",
@@ -103,7 +103,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not slow.",
       "example": "This train is very fast.",
-      "translation": { "ru": "быстрый", "uk": "швидкий", "no": "rask, fort", "de": "schnell", "es": "rápido", "fr": "rapide", "pt-BR": "rápido" }
+      "translation": { "ru": "быстрый", "uk": "швидкий", "no": "rask, fort", "de": "schnell", "es": "rápido", "fr": "rapide", "pt-BR": "rápido", "lt": "greitas" }
     },
     {
       "id": "slow",
@@ -111,7 +111,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not fast.",
       "example": "The internet is slow today.",
-      "translation": { "ru": "медленный", "uk": "повільний", "no": "langsom, treg", "de": "langsam", "es": "lento", "fr": "lent", "pt-BR": "lento" }
+      "translation": { "ru": "медленный", "uk": "повільний", "no": "langsom, treg", "de": "langsam", "es": "lento", "fr": "lent", "pt-BR": "lento", "lt": "lėtas" }
     },
     {
       "id": "nice",
@@ -119,7 +119,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Good, pleasant.",
       "example": "Have a nice day!",
-      "translation": { "ru": "приятный, милый", "uk": "приємний, милий", "no": "fin, hyggelig", "de": "nett, angenehm", "es": "agradable, simpático", "fr": "sympa, agréable", "pt-BR": "legal, agradável" }
+      "translation": { "ru": "приятный, милый", "uk": "приємний, милий", "no": "fin, hyggelig", "de": "nett, angenehm", "es": "agradable, simpático", "fr": "sympa, agréable", "pt-BR": "legal, agradável", "lt": "malonus, mielas" }
     },
     {
       "id": "beautiful",
@@ -127,7 +127,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Very nice to look at.",
       "example": "What a beautiful city!",
-      "translation": { "ru": "красивый", "uk": "гарний, красивий", "no": "vakker, pen", "de": "schön", "es": "bonito, hermoso", "fr": "beau, belle", "pt-BR": "bonito, lindo" }
+      "translation": { "ru": "красивый", "uk": "гарний, красивий", "no": "vakker, pen", "de": "schön", "es": "bonito, hermoso", "fr": "beau, belle", "pt-BR": "bonito, lindo", "lt": "gražus" }
     },
     {
       "id": "happy",
@@ -135,7 +135,7 @@
       "partOfSpeech": "adjective",
       "explanation": "You feel good.",
       "example": "I'm happy to see you!",
-      "translation": { "ru": "счастливый, радостный", "uk": "щасливий, радий", "no": "glad, lykkelig", "de": "glücklich, froh", "es": "feliz, contento", "fr": "heureux, content", "pt-BR": "feliz" }
+      "translation": { "ru": "счастливый, радостный", "uk": "щасливий, радий", "no": "glad, lykkelig", "de": "glücklich, froh", "es": "feliz, contento", "fr": "heureux, content", "pt-BR": "feliz", "lt": "laimingas, linksmas" }
     },
     {
       "id": "sad",
@@ -143,7 +143,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not happy.",
       "example": "Why are you sad?",
-      "translation": { "ru": "грустный", "uk": "сумний", "no": "trist, lei seg", "de": "traurig", "es": "triste", "fr": "triste", "pt-BR": "triste" }
+      "translation": { "ru": "грустный", "uk": "сумний", "no": "trist, lei seg", "de": "traurig", "es": "triste", "fr": "triste", "pt-BR": "triste", "lt": "liūdnas" }
     },
     {
       "id": "tired",
@@ -151,7 +151,7 @@
       "partOfSpeech": "adjective",
       "explanation": "You need to rest or sleep.",
       "example": "I'm tired after work.",
-      "translation": { "ru": "уставший", "uk": "втомлений", "no": "trøtt, sliten", "de": "müde", "es": "cansado", "fr": "fatigué", "pt-BR": "cansado" }
+      "translation": { "ru": "уставший", "uk": "втомлений", "no": "trøtt, sliten", "de": "müde", "es": "cansado", "fr": "fatigué", "pt-BR": "cansado", "lt": "pavargęs" }
     },
     {
       "id": "funny",
@@ -159,7 +159,7 @@
       "partOfSpeech": "adjective",
       "explanation": "It makes you laugh.",
       "example": "He tells funny stories.",
-      "translation": { "ru": "смешной", "uk": "смішний", "no": "morsom", "de": "lustig, witzig", "es": "gracioso, divertido", "fr": "drôle", "pt-BR": "engraçado" }
+      "translation": { "ru": "смешной", "uk": "смішний", "no": "morsom", "de": "lustig, witzig", "es": "gracioso, divertido", "fr": "drôle", "pt-BR": "engraçado", "lt": "juokingas" }
     },
     {
       "id": "boring",
@@ -167,7 +167,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not interesting.",
       "example": "This film is boring.",
-      "translation": { "ru": "скучный", "uk": "нудний", "no": "kjedelig", "de": "langweilig", "es": "aburrido", "fr": "ennuyeux", "pt-BR": "chato" }
+      "translation": { "ru": "скучный", "uk": "нудний", "no": "kjedelig", "de": "langweilig", "es": "aburrido", "fr": "ennuyeux", "pt-BR": "chato", "lt": "nuobodus" }
     },
     {
       "id": "important",
@@ -175,7 +175,7 @@
       "partOfSpeech": "adjective",
       "explanation": "It matters a lot.",
       "example": "Sleep is important for your health.",
-      "translation": { "ru": "важный", "uk": "важливий", "no": "viktig", "de": "wichtig", "es": "importante", "fr": "important", "pt-BR": "importante" }
+      "translation": { "ru": "важный", "uk": "важливий", "no": "viktig", "de": "wichtig", "es": "importante", "fr": "important", "pt-BR": "importante", "lt": "svarbus" }
     }
   ]
 }

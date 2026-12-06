@@ -46,3 +46,30 @@ describe("переводы по языку", () => {
     }
   });
 });
+
+// Числа: у каждого языка свои формы (литовскому для 10–20 нужна other, русскому — many). Где в английском
+// строка с числом ({ one, other }), у языка должны быть все формы, которые Intl выбирает для целых чисел,
+// иначе plural() молча возьмёт other — для литовского и русского это неверный падеж (docs/specs/09-lithuanian.md)
+describe("формы числа у каждого языка", () => {
+  const isPlural = (v: unknown): v is Record<string, string> =>
+    !!v && typeof v === "object" && !Array.isArray(v) && "one" in v && "other" in v && Object.keys(v).every((k) => ["zero", "one", "two", "few", "many", "other"].includes(k));
+  const missing = (en: unknown, t: unknown, needed: Set<string>, path: string, out: string[]) => {
+    if (isPlural(en)) {
+      // Строка не переведена (подставлен английский) — не наше дело здесь: это проверяет полнота перевода
+      if (t === en) return;
+      for (const form of needed) if (!(t as Record<string, string>)?.[form]) out.push(`${path}.${form}`);
+      return;
+    }
+    if (en && typeof en === "object" && t && typeof t === "object")
+      for (const [k, v] of Object.entries(en)) missing(v, (t as Record<string, unknown>)[k], needed, `${path}.${k}`, out);
+  };
+
+  it.each(LANGUAGES.map((l) => l.code))("%s", async (code) => {
+    const [en, t] = await Promise.all([loadTranslations("en"), loadTranslations(code)]);
+    const rules = new Intl.PluralRules(code);
+    const needed = new Set(Array.from({ length: 200 }, (_, n) => rules.select(n)));
+    const out: string[] = [];
+    missing(en, t, needed, code, out);
+    expect(out).toEqual([]);
+  });
+});

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "zero",
@@ -7,7 +7,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "It's zero degrees outside.",
-      "translation": { "ru": "ноль", "uk": "нуль", "no": "null", "de": "null", "es": "cero", "fr": "zéro", "pt-BR": "zero" }
+      "translation": { "ru": "ноль", "uk": "нуль", "no": "null", "de": "null", "es": "cero", "fr": "zéro", "pt-BR": "zero", "lt": "nulis" }
     },
     {
       "id": "one",
@@ -15,7 +15,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "I have one sister.",
-      "translation": { "ru": "один", "uk": "один", "no": "en, ett", "de": "eins", "es": "uno", "fr": "un", "pt-BR": "um" }
+      "translation": { "ru": "один", "uk": "один", "no": "en, ett", "de": "eins", "es": "uno", "fr": "un", "pt-BR": "um", "lt": "vienas" }
     },
     {
       "id": "two",
@@ -23,7 +23,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "We have two cats.",
-      "translation": { "ru": "два", "uk": "два", "no": "to", "de": "zwei", "es": "dos", "fr": "deux", "pt-BR": "dois" }
+      "translation": { "ru": "два", "uk": "два", "no": "to", "de": "zwei", "es": "dos", "fr": "deux", "pt-BR": "dois", "lt": "du" }
     },
     {
       "id": "three",
@@ -31,7 +31,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "I drink three cups of coffee a day.",
-      "translation": { "ru": "три", "uk": "три", "no": "tre", "de": "drei", "es": "tres", "fr": "trois", "pt-BR": "três" }
+      "translation": { "ru": "три", "uk": "три", "no": "tre", "de": "drei", "es": "tres", "fr": "trois", "pt-BR": "três", "lt": "trys" }
     },
     {
       "id": "four",
@@ -39,7 +39,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "There are four people in my family.",
-      "translation": { "ru": "четыре", "uk": "чотири", "no": "fire", "de": "vier", "es": "cuatro", "fr": "quatre", "pt-BR": "quatro" }
+      "translation": { "ru": "четыре", "uk": "чотири", "no": "fire", "de": "vier", "es": "cuatro", "fr": "quatre", "pt-BR": "quatro", "lt": "keturi" }
     },
     {
       "id": "five",
@@ -47,7 +47,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "The bus comes in five minutes.",
-      "translation": { "ru": "пять", "uk": "п'ять", "no": "fem", "de": "fünf", "es": "cinco", "fr": "cinq", "pt-BR": "cinco" }
+      "translation": { "ru": "пять", "uk": "п'ять", "no": "fem", "de": "fünf", "es": "cinco", "fr": "cinq", "pt-BR": "cinco", "lt": "penki" }
     },
     {
       "id": "six",
@@ -55,7 +55,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "I get up at six.",
-      "translation": { "ru": "шесть", "uk": "шість", "no": "seks", "de": "sechs", "es": "seis", "fr": "six", "pt-BR": "seis" }
+      "translation": { "ru": "шесть", "uk": "шість", "no": "seks", "de": "sechs", "es": "seis", "fr": "six", "pt-BR": "seis", "lt": "šeši" }
     },
     {
       "id": "seven",
@@ -63,7 +63,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "There are seven days in a week.",
-      "translation": { "ru": "семь", "uk": "сім", "no": "sju, syv", "de": "sieben", "es": "siete", "fr": "sept", "pt-BR": "sete" }
+      "translation": { "ru": "семь", "uk": "сім", "no": "sju, syv", "de": "sieben", "es": "siete", "fr": "sept", "pt-BR": "sete", "lt": "septyni" }
     },
     {
       "id": "eight",
@@ -71,7 +71,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "School starts at eight.",
-      "translation": { "ru": "восемь", "uk": "вісім", "no": "åtte", "de": "acht", "es": "ocho", "fr": "huit", "pt-BR": "oito" }
+      "translation": { "ru": "восемь", "uk": "вісім", "no": "åtte", "de": "acht", "es": "ocho", "fr": "huit", "pt-BR": "oito", "lt": "aštuoni" }
     },
     {
       "id": "nine",
@@ -79,7 +79,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "My son is nine.",
-      "translation": { "ru": "девять", "uk": "дев'ять", "no": "ni", "de": "neun", "es": "nueve", "fr": "neuf", "pt-BR": "nove" }
+      "translation": { "ru": "девять", "uk": "дев'ять", "no": "ni", "de": "neun", "es": "nueve", "fr": "neuf", "pt-BR": "nove", "lt": "devyni" }
     },
     {
       "id": "ten",
@@ -87,7 +87,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "The ticket costs ten euros.",
-      "translation": { "ru": "десять", "uk": "десять", "no": "ti", "de": "zehn", "es": "diez", "fr": "dix", "pt-BR": "dez" }
+      "translation": { "ru": "десять", "uk": "десять", "no": "ti", "de": "zehn", "es": "diez", "fr": "dix", "pt-BR": "dez", "lt": "dešimt" }
     },
     {
       "id": "eleven",
@@ -95,7 +95,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "The shop opens at eleven.",
-      "translation": { "ru": "одиннадцать", "uk": "одинадцять", "no": "elleve", "de": "elf", "es": "once", "fr": "onze", "pt-BR": "onze" }
+      "translation": { "ru": "одиннадцать", "uk": "одинадцять", "no": "elleve", "de": "elf", "es": "once", "fr": "onze", "pt-BR": "onze", "lt": "vienuolika" }
     },
     {
       "id": "twelve",
@@ -103,7 +103,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "There are twelve months in a year.",
-      "translation": { "ru": "двенадцать", "uk": "дванадцять", "no": "tolv", "de": "zwölf", "es": "doce", "fr": "douze", "pt-BR": "doze" }
+      "translation": { "ru": "двенадцать", "uk": "дванадцять", "no": "tolv", "de": "zwölf", "es": "doce", "fr": "douze", "pt-BR": "doze", "lt": "dvylika" }
     },
     {
       "id": "thirteen",
@@ -111,7 +111,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "My daughter is thirteen years old.",
-      "translation": { "ru": "тринадцать", "uk": "тринадцять", "no": "tretten", "de": "dreizehn", "es": "trece", "fr": "treize", "pt-BR": "treze" }
+      "translation": { "ru": "тринадцать", "uk": "тринадцять", "no": "tretten", "de": "dreizehn", "es": "trece", "fr": "treize", "pt-BR": "treze", "lt": "trylika" }
     },
     {
       "id": "fourteen",
@@ -119,7 +119,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "I live at number fourteen.",
-      "translation": { "ru": "четырнадцать", "uk": "чотирнадцять", "no": "fjorten", "de": "vierzehn", "es": "catorce", "fr": "quatorze", "pt-BR": "catorze, quatorze" }
+      "translation": { "ru": "четырнадцать", "uk": "чотирнадцять", "no": "fjorten", "de": "vierzehn", "es": "catorce", "fr": "quatorze", "pt-BR": "catorze, quatorze", "lt": "keturiolika" }
     },
     {
       "id": "fifteen",
@@ -127,7 +127,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "The film starts in fifteen minutes.",
-      "translation": { "ru": "пятнадцать", "uk": "п'ятнадцять", "no": "femten", "de": "fünfzehn", "es": "quince", "fr": "quinze", "pt-BR": "quinze" }
+      "translation": { "ru": "пятнадцать", "uk": "п'ятнадцять", "no": "femten", "de": "fünfzehn", "es": "quince", "fr": "quinze", "pt-BR": "quinze", "lt": "penkiolika" }
     },
     {
       "id": "sixteen",
@@ -135,7 +135,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "There are sixteen students in the class.",
-      "translation": { "ru": "шестнадцать", "uk": "шістнадцять", "no": "seksten", "de": "sechzehn", "es": "dieciséis", "fr": "seize", "pt-BR": "dezesseis" }
+      "translation": { "ru": "шестнадцать", "uk": "шістнадцять", "no": "seksten", "de": "sechzehn", "es": "dieciséis", "fr": "seize", "pt-BR": "dezesseis", "lt": "šešiolika" }
     },
     {
       "id": "seventeen",
@@ -143,7 +143,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "Our room is number seventeen.",
-      "translation": { "ru": "семнадцать", "uk": "сімнадцять", "no": "sytten", "de": "siebzehn", "es": "diecisiete", "fr": "dix-sept", "pt-BR": "dezessete" }
+      "translation": { "ru": "семнадцать", "uk": "сімнадцять", "no": "sytten", "de": "siebzehn", "es": "diecisiete", "fr": "dix-sept", "pt-BR": "dezessete", "lt": "septyniolika" }
     },
     {
       "id": "eighteen",
@@ -151,7 +151,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "In Norway you can drive at eighteen.",
-      "translation": { "ru": "восемнадцать", "uk": "вісімнадцять", "no": "atten", "de": "achtzehn", "es": "dieciocho", "fr": "dix-huit", "pt-BR": "dezoito" }
+      "translation": { "ru": "восемнадцать", "uk": "вісімнадцять", "no": "atten", "de": "achtzehn", "es": "dieciocho", "fr": "dix-huit", "pt-BR": "dezoito", "lt": "aštuoniolika" }
     },
     {
       "id": "nineteen",
@@ -159,7 +159,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "Bus nineteen goes to the city centre.",
-      "translation": { "ru": "девятнадцать", "uk": "дев'ятнадцять", "no": "nitten", "de": "neunzehn", "es": "diecinueve", "fr": "dix-neuf", "pt-BR": "dezenove" }
+      "translation": { "ru": "девятнадцать", "uk": "дев'ятнадцять", "no": "nitten", "de": "neunzehn", "es": "diecinueve", "fr": "dix-neuf", "pt-BR": "dezenove", "lt": "devyniolika" }
     },
     {
       "id": "twenty",
@@ -167,7 +167,7 @@
       "partOfSpeech": "numeral",
       "explanation": "",
       "example": "She is twenty years old.",
-      "translation": { "ru": "двадцать", "uk": "двадцять", "no": "tjue", "de": "zwanzig", "es": "veinte", "fr": "vingt", "pt-BR": "vinte" }
+      "translation": { "ru": "двадцать", "uk": "двадцять", "no": "tjue", "de": "zwanzig", "es": "veinte", "fr": "vingt", "pt-BR": "vinte", "lt": "dvidešimt" }
     }
   ]
 }

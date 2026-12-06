@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "city",
@@ -7,7 +7,7 @@
       "partOfSpeech": "noun",
       "explanation": "A big town with many people.",
       "example": "London is a very big city.",
-      "translation": { "ru": "город", "uk": "місто", "no": "by", "de": "die Stadt", "es": "la ciudad", "fr": "la ville", "pt-BR": "a cidade" }
+      "translation": { "ru": "город", "uk": "місто", "no": "by", "de": "die Stadt", "es": "la ciudad", "fr": "la ville", "pt-BR": "a cidade", "lt": "miestas" }
     },
     {
       "id": "city-centre",
@@ -15,7 +15,7 @@
       "partOfSpeech": "noun",
       "explanation": "The middle of a city, with shops and cafés. US: downtown.",
       "example": "Does this bus go to the city centre?",
-      "translation": { "ru": "центр (города)", "uk": "центр (міста)", "no": "sentrum", "de": "die Innenstadt, das Zentrum", "es": "el centro", "fr": "le centre-ville", "pt-BR": "o centro" }
+      "translation": { "ru": "центр (города)", "uk": "центр (міста)", "no": "sentrum", "de": "die Innenstadt, das Zentrum", "es": "el centro", "fr": "le centre-ville", "pt-BR": "o centro", "lt": "miesto centras" }
     },
     {
       "id": "street",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "A road in a town, with houses or shops.",
       "example": "I live on a quiet street.",
-      "translation": { "ru": "улица", "uk": "вулиця", "no": "gate", "de": "die Straße", "es": "la calle", "fr": "la rue", "pt-BR": "a rua" }
+      "translation": { "ru": "улица", "uk": "вулиця", "no": "gate", "de": "die Straße", "es": "la calle", "fr": "la rue", "pt-BR": "a rua", "lt": "gatvė" }
     },
     {
       "id": "bus",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "A big car for many people.",
       "example": "I go to school by bus.",
-      "translation": { "ru": "автобус", "uk": "автобус", "no": "buss", "de": "der Bus", "es": "el autobús", "fr": "le bus", "pt-BR": "o ônibus" }
+      "translation": { "ru": "автобус", "uk": "автобус", "no": "buss", "de": "der Bus", "es": "el autobús", "fr": "le bus", "pt-BR": "o ônibus", "lt": "autobusas" }
     },
     {
       "id": "train",
@@ -39,7 +39,7 @@
       "partOfSpeech": "noun",
       "explanation": "It goes on rails from station to station.",
       "example": "The train to Oxford leaves at ten.",
-      "translation": { "ru": "поезд", "uk": "поїзд, потяг", "no": "tog", "de": "der Zug", "es": "el tren", "fr": "le train", "pt-BR": "o trem" }
+      "translation": { "ru": "поезд", "uk": "поїзд, потяг", "no": "tog", "de": "der Zug", "es": "el tren", "fr": "le train", "pt-BR": "o trem", "lt": "traukinys" }
     },
     {
       "id": "underground",
@@ -47,7 +47,7 @@
       "partOfSpeech": "noun",
       "explanation": "A train under the ground in a city. In London: the Tube.",
       "example": "Let's take the underground.",
-      "translation": { "ru": "метро", "uk": "метро", "no": "T-bane", "de": "die U-Bahn", "es": "el metro", "fr": "le métro", "pt-BR": "o metrô" }
+      "translation": { "ru": "метро", "uk": "метро", "no": "T-bane", "de": "die U-Bahn", "es": "el metro", "fr": "le métro", "pt-BR": "o metrô", "lt": "metro" }
     },
     {
       "id": "car",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "It has four wheels. We drive it.",
       "example": "My car is old but good.",
-      "translation": { "ru": "машина, автомобиль", "uk": "машина, автомобіль", "no": "bil", "de": "das Auto", "es": "el coche", "fr": "la voiture", "pt-BR": "o carro" }
+      "translation": { "ru": "машина, автомобиль", "uk": "машина, автомобіль", "no": "bil", "de": "das Auto", "es": "el coche", "fr": "la voiture", "pt-BR": "o carro", "lt": "automobilis, mašina" }
     },
     {
       "id": "bicycle",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "It has two wheels. We ride it.",
       "example": "I go to work by bike.",
-      "translation": { "ru": "велосипед", "uk": "велосипед", "no": "sykkel", "de": "das Fahrrad", "es": "la bicicleta", "fr": "le vélo", "pt-BR": "a bicicleta" }
+      "translation": { "ru": "велосипед", "uk": "велосипед", "no": "sykkel", "de": "das Fahrrad", "es": "la bicicleta", "fr": "le vélo", "pt-BR": "a bicicleta", "lt": "dviratis" }
     },
     {
       "id": "station",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "A place where trains or buses stop.",
       "example": "The station is near my house.",
-      "translation": { "ru": "станция, вокзал", "uk": "станція, вокзал", "no": "stasjon", "de": "der Bahnhof, die Station", "es": "la estación", "fr": "la gare, la station", "pt-BR": "a estação" }
+      "translation": { "ru": "станция, вокзал", "uk": "станція, вокзал", "no": "stasjon", "de": "der Bahnhof, die Station", "es": "la estación", "fr": "la gare, la station", "pt-BR": "a estação", "lt": "stotis" }
     },
     {
       "id": "plane",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "It flies in the sky and takes people far away.",
       "example": "The plane lands at six.",
-      "translation": { "ru": "самолёт", "uk": "літак", "no": "fly", "de": "das Flugzeug", "es": "el avión", "fr": "l'avion", "pt-BR": "o avião" }
+      "translation": { "ru": "самолёт", "uk": "літак", "no": "fly", "de": "das Flugzeug", "es": "el avión", "fr": "l'avion", "pt-BR": "o avião", "lt": "lėktuvas" }
     },
     {
       "id": "airport",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "Planes arrive and leave here.",
       "example": "We take a taxi to the airport.",
-      "translation": { "ru": "аэропорт", "uk": "аеропорт", "no": "flyplass", "de": "der Flughafen", "es": "el aeropuerto", "fr": "l'aéroport", "pt-BR": "o aeroporto" }
+      "translation": { "ru": "аэропорт", "uk": "аеропорт", "no": "flyplass", "de": "der Flughafen", "es": "el aeropuerto", "fr": "l'aéroport", "pt-BR": "o aeroporto", "lt": "oro uostas" }
     },
     {
       "id": "ticket",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "A small paper or card. We need it for the bus, the train or the cinema.",
       "example": "A ticket to Manchester, please.",
-      "translation": { "ru": "билет", "uk": "квиток", "no": "billett", "de": "die Fahrkarte, das Ticket", "es": "el billete, el boleto", "fr": "le billet", "pt-BR": "a passagem, o bilhete" }
+      "translation": { "ru": "билет", "uk": "квиток", "no": "billett", "de": "die Fahrkarte, das Ticket", "es": "el billete, el boleto", "fr": "le billet", "pt-BR": "a passagem, o bilhete", "lt": "bilietas" }
     },
     {
       "id": "map",
@@ -103,7 +103,7 @@
       "partOfSpeech": "noun",
       "explanation": "A picture of a city or a country. It shows the streets and roads.",
       "example": "Can you show me on the map?",
-      "translation": { "ru": "карта (местности)", "uk": "мапа", "no": "kart", "de": "der Stadtplan, die Landkarte", "es": "el mapa", "fr": "le plan, la carte (géographique)", "pt-BR": "o mapa" }
+      "translation": { "ru": "карта (местности)", "uk": "мапа", "no": "kart", "de": "der Stadtplan, die Landkarte", "es": "el mapa", "fr": "le plan, la carte (géographique)", "pt-BR": "o mapa", "lt": "žemėlapis" }
     },
     {
       "id": "hotel",
@@ -111,7 +111,7 @@
       "partOfSpeech": "noun",
       "explanation": "A building where we pay to sleep when we travel.",
       "example": "Our hotel is near the sea.",
-      "translation": { "ru": "гостиница, отель", "uk": "готель", "no": "hotell", "de": "das Hotel", "es": "el hotel", "fr": "l'hôtel", "pt-BR": "o hotel" }
+      "translation": { "ru": "гостиница, отель", "uk": "готель", "no": "hotell", "de": "das Hotel", "es": "el hotel", "fr": "l'hôtel", "pt-BR": "o hotel", "lt": "viešbutis" }
     },
     {
       "id": "park",
@@ -119,7 +119,7 @@
       "partOfSpeech": "noun",
       "explanation": "A green place in a city, with trees and grass.",
       "example": "We walk in the park on Sundays.",
-      "translation": { "ru": "парк", "uk": "парк", "no": "park", "de": "der Park", "es": "el parque", "fr": "le parc", "pt-BR": "o parque" }
+      "translation": { "ru": "парк", "uk": "парк", "no": "park", "de": "der Park", "es": "el parque", "fr": "le parc", "pt-BR": "o parque", "lt": "parkas" }
     },
     {
       "id": "restaurant",
@@ -127,7 +127,7 @@
       "partOfSpeech": "noun",
       "explanation": "A place where we pay to eat.",
       "example": "Let's eat at a restaurant tonight.",
-      "translation": { "ru": "ресторан", "uk": "ресторан", "no": "restaurant", "de": "das Restaurant", "es": "el restaurante", "fr": "le restaurant", "pt-BR": "o restaurante" }
+      "translation": { "ru": "ресторан", "uk": "ресторан", "no": "restaurant", "de": "das Restaurant", "es": "el restaurante", "fr": "le restaurant", "pt-BR": "o restaurante", "lt": "restoranas" }
     },
     {
       "id": "bus-stop",
@@ -135,7 +135,7 @@
       "partOfSpeech": "noun",
       "explanation": "A place where the bus stops for people.",
       "example": "The bus stop is across the street.",
-      "translation": { "ru": "автобусная остановка", "uk": "автобусна зупинка", "no": "bussholdeplass", "de": "die Bushaltestelle", "es": "la parada de autobús", "fr": "l'arrêt de bus", "pt-BR": "o ponto de ônibus" }
+      "translation": { "ru": "автобусная остановка", "uk": "автобусна зупинка", "no": "bussholdeplass", "de": "die Bushaltestelle", "es": "la parada de autobús", "fr": "l'arrêt de bus", "pt-BR": "o ponto de ônibus", "lt": "autobusų stotelė" }
     },
     {
       "id": "drive",
@@ -143,7 +143,7 @@
       "partOfSpeech": "verb",
       "explanation": "She drives. Past: drove.",
       "example": "Can you drive?",
-      "translation": { "ru": "водить (машину), ехать на машине", "uk": "керувати (машиною), їхати машиною", "no": "å kjøre", "de": "fahren", "es": "conducir, ir en coche", "fr": "conduire, aller en voiture", "pt-BR": "dirigir" }
+      "translation": { "ru": "водить (машину), ехать на машине", "uk": "керувати (машиною), їхати машиною", "no": "å kjøre", "de": "fahren", "es": "conducir, ir en coche", "fr": "conduire, aller en voiture", "pt-BR": "dirigir", "lt": "vairuoti, važiuoti automobiliu" }
     },
     {
       "id": "where-is",
@@ -151,7 +151,7 @@
       "partOfSpeech": "phrase",
       "explanation": "We ask it when we look for a place.",
       "example": "Where is the bus stop?",
-      "translation": { "ru": "Где …?", "uk": "Де …?", "no": "Hvor er …?", "de": "Wo ist …?", "es": "¿Dónde está …?", "fr": "Où est … ?", "pt-BR": "Onde fica …?" }
+      "translation": { "ru": "Где …?", "uk": "Де …?", "no": "Hvor er …?", "de": "Wo ist …?", "es": "¿Dónde está …?", "fr": "Où est … ?", "pt-BR": "Onde fica …?", "lt": "Kur yra …?" }
     },
     {
       "id": "turn-left",
@@ -159,7 +159,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Go to the left.",
       "example": "Turn left at the park.",
-      "translation": { "ru": "поверни налево", "uk": "поверни ліворуч", "no": "ta til venstre", "de": "links abbiegen", "es": "gira a la izquierda", "fr": "tourne à gauche", "pt-BR": "vire à esquerda" }
+      "translation": { "ru": "поверни налево", "uk": "поверни ліворуч", "no": "ta til venstre", "de": "links abbiegen", "es": "gira a la izquierda", "fr": "tourne à gauche", "pt-BR": "vire à esquerda", "lt": "suk į kairę" }
     },
     {
       "id": "turn-right",
@@ -167,7 +167,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Go to the right.",
       "example": "Then turn right, and the hotel is there.",
-      "translation": { "ru": "поверни направо", "uk": "поверни праворуч", "no": "ta til høyre", "de": "rechts abbiegen", "es": "gira a la derecha", "fr": "tourne à droite", "pt-BR": "vire à direita" }
+      "translation": { "ru": "поверни направо", "uk": "поверни праворуч", "no": "ta til høyre", "de": "rechts abbiegen", "es": "gira a la derecha", "fr": "tourne à droite", "pt-BR": "vire à direita", "lt": "suk į dešinę" }
     },
     {
       "id": "straight-on",
@@ -175,7 +175,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Don't turn, go on the same way.",
       "example": "Go straight on for two minutes.",
-      "translation": { "ru": "прямо", "uk": "прямо", "no": "rett fram", "de": "geradeaus", "es": "todo recto", "fr": "tout droit", "pt-BR": "em frente, reto" }
+      "translation": { "ru": "прямо", "uk": "прямо", "no": "rett fram", "de": "geradeaus", "es": "todo recto", "fr": "tout droit", "pt-BR": "em frente, reto", "lt": "tiesiai" }
     }
   ]
 }

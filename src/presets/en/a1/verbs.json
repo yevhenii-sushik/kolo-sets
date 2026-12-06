@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "be",
@@ -7,7 +7,7 @@
       "partOfSpeech": "verb",
       "explanation": "I am, you are, she is. Past: was, were.",
       "example": "It's nice to be here.",
-      "translation": { "ru": "быть", "uk": "бути", "no": "å være", "de": "sein", "es": "ser, estar", "fr": "être", "pt-BR": "ser, estar" }
+      "translation": { "ru": "быть", "uk": "бути", "no": "å være", "de": "sein", "es": "ser, estar", "fr": "être", "pt-BR": "ser, estar", "lt": "būti" }
     },
     {
       "id": "have",
@@ -15,7 +15,7 @@
       "partOfSpeech": "verb",
       "explanation": "She has. Past: had.",
       "example": "I have a cat.",
-      "translation": { "ru": "иметь", "uk": "мати", "no": "å ha", "de": "haben", "es": "tener", "fr": "avoir", "pt-BR": "ter" }
+      "translation": { "ru": "иметь", "uk": "мати", "no": "å ha", "de": "haben", "es": "tener", "fr": "avoir", "pt-BR": "ter", "lt": "turėti" }
     },
     {
       "id": "go",
@@ -23,7 +23,7 @@
       "partOfSpeech": "verb",
       "explanation": "She goes. Past: went.",
       "example": "I go to work by bus.",
-      "translation": { "ru": "идти, ехать", "uk": "іти, їхати", "no": "å gå, å dra", "de": "gehen, fahren", "es": "ir", "fr": "aller", "pt-BR": "ir" }
+      "translation": { "ru": "идти, ехать", "uk": "іти, їхати", "no": "å gå, å dra", "de": "gehen, fahren", "es": "ir", "fr": "aller", "pt-BR": "ir", "lt": "eiti, važiuoti" }
     },
     {
       "id": "come",
@@ -31,7 +31,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: came.",
       "example": "When are you coming home?",
-      "translation": { "ru": "приходить, приезжать", "uk": "приходити, приїжджати", "no": "å komme", "de": "kommen", "es": "venir", "fr": "venir", "pt-BR": "vir" }
+      "translation": { "ru": "приходить, приезжать", "uk": "приходити, приїжджати", "no": "å komme", "de": "kommen", "es": "venir", "fr": "venir", "pt-BR": "vir", "lt": "ateiti, atvažiuoti" }
     },
     {
       "id": "do",
@@ -39,7 +39,7 @@
       "partOfSpeech": "verb",
       "explanation": "She does. Past: did.",
       "example": "What are you doing now?",
-      "translation": { "ru": "делать", "uk": "робити", "no": "å gjøre", "de": "tun, machen", "es": "hacer", "fr": "faire", "pt-BR": "fazer" }
+      "translation": { "ru": "делать", "uk": "робити", "no": "å gjøre", "de": "tun, machen", "es": "hacer", "fr": "faire", "pt-BR": "fazer", "lt": "daryti" }
     },
     {
       "id": "make",
@@ -47,7 +47,7 @@
       "partOfSpeech": "verb",
       "explanation": "To create something, for example food. Past: made.",
       "example": "Dad is making dinner.",
-      "translation": { "ru": "делать (создавать), готовить", "uk": "робити (створювати), готувати", "no": "å lage", "de": "machen (herstellen), kochen", "es": "hacer (crear), preparar", "fr": "faire (créer), fabriquer", "pt-BR": "fazer (criar), preparar" }
+      "translation": { "ru": "делать (создавать), готовить", "uk": "робити (створювати), готувати", "no": "å lage", "de": "machen (herstellen), kochen", "es": "hacer (crear), preparar", "fr": "faire (créer), fabriquer", "pt-BR": "fazer (criar), preparar", "lt": "daryti (kurti), gaminti" }
     },
     {
       "id": "say",
@@ -55,7 +55,7 @@
       "partOfSpeech": "verb",
       "explanation": "She says. Past: said.",
       "example": "She says she is ill.",
-      "translation": { "ru": "сказать, говорить", "uk": "сказати, казати", "no": "å si", "de": "sagen", "es": "decir", "fr": "dire", "pt-BR": "dizer" }
+      "translation": { "ru": "сказать, говорить", "uk": "сказати, казати", "no": "å si", "de": "sagen", "es": "decir", "fr": "dire", "pt-BR": "dizer", "lt": "sakyti, pasakyti" }
     },
     {
       "id": "speak",
@@ -63,7 +63,7 @@
       "partOfSpeech": "verb",
       "explanation": "To use a language. Past: spoke.",
       "example": "My grandmother speaks three languages.",
-      "translation": { "ru": "говорить (на языке), разговаривать", "uk": "говорити (мовою), розмовляти", "no": "å snakke", "de": "sprechen", "es": "hablar", "fr": "parler", "pt-BR": "falar" }
+      "translation": { "ru": "говорить (на языке), разговаривать", "uk": "говорити (мовою), розмовляти", "no": "å snakke", "de": "sprechen", "es": "hablar", "fr": "parler", "pt-BR": "falar", "lt": "kalbėti" }
     },
     {
       "id": "see",
@@ -71,7 +71,7 @@
       "partOfSpeech": "verb",
       "explanation": "We see with our eyes. Past: saw.",
       "example": "I can see the sea from my window.",
-      "translation": { "ru": "видеть", "uk": "бачити", "no": "å se", "de": "sehen", "es": "ver", "fr": "voir", "pt-BR": "ver" }
+      "translation": { "ru": "видеть", "uk": "бачити", "no": "å se", "de": "sehen", "es": "ver", "fr": "voir", "pt-BR": "ver", "lt": "matyti" }
     },
     {
       "id": "hear",
@@ -79,7 +79,7 @@
       "partOfSpeech": "verb",
       "explanation": "We hear with our ears. Past: heard.",
       "example": "Can you hear me?",
-      "translation": { "ru": "слышать", "uk": "чути", "no": "å høre", "de": "hören", "es": "oír", "fr": "entendre", "pt-BR": "ouvir" }
+      "translation": { "ru": "слышать", "uk": "чути", "no": "å høre", "de": "hören", "es": "oír", "fr": "entendre", "pt-BR": "ouvir", "lt": "girdėti" }
     },
     {
       "id": "listen",
@@ -87,7 +87,7 @@
       "partOfSpeech": "verb",
       "explanation": "To hear something because you want to. Listen to …",
       "example": "I listen to the radio in the car.",
-      "translation": { "ru": "слушать", "uk": "слухати", "no": "å høre på, å lytte", "de": "zuhören", "es": "escuchar", "fr": "écouter", "pt-BR": "escutar" }
+      "translation": { "ru": "слушать", "uk": "слухати", "no": "å høre på, å lytte", "de": "zuhören", "es": "escuchar", "fr": "écouter", "pt-BR": "escutar", "lt": "klausyti" }
     },
     {
       "id": "write",
@@ -95,7 +95,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: wrote.",
       "example": "Please write your name here.",
-      "translation": { "ru": "писать", "uk": "писати", "no": "å skrive", "de": "schreiben", "es": "escribir", "fr": "écrire", "pt-BR": "escrever" }
+      "translation": { "ru": "писать", "uk": "писати", "no": "å skrive", "de": "schreiben", "es": "escribir", "fr": "écrire", "pt-BR": "escrever", "lt": "rašyti" }
     },
     {
       "id": "sleep",
@@ -103,7 +103,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: slept.",
       "example": "The baby is sleeping.",
-      "translation": { "ru": "спать", "uk": "спати", "no": "å sove", "de": "schlafen", "es": "dormir", "fr": "dormir", "pt-BR": "dormir" }
+      "translation": { "ru": "спать", "uk": "спати", "no": "å sove", "de": "schlafen", "es": "dormir", "fr": "dormir", "pt-BR": "dormir", "lt": "miegoti" }
     },
     {
       "id": "like",
@@ -111,7 +111,7 @@
       "partOfSpeech": "verb",
       "explanation": "She likes. Past: liked.",
       "example": "I like music.",
-      "translation": { "ru": "нравиться, любить", "uk": "подобатися, любити", "no": "å like", "de": "mögen", "es": "gustar", "fr": "aimer", "pt-BR": "gostar (de)" }
+      "translation": { "ru": "нравиться, любить", "uk": "подобатися, любити", "no": "å like", "de": "mögen", "es": "gustar", "fr": "aimer", "pt-BR": "gostar (de)", "lt": "patikti, mėgti" }
     },
     {
       "id": "can",
@@ -119,7 +119,7 @@
       "partOfSpeech": "verb",
       "explanation": "I can, she can. Not: can't.",
       "example": "Can you help me?",
-      "translation": { "ru": "мочь, уметь", "uk": "могти, вміти", "no": "å kunne, kan", "de": "können", "es": "poder", "fr": "pouvoir", "pt-BR": "poder" }
+      "translation": { "ru": "мочь, уметь", "uk": "могти, вміти", "no": "å kunne, kan", "de": "können", "es": "poder", "fr": "pouvoir", "pt-BR": "poder", "lt": "galėti, mokėti" }
     },
     {
       "id": "want",
@@ -127,7 +127,7 @@
       "partOfSpeech": "verb",
       "explanation": "She wants. Past: wanted.",
       "example": "I want a glass of water.",
-      "translation": { "ru": "хотеть", "uk": "хотіти", "no": "å ville", "de": "wollen", "es": "querer", "fr": "vouloir", "pt-BR": "querer" }
+      "translation": { "ru": "хотеть", "uk": "хотіти", "no": "å ville", "de": "wollen", "es": "querer", "fr": "vouloir", "pt-BR": "querer", "lt": "norėti" }
     },
     {
       "id": "have-to",
@@ -135,7 +135,7 @@
       "partOfSpeech": "verb",
       "explanation": "It is necessary. She has to.",
       "example": "I have to go now.",
-      "translation": { "ru": "быть должным, нужно", "uk": "мусити, треба", "no": "å måtte", "de": "müssen", "es": "tener que", "fr": "devoir", "pt-BR": "ter que" }
+      "translation": { "ru": "быть должным, нужно", "uk": "мусити, треба", "no": "å måtte", "de": "müssen", "es": "tener que", "fr": "devoir", "pt-BR": "ter que", "lt": "turėti (privalėti), reikėti" }
     },
     {
       "id": "know",
@@ -143,7 +143,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: knew.",
       "example": "I don't know the answer.",
-      "translation": { "ru": "знать", "uk": "знати", "no": "å vite, å kjenne", "de": "wissen, kennen", "es": "saber, conocer", "fr": "savoir, connaître", "pt-BR": "saber, conhecer" }
+      "translation": { "ru": "знать", "uk": "знати", "no": "å vite, å kjenne", "de": "wissen, kennen", "es": "saber, conocer", "fr": "savoir, connaître", "pt-BR": "saber, conhecer", "lt": "žinoti" }
     },
     {
       "id": "take",
@@ -151,7 +151,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: took.",
       "example": "I take the bus to work.",
-      "translation": { "ru": "брать, взять", "uk": "брати, взяти", "no": "å ta", "de": "nehmen", "es": "tomar, coger", "fr": "prendre", "pt-BR": "pegar, levar" }
+      "translation": { "ru": "брать, взять", "uk": "брати, взяти", "no": "å ta", "de": "nehmen", "es": "tomar, coger", "fr": "prendre", "pt-BR": "pegar, levar", "lt": "imti, paimti" }
     },
     {
       "id": "give",
@@ -159,7 +159,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: gave.",
       "example": "Give me the book, please.",
-      "translation": { "ru": "давать, дать", "uk": "давати, дати", "no": "å gi", "de": "geben", "es": "dar", "fr": "donner", "pt-BR": "dar" }
+      "translation": { "ru": "давать, дать", "uk": "давати, дати", "no": "å gi", "de": "geben", "es": "dar", "fr": "donner", "pt-BR": "dar", "lt": "duoti" }
     },
     {
       "id": "help-verb",
@@ -167,7 +167,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: helped.",
       "example": "Can I help you?",
-      "translation": { "ru": "помогать", "uk": "допомагати", "no": "å hjelpe", "de": "helfen", "es": "ayudar", "fr": "aider", "pt-BR": "ajudar" }
+      "translation": { "ru": "помогать", "uk": "допомагати", "no": "å hjelpe", "de": "helfen", "es": "ayudar", "fr": "aider", "pt-BR": "ajudar", "lt": "padėti" }
     },
     {
       "id": "wait",
@@ -175,7 +175,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: waited. Wait for …",
       "example": "Wait for me!",
-      "translation": { "ru": "ждать", "uk": "чекати", "no": "å vente", "de": "warten", "es": "esperar", "fr": "attendre", "pt-BR": "esperar" }
+      "translation": { "ru": "ждать", "uk": "чекати", "no": "å vente", "de": "warten", "es": "esperar", "fr": "attendre", "pt-BR": "esperar", "lt": "laukti" }
     },
     {
       "id": "find",
@@ -183,7 +183,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: found.",
       "example": "I can't find my phone.",
-      "translation": { "ru": "находить, найти", "uk": "знаходити, знайти", "no": "å finne", "de": "finden", "es": "encontrar", "fr": "trouver", "pt-BR": "encontrar, achar" }
+      "translation": { "ru": "находить, найти", "uk": "знаходити, знайти", "no": "å finne", "de": "finden", "es": "encontrar", "fr": "trouver", "pt-BR": "encontrar, achar", "lt": "rasti" }
     },
     {
       "id": "think",
@@ -191,7 +191,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: thought.",
       "example": "I think it's going to rain.",
-      "translation": { "ru": "думать", "uk": "думати", "no": "å tenke, å tro", "de": "denken", "es": "pensar", "fr": "penser", "pt-BR": "pensar" }
+      "translation": { "ru": "думать", "uk": "думати", "no": "å tenke, å tro", "de": "denken", "es": "pensar", "fr": "penser", "pt-BR": "pensar", "lt": "galvoti, manyti" }
     }
   ]
 }

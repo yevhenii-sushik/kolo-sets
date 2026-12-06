@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "free-time",
@@ -7,7 +7,7 @@
       "partOfSpeech": "noun",
       "explanation": "Time when you don't work or study.",
       "example": "What do you do in your free time?",
-      "translation": { "ru": "свободное время", "uk": "вільний час", "no": "fritid", "de": "die Freizeit", "es": "el tiempo libre", "fr": "le temps libre", "pt-BR": "o tempo livre" }
+      "translation": { "ru": "свободное время", "uk": "вільний час", "no": "fritid", "de": "die Freizeit", "es": "el tiempo libre", "fr": "le temps libre", "pt-BR": "o tempo livre", "lt": "laisvalaikis" }
     },
     {
       "id": "hobby",
@@ -15,7 +15,7 @@
       "partOfSpeech": "noun",
       "explanation": "Something you like to do in your free time.",
       "example": "Cooking is my hobby.",
-      "translation": { "ru": "хобби", "uk": "хобі", "no": "hobby", "de": "das Hobby", "es": "la afición, el hobby", "fr": "le passe-temps", "pt-BR": "o hobby, o passatempo" }
+      "translation": { "ru": "хобби", "uk": "хобі", "no": "hobby", "de": "das Hobby", "es": "la afición, el hobby", "fr": "le passe-temps", "pt-BR": "o hobby, o passatempo", "lt": "pomėgis, hobis" }
     },
     {
       "id": "film",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "A story we watch at the cinema or on TV. US: movie.",
       "example": "Let's watch a film tonight.",
-      "translation": { "ru": "фильм", "uk": "фільм", "no": "film", "de": "der Film", "es": "la película", "fr": "le film", "pt-BR": "o filme" }
+      "translation": { "ru": "фильм", "uk": "фільм", "no": "film", "de": "der Film", "es": "la película", "fr": "le film", "pt-BR": "o filme", "lt": "filmas" }
     },
     {
       "id": "cinema",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "A place where we watch films. US: movie theater.",
       "example": "We go to the cinema on Fridays.",
-      "translation": { "ru": "кинотеатр, кино", "uk": "кінотеатр, кіно", "no": "kino", "de": "das Kino", "es": "el cine", "fr": "le cinéma", "pt-BR": "o cinema" }
+      "translation": { "ru": "кинотеатр, кино", "uk": "кінотеатр, кіно", "no": "kino", "de": "das Kino", "es": "el cine", "fr": "le cinéma", "pt-BR": "o cinema", "lt": "kino teatras, kinas" }
     },
     {
       "id": "music",
@@ -39,7 +39,7 @@
       "partOfSpeech": "noun",
       "explanation": "We listen to it. It has sounds and songs.",
       "example": "I listen to music on the bus.",
-      "translation": { "ru": "музыка", "uk": "музика", "no": "musikk", "de": "die Musik", "es": "la música", "fr": "la musique", "pt-BR": "a música" }
+      "translation": { "ru": "музыка", "uk": "музика", "no": "musikk", "de": "die Musik", "es": "la música", "fr": "la musique", "pt-BR": "a música", "lt": "muzika" }
     },
     {
       "id": "song",
@@ -47,7 +47,7 @@
       "partOfSpeech": "noun",
       "explanation": "Music with words.",
       "example": "This is my favourite song.",
-      "translation": { "ru": "песня", "uk": "пісня", "no": "sang", "de": "das Lied", "es": "la canción", "fr": "la chanson", "pt-BR": "a canção" }
+      "translation": { "ru": "песня", "uk": "пісня", "no": "sang", "de": "das Lied", "es": "la canción", "fr": "la chanson", "pt-BR": "a canção", "lt": "daina" }
     },
     {
       "id": "concert",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "Musicians play music for many people.",
       "example": "We have tickets for a concert.",
-      "translation": { "ru": "концерт", "uk": "концерт", "no": "konsert", "de": "das Konzert", "es": "el concierto", "fr": "le concert", "pt-BR": "o show, o concerto" }
+      "translation": { "ru": "концерт", "uk": "концерт", "no": "konsert", "de": "das Konzert", "es": "el concierto", "fr": "le concert", "pt-BR": "o show, o concerto", "lt": "koncertas" }
     },
     {
       "id": "sing",
@@ -63,7 +63,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: sang.",
       "example": "My daughter loves to sing.",
-      "translation": { "ru": "петь", "uk": "співати", "no": "å synge", "de": "singen", "es": "cantar", "fr": "chanter", "pt-BR": "cantar" }
+      "translation": { "ru": "петь", "uk": "співати", "no": "å synge", "de": "singen", "es": "cantar", "fr": "chanter", "pt-BR": "cantar", "lt": "dainuoti" }
     },
     {
       "id": "dance",
@@ -71,7 +71,7 @@
       "partOfSpeech": "verb",
       "explanation": "To move to music.",
       "example": "Do you want to dance?",
-      "translation": { "ru": "танцевать", "uk": "танцювати", "no": "å danse", "de": "tanzen", "es": "bailar", "fr": "danser", "pt-BR": "dançar" }
+      "translation": { "ru": "танцевать", "uk": "танцювати", "no": "å danse", "de": "tanzen", "es": "bailar", "fr": "danser", "pt-BR": "dançar", "lt": "šokti" }
     },
     {
       "id": "play",
@@ -79,7 +79,7 @@
       "partOfSpeech": "verb",
       "explanation": "To do a game or a sport, or to make music. She plays.",
       "example": "The children play in the park.",
-      "translation": { "ru": "играть", "uk": "грати", "no": "å spille, å leke", "de": "spielen", "es": "jugar, tocar", "fr": "jouer", "pt-BR": "jogar, tocar, brincar" }
+      "translation": { "ru": "играть", "uk": "грати", "no": "å spille, å leke", "de": "spielen", "es": "jugar, tocar", "fr": "jouer", "pt-BR": "jogar, tocar, brincar", "lt": "žaisti" }
     },
     {
       "id": "game",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "Something we play for fun, with rules.",
       "example": "Let's play a game!",
-      "translation": { "ru": "игра", "uk": "гра", "no": "spill", "de": "das Spiel", "es": "el juego", "fr": "le jeu", "pt-BR": "o jogo" }
+      "translation": { "ru": "игра", "uk": "гра", "no": "spill", "de": "das Spiel", "es": "el juego", "fr": "le jeu", "pt-BR": "o jogo", "lt": "žaidimas" }
     },
     {
       "id": "football",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "A game with a ball and two teams. US: soccer.",
       "example": "He plays football every Saturday.",
-      "translation": { "ru": "футбол", "uk": "футбол", "no": "fotball", "de": "der Fußball", "es": "el fútbol", "fr": "le football", "pt-BR": "o futebol" }
+      "translation": { "ru": "футбол", "uk": "футбол", "no": "fotball", "de": "der Fußball", "es": "el fútbol", "fr": "le football", "pt-BR": "o futebol", "lt": "futbolas" }
     },
     {
       "id": "sport",
@@ -103,7 +103,7 @@
       "partOfSpeech": "noun",
       "explanation": "Football, tennis and swimming are sports.",
       "example": "What sport do you like?",
-      "translation": { "ru": "спорт", "uk": "спорт", "no": "sport, idrett", "de": "der Sport", "es": "el deporte", "fr": "le sport", "pt-BR": "o esporte" }
+      "translation": { "ru": "спорт", "uk": "спорт", "no": "sport, idrett", "de": "der Sport", "es": "el deporte", "fr": "le sport", "pt-BR": "o esporte", "lt": "sportas" }
     },
     {
       "id": "swim",
@@ -111,7 +111,7 @@
       "partOfSpeech": "verb",
       "explanation": "To move in water. Past: swam.",
       "example": "I swim in the sea in summer.",
-      "translation": { "ru": "плавать", "uk": "плавати", "no": "å svømme", "de": "schwimmen", "es": "nadar", "fr": "nager", "pt-BR": "nadar" }
+      "translation": { "ru": "плавать", "uk": "плавати", "no": "å svømme", "de": "schwimmen", "es": "nadar", "fr": "nager", "pt-BR": "nadar", "lt": "plaukti" }
     },
     {
       "id": "read",
@@ -119,7 +119,7 @@
       "partOfSpeech": "verb",
       "explanation": "Past: read.",
       "example": "I read the news every morning.",
-      "translation": { "ru": "читать", "uk": "читати", "no": "å lese", "de": "lesen", "es": "leer", "fr": "lire", "pt-BR": "ler" }
+      "translation": { "ru": "читать", "uk": "читати", "no": "å lese", "de": "lesen", "es": "leer", "fr": "lire", "pt-BR": "ler", "lt": "skaityti" }
     },
     {
       "id": "holiday",
@@ -127,7 +127,7 @@
       "partOfSpeech": "noun",
       "explanation": "Days when you don't work or go to school. US: vacation.",
       "example": "Have a nice holiday!",
-      "translation": { "ru": "отпуск, каникулы", "uk": "відпустка, канікули", "no": "ferie", "de": "der Urlaub, die Ferien", "es": "las vacaciones", "fr": "les vacances", "pt-BR": "as férias" }
+      "translation": { "ru": "отпуск, каникулы", "uk": "відпустка, канікули", "no": "ferie", "de": "der Urlaub, die Ferien", "es": "las vacaciones", "fr": "les vacances", "pt-BR": "as férias", "lt": "atostogos" }
     },
     {
       "id": "travel",
@@ -135,7 +135,7 @@
       "partOfSpeech": "verb",
       "explanation": "To go to other places or countries.",
       "example": "I love to travel.",
-      "translation": { "ru": "путешествовать", "uk": "подорожувати", "no": "å reise", "de": "reisen", "es": "viajar", "fr": "voyager", "pt-BR": "viajar" }
+      "translation": { "ru": "путешествовать", "uk": "подорожувати", "no": "å reise", "de": "reisen", "es": "viajar", "fr": "voyager", "pt-BR": "viajar", "lt": "keliauti" }
     },
     {
       "id": "cafe",
@@ -143,7 +143,7 @@
       "partOfSpeech": "noun",
       "explanation": "A small place where we drink coffee and eat cake.",
       "example": "Let's meet at the café.",
-      "translation": { "ru": "кафе", "uk": "кафе", "no": "kafé", "de": "das Café", "es": "la cafetería", "fr": "le café (endroit)", "pt-BR": "a cafeteria" }
+      "translation": { "ru": "кафе", "uk": "кафе", "no": "kafé", "de": "das Café", "es": "la cafetería", "fr": "le café (endroit)", "pt-BR": "a cafeteria", "lt": "kavinė" }
     },
     {
       "id": "relax",
@@ -151,7 +151,7 @@
       "partOfSpeech": "verb",
       "explanation": "To rest and not work.",
       "example": "At the weekend I relax at home.",
-      "translation": { "ru": "отдыхать, расслабляться", "uk": "відпочивати, розслаблятися", "no": "å slappe av", "de": "sich entspannen", "es": "relajarse", "fr": "se détendre", "pt-BR": "relaxar" }
+      "translation": { "ru": "отдыхать, расслабляться", "uk": "відпочивати, розслаблятися", "no": "å slappe av", "de": "sich entspannen", "es": "relajarse", "fr": "se détendre", "pt-BR": "relaxar", "lt": "ilsėtis, atsipalaiduoti" }
     },
     {
       "id": "go-for-a-walk",
@@ -159,7 +159,7 @@
       "partOfSpeech": "phrase",
       "explanation": "To walk outside for fun.",
       "example": "We go for a walk after dinner.",
-      "translation": { "ru": "гулять, пойти на прогулку", "uk": "гуляти, піти на прогулянку", "no": "å gå en tur", "de": "spazieren gehen", "es": "dar un paseo", "fr": "se promener", "pt-BR": "dar uma volta, passear" }
+      "translation": { "ru": "гулять, пойти на прогулку", "uk": "гуляти, піти на прогулянку", "no": "å gå en tur", "de": "spazieren gehen", "es": "dar un paseo", "fr": "se promener", "pt-BR": "dar uma volta, passear", "lt": "pasivaikščioti" }
     },
     {
       "id": "watch",
@@ -167,7 +167,7 @@
       "partOfSpeech": "verb",
       "explanation": "To look at something for some time.",
       "example": "I watch TV in the evening.",
-      "translation": { "ru": "смотреть (фильм, телевизор)", "uk": "дивитися (фільм, телевізор)", "no": "å se på", "de": "anschauen, ansehen", "es": "ver (la tele, una película)", "fr": "regarder", "pt-BR": "assistir, ver" }
+      "translation": { "ru": "смотреть (фильм, телевизор)", "uk": "дивитися (фільм, телевізор)", "no": "å se på", "de": "anschauen, ansehen", "es": "ver (la tele, una película)", "fr": "regarder", "pt-BR": "assistir, ver", "lt": "žiūrėti (filmą, televizorių)" }
     }
   ]
 }

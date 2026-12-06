@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "hei",
@@ -7,7 +7,7 @@
       "partOfSpeech": "interjection",
       "explanation": "Vi sier det når vi møter noen.",
       "example": "Hei! Jeg heter Ali.",
-      "translation": { "en": "hi, hello", "ru": "привет", "uk": "привіт", "de": "hallo", "es": "hola", "fr": "salut, bonjour", "pt-BR": "oi, olá" }
+      "translation": { "en": "hi, hello", "ru": "привет", "uk": "привіт", "de": "hallo", "es": "hola", "fr": "salut, bonjour", "pt-BR": "oi, olá", "lt": "labas" }
     },
     {
       "id": "god-morgen",
@@ -15,7 +15,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det om morgenen.",
       "example": "God morgen! Har du sovet godt?",
-      "translation": { "en": "good morning", "ru": "доброе утро", "uk": "доброго ранку", "de": "guten Morgen", "es": "buenos días", "fr": "bonjour (le matin)", "pt-BR": "bom dia" }
+      "translation": { "en": "good morning", "ru": "доброе утро", "uk": "доброго ранку", "de": "guten Morgen", "es": "buenos días", "fr": "bonjour (le matin)", "pt-BR": "bom dia", "lt": "labas rytas" }
     },
     {
       "id": "god-kveld",
@@ -23,7 +23,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det om kvelden når vi møter noen.",
       "example": "God kveld, og velkommen!",
-      "translation": { "en": "good evening", "ru": "добрый вечер", "uk": "добрий вечір", "de": "guten Abend", "es": "buenas noches (al saludar)", "fr": "bonsoir", "pt-BR": "boa noite (ao chegar)" }
+      "translation": { "en": "good evening", "ru": "добрый вечер", "uk": "добрий вечір", "de": "guten Abend", "es": "buenas noches (al saludar)", "fr": "bonsoir", "pt-BR": "boa noite (ao chegar)", "lt": "labas vakaras" }
     },
     {
       "id": "god-natt",
@@ -31,7 +31,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det før vi legger oss.",
       "example": "God natt! Sov godt.",
-      "translation": { "en": "good night", "ru": "спокойной ночи", "uk": "на добраніч", "de": "gute Nacht", "es": "buenas noches (antes de dormir)", "fr": "bonne nuit", "pt-BR": "boa noite (antes de dormir)" }
+      "translation": { "en": "good night", "ru": "спокойной ночи", "uk": "на добраніч", "de": "gute Nacht", "es": "buenas noches (antes de dormir)", "fr": "bonne nuit", "pt-BR": "boa noite (antes de dormir)", "lt": "labanakt" }
     },
     {
       "id": "ha-det",
@@ -39,7 +39,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når vi går.",
       "example": "Ha det bra, vi sees i morgen!",
-      "translation": { "en": "bye, goodbye", "ru": "пока, до свидания", "uk": "бувай, до побачення", "de": "tschüss, auf Wiedersehen", "es": "adiós, chao", "fr": "au revoir, à plus", "pt-BR": "tchau, até logo" }
+      "translation": { "en": "bye, goodbye", "ru": "пока, до свидания", "uk": "бувай, до побачення", "de": "tschüss, auf Wiedersehen", "es": "adiós, chao", "fr": "au revoir, à plus", "pt-BR": "tchau, até logo", "lt": "iki, viso gero" }
     },
     {
       "id": "vi-sees",
@@ -47,7 +47,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når vi skal møtes igjen.",
       "example": "Ha det, vi sees på mandag!",
-      "translation": { "en": "see you", "ru": "увидимся", "uk": "побачимося", "de": "bis bald, wir sehen uns", "es": "nos vemos", "fr": "à bientôt", "pt-BR": "até mais, a gente se vê" }
+      "translation": { "en": "see you", "ru": "увидимся", "uk": "побачимося", "de": "bis bald, wir sehen uns", "es": "nos vemos", "fr": "à bientôt", "pt-BR": "até mais, a gente se vê", "lt": "pasimatysime" }
     },
     {
       "id": "takk",
@@ -55,7 +55,7 @@
       "partOfSpeech": "interjection",
       "explanation": "Vi sier det når noen gir oss noe eller hjelper oss.",
       "example": "Takk for hjelpen!",
-      "translation": { "en": "thanks, thank you", "ru": "спасибо", "uk": "дякую", "de": "danke", "es": "gracias", "fr": "merci", "pt-BR": "obrigado, obrigada" }
+      "translation": { "en": "thanks, thank you", "ru": "спасибо", "uk": "дякую", "de": "danke", "es": "gracias", "fr": "merci", "pt-BR": "obrigado, obrigada", "lt": "ačiū" }
     },
     {
       "id": "tusen-takk",
@@ -63,7 +63,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Mer enn «takk».",
       "example": "Tusen takk for maten!",
-      "translation": { "en": "thank you very much", "ru": "большое спасибо", "uk": "щиро дякую", "de": "vielen Dank", "es": "muchas gracias", "fr": "merci beaucoup", "pt-BR": "muito obrigado" }
+      "translation": { "en": "thank you very much", "ru": "большое спасибо", "uk": "щиро дякую", "de": "vielen Dank", "es": "muchas gracias", "fr": "merci beaucoup", "pt-BR": "muito obrigado", "lt": "labai ačiū" }
     },
     {
       "id": "vaer-sa-snill",
@@ -71,7 +71,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når vi ber om noe.",
       "example": "Kan du hjelpe meg, vær så snill?",
-      "translation": { "en": "please", "ru": "пожалуйста (просьба)", "uk": "будь ласка (прохання)", "de": "bitte", "es": "por favor", "fr": "s'il te plaît, s'il vous plaît", "pt-BR": "por favor" }
+      "translation": { "en": "please", "ru": "пожалуйста (просьба)", "uk": "будь ласка (прохання)", "de": "bitte", "es": "por favor", "fr": "s'il te plaît, s'il vous plaît", "pt-BR": "por favor", "lt": "prašau (prašant)" }
     },
     {
       "id": "vaer-sa-god",
@@ -79,7 +79,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når vi gir noe til noen.",
       "example": "Her er kaffen din. Vær så god!",
-      "translation": { "en": "here you are", "ru": "пожалуйста (вот, держи)", "uk": "прошу (ось, тримай)", "de": "bitte schön, hier bitte", "es": "aquí tienes", "fr": "voilà, tiens", "pt-BR": "aqui está" }
+      "translation": { "en": "here you are", "ru": "пожалуйста (вот, держи)", "uk": "прошу (ось, тримай)", "de": "bitte schön, hier bitte", "es": "aquí tienes", "fr": "voilà, tiens", "pt-BR": "aqui está", "lt": "prašom (štai, imk)" }
     },
     {
       "id": "unnskyld",
@@ -87,7 +87,7 @@
       "partOfSpeech": "interjection",
       "explanation": "Vi sier det når vi har gjort noe galt, eller når vi vil spørre om noe.",
       "example": "Unnskyld, hvor er stasjonen?",
-      "translation": { "en": "sorry, excuse me", "ru": "извини, простите", "uk": "вибач, перепрошую", "de": "Entschuldigung", "es": "perdón, disculpa", "fr": "pardon, excusez-moi", "pt-BR": "desculpa, com licença" }
+      "translation": { "en": "sorry, excuse me", "ru": "извини, простите", "uk": "вибач, перепрошую", "de": "Entschuldigung", "es": "perdón, disculpa", "fr": "pardon, excusez-moi", "pt-BR": "desculpa, com licença", "lt": "atsiprašau, atleisk" }
     },
     {
       "id": "ja",
@@ -95,7 +95,7 @@
       "partOfSpeech": "interjection",
       "explanation": "",
       "example": "Ja, jeg forstår.",
-      "translation": { "en": "yes", "ru": "да", "uk": "так", "de": "ja", "es": "sí", "fr": "oui", "pt-BR": "sim" }
+      "translation": { "en": "yes", "ru": "да", "uk": "так", "de": "ja", "es": "sí", "fr": "oui", "pt-BR": "sim", "lt": "taip" }
     },
     {
       "id": "nei",
@@ -103,7 +103,7 @@
       "partOfSpeech": "interjection",
       "explanation": "",
       "example": "Nei takk, ikke i dag.",
-      "translation": { "en": "no", "ru": "нет", "uk": "ні", "de": "nein", "es": "no", "fr": "non", "pt-BR": "não" }
+      "translation": { "en": "no", "ru": "нет", "uk": "ні", "de": "nein", "es": "no", "fr": "non", "pt-BR": "não", "lt": "ne" }
     },
     {
       "id": "hva-heter-du",
@@ -111,7 +111,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi spør om navnet til noen.",
       "example": "Hei! Hva heter du?",
-      "translation": { "en": "What's your name?", "ru": "Как тебя зовут?", "uk": "Як тебе звати?", "de": "Wie heißt du?", "es": "¿Cómo te llamas?", "fr": "Comment tu t'appelles ?", "pt-BR": "Como você se chama?" }
+      "translation": { "en": "What's your name?", "ru": "Как тебя зовут?", "uk": "Як тебе звати?", "de": "Wie heißt du?", "es": "¿Cómo te llamas?", "fr": "Comment tu t'appelles ?", "pt-BR": "Como você se chama?", "lt": "Kuo tu vardu?" }
     },
     {
       "id": "jeg-heter",
@@ -119,7 +119,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier navnet vårt.",
       "example": "Jeg heter Maria.",
-      "translation": { "en": "My name is …", "ru": "Меня зовут …", "uk": "Мене звати …", "de": "Ich heiße …", "es": "Me llamo …", "fr": "Je m'appelle …", "pt-BR": "Meu nome é …" }
+      "translation": { "en": "My name is …", "ru": "Меня зовут …", "uk": "Мене звати …", "de": "Ich heiße …", "es": "Me llamo …", "fr": "Je m'appelle …", "pt-BR": "Meu nome é …", "lt": "Mano vardas …" }
     },
     {
       "id": "hvor-kommer-du-fra",
@@ -127,7 +127,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi spør hvilket land noen er fra.",
       "example": "Hvor kommer du fra? – Fra Polen.",
-      "translation": { "en": "Where are you from?", "ru": "Откуда ты?", "uk": "Звідки ти?", "de": "Woher kommst du?", "es": "¿De dónde eres?", "fr": "Tu viens d'où ?", "pt-BR": "De onde você é?" }
+      "translation": { "en": "Where are you from?", "ru": "Откуда ты?", "uk": "Звідки ти?", "de": "Woher kommst du?", "es": "¿De dónde eres?", "fr": "Tu viens d'où ?", "pt-BR": "De onde você é?", "lt": "Iš kur tu?" }
     },
     {
       "id": "jeg-kommer-fra",
@@ -135,7 +135,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier hvilket land vi er fra.",
       "example": "Jeg kommer fra Ukraina.",
-      "translation": { "en": "I'm from …", "ru": "Я из …", "uk": "Я з …", "de": "Ich komme aus …", "es": "Soy de …", "fr": "Je viens de …", "pt-BR": "Eu sou de …" }
+      "translation": { "en": "I'm from …", "ru": "Я из …", "uk": "Я з …", "de": "Ich komme aus …", "es": "Soy de …", "fr": "Je viens de …", "pt-BR": "Eu sou de …", "lt": "Aš iš …" }
     },
     {
       "id": "hvordan-gar-det",
@@ -143,7 +143,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi spør om den andre har det bra.",
       "example": "Hei, Per! Hvordan går det?",
-      "translation": { "en": "How are you?", "ru": "Как дела?", "uk": "Як справи?", "de": "Wie geht's?", "es": "¿Qué tal?", "fr": "Ça va ?", "pt-BR": "Como vai?" }
+      "translation": { "en": "How are you?", "ru": "Как дела?", "uk": "Як справи?", "de": "Wie geht's?", "es": "¿Qué tal?", "fr": "Ça va ?", "pt-BR": "Como vai?", "lt": "Kaip sekasi?" }
     },
     {
       "id": "bare-bra",
@@ -151,7 +151,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Et vanlig svar på «Hvordan går det?».",
       "example": "– Hvordan går det? – Bare bra, takk.",
-      "translation": { "en": "Fine, thanks.", "ru": "Хорошо, спасибо.", "uk": "Добре, дякую.", "de": "Gut, danke.", "es": "Bien, gracias.", "fr": "Bien, merci.", "pt-BR": "Tudo bem, obrigado." }
+      "translation": { "en": "Fine, thanks.", "ru": "Хорошо, спасибо.", "uk": "Добре, дякую.", "de": "Gut, danke.", "es": "Bien, gracias.", "fr": "Bien, merci.", "pt-BR": "Tudo bem, obrigado.", "lt": "Gerai, ačiū." }
     },
     {
       "id": "hyggelig-a-treffe-deg",
@@ -159,7 +159,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når vi møter noen for første gang.",
       "example": "Jeg heter Ola. – Hyggelig å treffe deg!",
-      "translation": { "en": "Nice to meet you!", "ru": "Приятно познакомиться!", "uk": "Приємно познайомитися!", "de": "Freut mich!", "es": "¡Mucho gusto!", "fr": "Enchanté !", "pt-BR": "Muito prazer!" }
+      "translation": { "en": "Nice to meet you!", "ru": "Приятно познакомиться!", "uk": "Приємно познайомитися!", "de": "Freut mich!", "es": "¡Mucho gusto!", "fr": "Enchanté !", "pt-BR": "Muito prazer!", "lt": "Malonu susipažinti!" }
     },
     {
       "id": "velkommen",
@@ -167,7 +167,7 @@
       "partOfSpeech": "interjection",
       "explanation": "Vi sier det til noen som kommer til oss.",
       "example": "Velkommen til Norge!",
-      "translation": { "en": "welcome", "ru": "добро пожаловать", "uk": "ласкаво просимо", "de": "willkommen", "es": "bienvenido, bienvenida", "fr": "bienvenue", "pt-BR": "bem-vindo, bem-vinda" }
+      "translation": { "en": "welcome", "ru": "добро пожаловать", "uk": "ласкаво просимо", "de": "willkommen", "es": "bienvenido, bienvenida", "fr": "bienvenue", "pt-BR": "bem-vindo, bem-vinda", "lt": "sveiki atvykę" }
     },
     {
       "id": "snakker-du-engelsk",
@@ -175,7 +175,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi spør om den andre kan snakke engelsk.",
       "example": "Unnskyld, snakker du engelsk?",
-      "translation": { "en": "Do you speak English?", "ru": "Ты говоришь по-английски?", "uk": "Ти говориш англійською?", "de": "Sprichst du Englisch?", "es": "¿Hablas inglés?", "fr": "Tu parles anglais ?", "pt-BR": "Você fala inglês?" }
+      "translation": { "en": "Do you speak English?", "ru": "Ты говоришь по-английски?", "uk": "Ти говориш англійською?", "de": "Sprichst du Englisch?", "es": "¿Hablas inglés?", "fr": "Tu parles anglais ?", "pt-BR": "Você fala inglês?", "lt": "Ar kalbi angliškai?" }
     },
     {
       "id": "jeg-forstar-ikke",
@@ -183,7 +183,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når vi ikke skjønner hva noen sier.",
       "example": "Unnskyld, jeg forstår ikke. Kan du si det igjen?",
-      "translation": { "en": "I don't understand.", "ru": "Я не понимаю.", "uk": "Я не розумію.", "de": "Ich verstehe nicht.", "es": "No entiendo.", "fr": "Je ne comprends pas.", "pt-BR": "Eu não entendo." }
+      "translation": { "en": "I don't understand.", "ru": "Я не понимаю.", "uk": "Я не розумію.", "de": "Ich verstehe nicht.", "es": "No entiendo.", "fr": "Je ne comprends pas.", "pt-BR": "Eu não entendo.", "lt": "Aš nesuprantu." }
     }
   ]
 }

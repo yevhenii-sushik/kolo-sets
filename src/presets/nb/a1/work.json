@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "jobb",
@@ -7,7 +7,7 @@
       "partOfSpeech": "noun",
       "explanation": "Det du gjør for å tjene penger.",
       "example": "Jeg går på jobb klokka åtte.",
-      "translation": { "en": "job, work", "ru": "работа", "uk": "робота", "de": "die Arbeit, der Job", "es": "el trabajo", "fr": "le travail", "pt-BR": "o trabalho, o emprego" }
+      "translation": { "en": "job, work", "ru": "работа", "uk": "робота", "de": "die Arbeit, der Job", "es": "el trabajo", "fr": "le travail", "pt-BR": "o trabalho, o emprego", "lt": "darbas" }
     },
     {
       "id": "jobbe",
@@ -15,7 +15,7 @@
       "partOfSpeech": "verb",
       "explanation": "Ha en jobb og gjøre den. Også: å arbeide. Nå: jobber.",
       "example": "Hun jobber på et sykehus.",
-      "translation": { "en": "to work", "ru": "работать", "uk": "працювати", "de": "arbeiten", "es": "trabajar", "fr": "travailler", "pt-BR": "trabalhar" }
+      "translation": { "en": "to work", "ru": "работать", "uk": "працювати", "de": "arbeiten", "es": "trabajar", "fr": "travailler", "pt-BR": "trabalhar", "lt": "dirbti" }
     },
     {
       "id": "yrke",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "Lege, lærer og kokk er yrker.",
       "example": "Hvilket yrke har du?",
-      "translation": { "en": "profession, occupation", "ru": "профессия", "uk": "професія", "de": "der Beruf", "es": "la profesión", "fr": "le métier", "pt-BR": "a profissão" }
+      "translation": { "en": "profession, occupation", "ru": "профессия", "uk": "професія", "de": "der Beruf", "es": "la profesión", "fr": "le métier", "pt-BR": "a profissão", "lt": "profesija" }
     },
     {
       "id": "hva-jobber-du-med",
@@ -31,7 +31,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi spør om jobben til noen.",
       "example": "– Hva jobber du med? – Jeg er lærer.",
-      "translation": { "en": "What do you do for a living?", "ru": "Кем ты работаешь?", "uk": "Ким ти працюєш?", "de": "Was machst du beruflich?", "es": "¿En qué trabajas?", "fr": "Tu fais quoi dans la vie ?", "pt-BR": "Você trabalha com quê?" }
+      "translation": { "en": "What do you do for a living?", "ru": "Кем ты работаешь?", "uk": "Ким ти працюєш?", "de": "Was machst du beruflich?", "es": "¿En qué trabajas?", "fr": "Tu fais quoi dans la vie ?", "pt-BR": "Você trabalha com quê?", "lt": "Kuo tu dirbi?" }
     },
     {
       "id": "kontor",
@@ -39,7 +39,7 @@
       "partOfSpeech": "noun",
       "explanation": "Et rom der folk jobber ved et bord med PC.",
       "example": "Kontoret ligger i sentrum.",
-      "translation": { "en": "office", "ru": "офис", "uk": "офіс", "de": "das Büro", "es": "la oficina", "fr": "le bureau", "pt-BR": "o escritório" }
+      "translation": { "en": "office", "ru": "офис", "uk": "офіс", "de": "das Büro", "es": "la oficina", "fr": "le bureau", "pt-BR": "o escritório", "lt": "biuras" }
     },
     {
       "id": "kollega",
@@ -47,7 +47,7 @@
       "partOfSpeech": "noun",
       "explanation": "En person som jobber på samme sted som deg.",
       "example": "Kollegaen min heter Lars.",
-      "translation": { "en": "colleague", "ru": "коллега", "uk": "колега", "de": "der Kollege, die Kollegin", "es": "el compañero de trabajo", "fr": "le collègue", "pt-BR": "o colega de trabalho" }
+      "translation": { "en": "colleague", "ru": "коллега", "uk": "колега", "de": "der Kollege, die Kollegin", "es": "el compañero de trabajo", "fr": "le collègue", "pt-BR": "o colega de trabalho", "lt": "kolega" }
     },
     {
       "id": "sjef",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den som bestemmer på jobben.",
       "example": "Sjefen er på ferie.",
-      "translation": { "en": "boss", "ru": "начальник", "uk": "начальник", "de": "der Chef", "es": "el jefe", "fr": "le chef, le patron", "pt-BR": "o chefe" }
+      "translation": { "en": "boss", "ru": "начальник", "uk": "начальник", "de": "der Chef", "es": "el jefe", "fr": "le chef, le patron", "pt-BR": "o chefe", "lt": "viršininkas" }
     },
     {
       "id": "mote",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "Når folk samles for å snakke om noe.",
       "example": "Vi har møte klokka ti.",
-      "translation": { "en": "meeting", "ru": "встреча, совещание", "uk": "зустріч, нарада", "de": "das Treffen, die Besprechung", "es": "la reunión", "fr": "la réunion", "pt-BR": "a reunião" }
+      "translation": { "en": "meeting", "ru": "встреча, совещание", "uk": "зустріч, нарада", "de": "das Treffen, die Besprechung", "es": "la reunión", "fr": "la réunion", "pt-BR": "a reunião", "lt": "susitikimas, pasitarimas" }
     },
     {
       "id": "pause",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "En kort tid uten jobb.",
       "example": "Nå tar vi en pause.",
-      "translation": { "en": "break", "ru": "перерыв", "uk": "перерва", "de": "die Pause", "es": "el descanso", "fr": "la pause", "pt-BR": "o intervalo, a pausa" }
+      "translation": { "en": "break", "ru": "перерыв", "uk": "перерва", "de": "die Pause", "es": "el descanso", "fr": "la pause", "pt-BR": "o intervalo, a pausa", "lt": "pertrauka" }
     },
     {
       "id": "lonn",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "Pengene du får for jobben.",
       "example": "Han får lønn hver måned.",
-      "translation": { "en": "salary, pay", "ru": "зарплата", "uk": "зарплата", "de": "das Gehalt, der Lohn", "es": "el sueldo, el salario", "fr": "le salaire", "pt-BR": "o salário" }
+      "translation": { "en": "salary, pay", "ru": "зарплата", "uk": "зарплата", "de": "das Gehalt, der Lohn", "es": "el sueldo, el salario", "fr": "le salaire", "pt-BR": "o salário", "lt": "atlyginimas" }
     },
     {
       "id": "datamaskin",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "Vi sier ofte «PC».",
       "example": "Datamaskinen min er gammel.",
-      "translation": { "en": "computer", "ru": "компьютер", "uk": "комп'ютер", "de": "der Computer", "es": "el ordenador, la computadora", "fr": "l'ordinateur", "pt-BR": "o computador" }
+      "translation": { "en": "computer", "ru": "компьютер", "uk": "комп'ютер", "de": "der Computer", "es": "el ordenador, la computadora", "fr": "l'ordinateur", "pt-BR": "o computador", "lt": "kompiuteris" }
     },
     {
       "id": "skole",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "Der barn lærer.",
       "example": "Barna går på skolen.",
-      "translation": { "en": "school", "ru": "школа", "uk": "школа", "de": "die Schule", "es": "la escuela", "fr": "l'école", "pt-BR": "a escola" }
+      "translation": { "en": "school", "ru": "школа", "uk": "школа", "de": "die Schule", "es": "la escuela", "fr": "l'école", "pt-BR": "a escola", "lt": "mokykla" }
     },
     {
       "id": "laerer",
@@ -103,7 +103,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den som underviser på skolen.",
       "example": "Læreren hjelper elevene.",
-      "translation": { "en": "teacher", "ru": "учитель", "uk": "учитель", "de": "der Lehrer", "es": "el profesor, el maestro", "fr": "le professeur", "pt-BR": "o professor" }
+      "translation": { "en": "teacher", "ru": "учитель", "uk": "учитель", "de": "der Lehrer", "es": "el profesor, el maestro", "fr": "le professeur", "pt-BR": "o professor", "lt": "mokytojas" }
     },
     {
       "id": "elev",
@@ -111,7 +111,7 @@
       "partOfSpeech": "noun",
       "explanation": "Et barn som går på skolen.",
       "example": "Hun er en flink elev.",
-      "translation": { "en": "pupil", "ru": "ученик", "uk": "учень", "de": "der Schüler", "es": "el alumno", "fr": "l'élève", "pt-BR": "o aluno" }
+      "translation": { "en": "pupil", "ru": "ученик", "uk": "учень", "de": "der Schüler", "es": "el alumno", "fr": "l'élève", "pt-BR": "o aluno", "lt": "mokinys" }
     },
     {
       "id": "student",
@@ -119,7 +119,7 @@
       "partOfSpeech": "noun",
       "explanation": "En som studerer på universitetet.",
       "example": "Broren min er student.",
-      "translation": { "en": "student", "ru": "студент", "uk": "студент", "de": "der Student", "es": "el estudiante", "fr": "l'étudiant", "pt-BR": "o estudante" }
+      "translation": { "en": "student", "ru": "студент", "uk": "студент", "de": "der Student", "es": "el estudiante", "fr": "l'étudiant", "pt-BR": "o estudante", "lt": "studentas" }
     },
     {
       "id": "kurs",
@@ -127,7 +127,7 @@
       "partOfSpeech": "noun",
       "explanation": "Timer der vi lærer noe, for eksempel norsk.",
       "example": "Jeg går på kurs i norsk.",
-      "translation": { "en": "course, class", "ru": "курс, курсы", "uk": "курс, курси", "de": "der Kurs", "es": "el curso", "fr": "le cours", "pt-BR": "o curso" }
+      "translation": { "en": "course, class", "ru": "курс, курсы", "uk": "курс, курси", "de": "der Kurs", "es": "el curso", "fr": "le cours", "pt-BR": "o curso", "lt": "kursas, kursai" }
     },
     {
       "id": "laere",
@@ -135,7 +135,7 @@
       "partOfSpeech": "verb",
       "explanation": "Å bli flink til noe nytt. Nå: lærer.",
       "example": "Jeg lærer norsk.",
-      "translation": { "en": "to learn", "ru": "учить, учиться", "uk": "вчити, вчитися", "de": "lernen", "es": "aprender", "fr": "apprendre", "pt-BR": "aprender" }
+      "translation": { "en": "to learn", "ru": "учить, учиться", "uk": "вчити, вчитися", "de": "lernen", "es": "aprender", "fr": "apprendre", "pt-BR": "aprender", "lt": "mokytis, išmokti" }
     },
     {
       "id": "studere",
@@ -143,7 +143,7 @@
       "partOfSpeech": "verb",
       "explanation": "Å lære på universitetet. Nå: studerer.",
       "example": "Hun studerer i Trondheim.",
-      "translation": { "en": "to study", "ru": "учиться в вузе, изучать", "uk": "навчатися в університеті, вивчати", "de": "studieren", "es": "estudiar", "fr": "étudier", "pt-BR": "estudar" }
+      "translation": { "en": "to study", "ru": "учиться в вузе, изучать", "uk": "навчатися в університеті, вивчати", "de": "studieren", "es": "estudiar", "fr": "étudier", "pt-BR": "estudar", "lt": "studijuoti" }
     },
     {
       "id": "lekse",
@@ -151,7 +151,7 @@
       "partOfSpeech": "noun",
       "explanation": "Oppgaver fra skolen som vi gjør hjemme.",
       "example": "Har du gjort leksene?",
-      "translation": { "en": "homework", "ru": "домашнее задание", "uk": "домашнє завдання", "de": "die Hausaufgabe", "es": "los deberes, la tarea", "fr": "les devoirs", "pt-BR": "a lição de casa" }
+      "translation": { "en": "homework", "ru": "домашнее задание", "uk": "домашнє завдання", "de": "die Hausaufgabe", "es": "los deberes, la tarea", "fr": "les devoirs", "pt-BR": "a lição de casa", "lt": "namų darbai" }
     },
     {
       "id": "bok",
@@ -159,7 +159,7 @@
       "partOfSpeech": "noun",
       "explanation": "Vi leser den. Den har mange sider.",
       "example": "Jeg leser en bok om Norge.",
-      "translation": { "en": "book", "ru": "книга", "uk": "книга, книжка", "de": "das Buch", "es": "el libro", "fr": "le livre", "pt-BR": "o livro" }
+      "translation": { "en": "book", "ru": "книга", "uk": "книга, книжка", "de": "das Buch", "es": "el libro", "fr": "le livre", "pt-BR": "o livro", "lt": "knyga" }
     },
     {
       "id": "penn",
@@ -167,7 +167,7 @@
       "partOfSpeech": "noun",
       "explanation": "Vi skriver med den.",
       "example": "Kan jeg låne en penn?",
-      "translation": { "en": "pen", "ru": "ручка", "uk": "ручка", "de": "der Kugelschreiber, der Stift", "es": "el bolígrafo", "fr": "le stylo", "pt-BR": "a caneta" }
+      "translation": { "en": "pen", "ru": "ручка", "uk": "ручка", "de": "der Kugelschreiber, der Stift", "es": "el bolígrafo", "fr": "le stylo", "pt-BR": "a caneta", "lt": "rašiklis" }
     }
   ]
 }

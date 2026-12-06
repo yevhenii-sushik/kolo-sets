@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "clothes",
@@ -7,7 +7,7 @@
       "partOfSpeech": "noun",
       "explanation": "Things we wear: shirts, dresses, jackets…",
       "example": "I need new clothes.",
-      "translation": { "ru": "одежда", "uk": "одяг", "no": "klær", "de": "die Kleidung", "es": "la ropa", "fr": "les vêtements", "pt-BR": "a roupa" }
+      "translation": { "ru": "одежда", "uk": "одяг", "no": "klær", "de": "die Kleidung", "es": "la ropa", "fr": "les vêtements", "pt-BR": "a roupa", "lt": "drabužiai" }
     },
     {
       "id": "jacket",
@@ -15,7 +15,7 @@
       "partOfSpeech": "noun",
       "explanation": "We wear it outside, over our other clothes.",
       "example": "Take a jacket, it's cold.",
-      "translation": { "ru": "куртка", "uk": "куртка", "no": "jakke", "de": "die Jacke", "es": "la chaqueta", "fr": "la veste", "pt-BR": "a jaqueta, o casaco" }
+      "translation": { "ru": "куртка", "uk": "куртка", "no": "jakke", "de": "die Jacke", "es": "la chaqueta", "fr": "la veste", "pt-BR": "a jaqueta, o casaco", "lt": "striukė" }
     },
     {
       "id": "jumper",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "A warm top with long sleeves.",
       "example": "My grandmother made this jumper.",
-      "translation": { "ru": "свитер", "uk": "светр", "no": "genser", "de": "der Pullover", "es": "el jersey, el suéter", "fr": "le pull", "pt-BR": "o suéter" }
+      "translation": { "ru": "свитер", "uk": "светр", "no": "genser", "de": "der Pullover", "es": "el jersey, el suéter", "fr": "le pull", "pt-BR": "o suéter", "lt": "megztinis" }
     },
     {
       "id": "trousers",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "We wear them on our legs. US: pants.",
       "example": "These trousers are too long.",
-      "translation": { "ru": "брюки, штаны", "uk": "штани", "no": "bukse", "de": "die Hose", "es": "el pantalón", "fr": "le pantalon", "pt-BR": "a calça" }
+      "translation": { "ru": "брюки, штаны", "uk": "штани", "no": "bukse", "de": "die Hose", "es": "el pantalón", "fr": "le pantalon", "pt-BR": "a calça", "lt": "kelnės" }
     },
     {
       "id": "skirt",
@@ -39,7 +39,7 @@
       "partOfSpeech": "noun",
       "explanation": "Women and girls wear it. It hangs from the waist.",
       "example": "She wears a black skirt to work.",
-      "translation": { "ru": "юбка", "uk": "спідниця", "no": "skjørt", "de": "der Rock", "es": "la falda", "fr": "la jupe", "pt-BR": "a saia" }
+      "translation": { "ru": "юбка", "uk": "спідниця", "no": "skjørt", "de": "der Rock", "es": "la falda", "fr": "la jupe", "pt-BR": "a saia", "lt": "sijonas" }
     },
     {
       "id": "dress",
@@ -47,7 +47,7 @@
       "partOfSpeech": "noun",
       "explanation": "A top and a skirt in one.",
       "example": "What a beautiful dress!",
-      "translation": { "ru": "платье", "uk": "сукня", "no": "kjole", "de": "das Kleid", "es": "el vestido", "fr": "la robe", "pt-BR": "o vestido" }
+      "translation": { "ru": "платье", "uk": "сукня", "no": "kjole", "de": "das Kleid", "es": "el vestido", "fr": "la robe", "pt-BR": "o vestido", "lt": "suknelė" }
     },
     {
       "id": "shirt",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "A top with buttons and a collar.",
       "example": "He wears a white shirt.",
-      "translation": { "ru": "рубашка", "uk": "сорочка", "no": "skjorte", "de": "das Hemd", "es": "la camisa", "fr": "la chemise", "pt-BR": "a camisa" }
+      "translation": { "ru": "рубашка", "uk": "сорочка", "no": "skjorte", "de": "das Hemd", "es": "la camisa", "fr": "la chemise", "pt-BR": "a camisa", "lt": "marškiniai" }
     },
     {
       "id": "t-shirt",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "A simple top with short sleeves.",
       "example": "In summer I wear a T-shirt.",
-      "translation": { "ru": "футболка", "uk": "футболка", "no": "T-skjorte", "de": "das T-Shirt", "es": "la camiseta", "fr": "le t-shirt", "pt-BR": "a camiseta" }
+      "translation": { "ru": "футболка", "uk": "футболка", "no": "T-skjorte", "de": "das T-Shirt", "es": "la camiseta", "fr": "le t-shirt", "pt-BR": "a camiseta", "lt": "marškinėliai" }
     },
     {
       "id": "shoe",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "We wear shoes on our feet.",
       "example": "Where are my shoes?",
-      "translation": { "ru": "ботинок, туфля", "uk": "черевик, туфля", "no": "sko", "de": "der Schuh", "es": "el zapato", "fr": "la chaussure", "pt-BR": "o sapato" }
+      "translation": { "ru": "ботинок, туфля", "uk": "черевик, туфля", "no": "sko", "de": "der Schuh", "es": "el zapato", "fr": "la chaussure", "pt-BR": "o sapato", "lt": "batas" }
     },
     {
       "id": "sock",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "We wear it on the foot, under the shoe.",
       "example": "I can't find my other sock.",
-      "translation": { "ru": "носок", "uk": "шкарпетка", "no": "sokk", "de": "die Socke", "es": "el calcetín", "fr": "la chaussette", "pt-BR": "a meia" }
+      "translation": { "ru": "носок", "uk": "шкарпетка", "no": "sokk", "de": "die Socke", "es": "el calcetín", "fr": "la chaussette", "pt-BR": "a meia", "lt": "kojinė" }
     },
     {
       "id": "hat",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "We wear it on the head.",
       "example": "Put on your hat, it's snowing.",
-      "translation": { "ru": "шапка, шляпа", "uk": "шапка, капелюх", "no": "lue, hatt", "de": "die Mütze, der Hut", "es": "el gorro, el sombrero", "fr": "le bonnet, le chapeau", "pt-BR": "o gorro, o chapéu" }
+      "translation": { "ru": "шапка, шляпа", "uk": "шапка, капелюх", "no": "lue, hatt", "de": "die Mütze, der Hut", "es": "el gorro, el sombrero", "fr": "le bonnet, le chapeau", "pt-BR": "o gorro, o chapéu", "lt": "kepurė, skrybėlė" }
     },
     {
       "id": "scarf",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "We wear it around the neck when it's cold.",
       "example": "This scarf is very warm.",
-      "translation": { "ru": "шарф", "uk": "шарф", "no": "skjerf", "de": "der Schal", "es": "la bufanda", "fr": "l'écharpe", "pt-BR": "o cachecol" }
+      "translation": { "ru": "шарф", "uk": "шарф", "no": "skjerf", "de": "der Schal", "es": "la bufanda", "fr": "l'écharpe", "pt-BR": "o cachecol", "lt": "šalikas" }
     },
     {
       "id": "size",
@@ -103,7 +103,7 @@
       "partOfSpeech": "noun",
       "explanation": "How big clothes or shoes are.",
       "example": "Do you have this in size 40?",
-      "translation": { "ru": "размер", "uk": "розмір", "no": "størrelse", "de": "die Größe", "es": "la talla", "fr": "la taille", "pt-BR": "o tamanho" }
+      "translation": { "ru": "размер", "uk": "розмір", "no": "størrelse", "de": "die Größe", "es": "la talla", "fr": "la taille", "pt-BR": "o tamanho", "lt": "dydis" }
     },
     {
       "id": "wear",
@@ -111,7 +111,7 @@
       "partOfSpeech": "verb",
       "explanation": "To have clothes on your body. Past: wore.",
       "example": "I wear glasses.",
-      "translation": { "ru": "носить, быть одетым в", "uk": "носити, бути вдягненим у", "no": "å ha på seg, å gå med", "de": "tragen, anhaben", "es": "llevar (puesto)", "fr": "porter", "pt-BR": "usar, vestir" }
+      "translation": { "ru": "носить, быть одетым в", "uk": "носити, бути вдягненим у", "no": "å ha på seg, å gå med", "de": "tragen, anhaben", "es": "llevar (puesto)", "fr": "porter", "pt-BR": "usar, vestir", "lt": "dėvėti, nešioti" }
     },
     {
       "id": "colour",
@@ -119,7 +119,7 @@
       "partOfSpeech": "noun",
       "explanation": "Red, blue and green are colours.",
       "example": "What's your favourite colour?",
-      "translation": { "ru": "цвет", "uk": "колір", "no": "farge", "de": "die Farbe", "es": "el color", "fr": "la couleur", "pt-BR": "a cor" }
+      "translation": { "ru": "цвет", "uk": "колір", "no": "farge", "de": "die Farbe", "es": "el color", "fr": "la couleur", "pt-BR": "a cor", "lt": "spalva" }
     },
     {
       "id": "red",
@@ -127,7 +127,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour of blood and tomatoes.",
       "example": "I have a red car.",
-      "translation": { "ru": "красный", "uk": "червоний", "no": "rød", "de": "rot", "es": "rojo", "fr": "rouge", "pt-BR": "vermelho" }
+      "translation": { "ru": "красный", "uk": "червоний", "no": "rød", "de": "rot", "es": "rojo", "fr": "rouge", "pt-BR": "vermelho", "lt": "raudonas" }
     },
     {
       "id": "blue",
@@ -135,7 +135,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour of the sky.",
       "example": "He has blue eyes.",
-      "translation": { "ru": "синий, голубой", "uk": "синій, блакитний", "no": "blå", "de": "blau", "es": "azul", "fr": "bleu", "pt-BR": "azul" }
+      "translation": { "ru": "синий, голубой", "uk": "синій, блакитний", "no": "blå", "de": "blau", "es": "azul", "fr": "bleu", "pt-BR": "azul", "lt": "mėlynas, žydras" }
     },
     {
       "id": "green",
@@ -143,7 +143,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour of grass.",
       "example": "The trees are green in summer.",
-      "translation": { "ru": "зелёный", "uk": "зелений", "no": "grønn", "de": "grün", "es": "verde", "fr": "vert", "pt-BR": "verde" }
+      "translation": { "ru": "зелёный", "uk": "зелений", "no": "grønn", "de": "grün", "es": "verde", "fr": "vert", "pt-BR": "verde", "lt": "žalias" }
     },
     {
       "id": "yellow",
@@ -151,7 +151,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour of the sun and bananas.",
       "example": "She has a yellow bag.",
-      "translation": { "ru": "жёлтый", "uk": "жовтий", "no": "gul", "de": "gelb", "es": "amarillo", "fr": "jaune", "pt-BR": "amarelo" }
+      "translation": { "ru": "жёлтый", "uk": "жовтий", "no": "gul", "de": "gelb", "es": "amarillo", "fr": "jaune", "pt-BR": "amarelo", "lt": "geltonas" }
     },
     {
       "id": "white",
@@ -159,7 +159,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour of snow and milk.",
       "example": "The walls are white.",
-      "translation": { "ru": "белый", "uk": "білий", "no": "hvit", "de": "weiß", "es": "blanco", "fr": "blanc", "pt-BR": "branco" }
+      "translation": { "ru": "белый", "uk": "білий", "no": "hvit", "de": "weiß", "es": "blanco", "fr": "blanc", "pt-BR": "branco", "lt": "baltas" }
     },
     {
       "id": "black",
@@ -167,7 +167,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour of the night.",
       "example": "I drink black coffee.",
-      "translation": { "ru": "чёрный", "uk": "чорний", "no": "svart", "de": "schwarz", "es": "negro", "fr": "noir", "pt-BR": "preto" }
+      "translation": { "ru": "чёрный", "uk": "чорний", "no": "svart", "de": "schwarz", "es": "negro", "fr": "noir", "pt-BR": "preto", "lt": "juodas" }
     },
     {
       "id": "grey",
@@ -175,7 +175,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour between black and white.",
       "example": "The sky is grey today.",
-      "translation": { "ru": "серый", "uk": "сірий", "no": "grå", "de": "grau", "es": "gris", "fr": "gris", "pt-BR": "cinza" }
+      "translation": { "ru": "серый", "uk": "сірий", "no": "grå", "de": "grau", "es": "gris", "fr": "gris", "pt-BR": "cinza", "lt": "pilkas" }
     },
     {
       "id": "brown",
@@ -183,7 +183,7 @@
       "partOfSpeech": "adjective",
       "explanation": "The colour of chocolate.",
       "example": "My dog is brown.",
-      "translation": { "ru": "коричневый", "uk": "коричневий", "no": "brun", "de": "braun", "es": "marrón", "fr": "marron", "pt-BR": "marrom" }
+      "translation": { "ru": "коричневый", "uk": "коричневий", "no": "brun", "de": "braun", "es": "marrón", "fr": "marron", "pt-BR": "marrom", "lt": "rudas" }
     },
     {
       "id": "pink",
@@ -191,7 +191,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Light red.",
       "example": "The girl has a pink dress.",
-      "translation": { "ru": "розовый", "uk": "рожевий", "no": "rosa", "de": "rosa", "es": "rosa", "fr": "rose", "pt-BR": "rosa" }
+      "translation": { "ru": "розовый", "uk": "рожевий", "no": "rosa", "de": "rosa", "es": "rosa", "fr": "rose", "pt-BR": "rosa", "lt": "rožinis" }
     }
   ]
 }

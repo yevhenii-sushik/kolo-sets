@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "mandag",
@@ -7,7 +7,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den første dagen i uken.",
       "example": "På mandag begynner jeg på norskkurs.",
-      "translation": { "en": "Monday", "ru": "понедельник", "uk": "понеділок", "de": "der Montag", "es": "el lunes", "fr": "le lundi", "pt-BR": "a segunda-feira" }
+      "translation": { "en": "Monday", "ru": "понедельник", "uk": "понеділок", "de": "der Montag", "es": "el lunes", "fr": "le lundi", "pt-BR": "a segunda-feira", "lt": "pirmadienis" }
     },
     {
       "id": "tirsdag",
@@ -15,7 +15,7 @@
       "partOfSpeech": "noun",
       "explanation": "Dagen etter mandag.",
       "example": "Jeg trener hver tirsdag.",
-      "translation": { "en": "Tuesday", "ru": "вторник", "uk": "вівторок", "de": "der Dienstag", "es": "el martes", "fr": "le mardi", "pt-BR": "a terça-feira" }
+      "translation": { "en": "Tuesday", "ru": "вторник", "uk": "вівторок", "de": "der Dienstag", "es": "el martes", "fr": "le mardi", "pt-BR": "a terça-feira", "lt": "antradienis" }
     },
     {
       "id": "onsdag",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "Dagen midt i uken.",
       "example": "Vi har møte på onsdag.",
-      "translation": { "en": "Wednesday", "ru": "среда", "uk": "середа", "de": "der Mittwoch", "es": "el miércoles", "fr": "le mercredi", "pt-BR": "a quarta-feira" }
+      "translation": { "en": "Wednesday", "ru": "среда", "uk": "середа", "de": "der Mittwoch", "es": "el miércoles", "fr": "le mercredi", "pt-BR": "a quarta-feira", "lt": "trečiadienis" }
     },
     {
       "id": "torsdag",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "Dagen før fredag.",
       "example": "På torsdag er butikken åpen til klokka ni.",
-      "translation": { "en": "Thursday", "ru": "четверг", "uk": "четвер", "de": "der Donnerstag", "es": "el jueves", "fr": "le jeudi", "pt-BR": "a quinta-feira" }
+      "translation": { "en": "Thursday", "ru": "четверг", "uk": "четвер", "de": "der Donnerstag", "es": "el jueves", "fr": "le jeudi", "pt-BR": "a quinta-feira", "lt": "ketvirtadienis" }
     },
     {
       "id": "fredag",
@@ -39,7 +39,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den siste arbeidsdagen i uken.",
       "example": "Endelig fredag!",
-      "translation": { "en": "Friday", "ru": "пятница", "uk": "п'ятниця", "de": "der Freitag", "es": "el viernes", "fr": "le vendredi", "pt-BR": "a sexta-feira" }
+      "translation": { "en": "Friday", "ru": "пятница", "uk": "п'ятниця", "de": "der Freitag", "es": "el viernes", "fr": "le vendredi", "pt-BR": "a sexta-feira", "lt": "penktadienis" }
     },
     {
       "id": "lordag",
@@ -47,7 +47,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den første dagen i helgen.",
       "example": "På lørdag går vi på tur.",
-      "translation": { "en": "Saturday", "ru": "суббота", "uk": "субота", "de": "der Samstag", "es": "el sábado", "fr": "le samedi", "pt-BR": "o sábado" }
+      "translation": { "en": "Saturday", "ru": "суббота", "uk": "субота", "de": "der Samstag", "es": "el sábado", "fr": "le samedi", "pt-BR": "o sábado", "lt": "šeštadienis" }
     },
     {
       "id": "sondag",
@@ -55,7 +55,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den siste dagen i uken.",
       "example": "Butikkene er stengt på søndag.",
-      "translation": { "en": "Sunday", "ru": "воскресенье", "uk": "неділя", "de": "der Sonntag", "es": "el domingo", "fr": "le dimanche", "pt-BR": "o domingo" }
+      "translation": { "en": "Sunday", "ru": "воскресенье", "uk": "неділя", "de": "der Sonntag", "es": "el domingo", "fr": "le dimanche", "pt-BR": "o domingo", "lt": "sekmadienis" }
     },
     {
       "id": "dag",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "24 timer.",
       "example": "Det var en fin dag.",
-      "translation": { "en": "day", "ru": "день", "uk": "день", "de": "der Tag", "es": "el día", "fr": "le jour", "pt-BR": "o dia" }
+      "translation": { "en": "day", "ru": "день", "uk": "день", "de": "der Tag", "es": "el día", "fr": "le jour", "pt-BR": "o dia", "lt": "diena" }
     },
     {
       "id": "uke",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "Sju dager, fra mandag til søndag.",
       "example": "Jeg er i Oslo en uke.",
-      "translation": { "en": "week", "ru": "неделя", "uk": "тиждень", "de": "die Woche", "es": "la semana", "fr": "la semaine", "pt-BR": "a semana" }
+      "translation": { "en": "week", "ru": "неделя", "uk": "тиждень", "de": "die Woche", "es": "la semana", "fr": "la semaine", "pt-BR": "a semana", "lt": "savaitė" }
     },
     {
       "id": "helg",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "Lørdag og søndag.",
       "example": "Hva skal du gjøre i helgen?",
-      "translation": { "en": "weekend", "ru": "выходные", "uk": "вихідні", "de": "das Wochenende", "es": "el fin de semana", "fr": "le week-end", "pt-BR": "o fim de semana" }
+      "translation": { "en": "weekend", "ru": "выходные", "uk": "вихідні", "de": "das Wochenende", "es": "el fin de semana", "fr": "le week-end", "pt-BR": "o fim de semana", "lt": "savaitgalis" }
     },
     {
       "id": "time",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "60 minutter.",
       "example": "Filmen er to timer lang.",
-      "translation": { "en": "hour", "ru": "час", "uk": "година", "de": "die Stunde", "es": "la hora", "fr": "l'heure", "pt-BR": "a hora" }
+      "translation": { "en": "hour", "ru": "час", "uk": "година", "de": "die Stunde", "es": "la hora", "fr": "l'heure", "pt-BR": "a hora", "lt": "valanda" }
     },
     {
       "id": "minutt",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "60 sekunder.",
       "example": "Vent et minutt!",
-      "translation": { "en": "minute", "ru": "минута", "uk": "хвилина", "de": "die Minute", "es": "el minuto", "fr": "la minute", "pt-BR": "o minuto" }
+      "translation": { "en": "minute", "ru": "минута", "uk": "хвилина", "de": "die Minute", "es": "el minuto", "fr": "la minute", "pt-BR": "o minuto", "lt": "minutė" }
     },
     {
       "id": "i-dag",
@@ -103,7 +103,7 @@
       "partOfSpeech": "adverb",
       "explanation": "Denne dagen.",
       "example": "I dag er det mandag.",
-      "translation": { "en": "today", "ru": "сегодня", "uk": "сьогодні", "de": "heute", "es": "hoy", "fr": "aujourd'hui", "pt-BR": "hoje" }
+      "translation": { "en": "today", "ru": "сегодня", "uk": "сьогодні", "de": "heute", "es": "hoy", "fr": "aujourd'hui", "pt-BR": "hoje", "lt": "šiandien" }
     },
     {
       "id": "i-morgen",
@@ -111,7 +111,7 @@
       "partOfSpeech": "adverb",
       "explanation": "Dagen etter i dag.",
       "example": "Vi sees i morgen!",
-      "translation": { "en": "tomorrow", "ru": "завтра", "uk": "завтра", "de": "morgen", "es": "mañana", "fr": "demain", "pt-BR": "amanhã" }
+      "translation": { "en": "tomorrow", "ru": "завтра", "uk": "завтра", "de": "morgen", "es": "mañana", "fr": "demain", "pt-BR": "amanhã", "lt": "rytoj" }
     },
     {
       "id": "i-gar",
@@ -119,7 +119,7 @@
       "partOfSpeech": "adverb",
       "explanation": "Dagen før i dag.",
       "example": "I går var jeg på jobb.",
-      "translation": { "en": "yesterday", "ru": "вчера", "uk": "вчора", "de": "gestern", "es": "ayer", "fr": "hier", "pt-BR": "ontem" }
+      "translation": { "en": "yesterday", "ru": "вчера", "uk": "вчора", "de": "gestern", "es": "ayer", "fr": "hier", "pt-BR": "ontem", "lt": "vakar" }
     },
     {
       "id": "na",
@@ -127,7 +127,7 @@
       "partOfSpeech": "adverb",
       "explanation": "Akkurat i dette øyeblikket.",
       "example": "Jeg må gå nå.",
-      "translation": { "en": "now", "ru": "сейчас", "uk": "зараз", "de": "jetzt", "es": "ahora", "fr": "maintenant", "pt-BR": "agora" }
+      "translation": { "en": "now", "ru": "сейчас", "uk": "зараз", "de": "jetzt", "es": "ahora", "fr": "maintenant", "pt-BR": "agora", "lt": "dabar" }
     },
     {
       "id": "morgen",
@@ -135,7 +135,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den første delen av dagen.",
       "example": "Jeg drikker kaffe hver morgen.",
-      "translation": { "en": "morning", "ru": "утро", "uk": "ранок", "de": "der Morgen", "es": "la mañana", "fr": "le matin", "pt-BR": "a manhã" }
+      "translation": { "en": "morning", "ru": "утро", "uk": "ранок", "de": "der Morgen", "es": "la mañana", "fr": "le matin", "pt-BR": "a manhã", "lt": "rytas" }
     },
     {
       "id": "kveld",
@@ -143,7 +143,7 @@
       "partOfSpeech": "noun",
       "explanation": "Den siste delen av dagen, før natten.",
       "example": "Hva gjør du i kveld?",
-      "translation": { "en": "evening", "ru": "вечер", "uk": "вечір", "de": "der Abend", "es": "la noche (antes de dormir)", "fr": "le soir", "pt-BR": "a noite (antes de dormir)" }
+      "translation": { "en": "evening", "ru": "вечер", "uk": "вечір", "de": "der Abend", "es": "la noche (antes de dormir)", "fr": "le soir", "pt-BR": "a noite (antes de dormir)", "lt": "vakaras" }
     },
     {
       "id": "natt",
@@ -151,7 +151,7 @@
       "partOfSpeech": "noun",
       "explanation": "Når det er mørkt og vi sover.",
       "example": "Jeg sov godt i natt.",
-      "translation": { "en": "night", "ru": "ночь", "uk": "ніч", "de": "die Nacht", "es": "la noche (cuando dormimos)", "fr": "la nuit", "pt-BR": "a noite (quando dormimos)" }
+      "translation": { "en": "night", "ru": "ночь", "uk": "ніч", "de": "die Nacht", "es": "la noche (cuando dormimos)", "fr": "la nuit", "pt-BR": "a noite (quando dormimos)", "lt": "naktis" }
     },
     {
       "id": "hva-er-klokka",
@@ -159,7 +159,7 @@
       "partOfSpeech": "phrase",
       "explanation": "Vi spør hvor mye klokka er.",
       "example": "Unnskyld, hva er klokka? – Den er fem.",
-      "translation": { "en": "What time is it?", "ru": "Который час?", "uk": "Котра година?", "de": "Wie spät ist es?", "es": "¿Qué hora es?", "fr": "Quelle heure est-il ?", "pt-BR": "Que horas são?" }
+      "translation": { "en": "What time is it?", "ru": "Который час?", "uk": "Котра година?", "de": "Wie spät ist es?", "es": "¿Qué hora es?", "fr": "Quelle heure est-il ?", "pt-BR": "Que horas são?", "lt": "Kiek valandų?" }
     }
   ]
 }

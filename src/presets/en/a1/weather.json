@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "whats-the-weather-like",
@@ -7,7 +7,7 @@
       "partOfSpeech": "phrase",
       "explanation": "We ask it when we want to know if it is sunny, rainy or cold.",
       "example": "What's the weather like in London today?",
-      "translation": { "ru": "Какая погода?", "uk": "Яка погода?", "no": "Hvordan er været?", "de": "Wie ist das Wetter?", "es": "¿Qué tiempo hace?", "fr": "Quel temps fait-il ?", "pt-BR": "Como está o tempo?" }
+      "translation": { "ru": "Какая погода?", "uk": "Яка погода?", "no": "Hvordan er været?", "de": "Wie ist das Wetter?", "es": "¿Qué tiempo hace?", "fr": "Quel temps fait-il ?", "pt-BR": "Como está o tempo?", "lt": "Koks oras?" }
     },
     {
       "id": "sun",
@@ -15,7 +15,7 @@
       "partOfSpeech": "noun",
       "explanation": "It gives us light and heat from the sky.",
       "example": "The sun is shining.",
-      "translation": { "ru": "солнце", "uk": "сонце", "no": "sol", "de": "die Sonne", "es": "el sol", "fr": "le soleil", "pt-BR": "o sol" }
+      "translation": { "ru": "солнце", "uk": "сонце", "no": "sol", "de": "die Sonne", "es": "el sol", "fr": "le soleil", "pt-BR": "o sol", "lt": "saulė" }
     },
     {
       "id": "rain",
@@ -23,7 +23,7 @@
       "partOfSpeech": "noun",
       "explanation": "Water that falls from the sky.",
       "example": "I like the sound of rain.",
-      "translation": { "ru": "дождь", "uk": "дощ", "no": "regn", "de": "der Regen", "es": "la lluvia", "fr": "la pluie", "pt-BR": "a chuva" }
+      "translation": { "ru": "дождь", "uk": "дощ", "no": "regn", "de": "der Regen", "es": "la lluvia", "fr": "la pluie", "pt-BR": "a chuva", "lt": "lietus" }
     },
     {
       "id": "snow",
@@ -31,7 +31,7 @@
       "partOfSpeech": "noun",
       "explanation": "White, cold rain in winter.",
       "example": "The children play in the snow.",
-      "translation": { "ru": "снег", "uk": "сніг", "no": "snø", "de": "der Schnee", "es": "la nieve", "fr": "la neige", "pt-BR": "a neve" }
+      "translation": { "ru": "снег", "uk": "сніг", "no": "snø", "de": "der Schnee", "es": "la nieve", "fr": "la neige", "pt-BR": "a neve", "lt": "sniegas" }
     },
     {
       "id": "cold",
@@ -39,7 +39,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Not warm.",
       "example": "It's cold outside.",
-      "translation": { "ru": "холодный, холодно", "uk": "холодний, холодно", "no": "kald", "de": "kalt", "es": "frío", "fr": "froid", "pt-BR": "frio" }
+      "translation": { "ru": "холодный, холодно", "uk": "холодний, холодно", "no": "kald", "de": "kalt", "es": "frío", "fr": "froid", "pt-BR": "frio", "lt": "šaltas, šalta" }
     },
     {
       "id": "warm",
@@ -47,7 +47,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Nice, not cold and not hot.",
       "example": "It's a warm day.",
-      "translation": { "ru": "тёплый, тепло", "uk": "теплий, тепло", "no": "varm, lun", "de": "warm", "es": "templado, cálido", "fr": "doux, tiède", "pt-BR": "ameno, morno" }
+      "translation": { "ru": "тёплый, тепло", "uk": "теплий, тепло", "no": "varm, lun", "de": "warm", "es": "templado, cálido", "fr": "doux, tiède", "pt-BR": "ameno, morno", "lt": "šiltas, šilta" }
     },
     {
       "id": "hot",
@@ -55,7 +55,7 @@
       "partOfSpeech": "adjective",
       "explanation": "Very warm.",
       "example": "It's too hot today!",
-      "translation": { "ru": "жаркий, горячий", "uk": "жаркий, гарячий", "no": "het, veldig varm", "de": "heiß", "es": "caluroso, caliente", "fr": "chaud", "pt-BR": "quente" }
+      "translation": { "ru": "жаркий, горячий", "uk": "жаркий, гарячий", "no": "het, veldig varm", "de": "heiß", "es": "caluroso, caliente", "fr": "chaud", "pt-BR": "quente", "lt": "karštas, karšta" }
     },
     {
       "id": "winter",
@@ -63,7 +63,7 @@
       "partOfSpeech": "noun",
       "explanation": "The cold season, between autumn and spring.",
       "example": "We go skiing in winter.",
-      "translation": { "ru": "зима", "uk": "зима", "no": "vinter", "de": "der Winter", "es": "el invierno", "fr": "l'hiver", "pt-BR": "o inverno" }
+      "translation": { "ru": "зима", "uk": "зима", "no": "vinter", "de": "der Winter", "es": "el invierno", "fr": "l'hiver", "pt-BR": "o inverno", "lt": "žiema" }
     },
     {
       "id": "spring",
@@ -71,7 +71,7 @@
       "partOfSpeech": "noun",
       "explanation": "The season after winter. The flowers come out.",
       "example": "In spring the days get longer.",
-      "translation": { "ru": "весна", "uk": "весна", "no": "vår", "de": "der Frühling", "es": "la primavera", "fr": "le printemps", "pt-BR": "a primavera" }
+      "translation": { "ru": "весна", "uk": "весна", "no": "vår", "de": "der Frühling", "es": "la primavera", "fr": "le printemps", "pt-BR": "a primavera", "lt": "pavasaris" }
     },
     {
       "id": "summer",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "The warmest season.",
       "example": "We go to the beach in summer.",
-      "translation": { "ru": "лето", "uk": "літо", "no": "sommer", "de": "der Sommer", "es": "el verano", "fr": "l'été", "pt-BR": "o verão" }
+      "translation": { "ru": "лето", "uk": "літо", "no": "sommer", "de": "der Sommer", "es": "el verano", "fr": "l'été", "pt-BR": "o verão", "lt": "vasara" }
     },
     {
       "id": "autumn",
@@ -87,7 +87,7 @@
       "partOfSpeech": "noun",
       "explanation": "The season after summer. US: fall.",
       "example": "In autumn the leaves turn yellow.",
-      "translation": { "ru": "осень", "uk": "осінь", "no": "høst", "de": "der Herbst", "es": "el otoño", "fr": "l'automne", "pt-BR": "o outono" }
+      "translation": { "ru": "осень", "uk": "осінь", "no": "høst", "de": "der Herbst", "es": "el otoño", "fr": "l'automne", "pt-BR": "o outono", "lt": "ruduo" }
     },
     {
       "id": "january",
@@ -95,7 +95,7 @@
       "partOfSpeech": "noun",
       "explanation": "The first month of the year.",
       "example": "It's very cold in January.",
-      "translation": { "ru": "январь", "uk": "січень", "no": "januar", "de": "der Januar", "es": "enero", "fr": "janvier", "pt-BR": "janeiro" }
+      "translation": { "ru": "январь", "uk": "січень", "no": "januar", "de": "der Januar", "es": "enero", "fr": "janvier", "pt-BR": "janeiro", "lt": "sausis" }
     },
     {
       "id": "february",
@@ -103,7 +103,7 @@
       "partOfSpeech": "noun",
       "explanation": "The second month of the year. It is the shortest month.",
       "example": "My birthday is in February.",
-      "translation": { "ru": "февраль", "uk": "лютий", "no": "februar", "de": "der Februar", "es": "febrero", "fr": "février", "pt-BR": "fevereiro" }
+      "translation": { "ru": "февраль", "uk": "лютий", "no": "februar", "de": "der Februar", "es": "febrero", "fr": "février", "pt-BR": "fevereiro", "lt": "vasaris" }
     },
     {
       "id": "march",
@@ -111,7 +111,7 @@
       "partOfSpeech": "noun",
       "explanation": "The third month of the year.",
       "example": "Spring starts in March.",
-      "translation": { "ru": "март", "uk": "березень", "no": "mars", "de": "der März", "es": "marzo", "fr": "mars", "pt-BR": "março" }
+      "translation": { "ru": "март", "uk": "березень", "no": "mars", "de": "der März", "es": "marzo", "fr": "mars", "pt-BR": "março", "lt": "kovas" }
     },
     {
       "id": "april",
@@ -119,7 +119,7 @@
       "partOfSpeech": "noun",
       "explanation": "The fourth month of the year.",
       "example": "It often rains in April.",
-      "translation": { "ru": "апрель", "uk": "квітень", "no": "april", "de": "der April", "es": "abril", "fr": "avril", "pt-BR": "abril" }
+      "translation": { "ru": "апрель", "uk": "квітень", "no": "april", "de": "der April", "es": "abril", "fr": "avril", "pt-BR": "abril", "lt": "balandis" }
     },
     {
       "id": "may",
@@ -127,7 +127,7 @@
       "partOfSpeech": "noun",
       "explanation": "The fifth month of the year.",
       "example": "The trees are green in May.",
-      "translation": { "ru": "май", "uk": "травень", "no": "mai", "de": "der Mai", "es": "mayo", "fr": "mai", "pt-BR": "maio" }
+      "translation": { "ru": "май", "uk": "травень", "no": "mai", "de": "der Mai", "es": "mayo", "fr": "mai", "pt-BR": "maio", "lt": "gegužė" }
     },
     {
       "id": "june",
@@ -135,7 +135,7 @@
       "partOfSpeech": "noun",
       "explanation": "The sixth month of the year.",
       "example": "School ends in June.",
-      "translation": { "ru": "июнь", "uk": "червень", "no": "juni", "de": "der Juni", "es": "junio", "fr": "juin", "pt-BR": "junho" }
+      "translation": { "ru": "июнь", "uk": "червень", "no": "juni", "de": "der Juni", "es": "junio", "fr": "juin", "pt-BR": "junho", "lt": "birželis" }
     },
     {
       "id": "july",
@@ -143,7 +143,7 @@
       "partOfSpeech": "noun",
       "explanation": "The seventh month of the year.",
       "example": "We go on holiday in July.",
-      "translation": { "ru": "июль", "uk": "липень", "no": "juli", "de": "der Juli", "es": "julio", "fr": "juillet", "pt-BR": "julho" }
+      "translation": { "ru": "июль", "uk": "липень", "no": "juli", "de": "der Juli", "es": "julio", "fr": "juillet", "pt-BR": "julho", "lt": "liepa" }
     },
     {
       "id": "august",
@@ -151,7 +151,7 @@
       "partOfSpeech": "noun",
       "explanation": "The eighth month of the year.",
       "example": "August is very hot in Spain.",
-      "translation": { "ru": "август", "uk": "серпень", "no": "august", "de": "der August", "es": "agosto", "fr": "août", "pt-BR": "agosto" }
+      "translation": { "ru": "август", "uk": "серпень", "no": "august", "de": "der August", "es": "agosto", "fr": "août", "pt-BR": "agosto", "lt": "rugpjūtis" }
     },
     {
       "id": "september",
@@ -159,7 +159,7 @@
       "partOfSpeech": "noun",
       "explanation": "The ninth month of the year.",
       "example": "School starts in September.",
-      "translation": { "ru": "сентябрь", "uk": "вересень", "no": "september", "de": "der September", "es": "septiembre", "fr": "septembre", "pt-BR": "setembro" }
+      "translation": { "ru": "сентябрь", "uk": "вересень", "no": "september", "de": "der September", "es": "septiembre", "fr": "septembre", "pt-BR": "setembro", "lt": "rugsėjis" }
     },
     {
       "id": "october",
@@ -167,7 +167,7 @@
       "partOfSpeech": "noun",
       "explanation": "The tenth month of the year.",
       "example": "The leaves are red and yellow in October.",
-      "translation": { "ru": "октябрь", "uk": "жовтень", "no": "oktober", "de": "der Oktober", "es": "octubre", "fr": "octobre", "pt-BR": "outubro" }
+      "translation": { "ru": "октябрь", "uk": "жовтень", "no": "oktober", "de": "der Oktober", "es": "octubre", "fr": "octobre", "pt-BR": "outubro", "lt": "spalis" }
     },
     {
       "id": "november",
@@ -175,7 +175,7 @@
       "partOfSpeech": "noun",
       "explanation": "The eleventh month of the year.",
       "example": "November is dark and wet.",
-      "translation": { "ru": "ноябрь", "uk": "листопад", "no": "november", "de": "der November", "es": "noviembre", "fr": "novembre", "pt-BR": "novembro" }
+      "translation": { "ru": "ноябрь", "uk": "листопад", "no": "november", "de": "der November", "es": "noviembre", "fr": "novembre", "pt-BR": "novembro", "lt": "lapkritis" }
     },
     {
       "id": "december",
@@ -183,7 +183,7 @@
       "partOfSpeech": "noun",
       "explanation": "The last month of the year.",
       "example": "Christmas is in December.",
-      "translation": { "ru": "декабрь", "uk": "грудень", "no": "desember", "de": "der Dezember", "es": "diciembre", "fr": "décembre", "pt-BR": "dezembro" }
+      "translation": { "ru": "декабрь", "uk": "грудень", "no": "desember", "de": "der Dezember", "es": "diciembre", "fr": "décembre", "pt-BR": "dezembro", "lt": "gruodis" }
     }
   ]
 }

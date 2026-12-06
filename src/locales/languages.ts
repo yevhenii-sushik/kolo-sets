@@ -11,6 +11,7 @@ export const LANGUAGES = [
   { code: 'en', label: 'English', flag: '🇬🇧', htmlLang: 'en', app: true },
   { code: 'es', label: 'Español', flag: '🇪🇸', htmlLang: 'es', app: true },
   { code: 'fr', label: 'Français', flag: '🇫🇷', htmlLang: 'fr', app: true },
+  { code: 'lt', label: 'Lietuvių', flag: '🇱🇹', htmlLang: 'lt', app: true },
   { code: 'no', label: 'Norsk', flag: '🇳🇴', htmlLang: 'nb', app: true },
   { code: 'pt-BR', label: 'Português', flag: '🇧🇷', htmlLang: 'pt-BR', app: true },
   { code: 'ru', label: 'Русский', flag: '🇷🇺', htmlLang: 'ru', app: true },
