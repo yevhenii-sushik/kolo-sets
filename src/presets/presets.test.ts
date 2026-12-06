@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { LANGUAGES } from "../locales/languages";
 import { getCourseLanguage } from "../courses/languages";
 import en from "../locales/en/words/words.json";
+import { withoutStress } from "../utils/stress";
 import { PRESET_LEVELS, PRESET_TOPICS, type PresetFile, type PresetLevel, translationLanguages, defaultTranslationLanguage } from "./levels";
 
 // Проверка содержимого готовых наборов: формат, переводы, повторы (docs/specs/05-ready-sets.md).
@@ -56,14 +57,61 @@ describe("готовые наборы: файлы", () => {
     }
   });
 
-  it("одно слово не встречается в двух наборах одного курса и уровня", () => {
+  // Во всём курсе, на всех уровнях, и без учёта ударения: «молоко́» в A1 и в A2 — повтор
+  it("одно слово не встречается в двух наборах одного курса", () => {
     const seen = new Map<string, string>();
     for (const { course, level, topic, file } of sets) {
       for (const card of file.cards) {
-        const key = `${course}/${level}/${card.word.toLowerCase()}`;
+        const key = `${course}/${withoutStress(card.word).toLowerCase()}`;
         expect(seen.get(key), `«${card.word}» уже есть в ${seen.get(key)}`).toBeUndefined();
-        seen.set(key, topic);
+        seen.set(key, `${level}/${topic}`);
       }
+    }
+  });
+});
+
+// Ударения в русском курсе (docs/specs/10-russian-course.md): знак U+0301 после ударной гласной в каждом
+// слове из двух и больше слогов — и в самом слове, и в примере. В односложных и в словах с «ё» знака нет
+const STRESSED_COURSES = ["ru"];
+const VOWELS = "аеёиоуыэюя";
+
+function stressProblems(text: string): string[] {
+  const problems: string[] = [];
+  for (const [token] of text.normalize("NFC").matchAll(/[\p{L}\p{M}]+/gu)) {
+    if (!/\p{Script=Cyrillic}/u.test(token)) continue;
+    const lower = token.toLowerCase();
+    const letters = Array.from(lower);
+    const vowels = letters.filter((ch) => VOWELS.includes(ch)).length;
+    const marks = letters.filter((ch) => ch === "\u0301").length;
+    letters.forEach((ch, i) => {
+      if (ch === "\u0301" && !VOWELS.includes(letters[i - 1] ?? "")) problems.push(`${token}: знак не после гласной`);
+    });
+    if (lower.includes("ё")) {
+      if (marks > 0) problems.push(`${token}: над «ё» знак не нужен`);
+    } else if (vowels >= 2 && marks !== 1) problems.push(`${token}: ${marks ? "больше одного ударения" : "нет ударения"}`);
+    else if (vowels < 2 && marks > 0) problems.push(`${token}: в односложном слове знак не нужен`);
+  }
+  return problems;
+}
+
+describe("готовые наборы: ударения", () => {
+  it("проверка ударений сама ловит ошибки", () => {
+    expect(stressProblems("соба́ка, дом, ёлка, чита́ть / прочита́ть, по-ру́сски")).toEqual([]);
+    expect(stressProblems("собака")).toHaveLength(1);
+    expect(stressProblems("до́м")).toHaveLength(1);
+    expect(stressProblems("ё́лка")).toHaveLength(1);
+    expect(stressProblems("со́ба́ка")).toHaveLength(1);
+    expect(stressProblems("сн\u0301ег")).toHaveLength(2);
+    expect(stressProblems("Hello, Anna")).toEqual([]);
+  });
+
+  const stressed = sets.filter(({ course }) => STRESSED_COURSES.includes(course));
+  it.each(stressed.length ? stressed : [null])("%s: ударения в слове и в примере", (set) => {
+    if (!set) return;
+    for (const card of set.file.cards) {
+      expect(stressProblems(card.word), `word ${card.id}`).toEqual([]);
+      expect(stressProblems(card.example), `example ${card.id}`).toEqual([]);
+      expect(card.explanation.includes("\u0301"), `в объяснении ударений нет: ${card.id}`).toBe(false);
     }
   });
 });

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseImportText, splitLine } from "./importText";
+import { normalizeWord, parseImportText, splitLine } from "./importText";
 
 describe("splitLine", () => {
   it("табуляция — так вставляется из Excel, Google Таблиц, Quizlet и Anki", () => {
@@ -93,5 +93,18 @@ describe("parseImportText", () => {
     const res = parseImportText("просто текст\nещё строка");
     expect(res.words).toEqual([]);
     expect(res.skipped).toHaveLength(2);
+  });
+});
+
+describe("normalizeWord", () => {
+  it("ударение не делает слово другим", () => {
+    expect(normalizeWord("Молоко́")).toBe(normalizeWord("молоко"));
+    expect(normalizeWord("ёлка")).not.toBe(normalizeWord("елка"));
+  });
+
+  it("повтор при импорте находится и с ударением", () => {
+    const r = parseImportText("молоко; milk", [{ word: "молоко́", translation: "milk" }]);
+    expect(r.words).toHaveLength(0);
+    expect(r.duplicates).toHaveLength(1);
   });
 });

@@ -1,3 +1,5 @@
+import { withoutStress } from "./stress";
+
 // Импорт списка слов — чистая логика без React и Firebase (docs/specs/06-audit-fixes.md, шаг 2).
 //
 // Раньше понимали только «;», и список из Excel, Google Таблиц, Quizlet или Anki (там поля через табуляцию)
@@ -43,7 +45,8 @@ export function splitLine(line: string): string[] | null {
 
 // Дубль — то же слово с тем же переводом без учёта регистра и лишних пробелов. Только слово сравнивать нельзя:
 // «bank» — берег и «bank» — банк — разные карточки. Диакритику не убираем: в норвежском for и før — разные слова
-export const normalizeWord = (s: string) => s.trim().replace(/\s+/g, " ").toLocaleLowerCase();
+// Без ударений: своё «молоко» и «молоко́» из набора Kolo — одно слово
+export const normalizeWord = (s: string) => withoutStress(s).trim().replace(/\s+/g, " ").toLocaleLowerCase();
 const keyOf = (word: string, translation: string) => `${normalizeWord(word)}\u0000${normalizeWord(translation)}`;
 
 export function parseImportText(text: string, existing: readonly { word: string; translation: string }[] = []): ParsedImport {

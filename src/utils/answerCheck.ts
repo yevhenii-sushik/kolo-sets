@@ -5,6 +5,8 @@
 
 // expected — вариант правильного ответа, с которым совпало (в написании карточки): по нему
 // spellingDiff показывает, где опечатка. У неверного ответа он есть, только если промах небольшой
+import { withoutStress } from "./stress";
+
 export type AnswerVerdict =
   | { result: "exact" }
   | { result: "close"; reason: "article" | "accents" | "typo"; expected: string }
@@ -25,10 +27,10 @@ export const ARTICLES = new Set([
 const SPECIAL: Record<string, string> = { ø: "o", æ: "ae", œ: "oe", ß: "ss", ł: "l", đ: "d", ð: "d", þ: "th", ı: "i" };
 
 // Пробелы, кавычки и знаки препинания не важны; апостроф и дефис внутри слова — важны.
-// Регистр сохраняем: так правильное написание показывается, как на карточке
+// Регистр сохраняем: так правильное написание показывается, как на карточке.
+// Знак ударения не важен совсем: «собака» на «соба́ка» — точный ответ (src/utils/stress.ts)
 function tidy(s: string): string {
-  return s
-    .normalize("NFC")
+  return withoutStress(s)
     .replace(/[‘’ʼ`´]/g, "'")
     .replace(/[^\p{L}\p{N}\s'-]/gu, " ")
     .replace(/\s+/g, " ")

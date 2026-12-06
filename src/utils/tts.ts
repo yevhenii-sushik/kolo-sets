@@ -1,5 +1,7 @@
 // Озвучка текста с помощью Web Speech API
 
+import { withoutStress } from "./stress";
+
 export interface VoiceOption {
   lang: string;
   name: string;
@@ -41,7 +43,7 @@ export const speak = (
   // Останавливаем текущую озвучку если идет
   window.speechSynthesis.cancel();
   
-  const utterance = new SpeechSynthesisUtterance(text);
+  const utterance = new SpeechSynthesisUtterance(textForSpeech(text));
   utterance.lang = lang;
   utterance.rate = rate;
   utterance.pitch = 1.0;
@@ -74,6 +76,10 @@ export const speak = (
 // варианты понимает проверка ответа (src/utils/answerCheck.ts). Иначе голос читал бы «glad слэш lykkelig»
 export const wordForSpeech = (word: string): string =>
   (word.split(/[,;/]/)[0] ?? "").replace(/[()]/g, " ").replace(/\s+/g, " ").trim() || word.trim();
+
+// Знак ударения голоса читают по-разному, некоторые на нём спотыкаются — убираем перед озвучкой
+// (docs/specs/10-russian-course.md)
+export const textForSpeech = (text: string): string => withoutStress(text);
 
 // Озвучить слово карточки
 export const speakWord = (word: string, lang?: string): void => speak(wordForSpeech(word), lang);

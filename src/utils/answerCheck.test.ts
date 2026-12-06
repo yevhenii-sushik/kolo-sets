@@ -126,3 +126,32 @@ describe("«Добавить в карточку» вместо «Мой отв�
     expect(checkAnswer("glad", word).result).toBe("exact");
   });
 });
+
+describe("ударения (docs/specs/10-russian-course.md)", () => {
+  it("ответ без ударения и с ударением — точный", () => {
+    expect(checkAnswer("собака", "соба́ка")).toEqual({ result: "exact" });
+    expect(checkAnswer("соба́ка", "соба́ка")).toEqual({ result: "exact" });
+    expect(checkAnswer("Молоко", "молоко́")).toEqual({ result: "exact" });
+    expect(checkAnswer("до свидания", "до свида́ния")).toEqual({ result: "exact" });
+  });
+
+  it("пара видов: верна каждая часть", () => {
+    expect(checkAnswer("читать", "чита́ть / прочита́ть")).toEqual({ result: "exact" });
+    expect(checkAnswer("прочитать", "чита́ть / прочита́ть")).toEqual({ result: "exact" });
+  });
+
+  it("е вместо ё — почти, с подсказкой про особые буквы", () => {
+    expect(checkAnswer("елка", "ёлка")).toMatchObject({ result: "close", reason: "accents" });
+    expect(checkAnswer("еще", "ещё")).toMatchObject({ result: "close", reason: "accents" });
+  });
+
+  it("опечатка в слове с ударением — почти, в разборе нет лишних знаков", () => {
+    expect(checkAnswer("сабака", "соба́ка")).toMatchObject({ result: "close", reason: "typo", expected: "собака" });
+    expect(spellingDiff("сабака", "соба́ка").fixed.map((p) => p.text).join("")).toBe("собака");
+  });
+
+  it("латинские буквы со знаком остаются буквами", () => {
+    expect(checkAnswer("cafe", "café")).toMatchObject({ result: "close", reason: "accents" });
+    expect(checkAnswer("cafe\u0301", "café")).toEqual({ result: "exact" });
+  });
+});
