@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "byt",
+      "word": "быть",
+      "partOfSpeech": "verb",
+      "explanation": "Сейчас обычно не говорят: «Я врач». Потом: я буду.",
+      "example": "Я хочу́ быть врачо́м.",
+      "translation": { "en": "to be", "uk": "бути", "no": "å være", "de": "sein", "es": "ser, estar", "fr": "être", "pt-BR": "ser, estar", "lt": "būti" }
+    },
+    {
+      "id": "u-menya-est",
+      "word": "У меня́ есть …",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят, что у тебя что-то есть.",
+      "example": "У меня́ есть соба́ка.",
+      "translation": { "en": "I have …", "uk": "У мене є …", "no": "Jeg har …", "de": "Ich habe …", "es": "Tengo …", "fr": "J'ai …", "pt-BR": "Eu tenho …", "lt": "Aš turiu …" }
+    },
+    {
+      "id": "idti",
+      "word": "идти́ / пойти́",
+      "partOfSpeech": "verb",
+      "explanation": "Пешком. Я иду, ты идёшь.",
+      "example": "Пора́ идти́ домо́й.",
+      "translation": { "en": "to go (on foot), to walk", "uk": "іти, піти", "no": "å gå", "de": "gehen", "es": "ir (a pie)", "fr": "aller (à pied)", "pt-BR": "ir (a pé)", "lt": "eiti" }
+    },
+    {
+      "id": "prikhodit",
+      "word": "приходи́ть / прийти́",
+      "partOfSpeech": "verb",
+      "explanation": "Я прихожу. Я приду.",
+      "example": "Ты мо́жешь прийти́ за́втра?",
+      "translation": { "en": "to come", "uk": "приходити, прийти", "no": "å komme", "de": "kommen", "es": "venir", "fr": "venir", "pt-BR": "vir", "lt": "ateiti, atvažiuoti" }
+    },
+    {
+      "id": "delat",
+      "word": "де́лать / сде́лать",
+      "partOfSpeech": "verb",
+      "explanation": "Я делаю, ты делаешь.",
+      "example": "Что ты де́лаешь?",
+      "translation": { "en": "to do", "uk": "робити", "no": "å gjøre", "de": "tun, machen", "es": "hacer", "fr": "faire", "pt-BR": "fazer", "lt": "daryti" }
+    },
+    {
+      "id": "govorit",
+      "word": "говори́ть / сказа́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Говорить на языке. Сказать что-то.",
+      "example": "Ты говори́шь по-ру́сски?",
+      "translation": { "en": "to speak, to say", "uk": "говорити, сказати", "no": "å snakke, å si", "de": "sprechen, sagen", "es": "hablar, decir", "fr": "parler, dire", "pt-BR": "falar, dizer", "lt": "kalbėti, pasakyti" }
+    },
+    {
+      "id": "videt",
+      "word": "ви́деть / уви́деть",
+      "partOfSpeech": "verb",
+      "explanation": "Мы видим глазами. Я вижу, ты видишь.",
+      "example": "Ты ви́дишь э́тот дом?",
+      "translation": { "en": "to see", "uk": "бачити", "no": "å se", "de": "sehen", "es": "ver", "fr": "voir", "pt-BR": "ver", "lt": "matyti" }
+    },
+    {
+      "id": "slyshat",
+      "word": "слы́шать / услы́шать",
+      "partOfSpeech": "verb",
+      "explanation": "Мы слышим ушами.",
+      "example": "Ты меня́ слы́шишь?",
+      "translation": { "en": "to hear", "uk": "чути", "no": "å høre", "de": "hören", "es": "oír", "fr": "entendre", "pt-BR": "ouvir", "lt": "girdėti" }
+    },
+    {
+      "id": "slushat",
+      "word": "слу́шать",
+      "partOfSpeech": "verb",
+      "explanation": "Слышать, потому что хочешь: слушать музыку.",
+      "example": "Я слу́шаю му́зыку.",
+      "translation": { "en": "to listen", "uk": "слухати", "no": "å høre på, å lytte", "de": "zuhören", "es": "escuchar", "fr": "écouter", "pt-BR": "escutar", "lt": "klausyti" }
+    },
+    {
+      "id": "pisat",
+      "word": "писа́ть / написа́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Я пишу, ты пишешь.",
+      "example": "Мне ну́жно написа́ть письмо́.",
+      "translation": { "en": "to write", "uk": "писати", "no": "å skrive", "de": "schreiben", "es": "escribir", "fr": "écrire", "pt-BR": "escrever", "lt": "rašyti" }
+    },
+    {
+      "id": "spat",
+      "word": "спать",
+      "partOfSpeech": "verb",
+      "explanation": "Я сплю, ты спишь.",
+      "example": "Я хочу́ спать.",
+      "translation": { "en": "to sleep", "uk": "спати", "no": "å sove", "de": "schlafen", "es": "dormir", "fr": "dormir", "pt-BR": "dormir", "lt": "miegoti" }
+    },
+    {
+      "id": "lyubit",
+      "word": "люби́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Я люблю, ты любишь.",
+      "example": "Я люблю́ свою́ семью́.",
+      "translation": { "en": "to love, to like", "uk": "любити", "no": "å elske, å like", "de": "lieben, mögen", "es": "amar, gustar", "fr": "aimer", "pt-BR": "amar, gostar de", "lt": "mylėti, mėgti" }
+    },
+    {
+      "id": "moch",
+      "word": "мочь",
+      "partOfSpeech": "verb",
+      "explanation": "Я могу, ты можешь.",
+      "example": "Я не могу́ сего́дня прийти́.",
+      "translation": { "en": "can", "uk": "могти, вміти", "no": "å kunne, kan", "de": "können", "es": "poder", "fr": "pouvoir", "pt-BR": "poder", "lt": "galėti, mokėti" }
+    },
+    {
+      "id": "khotet",
+      "word": "хоте́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Я хочу, ты хочешь, мы хотим.",
+      "example": "Что ты хо́чешь?",
+      "translation": { "en": "to want", "uk": "хотіти", "no": "å ville", "de": "wollen", "es": "querer", "fr": "vouloir", "pt-BR": "querer", "lt": "norėti" }
+    },
+    {
+      "id": "znat",
+      "word": "знать",
+      "partOfSpeech": "verb",
+      "explanation": "Я знаю, ты знаешь.",
+      "example": "Я хочу́ знать, что случи́лось.",
+      "translation": { "en": "to know", "uk": "знати", "no": "å vite, å kjenne", "de": "wissen, kennen", "es": "saber, conocer", "fr": "savoir, connaître", "pt-BR": "saber, conhecer", "lt": "žinoti" }
+    },
+    {
+      "id": "brat-vzyat",
+      "word": "брать / взять",
+      "partOfSpeech": "verb",
+      "explanation": "Я беру. Я возьму.",
+      "example": "Мо́жно взять твою́ ру́чку?",
+      "translation": { "en": "to take", "uk": "брати, взяти", "no": "å ta", "de": "nehmen", "es": "tomar, coger", "fr": "prendre", "pt-BR": "pegar, levar", "lt": "imti, paimti" }
+    },
+    {
+      "id": "davat",
+      "word": "дава́ть / дать",
+      "partOfSpeech": "verb",
+      "explanation": "Я даю. Я дам.",
+      "example": "Мо́жешь дать мне ру́чку?",
+      "translation": { "en": "to give", "uk": "давати, дати", "no": "å gi", "de": "geben", "es": "dar", "fr": "donner", "pt-BR": "dar", "lt": "duoti" }
+    },
+    {
+      "id": "pomogat",
+      "word": "помога́ть / помо́чь",
+      "partOfSpeech": "verb",
+      "explanation": "Я помогаю. Я помогу.",
+      "example": "Ты мо́жешь мне помо́чь?",
+      "translation": { "en": "to help", "uk": "допомагати", "no": "å hjelpe", "de": "helfen", "es": "ayudar", "fr": "aider", "pt-BR": "ajudar", "lt": "padėti" }
+    },
+    {
+      "id": "zhdat",
+      "word": "ждать / подожда́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Я жду, ты ждёшь.",
+      "example": "Мы бу́дем ждать тебя́.",
+      "translation": { "en": "to wait", "uk": "чекати", "no": "å vente", "de": "warten", "es": "esperar", "fr": "attendre", "pt-BR": "esperar", "lt": "laukti" }
+    },
+    {
+      "id": "nakhodit",
+      "word": "находи́ть / найти́",
+      "partOfSpeech": "verb",
+      "explanation": "Я нахожу. Я найду.",
+      "example": "Где мо́жно найти́ апте́ку?",
+      "translation": { "en": "to find", "uk": "знаходити, знайти", "no": "å finne", "de": "finden", "es": "encontrar", "fr": "trouver", "pt-BR": "encontrar, achar", "lt": "rasti" }
+    },
+    {
+      "id": "dumat",
+      "word": "ду́мать / поду́мать",
+      "partOfSpeech": "verb",
+      "explanation": "Я думаю, ты думаешь.",
+      "example": "Я ду́маю, э́то хоро́шая иде́я.",
+      "translation": { "en": "to think", "uk": "думати", "no": "å tenke, å tro", "de": "denken", "es": "pensar", "fr": "penser", "pt-BR": "pensar", "lt": "galvoti, manyti" }
+    },
+    {
+      "id": "ponimat",
+      "word": "понима́ть / поня́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Я понимаю. Я пойму.",
+      "example": "Ты меня́ понима́ешь?",
+      "translation": { "en": "to understand", "uk": "розуміти, зрозуміти", "no": "å forstå", "de": "verstehen", "es": "entender, comprender", "fr": "comprendre", "pt-BR": "entender", "lt": "suprasti" }
+    }
+  ]
+}

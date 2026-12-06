@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "bolshoy",
+      "word": "большо́й",
+      "partOfSpeech": "adjective",
+      "explanation": "Не маленький.",
+      "example": "У нас большо́й дом.",
+      "translation": { "en": "big", "uk": "великий", "no": "stor", "de": "groß", "es": "grande", "fr": "grand", "pt-BR": "grande", "lt": "didelis" }
+    },
+    {
+      "id": "malenkiy",
+      "word": "ма́ленький",
+      "partOfSpeech": "adjective",
+      "explanation": "Не большой.",
+      "example": "Э́то ма́ленький го́род.",
+      "translation": { "en": "small", "uk": "маленький", "no": "liten", "de": "klein", "es": "pequeño", "fr": "petit", "pt-BR": "pequeno", "lt": "mažas" }
+    },
+    {
+      "id": "khoroshiy",
+      "word": "хоро́ший",
+      "partOfSpeech": "adjective",
+      "explanation": "Не плохой.",
+      "example": "Он хоро́ший челове́к.",
+      "translation": { "en": "good", "uk": "хороший", "no": "god, bra", "de": "gut", "es": "bueno", "fr": "bon", "pt-BR": "bom", "lt": "geras" }
+    },
+    {
+      "id": "plokhoy",
+      "word": "плохо́й",
+      "partOfSpeech": "adjective",
+      "explanation": "Не хороший.",
+      "example": "Сего́дня плоха́я пого́да.",
+      "translation": { "en": "bad", "uk": "поганий", "no": "dårlig", "de": "schlecht", "es": "malo", "fr": "mauvais", "pt-BR": "ruim", "lt": "blogas" }
+    },
+    {
+      "id": "novyy",
+      "word": "но́вый",
+      "partOfSpeech": "adjective",
+      "explanation": "Не старый: его только что купили или сделали.",
+      "example": "У меня́ но́вый телефо́н.",
+      "translation": { "en": "new", "uk": "новий", "no": "ny", "de": "neu", "es": "nuevo", "fr": "nouveau, neuf", "pt-BR": "novo", "lt": "naujas" }
+    },
+    {
+      "id": "staryy",
+      "word": "ста́рый",
+      "partOfSpeech": "adjective",
+      "explanation": "Не новый и не молодой.",
+      "example": "Э́то о́чень ста́рая це́рковь.",
+      "translation": { "en": "old", "uk": "старий", "no": "gammel", "de": "alt", "es": "viejo", "fr": "vieux", "pt-BR": "velho", "lt": "senas" }
+    },
+    {
+      "id": "molodoy",
+      "word": "молодо́й",
+      "partOfSpeech": "adjective",
+      "explanation": "Не старый (о человеке).",
+      "example": "Наш учи́тель ещё молодо́й.",
+      "translation": { "en": "young", "uk": "молодий", "no": "ung", "de": "jung", "es": "joven", "fr": "jeune", "pt-BR": "jovem", "lt": "jaunas" }
+    },
+    {
+      "id": "dlinnyy",
+      "word": "дли́нный",
+      "partOfSpeech": "adjective",
+      "explanation": "Не короткий.",
+      "example": "Э́то дли́нная доро́га.",
+      "translation": { "en": "long", "uk": "довгий", "no": "lang", "de": "lang", "es": "largo", "fr": "long", "pt-BR": "longo, comprido", "lt": "ilgas" }
+    },
+    {
+      "id": "korotkiy",
+      "word": "коро́ткий",
+      "partOfSpeech": "adjective",
+      "explanation": "Не длинный.",
+      "example": "У неё коро́ткие во́лосы.",
+      "translation": { "en": "short", "uk": "короткий", "no": "kort", "de": "kurz", "es": "corto", "fr": "court", "pt-BR": "curto", "lt": "trumpas" }
+    },
+    {
+      "id": "vysokiy",
+      "word": "высо́кий",
+      "partOfSpeech": "adjective",
+      "explanation": "Человек: большого роста. Дом: много этажей.",
+      "example": "Мой брат о́чень высо́кий.",
+      "translation": { "en": "tall, high", "uk": "високий", "no": "høy", "de": "groß (Mensch), hoch", "es": "alto", "fr": "grand (personne)", "pt-BR": "alto", "lt": "aukštas" }
+    },
+    {
+      "id": "lyogkiy",
+      "word": "лёгкий",
+      "partOfSpeech": "adjective",
+      "explanation": "Не трудный. Ещё: не тяжёлый.",
+      "example": "Э́тот тест лёгкий.",
+      "translation": { "en": "easy, light", "uk": "легкий", "no": "lett", "de": "leicht", "es": "fácil, ligero", "fr": "facile, léger", "pt-BR": "fácil, leve", "lt": "lengvas" }
+    },
+    {
+      "id": "trudnyy",
+      "word": "тру́дный",
+      "partOfSpeech": "adjective",
+      "explanation": "Не лёгкий.",
+      "example": "Ру́сский язы́к — тру́дный?",
+      "translation": { "en": "difficult", "uk": "складний, важкий", "no": "vanskelig", "de": "schwierig, schwer", "es": "difícil", "fr": "difficile", "pt-BR": "difícil", "lt": "sunkus, sudėtingas" }
+    },
+    {
+      "id": "bystryy",
+      "word": "бы́стрый",
+      "partOfSpeech": "adjective",
+      "explanation": "Не медленный.",
+      "example": "Э́то о́чень бы́стрый по́езд.",
+      "translation": { "en": "fast", "uk": "швидкий", "no": "rask, fort", "de": "schnell", "es": "rápido", "fr": "rapide", "pt-BR": "rápido", "lt": "greitas" }
+    },
+    {
+      "id": "medlennyy",
+      "word": "ме́дленный",
+      "partOfSpeech": "adjective",
+      "explanation": "Не быстрый.",
+      "example": "Интерне́т сего́дня ме́дленный.",
+      "translation": { "en": "slow", "uk": "повільний", "no": "langsom, treg", "de": "langsam", "es": "lento", "fr": "lent", "pt-BR": "lento", "lt": "lėtas" }
+    },
+    {
+      "id": "priyatnyy",
+      "word": "прия́тный",
+      "partOfSpeech": "adjective",
+      "explanation": "С ним хорошо.",
+      "example": "Како́й прия́тный челове́к!",
+      "translation": { "en": "nice", "uk": "приємний, милий", "no": "fin, hyggelig", "de": "nett, angenehm", "es": "agradable, simpático", "fr": "sympa, agréable", "pt-BR": "legal, agradável", "lt": "malonus, mielas" }
+    },
+    {
+      "id": "krasivyy",
+      "word": "краси́вый",
+      "partOfSpeech": "adjective",
+      "explanation": "На него приятно смотреть.",
+      "example": "Твоя́ сестра́ о́чень краси́вая.",
+      "translation": { "en": "beautiful", "uk": "гарний, красивий", "no": "vakker, pen", "de": "schön", "es": "bonito, hermoso", "fr": "beau, belle", "pt-BR": "bonito, lindo", "lt": "gražus" }
+    },
+    {
+      "id": "schastlivyy",
+      "word": "счастли́вый",
+      "partOfSpeech": "adjective",
+      "explanation": "Когда всё хорошо и радостно.",
+      "example": "Они́ о́чень счастли́вые.",
+      "translation": { "en": "happy", "uk": "щасливий, радий", "no": "glad, lykkelig", "de": "glücklich, froh", "es": "feliz, contento", "fr": "heureux, content", "pt-BR": "feliz", "lt": "laimingas, linksmas" }
+    },
+    {
+      "id": "grustnyy",
+      "word": "гру́стный",
+      "partOfSpeech": "adjective",
+      "explanation": "Не весёлый.",
+      "example": "Э́то гру́стная исто́рия.",
+      "translation": { "en": "sad", "uk": "сумний", "no": "trist, lei seg", "de": "traurig", "es": "triste", "fr": "triste", "pt-BR": "triste", "lt": "liūdnas" }
+    },
+    {
+      "id": "ustalyy",
+      "word": "уста́лый",
+      "partOfSpeech": "adjective",
+      "explanation": "Когда нет сил и хочется спать. Ещё: я устал, я устала.",
+      "example": "У тебя́ уста́лый вид.",
+      "translation": { "en": "tired", "uk": "втомлений", "no": "trøtt, sliten", "de": "müde", "es": "cansado", "fr": "fatigué", "pt-BR": "cansado", "lt": "pavargęs" }
+    },
+    {
+      "id": "vesyolyy",
+      "word": "весёлый",
+      "partOfSpeech": "adjective",
+      "explanation": "Когда хочется смеяться.",
+      "example": "Э́то был весёлый пра́здник.",
+      "translation": { "en": "cheerful, fun", "uk": "веселий", "no": "glad, morsom", "de": "fröhlich, lustig", "es": "alegre, divertido", "fr": "joyeux, gai", "pt-BR": "alegre, divertido", "lt": "linksmas" }
+    },
+    {
+      "id": "skuchnyy",
+      "word": "ску́чный",
+      "partOfSpeech": "adjective",
+      "explanation": "Не интересный.",
+      "example": "Фильм был ску́чный.",
+      "translation": { "en": "boring", "uk": "нудний", "no": "kjedelig", "de": "langweilig", "es": "aburrido", "fr": "ennuyeux", "pt-BR": "chato", "lt": "nuobodus" }
+    },
+    {
+      "id": "vazhnyy",
+      "word": "ва́жный",
+      "partOfSpeech": "adjective",
+      "explanation": "Его нельзя забыть.",
+      "example": "У меня́ ва́жная встре́ча.",
+      "translation": { "en": "important", "uk": "важливий", "no": "viktig", "de": "wichtig", "es": "importante", "fr": "important", "pt-BR": "importante", "lt": "svarbus" }
+    }
+  ]
+}

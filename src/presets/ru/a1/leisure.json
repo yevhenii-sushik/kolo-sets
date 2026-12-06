@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "svobodnoe-vremya",
+      "word": "свобо́дное вре́мя",
+      "partOfSpeech": "phrase",
+      "explanation": "Время, когда не нужно работать или учиться.",
+      "example": "Что ты де́лаешь в свобо́дное вре́мя?",
+      "translation": { "en": "free time", "uk": "вільний час", "no": "fritid", "de": "die Freizeit", "es": "el tiempo libre", "fr": "le temps libre", "pt-BR": "o tempo livre", "lt": "laisvalaikis" }
+    },
+    {
+      "id": "khobbi",
+      "word": "хо́бби",
+      "partOfSpeech": "noun",
+      "explanation": "Оно. Не меняется. Что ты любишь делать в свободное время.",
+      "example": "Моё хо́бби — фотогра́фия.",
+      "translation": { "en": "hobby", "uk": "хобі", "no": "hobby", "de": "das Hobby", "es": "la afición, el hobby", "fr": "le passe-temps", "pt-BR": "o hobby, o passatempo", "lt": "pomėgis, hobis" }
+    },
+    {
+      "id": "film",
+      "word": "фильм",
+      "partOfSpeech": "noun",
+      "explanation": "Его смотрят в кино или дома.",
+      "example": "Э́то о́чень хоро́ший фильм.",
+      "translation": { "en": "film, movie", "uk": "фільм", "no": "film", "de": "der Film", "es": "la película", "fr": "le film", "pt-BR": "o filme", "lt": "filmas" }
+    },
+    {
+      "id": "kino",
+      "word": "кино́",
+      "partOfSpeech": "noun",
+      "explanation": "Оно. Не меняется. Место, где смотрят фильмы. Ещё: кинотеатр.",
+      "example": "Пойдём в кино́?",
+      "translation": { "en": "cinema", "uk": "кінотеатр, кіно", "no": "kino", "de": "das Kino", "es": "el cine", "fr": "le cinéma", "pt-BR": "o cinema", "lt": "kino teatras, kinas" }
+    },
+    {
+      "id": "muzyka",
+      "word": "му́зыка",
+      "partOfSpeech": "noun",
+      "explanation": "Её слушают.",
+      "example": "Каку́ю му́зыку ты лю́бишь?",
+      "translation": { "en": "music", "uk": "музика", "no": "musikk", "de": "die Musik", "es": "la música", "fr": "la musique", "pt-BR": "a música", "lt": "muzika" }
+    },
+    {
+      "id": "pesnya",
+      "word": "пе́сня",
+      "partOfSpeech": "noun",
+      "explanation": "Музыка со словами.",
+      "example": "Э́то моя́ люби́мая пе́сня.",
+      "translation": { "en": "song", "uk": "пісня", "no": "sang", "de": "das Lied", "es": "la canción", "fr": "la chanson", "pt-BR": "a canção", "lt": "daina" }
+    },
+    {
+      "id": "kontsert",
+      "word": "конце́рт",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь слушают музыку вживую.",
+      "example": "Мы идём на конце́рт в суббо́ту.",
+      "translation": { "en": "concert", "uk": "концерт", "no": "konsert", "de": "das Konzert", "es": "el concierto", "fr": "le concert", "pt-BR": "o show, o concerto", "lt": "koncertas" }
+    },
+    {
+      "id": "pet",
+      "word": "петь / спеть",
+      "partOfSpeech": "verb",
+      "explanation": "Я пою, ты поёшь.",
+      "example": "Она́ лю́бит петь.",
+      "translation": { "en": "to sing", "uk": "співати", "no": "å synge", "de": "singen", "es": "cantar", "fr": "chanter", "pt-BR": "cantar", "lt": "dainuoti" }
+    },
+    {
+      "id": "tantsevat",
+      "word": "танцева́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Двигаться под музыку. Я танцую.",
+      "example": "Ты уме́ешь танцева́ть?",
+      "translation": { "en": "to dance", "uk": "танцювати", "no": "å danse", "de": "tanzen", "es": "bailar", "fr": "danser", "pt-BR": "dançar", "lt": "šokti" }
+    },
+    {
+      "id": "igrat",
+      "word": "игра́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Играть в футбол, играть на гитаре.",
+      "example": "Де́ти игра́ют в па́рке.",
+      "translation": { "en": "to play", "uk": "грати", "no": "å spille, å leke", "de": "spielen", "es": "jugar, tocar", "fr": "jouer", "pt-BR": "jogar, tocar, brincar", "lt": "žaisti" }
+    },
+    {
+      "id": "igra",
+      "word": "игра́",
+      "partOfSpeech": "noun",
+      "explanation": "Например: футбол, шахматы.",
+      "example": "Ша́хматы — моя́ люби́мая игра́.",
+      "translation": { "en": "game", "uk": "гра", "no": "spill", "de": "das Spiel", "es": "el juego", "fr": "le jeu", "pt-BR": "o jogo", "lt": "žaidimas" }
+    },
+    {
+      "id": "futbol",
+      "word": "футбо́л",
+      "partOfSpeech": "noun",
+      "explanation": "Игра с мячом, две команды.",
+      "example": "По выходны́м он игра́ет в футбо́л.",
+      "translation": { "en": "football", "uk": "футбол", "no": "fotball", "de": "der Fußball", "es": "el fútbol", "fr": "le football", "pt-BR": "o futebol", "lt": "futbolas" }
+    },
+    {
+      "id": "sport",
+      "word": "спорт",
+      "partOfSpeech": "noun",
+      "explanation": "Например: бег, плавание, футбол.",
+      "example": "Я занима́юсь спо́ртом.",
+      "translation": { "en": "sport", "uk": "спорт", "no": "sport, idrett", "de": "der Sport", "es": "el deporte", "fr": "le sport", "pt-BR": "o esporte", "lt": "sportas" }
+    },
+    {
+      "id": "plavat",
+      "word": "пла́вать",
+      "partOfSpeech": "verb",
+      "explanation": "Двигаться в воде.",
+      "example": "Я люблю́ пла́вать в мо́ре.",
+      "translation": { "en": "to swim", "uk": "плавати", "no": "å svømme", "de": "schwimmen", "es": "nadar", "fr": "nager", "pt-BR": "nadar", "lt": "plaukti" }
+    },
+    {
+      "id": "chitat",
+      "word": "чита́ть / прочита́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Я читаю. Я прочитаю.",
+      "example": "Ве́чером я чита́ю кни́гу.",
+      "translation": { "en": "to read", "uk": "читати", "no": "å lese", "de": "lesen", "es": "leer", "fr": "lire", "pt-BR": "ler", "lt": "skaityti" }
+    },
+    {
+      "id": "otpusk",
+      "word": "о́тпуск",
+      "partOfSpeech": "noun",
+      "explanation": "Время, когда не работают и отдыхают. У школьников: каникулы.",
+      "example": "Когда́ у тебя́ о́тпуск?",
+      "translation": { "en": "holiday, vacation", "uk": "відпустка, канікули", "no": "ferie", "de": "der Urlaub, die Ferien", "es": "las vacaciones", "fr": "les vacances", "pt-BR": "as férias", "lt": "atostogos" }
+    },
+    {
+      "id": "puteshestvovat",
+      "word": "путеше́ствовать",
+      "partOfSpeech": "verb",
+      "explanation": "Ездить в другие города и страны.",
+      "example": "Мы лю́бим путеше́ствовать.",
+      "translation": { "en": "to travel", "uk": "подорожувати", "no": "å reise", "de": "reisen", "es": "viajar", "fr": "voyager", "pt-BR": "viajar", "lt": "keliauti" }
+    },
+    {
+      "id": "kafe",
+      "word": "кафе́",
+      "partOfSpeech": "noun",
+      "explanation": "Оно. Не меняется. Здесь пьют кофе и едят.",
+      "example": "Дава́й встре́тимся в кафе́.",
+      "translation": { "en": "café", "uk": "кафе", "no": "kafé", "de": "das Café", "es": "la cafetería", "fr": "le café (endroit)", "pt-BR": "a cafeteria", "lt": "kavinė" }
+    },
+    {
+      "id": "otdykhat",
+      "word": "отдыха́ть / отдохну́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Не работать, набираться сил.",
+      "example": "Ле́том мы отдыха́ем на мо́ре.",
+      "translation": { "en": "to rest, to relax, to be on holiday", "uk": "відпочивати, відпочити", "no": "å slappe av", "de": "sich entspannen", "es": "relajarse", "fr": "se détendre", "pt-BR": "relaxar", "lt": "ilsėtis, atsipalaiduoti" }
+    },
+    {
+      "id": "gulyat",
+      "word": "гуля́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Ходить без дела, для удовольствия.",
+      "example": "Мы гуля́ем в па́рке ка́ждый ве́чер.",
+      "translation": { "en": "to walk, to go for a walk", "uk": "гуляти, піти на прогулянку", "no": "å gå en tur", "de": "spazieren gehen", "es": "dar un paseo", "fr": "se promener", "pt-BR": "dar uma volta, passear", "lt": "pasivaikščioti" }
+    },
+    {
+      "id": "smotret",
+      "word": "смотре́ть / посмотре́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Смотреть фильм, телевизор. Я смотрю, ты смотришь.",
+      "example": "Мы смо́трим телеви́зор.",
+      "translation": { "en": "to watch, to look", "uk": "дивитися, подивитися", "no": "å se på", "de": "anschauen, ansehen", "es": "ver (la tele, una película)", "fr": "regarder", "pt-BR": "assistir, ver", "lt": "žiūrėti (filmą, televizorių)" }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "chto",
+      "word": "что",
+      "partOfSpeech": "pronoun",
+      "explanation": "Вопрос о вещи.",
+      "example": "Что э́то?",
+      "translation": { "en": "what", "uk": "що", "no": "hva", "de": "was", "es": "qué", "fr": "quoi, que", "pt-BR": "o que", "lt": "kas" }
+    },
+    {
+      "id": "kto",
+      "word": "кто",
+      "partOfSpeech": "pronoun",
+      "explanation": "Вопрос о человеке.",
+      "example": "Кто твой учи́тель?",
+      "translation": { "en": "who", "uk": "хто", "no": "hvem", "de": "wer", "es": "quién", "fr": "qui", "pt-BR": "quem", "lt": "kas (apie žmogų)" }
+    },
+    {
+      "id": "gde",
+      "word": "где",
+      "partOfSpeech": "adverb",
+      "explanation": "Вопрос о месте. О направлении: куда.",
+      "example": "Где ты живёшь?",
+      "translation": { "en": "where (place)", "uk": "де", "no": "hvor", "de": "wo", "es": "dónde", "fr": "où", "pt-BR": "onde", "lt": "kur" }
+    },
+    {
+      "id": "kuda",
+      "word": "куда́",
+      "partOfSpeech": "adverb",
+      "explanation": "Вопрос о направлении.",
+      "example": "Куда́ ты идёшь?",
+      "translation": { "en": "where (to)", "uk": "куди", "no": "hvor (hen)", "de": "wohin", "es": "adónde", "fr": "où (direction)", "pt-BR": "aonde, para onde", "lt": "kur (link kur)" }
+    },
+    {
+      "id": "kogda",
+      "word": "когда́",
+      "partOfSpeech": "adverb",
+      "explanation": "Вопрос о времени.",
+      "example": "Когда́ прихо́дит авто́бус?",
+      "translation": { "en": "when", "uk": "коли", "no": "når", "de": "wann, wenn", "es": "cuándo", "fr": "quand", "pt-BR": "quando", "lt": "kada" }
+    },
+    {
+      "id": "pochemu",
+      "word": "почему́",
+      "partOfSpeech": "adverb",
+      "explanation": "Вопрос о причине.",
+      "example": "Почему́ ты не спишь?",
+      "translation": { "en": "why", "uk": "чому", "no": "hvorfor", "de": "warum", "es": "por qué", "fr": "pourquoi", "pt-BR": "por que", "lt": "kodėl" }
+    },
+    {
+      "id": "kak",
+      "word": "как",
+      "partOfSpeech": "adverb",
+      "explanation": "Вопрос о способе.",
+      "example": "Как ты э́то де́лаешь?",
+      "translation": { "en": "how", "uk": "як", "no": "hvordan", "de": "wie", "es": "cómo", "fr": "comment", "pt-BR": "como", "lt": "kaip" }
+    },
+    {
+      "id": "kakoy",
+      "word": "како́й",
+      "partOfSpeech": "pronoun",
+      "explanation": "Вопрос о признаке: какой цвет, какой автобус.",
+      "example": "Како́й авто́бус идёт в центр?",
+      "translation": { "en": "which, what kind of", "uk": "який", "no": "hvilken", "de": "welcher", "es": "cuál", "fr": "quel", "pt-BR": "qual", "lt": "koks, kuris" }
+    },
+    {
+      "id": "v",
+      "word": "в",
+      "partOfSpeech": "preposition",
+      "explanation": "Где: в доме. Куда: в магазин.",
+      "example": "Я живу́ в Москве́.",
+      "translation": { "en": "in, to (into)", "uk": "в, у", "no": "i, til", "de": "in", "es": "en, a", "fr": "dans, à, en", "pt-BR": "em, para", "lt": "į, -e (viduje)" }
+    },
+    {
+      "id": "na",
+      "word": "на",
+      "partOfSpeech": "preposition",
+      "explanation": "Где: на столе. Куда: на работу.",
+      "example": "Я на рабо́те.",
+      "translation": { "en": "on, at, to", "uk": "на", "no": "på", "de": "auf, an", "es": "en, sobre", "fr": "sur, à", "pt-BR": "em, sobre", "lt": "ant, į" }
+    },
+    {
+      "id": "s",
+      "word": "с",
+      "partOfSpeech": "preposition",
+      "explanation": "Вместе с кем-то или чем-то.",
+      "example": "Я живу́ с роди́телями.",
+      "translation": { "en": "with", "uk": "з, разом з", "no": "med", "de": "mit", "es": "con", "fr": "avec", "pt-BR": "com", "lt": "su" }
+    },
+    {
+      "id": "k",
+      "word": "к",
+      "partOfSpeech": "preposition",
+      "explanation": "Куда, к кому: к врачу, к маме.",
+      "example": "Я е́ду к ба́бушке.",
+      "translation": { "en": "to (a person), towards", "uk": "до", "no": "til", "de": "zu", "es": "a (casa de), hacia", "fr": "chez, vers", "pt-BR": "para, até", "lt": "pas, prie" }
+    },
+    {
+      "id": "iz",
+      "word": "из",
+      "partOfSpeech": "preposition",
+      "explanation": "Откуда: из дома, из России.",
+      "example": "Он прие́хал из Ита́лии.",
+      "translation": { "en": "from, out of", "uk": "з, із", "no": "fra", "de": "von, aus", "es": "de, desde", "fr": "de", "pt-BR": "de", "lt": "iš, nuo" }
+    },
+    {
+      "id": "i",
+      "word": "и",
+      "partOfSpeech": "conjunction",
+      "explanation": "",
+      "example": "Ма́ма и па́па до́ма.",
+      "translation": { "en": "and", "uk": "і, та", "no": "og", "de": "und", "es": "y", "fr": "et", "pt-BR": "e", "lt": "ir" }
+    },
+    {
+      "id": "no",
+      "word": "но",
+      "partOfSpeech": "conjunction",
+      "explanation": "",
+      "example": "Кварти́ра ма́ленькая, но ую́тная.",
+      "translation": { "en": "but", "uk": "але", "no": "men", "de": "aber", "es": "pero", "fr": "mais", "pt-BR": "mas", "lt": "bet" }
+    },
+    {
+      "id": "ili",
+      "word": "и́ли",
+      "partOfSpeech": "conjunction",
+      "explanation": "",
+      "example": "Чай и́ли ко́фе?",
+      "translation": { "en": "or", "uk": "або", "no": "eller", "de": "oder", "es": "o", "fr": "ou", "pt-BR": "ou", "lt": "arba" }
+    },
+    {
+      "id": "potomu-chto",
+      "word": "потому́ что",
+      "partOfSpeech": "conjunction",
+      "explanation": "Так объясняют причину.",
+      "example": "Я не иду́ гуля́ть, потому́ что идёт дождь.",
+      "translation": { "en": "because", "uk": "тому що, бо", "no": "fordi", "de": "weil", "es": "porque", "fr": "parce que", "pt-BR": "porque", "lt": "nes, todėl kad" }
+    },
+    {
+      "id": "ne",
+      "word": "не",
+      "partOfSpeech": "adverb",
+      "explanation": "",
+      "example": "Э́то не моя́ су́мка.",
+      "translation": { "en": "not", "uk": "не", "no": "ikke", "de": "nicht", "es": "no (+ verbo)", "fr": "ne … pas", "pt-BR": "não (+ verbo)", "lt": "ne" }
+    },
+    {
+      "id": "tozhe",
+      "word": "то́же",
+      "partOfSpeech": "adverb",
+      "explanation": "Так же, как другой.",
+      "example": "Я то́же люблю́ ко́фе.",
+      "translation": { "en": "also", "uk": "теж, також", "no": "også", "de": "auch", "es": "también", "fr": "aussi", "pt-BR": "também", "lt": "taip pat, irgi" }
+    },
+    {
+      "id": "ochen",
+      "word": "о́чень",
+      "partOfSpeech": "adverb",
+      "explanation": "",
+      "example": "Мне о́чень нра́вится э́тот го́род.",
+      "translation": { "en": "very", "uk": "дуже", "no": "veldig", "de": "sehr", "es": "muy", "fr": "très", "pt-BR": "muito (+ adjetivo)", "lt": "labai" }
+    },
+    {
+      "id": "mnogo",
+      "word": "мно́го",
+      "partOfSpeech": "adverb",
+      "explanation": "Не мало.",
+      "example": "У него́ мно́го друзе́й.",
+      "translation": { "en": "a lot", "uk": "багато", "no": "mye, mange", "de": "viel", "es": "mucho", "fr": "beaucoup", "pt-BR": "muito (quantidade)", "lt": "daug" }
+    },
+    {
+      "id": "nemnogo",
+      "word": "немно́го",
+      "partOfSpeech": "adverb",
+      "explanation": "Не много.",
+      "example": "Я немно́го говорю́ по-ру́сски.",
+      "translation": { "en": "a little", "uk": "трохи", "no": "litt", "de": "ein bisschen", "es": "un poco", "fr": "un peu", "pt-BR": "um pouco", "lt": "truputį, šiek tiek" }
+    },
+    {
+      "id": "zdes",
+      "word": "здесь",
+      "partOfSpeech": "adverb",
+      "explanation": "В этом месте. Ещё: тут.",
+      "example": "Здесь мо́жно сесть?",
+      "translation": { "en": "here", "uk": "тут", "no": "her", "de": "hier", "es": "aquí", "fr": "ici", "pt-BR": "aqui", "lt": "čia" }
+    },
+    {
+      "id": "tam",
+      "word": "там",
+      "partOfSpeech": "adverb",
+      "explanation": "В том месте.",
+      "example": "Кто там?",
+      "translation": { "en": "there", "uk": "там", "no": "der", "de": "dort, da", "es": "allí, ahí", "fr": "là, là-bas", "pt-BR": "lá, ali", "lt": "ten" }
+    }
+  ]
+}
