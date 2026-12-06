@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "semya",
+      "word": "семья́",
+      "partOfSpeech": "noun",
+      "explanation": "Родители и их дети.",
+      "example": "У меня́ больша́я семья́.",
+      "translation": { "en": "family", "uk": "сім'я, родина", "no": "familie", "de": "die Familie", "es": "la familia", "fr": "la famille", "pt-BR": "a família", "lt": "šeima" }
+    },
+    {
+      "id": "mama",
+      "word": "ма́ма",
+      "partOfSpeech": "noun",
+      "explanation": "Ещё: мать.",
+      "example": "Ма́ма гото́вит у́жин.",
+      "translation": { "en": "mother, mum", "uk": "мама, мати", "no": "mamma, mor", "de": "die Mama, die Mutter", "es": "la mamá, la madre", "fr": "la maman, la mère", "pt-BR": "a mamãe, a mãe", "lt": "motina, mama" }
+    },
+    {
+      "id": "papa",
+      "word": "па́па",
+      "partOfSpeech": "noun",
+      "explanation": "Он. Ещё: отец.",
+      "example": "Па́па рабо́тает в ба́нке.",
+      "translation": { "en": "father, dad", "uk": "тато, батько", "no": "pappa, far", "de": "der Papa, der Vater", "es": "el papá, el padre", "fr": "le papa, le père", "pt-BR": "o papai, o pai", "lt": "tėvas, tėtis" }
+    },
+    {
+      "id": "roditeli",
+      "word": "роди́тели",
+      "partOfSpeech": "noun",
+      "explanation": "Мама и папа.",
+      "example": "Мои́ роди́тели живу́т в Москве́.",
+      "translation": { "en": "parents", "uk": "батьки", "no": "foreldre", "de": "die Eltern", "es": "los padres", "fr": "les parents", "pt-BR": "os pais", "lt": "tėvai" }
+    },
+    {
+      "id": "rebyonok",
+      "word": "ребёнок",
+      "partOfSpeech": "noun",
+      "explanation": "Маленький человек. Много: дети.",
+      "example": "Ребёнок спит.",
+      "translation": { "en": "child", "uk": "дитина", "no": "barn", "de": "das Kind", "es": "el niño, la niña", "fr": "l'enfant", "pt-BR": "a criança", "lt": "vaikas" }
+    },
+    {
+      "id": "syn",
+      "word": "сын",
+      "partOfSpeech": "noun",
+      "explanation": "Мальчик или мужчина для своих родителей.",
+      "example": "Мой сын хо́дит в шко́лу.",
+      "translation": { "en": "son", "uk": "син", "no": "sønn", "de": "der Sohn", "es": "el hijo", "fr": "le fils", "pt-BR": "o filho", "lt": "sūnus" }
+    },
+    {
+      "id": "doch",
+      "word": "дочь",
+      "partOfSpeech": "noun",
+      "explanation": "Она. Девочка или женщина для своих родителей. Ещё: дочка.",
+      "example": "Моя́ дочь лю́бит рисова́ть.",
+      "translation": { "en": "daughter", "uk": "донька, дочка", "no": "datter", "de": "die Tochter", "es": "la hija", "fr": "la fille (de ses parents)", "pt-BR": "a filha", "lt": "dukra" }
+    },
+    {
+      "id": "brat",
+      "word": "брат",
+      "partOfSpeech": "noun",
+      "explanation": "Мальчик или мужчина, у которого те же родители, что и у тебя.",
+      "example": "Мой брат живёт в Берли́не.",
+      "translation": { "en": "brother", "uk": "брат", "no": "bror", "de": "der Bruder", "es": "el hermano", "fr": "le frère", "pt-BR": "o irmão", "lt": "brolis" }
+    },
+    {
+      "id": "sestra",
+      "word": "сестра́",
+      "partOfSpeech": "noun",
+      "explanation": "Девочка или женщина, у которой те же родители, что и у тебя.",
+      "example": "Моя́ сестра́ — врач.",
+      "translation": { "en": "sister", "uk": "сестра", "no": "søster", "de": "die Schwester", "es": "la hermana", "fr": "la sœur", "pt-BR": "a irmã", "lt": "sesuo" }
+    },
+    {
+      "id": "babushka",
+      "word": "ба́бушка",
+      "partOfSpeech": "noun",
+      "explanation": "Мама мамы или папы.",
+      "example": "Ба́бушка печёт пироги́.",
+      "translation": { "en": "grandmother", "uk": "бабуся", "no": "bestemor", "de": "die Großmutter, die Oma", "es": "la abuela", "fr": "la grand-mère", "pt-BR": "a avó", "lt": "senelė, močiutė" }
+    },
+    {
+      "id": "dedushka",
+      "word": "де́душка",
+      "partOfSpeech": "noun",
+      "explanation": "Он. Папа мамы или папы.",
+      "example": "Де́душка чита́ет газе́ту.",
+      "translation": { "en": "grandfather", "uk": "дідусь", "no": "bestefar", "de": "der Großvater, der Opa", "es": "el abuelo", "fr": "le grand-père", "pt-BR": "o avô", "lt": "senelis" }
+    },
+    {
+      "id": "muzhchina",
+      "word": "мужчи́на",
+      "partOfSpeech": "noun",
+      "explanation": "Он. Взрослый мальчик.",
+      "example": "Кто э́тот мужчи́на?",
+      "translation": { "en": "man", "uk": "чоловік", "no": "mann", "de": "der Mann", "es": "el hombre", "fr": "l'homme", "pt-BR": "o homem", "lt": "vyras" }
+    },
+    {
+      "id": "zhenshchina",
+      "word": "же́нщина",
+      "partOfSpeech": "noun",
+      "explanation": "Взрослая девочка.",
+      "example": "Же́нщина ждёт авто́бус.",
+      "translation": { "en": "woman", "uk": "жінка", "no": "kvinne", "de": "die Frau", "es": "la mujer", "fr": "la femme", "pt-BR": "a mulher", "lt": "moteris" }
+    },
+    {
+      "id": "muzh",
+      "word": "муж",
+      "partOfSpeech": "noun",
+      "explanation": "Мужчина, с которым женщина в браке.",
+      "example": "Её муж из Испа́нии.",
+      "translation": { "en": "husband", "uk": "чоловік (у шлюбі)", "no": "ektemann", "de": "der Ehemann", "es": "el marido, el esposo", "fr": "le mari", "pt-BR": "o marido", "lt": "vyras (sutuoktinis)" }
+    },
+    {
+      "id": "zhena",
+      "word": "жена́",
+      "partOfSpeech": "noun",
+      "explanation": "Женщина, с которой мужчина в браке.",
+      "example": "Его́ жена́ рабо́тает в шко́ле.",
+      "translation": { "en": "wife", "uk": "дружина", "no": "kone", "de": "die Ehefrau", "es": "la esposa", "fr": "l'épouse", "pt-BR": "a esposa", "lt": "žmona" }
+    },
+    {
+      "id": "malchik",
+      "word": "ма́льчик",
+      "partOfSpeech": "noun",
+      "explanation": "Ребёнок, будущий мужчина.",
+      "example": "Ма́льчик игра́ет в футбо́л.",
+      "translation": { "en": "boy", "uk": "хлопчик", "no": "gutt", "de": "der Junge", "es": "el chico", "fr": "le garçon", "pt-BR": "o menino", "lt": "berniukas" }
+    },
+    {
+      "id": "devochka",
+      "word": "де́вочка",
+      "partOfSpeech": "noun",
+      "explanation": "Ребёнок, будущая женщина.",
+      "example": "Де́вочка поёт пе́сню.",
+      "translation": { "en": "girl", "uk": "дівчинка", "no": "jente", "de": "das Mädchen", "es": "la niña", "fr": "la petite fille", "pt-BR": "a menina", "lt": "mergaitė" }
+    },
+    {
+      "id": "drug",
+      "word": "друг",
+      "partOfSpeech": "noun",
+      "explanation": "Человек, которого ты любишь и хорошо знаешь. Она: подруга.",
+      "example": "Он мой лу́чший друг.",
+      "translation": { "en": "friend", "uk": "друг", "no": "venn", "de": "der Freund", "es": "el amigo", "fr": "l'ami", "pt-BR": "o amigo", "lt": "draugas" }
+    },
+    {
+      "id": "sosed",
+      "word": "сосе́д",
+      "partOfSpeech": "noun",
+      "explanation": "Человек, который живёт рядом. Она: соседка.",
+      "example": "Наш сосе́д о́чень весёлый.",
+      "translation": { "en": "neighbour, neighbor", "uk": "сусід", "no": "nabo", "de": "der Nachbar", "es": "el vecino", "fr": "le voisin", "pt-BR": "o vizinho", "lt": "kaimynas" }
+    },
+    {
+      "id": "imya",
+      "word": "и́мя",
+      "partOfSpeech": "noun",
+      "explanation": "Оно. Например: Анна, Иван.",
+      "example": "Напиши́ здесь своё и́мя.",
+      "translation": { "en": "name", "uk": "ім'я", "no": "navn", "de": "der Name", "es": "el nombre", "fr": "le nom", "pt-BR": "o nome", "lt": "vardas" }
+    },
+    {
+      "id": "skolko-tebe-let",
+      "word": "Ско́лько тебе́ лет?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают возраст. Вежливо: «Сколько вам лет?»",
+      "example": "— Ско́лько тебе́ лет? — Два́дцать.",
+      "translation": { "en": "How old are you?", "uk": "Скільки тобі років?", "no": "Hvor gammel er du?", "de": "Wie alt bist du?", "es": "¿Cuántos años tienes?", "fr": "Quel âge as-tu ?", "pt-BR": "Quantos anos você tem?", "lt": "Kiek tau metų?" }
+    }
+  ]
+}

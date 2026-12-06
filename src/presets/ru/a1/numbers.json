@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "nol",
+      "word": "ноль",
+      "partOfSpeech": "numeral",
+      "explanation": "0",
+      "example": "Сего́дня ноль гра́дусов.",
+      "translation": { "en": "zero", "uk": "нуль", "no": "null", "de": "null", "es": "cero", "fr": "zéro", "pt-BR": "zero", "lt": "nulis" }
+    },
+    {
+      "id": "odin",
+      "word": "оди́н",
+      "partOfSpeech": "numeral",
+      "explanation": "1. Ещё: одна, одно.",
+      "example": "У меня́ оди́н брат и две сестры́.",
+      "translation": { "en": "one", "uk": "один", "no": "en, ett", "de": "eins", "es": "uno", "fr": "un", "pt-BR": "um", "lt": "vienas" }
+    },
+    {
+      "id": "dva",
+      "word": "два",
+      "partOfSpeech": "numeral",
+      "explanation": "2. Ещё: две (две сестры).",
+      "example": "У нас два кота́.",
+      "translation": { "en": "two", "uk": "два", "no": "to", "de": "zwei", "es": "dos", "fr": "deux", "pt-BR": "dois", "lt": "du" }
+    },
+    {
+      "id": "tri",
+      "word": "три",
+      "partOfSpeech": "numeral",
+      "explanation": "3",
+      "example": "Я живу́ здесь уже́ три го́да.",
+      "translation": { "en": "three", "uk": "три", "no": "tre", "de": "drei", "es": "tres", "fr": "trois", "pt-BR": "três", "lt": "trys" }
+    },
+    {
+      "id": "chetyre",
+      "word": "четы́ре",
+      "partOfSpeech": "numeral",
+      "explanation": "4",
+      "example": "В кварти́ре четы́ре ко́мнаты.",
+      "translation": { "en": "four", "uk": "чотири", "no": "fire", "de": "vier", "es": "cuatro", "fr": "quatre", "pt-BR": "quatro", "lt": "keturi" }
+    },
+    {
+      "id": "pyat",
+      "word": "пять",
+      "partOfSpeech": "numeral",
+      "explanation": "5",
+      "example": "Мое́й до́чери пять лет.",
+      "translation": { "en": "five", "uk": "п'ять", "no": "fem", "de": "fünf", "es": "cinco", "fr": "cinq", "pt-BR": "cinco", "lt": "penki" }
+    },
+    {
+      "id": "shest",
+      "word": "шесть",
+      "partOfSpeech": "numeral",
+      "explanation": "6",
+      "example": "Уро́к начина́ется в шесть.",
+      "translation": { "en": "six", "uk": "шість", "no": "seks", "de": "sechs", "es": "seis", "fr": "six", "pt-BR": "seis", "lt": "šeši" }
+    },
+    {
+      "id": "sem",
+      "word": "семь",
+      "partOfSpeech": "numeral",
+      "explanation": "7",
+      "example": "В неде́ле семь дней.",
+      "translation": { "en": "seven", "uk": "сім", "no": "sju, syv", "de": "sieben", "es": "siete", "fr": "sept", "pt-BR": "sete", "lt": "septyni" }
+    },
+    {
+      "id": "vosem",
+      "word": "во́семь",
+      "partOfSpeech": "numeral",
+      "explanation": "8",
+      "example": "Я встаю́ в во́семь часо́в.",
+      "translation": { "en": "eight", "uk": "вісім", "no": "åtte", "de": "acht", "es": "ocho", "fr": "huit", "pt-BR": "oito", "lt": "aštuoni" }
+    },
+    {
+      "id": "devyat",
+      "word": "де́вять",
+      "partOfSpeech": "numeral",
+      "explanation": "9",
+      "example": "Сейча́с де́вять часо́в утра́.",
+      "translation": { "en": "nine", "uk": "дев'ять", "no": "ni", "de": "neun", "es": "nueve", "fr": "neuf", "pt-BR": "nove", "lt": "devyni" }
+    },
+    {
+      "id": "desyat",
+      "word": "де́сять",
+      "partOfSpeech": "numeral",
+      "explanation": "10",
+      "example": "У меня́ то́лько де́сять е́вро.",
+      "translation": { "en": "ten", "uk": "десять", "no": "ti", "de": "zehn", "es": "diez", "fr": "dix", "pt-BR": "dez", "lt": "dešimt" }
+    },
+    {
+      "id": "odinnadtsat",
+      "word": "оди́ннадцать",
+      "partOfSpeech": "numeral",
+      "explanation": "11",
+      "example": "Моему́ сы́ну оди́ннадцать лет.",
+      "translation": { "en": "eleven", "uk": "одинадцять", "no": "elleve", "de": "elf", "es": "once", "fr": "onze", "pt-BR": "onze", "lt": "vienuolika" }
+    },
+    {
+      "id": "dvenadtsat",
+      "word": "двена́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "12",
+      "example": "Обе́д в двена́дцать.",
+      "translation": { "en": "twelve", "uk": "дванадцять", "no": "tolv", "de": "zwölf", "es": "doce", "fr": "douze", "pt-BR": "doze", "lt": "dvylika" }
+    },
+    {
+      "id": "trinadtsat",
+      "word": "трина́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "13",
+      "example": "В на́шем до́ме трина́дцать этаже́й.",
+      "translation": { "en": "thirteen", "uk": "тринадцять", "no": "tretten", "de": "dreizehn", "es": "trece", "fr": "treize", "pt-BR": "treze", "lt": "trylika" }
+    },
+    {
+      "id": "chetyrnadtsat",
+      "word": "четы́рнадцать",
+      "partOfSpeech": "numeral",
+      "explanation": "14",
+      "example": "До о́тпуска четы́рнадцать дней.",
+      "translation": { "en": "fourteen", "uk": "чотирнадцять", "no": "fjorten", "de": "vierzehn", "es": "catorce", "fr": "quatorze", "pt-BR": "catorze, quatorze", "lt": "keturiolika" }
+    },
+    {
+      "id": "pyatnadtsat",
+      "word": "пятна́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "15",
+      "example": "Авто́бус придёт че́рез пятна́дцать мину́т.",
+      "translation": { "en": "fifteen", "uk": "п'ятнадцять", "no": "femten", "de": "fünfzehn", "es": "quince", "fr": "quinze", "pt-BR": "quinze", "lt": "penkiolika" }
+    },
+    {
+      "id": "shestnadtsat",
+      "word": "шестна́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "16",
+      "example": "Моему́ бра́ту шестна́дцать лет.",
+      "translation": { "en": "sixteen", "uk": "шістнадцять", "no": "seksten", "de": "sechzehn", "es": "dieciséis", "fr": "seize", "pt-BR": "dezesseis", "lt": "šešiolika" }
+    },
+    {
+      "id": "semnadtsat",
+      "word": "семна́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "17",
+      "example": "На у́лице семна́дцать гра́дусов.",
+      "translation": { "en": "seventeen", "uk": "сімнадцять", "no": "sytten", "de": "siebzehn", "es": "diecisiete", "fr": "dix-sept", "pt-BR": "dezessete", "lt": "septyniolika" }
+    },
+    {
+      "id": "vosemnadtsat",
+      "word": "восемна́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "18",
+      "example": "Ему́ уже́ восемна́дцать.",
+      "translation": { "en": "eighteen", "uk": "вісімнадцять", "no": "atten", "de": "achtzehn", "es": "dieciocho", "fr": "dix-huit", "pt-BR": "dezoito", "lt": "aštuoniolika" }
+    },
+    {
+      "id": "devyatnadtsat",
+      "word": "девятна́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "19",
+      "example": "В на́шей гру́ппе девятна́дцать студе́нтов.",
+      "translation": { "en": "nineteen", "uk": "дев'ятнадцять", "no": "nitten", "de": "neunzehn", "es": "diecinueve", "fr": "dix-neuf", "pt-BR": "dezenove", "lt": "devyniolika" }
+    },
+    {
+      "id": "dvadtsat",
+      "word": "два́дцать",
+      "partOfSpeech": "numeral",
+      "explanation": "20",
+      "example": "Э́то сто́ит два́дцать рубле́й.",
+      "translation": { "en": "twenty", "uk": "двадцять", "no": "tjue", "de": "zwanzig", "es": "veinte", "fr": "vingt", "pt-BR": "vinte", "lt": "dvidešimt" }
+    }
+  ]
+}

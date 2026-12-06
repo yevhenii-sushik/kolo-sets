@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "ponedelnik",
+      "word": "понеде́льник",
+      "partOfSpeech": "noun",
+      "explanation": "Первый день недели.",
+      "example": "В понеде́льник я рабо́таю.",
+      "translation": { "en": "Monday", "uk": "понеділок", "no": "mandag", "de": "der Montag", "es": "el lunes", "fr": "le lundi", "pt-BR": "a segunda-feira", "lt": "pirmadienis" }
+    },
+    {
+      "id": "vtornik",
+      "word": "вто́рник",
+      "partOfSpeech": "noun",
+      "explanation": "Второй день недели.",
+      "example": "Во вто́рник у нас уро́к.",
+      "translation": { "en": "Tuesday", "uk": "вівторок", "no": "tirsdag", "de": "der Dienstag", "es": "el martes", "fr": "le mardi", "pt-BR": "a terça-feira", "lt": "antradienis" }
+    },
+    {
+      "id": "sreda",
+      "word": "среда́",
+      "partOfSpeech": "noun",
+      "explanation": "Третий день недели.",
+      "example": "В сре́ду я иду́ в бассе́йн.",
+      "translation": { "en": "Wednesday", "uk": "середа", "no": "onsdag", "de": "der Mittwoch", "es": "el miércoles", "fr": "le mercredi", "pt-BR": "a quarta-feira", "lt": "trečiadienis" }
+    },
+    {
+      "id": "chetverg",
+      "word": "четве́рг",
+      "partOfSpeech": "noun",
+      "explanation": "Четвёртый день недели.",
+      "example": "В четве́рг мы идём в кино́.",
+      "translation": { "en": "Thursday", "uk": "четвер", "no": "torsdag", "de": "der Donnerstag", "es": "el jueves", "fr": "le jeudi", "pt-BR": "a quinta-feira", "lt": "ketvirtadienis" }
+    },
+    {
+      "id": "pyatnitsa",
+      "word": "пя́тница",
+      "partOfSpeech": "noun",
+      "explanation": "Пятый день недели, последний рабочий.",
+      "example": "В пя́тницу ве́чером мы отдыха́ем.",
+      "translation": { "en": "Friday", "uk": "п'ятниця", "no": "fredag", "de": "der Freitag", "es": "el viernes", "fr": "le vendredi", "pt-BR": "a sexta-feira", "lt": "penktadienis" }
+    },
+    {
+      "id": "subbota",
+      "word": "суббо́та",
+      "partOfSpeech": "noun",
+      "explanation": "Шестой день недели. Выходной.",
+      "example": "В суббо́ту я до́лго сплю.",
+      "translation": { "en": "Saturday", "uk": "субота", "no": "lørdag", "de": "der Samstag", "es": "el sábado", "fr": "le samedi", "pt-BR": "o sábado", "lt": "šeštadienis" }
+    },
+    {
+      "id": "voskresenye",
+      "word": "воскресе́нье",
+      "partOfSpeech": "noun",
+      "explanation": "Седьмой день недели. Выходной.",
+      "example": "В воскресе́нье мы е́здим к ба́бушке.",
+      "translation": { "en": "Sunday", "uk": "неділя", "no": "søndag", "de": "der Sonntag", "es": "el domingo", "fr": "le dimanche", "pt-BR": "o domingo", "lt": "sekmadienis" }
+    },
+    {
+      "id": "den",
+      "word": "день",
+      "partOfSpeech": "noun",
+      "explanation": "24 часа. Ещё: время, когда светло.",
+      "example": "Како́й сего́дня день?",
+      "translation": { "en": "day", "uk": "день", "no": "dag", "de": "der Tag", "es": "el día", "fr": "le jour", "pt-BR": "o dia", "lt": "diena" }
+    },
+    {
+      "id": "nedelya",
+      "word": "неде́ля",
+      "partOfSpeech": "noun",
+      "explanation": "Семь дней, с понедельника по воскресенье.",
+      "example": "Неде́ля прошла́ бы́стро.",
+      "translation": { "en": "week", "uk": "тиждень", "no": "uke", "de": "die Woche", "es": "la semana", "fr": "la semaine", "pt-BR": "a semana", "lt": "savaitė" }
+    },
+    {
+      "id": "vykhodnye",
+      "word": "выходны́е",
+      "partOfSpeech": "noun",
+      "explanation": "Суббота и воскресенье.",
+      "example": "Что ты де́лаешь в выходны́е?",
+      "translation": { "en": "weekend", "uk": "вихідні", "no": "helg", "de": "das Wochenende", "es": "el fin de semana", "fr": "le week-end", "pt-BR": "o fim de semana", "lt": "savaitgalis" }
+    },
+    {
+      "id": "chas",
+      "word": "час",
+      "partOfSpeech": "noun",
+      "explanation": "60 минут.",
+      "example": "Я жду тебя́ уже́ час.",
+      "translation": { "en": "hour", "uk": "година", "no": "time", "de": "die Stunde", "es": "la hora", "fr": "l'heure", "pt-BR": "a hora", "lt": "valanda" }
+    },
+    {
+      "id": "minuta",
+      "word": "мину́та",
+      "partOfSpeech": "noun",
+      "explanation": "60 секунд.",
+      "example": "Подожди́ мину́ту, пожа́луйста.",
+      "translation": { "en": "minute", "uk": "хвилина", "no": "minutt", "de": "die Minute", "es": "el minuto", "fr": "la minute", "pt-BR": "o minuto", "lt": "minutė" }
+    },
+    {
+      "id": "segodnya",
+      "word": "сего́дня",
+      "partOfSpeech": "adverb",
+      "explanation": "В этот день.",
+      "example": "Сего́дня хоро́шая пого́да.",
+      "translation": { "en": "today", "uk": "сьогодні", "no": "i dag", "de": "heute", "es": "hoy", "fr": "aujourd'hui", "pt-BR": "hoje", "lt": "šiandien" }
+    },
+    {
+      "id": "zavtra",
+      "word": "за́втра",
+      "partOfSpeech": "adverb",
+      "explanation": "В день после сегодня.",
+      "example": "За́втра я иду́ к врачу́.",
+      "translation": { "en": "tomorrow", "uk": "завтра", "no": "i morgen", "de": "morgen", "es": "mañana", "fr": "demain", "pt-BR": "amanhã", "lt": "rytoj" }
+    },
+    {
+      "id": "vchera",
+      "word": "вчера́",
+      "partOfSpeech": "adverb",
+      "explanation": "В день перед сегодня.",
+      "example": "Вчера́ был тру́дный день.",
+      "translation": { "en": "yesterday", "uk": "вчора", "no": "i går", "de": "gestern", "es": "ayer", "fr": "hier", "pt-BR": "ontem", "lt": "vakar" }
+    },
+    {
+      "id": "seychas",
+      "word": "сейча́с",
+      "partOfSpeech": "adverb",
+      "explanation": "В этот момент.",
+      "example": "Я сейча́с до́ма.",
+      "translation": { "en": "now", "uk": "зараз", "no": "nå", "de": "jetzt", "es": "ahora", "fr": "maintenant", "pt-BR": "agora", "lt": "dabar" }
+    },
+    {
+      "id": "utro",
+      "word": "у́тро",
+      "partOfSpeech": "noun",
+      "explanation": "Первая часть дня. Когда: утром.",
+      "example": "У́тром я пью ко́фе.",
+      "translation": { "en": "morning", "uk": "ранок", "no": "morgen", "de": "der Morgen", "es": "la mañana", "fr": "le matin", "pt-BR": "a manhã", "lt": "rytas" }
+    },
+    {
+      "id": "vecher",
+      "word": "ве́чер",
+      "partOfSpeech": "noun",
+      "explanation": "Часть дня после работы, до ночи. Когда: вечером.",
+      "example": "Ве́чером мы смо́трим фильм.",
+      "translation": { "en": "evening", "uk": "вечір", "no": "kveld", "de": "der Abend", "es": "la tarde, la noche", "fr": "le soir", "pt-BR": "a noite, o fim da tarde", "lt": "vakaras" }
+    },
+    {
+      "id": "noch",
+      "word": "ночь",
+      "partOfSpeech": "noun",
+      "explanation": "Она. Время, когда темно и мы спим. Когда: ночью.",
+      "example": "Но́чью я сплю.",
+      "translation": { "en": "night", "uk": "ніч", "no": "natt", "de": "die Nacht", "es": "la noche (cuando dormimos)", "fr": "la nuit", "pt-BR": "a noite (quando dormimos)", "lt": "naktis" }
+    },
+    {
+      "id": "kotoryy-chas",
+      "word": "Кото́рый час?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают время. Ещё: «Сколько времени?»",
+      "example": "Извини́те, кото́рый час?",
+      "translation": { "en": "What time is it?", "uk": "Котра година?", "no": "Hva er klokka?", "de": "Wie spät ist es?", "es": "¿Qué hora es?", "fr": "Quelle heure est-il ?", "pt-BR": "Que horas são?", "lt": "Kiek valandų?" }
+    }
+  ]
+}

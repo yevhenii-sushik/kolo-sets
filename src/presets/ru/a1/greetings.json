@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "privet",
+      "word": "приве́т",
+      "partOfSpeech": "interjection",
+      "explanation": "Так говорят друзьям и знакомым, когда встречаются.",
+      "example": "Приве́т! Как дела́?",
+      "translation": { "en": "hi, hello", "uk": "привіт", "no": "hei", "de": "hallo", "es": "hola", "fr": "salut", "pt-BR": "oi", "lt": "labas" }
+    },
+    {
+      "id": "zdravstvuyte",
+      "word": "здра́вствуйте",
+      "partOfSpeech": "interjection",
+      "explanation": "Вежливо: так здороваются со взрослым или незнакомым человеком.",
+      "example": "Здра́вствуйте! Меня́ зову́т А́нна.",
+      "translation": { "en": "hello (formal)", "uk": "добрий день, вітаю", "no": "god dag (høflig)", "de": "guten Tag", "es": "hola (formal), buenos días", "fr": "bonjour", "pt-BR": "olá (formal)", "lt": "sveiki" }
+    },
+    {
+      "id": "dobroe-utro",
+      "word": "до́брое у́тро",
+      "partOfSpeech": "phrase",
+      "explanation": "Так здороваются утром.",
+      "example": "До́брое у́тро! Ко́фе бу́дешь?",
+      "translation": { "en": "good morning", "uk": "доброго ранку", "no": "god morgen", "de": "guten Morgen", "es": "buenos días", "fr": "bonjour (le matin)", "pt-BR": "bom dia", "lt": "labas rytas" }
+    },
+    {
+      "id": "dobryy-den",
+      "word": "до́брый день",
+      "partOfSpeech": "phrase",
+      "explanation": "Так здороваются днём.",
+      "example": "До́брый день! Чем могу́ помо́чь?",
+      "translation": { "en": "good afternoon", "uk": "добрий день", "no": "god dag", "de": "guten Tag", "es": "buenas tardes", "fr": "bonjour (dans la journée)", "pt-BR": "boa tarde", "lt": "laba diena" }
+    },
+    {
+      "id": "dobryy-vecher",
+      "word": "до́брый ве́чер",
+      "partOfSpeech": "phrase",
+      "explanation": "Так здороваются вечером.",
+      "example": "До́брый ве́чер! Проходи́те, пожа́луйста.",
+      "translation": { "en": "good evening", "uk": "добрий вечір", "no": "god kveld", "de": "guten Abend", "es": "buenas noches (al saludar)", "fr": "bonsoir", "pt-BR": "boa noite (ao chegar)", "lt": "labas vakaras" }
+    },
+    {
+      "id": "spokoynoy-nochi",
+      "word": "споко́йной но́чи",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят перед сном.",
+      "example": "Споко́йной но́чи! До за́втра.",
+      "translation": { "en": "good night", "uk": "на добраніч", "no": "god natt", "de": "gute Nacht", "es": "buenas noches (antes de dormir)", "fr": "bonne nuit", "pt-BR": "boa noite (antes de dormir)", "lt": "labanakt" }
+    },
+    {
+      "id": "do-svidaniya",
+      "word": "до свида́ния",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят, когда уходят. Можно сказать всем.",
+      "example": "До свида́ния! Хоро́шего дня.",
+      "translation": { "en": "goodbye", "uk": "до побачення", "no": "ha det bra", "de": "auf Wiedersehen", "es": "adiós", "fr": "au revoir", "pt-BR": "até logo", "lt": "viso gero" }
+    },
+    {
+      "id": "poka",
+      "word": "пока́",
+      "partOfSpeech": "interjection",
+      "explanation": "Так говорят друзьям, когда уходят.",
+      "example": "Пока́! Уви́димся в понеде́льник.",
+      "translation": { "en": "bye", "uk": "бувай, па-па", "no": "ha det", "de": "tschüss", "es": "chao, hasta luego", "fr": "salut, à plus", "pt-BR": "tchau", "lt": "iki" }
+    },
+    {
+      "id": "spasibo",
+      "word": "спаси́бо",
+      "partOfSpeech": "interjection",
+      "explanation": "Так говорят, когда нам помогли или что-то дали.",
+      "example": "Спаси́бо за ко́фе!",
+      "translation": { "en": "thank you, thanks", "uk": "дякую", "no": "takk", "de": "danke", "es": "gracias", "fr": "merci", "pt-BR": "obrigado, obrigada", "lt": "ačiū" }
+    },
+    {
+      "id": "pozhaluysta",
+      "word": "пожа́луйста",
+      "partOfSpeech": "interjection",
+      "explanation": "Так говорят, когда о чём-то просят. И в ответ на «спасибо».",
+      "example": "Чай, пожа́луйста.",
+      "translation": { "en": "please, you're welcome", "uk": "будь ласка", "no": "vær så snill, vær så god", "de": "bitte", "es": "por favor, de nada", "fr": "s'il te plaît, de rien", "pt-BR": "por favor, de nada", "lt": "prašau, prašom" }
+    },
+    {
+      "id": "izvinite",
+      "word": "извини́те",
+      "partOfSpeech": "interjection",
+      "explanation": "Так говорят, когда хотят спросить незнакомого человека или сделали что-то не так. Другу: «извини».",
+      "example": "Извини́те, где метро́?",
+      "translation": { "en": "excuse me, sorry", "uk": "перепрошую, вибачте", "no": "unnskyld", "de": "Entschuldigung", "es": "perdone, disculpe", "fr": "excusez-moi, pardon", "pt-BR": "com licença, desculpe", "lt": "atsiprašau" }
+    },
+    {
+      "id": "da",
+      "word": "да",
+      "partOfSpeech": "interjection",
+      "explanation": "",
+      "example": "— Э́то твой телефо́н? — Да, мой.",
+      "translation": { "en": "yes", "uk": "так", "no": "ja", "de": "ja", "es": "sí", "fr": "oui", "pt-BR": "sim", "lt": "taip" }
+    },
+    {
+      "id": "net",
+      "word": "нет",
+      "partOfSpeech": "interjection",
+      "explanation": "",
+      "example": "Нет, спаси́бо.",
+      "translation": { "en": "no", "uk": "ні", "no": "nei", "de": "nein", "es": "no", "fr": "non", "pt-BR": "não", "lt": "ne" }
+    },
+    {
+      "id": "kak-tebya-zovut",
+      "word": "Как тебя́ зову́т?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают имя. Вежливо: «Как вас зовут?»",
+      "example": "Приве́т! Как тебя́ зову́т?",
+      "translation": { "en": "What's your name?", "uk": "Як тебе звати?", "no": "Hva heter du?", "de": "Wie heißt du?", "es": "¿Cómo te llamas?", "fr": "Comment tu t'appelles ?", "pt-BR": "Como você se chama?", "lt": "Kuo tu vardu?" }
+    },
+    {
+      "id": "menya-zovut",
+      "word": "Меня́ зову́т …",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят своё имя.",
+      "example": "Меня́ зову́т Ива́н. А тебя́?",
+      "translation": { "en": "My name is …", "uk": "Мене звати …", "no": "Jeg heter …", "de": "Ich heiße …", "es": "Me llamo …", "fr": "Je m'appelle …", "pt-BR": "Meu nome é …", "lt": "Mano vardas …" }
+    },
+    {
+      "id": "otkuda-ty",
+      "word": "Отку́да ты?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают, из какой страны или города человек. Вежливо: «Откуда вы?»",
+      "example": "Отку́да ты? Из Ита́лии?",
+      "translation": { "en": "Where are you from?", "uk": "Звідки ти?", "no": "Hvor kommer du fra?", "de": "Woher kommst du?", "es": "¿De dónde eres?", "fr": "Tu viens d'où ?", "pt-BR": "De onde você é?", "lt": "Iš kur tu?" }
+    },
+    {
+      "id": "ya-iz",
+      "word": "Я из …",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят, из какой ты страны или города.",
+      "example": "Я из Норве́гии. А ты?",
+      "translation": { "en": "I'm from …", "uk": "Я з …", "no": "Jeg kommer fra …", "de": "Ich komme aus …", "es": "Soy de …", "fr": "Je viens de …", "pt-BR": "Eu sou de …", "lt": "Aš iš …" }
+    },
+    {
+      "id": "kak-dela",
+      "word": "Как дела́?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают, как у человека жизнь.",
+      "example": "Приве́т, Са́ша! Как дела́?",
+      "translation": { "en": "How are you?", "uk": "Як справи?", "no": "Hvordan går det?", "de": "Wie geht's?", "es": "¿Qué tal?, ¿Cómo estás?", "fr": "Ça va ?, Comment ça va ?", "pt-BR": "Como vai?, Tudo bem?", "lt": "Kaip sekasi?" }
+    },
+    {
+      "id": "vsyo-khorosho",
+      "word": "Всё хорошо́.",
+      "partOfSpeech": "phrase",
+      "explanation": "Короткий ответ на «Как дела?».",
+      "example": "— Как дела́? — Всё хорошо́, спаси́бо.",
+      "translation": { "en": "I'm fine.", "uk": "Усе добре.", "no": "Bare bra.", "de": "Alles gut.", "es": "Todo bien.", "fr": "Ça va bien.", "pt-BR": "Tudo bem.", "lt": "Viskas gerai." }
+    },
+    {
+      "id": "priyatno-poznakomitsya",
+      "word": "Прия́тно познако́миться!",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят, когда знакомятся с новым человеком.",
+      "example": "Я Ли́за. Прия́тно познако́миться!",
+      "translation": { "en": "Nice to meet you!", "uk": "Приємно познайомитися!", "no": "Hyggelig å treffe deg!", "de": "Freut mich!", "es": "¡Mucho gusto!", "fr": "Enchanté !", "pt-BR": "Muito prazer!", "lt": "Malonu susipažinti!" }
+    },
+    {
+      "id": "dobro-pozhalovat",
+      "word": "добро́ пожа́ловать",
+      "partOfSpeech": "phrase",
+      "explanation": "Так встречают гостя.",
+      "example": "Добро́ пожа́ловать к нам домо́й!",
+      "translation": { "en": "welcome", "uk": "ласкаво просимо", "no": "velkommen", "de": "willkommen", "es": "bienvenido, bienvenida", "fr": "bienvenue", "pt-BR": "bem-vindo, bem-vinda", "lt": "sveiki atvykę" }
+    },
+    {
+      "id": "vy-govorite-po-angliyski",
+      "word": "Вы говори́те по-англи́йски?",
+      "partOfSpeech": "phrase",
+      "explanation": "Вежливый вопрос незнакомому человеку. Другу: «Ты говоришь по-английски?»",
+      "example": "Извини́те, вы говори́те по-англи́йски?",
+      "translation": { "en": "Do you speak English?", "uk": "Ви говорите англійською?", "no": "Snakker du engelsk?", "de": "Sprechen Sie Englisch?", "es": "¿Habla usted inglés?", "fr": "Vous parlez anglais ?", "pt-BR": "Você fala inglês?", "lt": "Ar kalbate angliškai?" }
+    },
+    {
+      "id": "ya-ne-ponimayu",
+      "word": "Я не понима́ю.",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят, когда не ясно, что сказал человек.",
+      "example": "Извини́те, я не понима́ю. Повтори́те, пожа́луйста.",
+      "translation": { "en": "I don't understand.", "uk": "Я не розумію.", "no": "Jeg forstår ikke.", "de": "Ich verstehe nicht.", "es": "No entiendo.", "fr": "Je ne comprends pas.", "pt-BR": "Eu não entendo.", "lt": "Aš nesuprantu." }
+    }
+  ]
+}
