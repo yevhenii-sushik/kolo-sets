@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "gorod",
+      "word": "го́род",
+      "partOfSpeech": "noun",
+      "explanation": "Много домов, улиц и людей.",
+      "example": "Москва́ — большо́й го́род.",
+      "translation": { "en": "city", "uk": "місто", "no": "by", "de": "die Stadt", "es": "la ciudad", "fr": "la ville", "pt-BR": "a cidade", "lt": "miestas" }
+    },
+    {
+      "id": "tsentr",
+      "word": "центр",
+      "partOfSpeech": "noun",
+      "explanation": "Середина города.",
+      "example": "Мы живём в це́нтре.",
+      "translation": { "en": "centre, city centre", "uk": "центр (міста)", "no": "sentrum", "de": "die Innenstadt, das Zentrum", "es": "el centro", "fr": "le centre-ville", "pt-BR": "o centro", "lt": "miesto centras" }
+    },
+    {
+      "id": "ulitsa",
+      "word": "у́лица",
+      "partOfSpeech": "noun",
+      "explanation": "Дорога в городе, где стоят дома.",
+      "example": "На како́й у́лице ты живёшь?",
+      "translation": { "en": "street", "uk": "вулиця", "no": "gate", "de": "die Straße", "es": "la calle", "fr": "la rue", "pt-BR": "a rua", "lt": "gatvė" }
+    },
+    {
+      "id": "avtobus",
+      "word": "авто́бус",
+      "partOfSpeech": "noun",
+      "explanation": "Большая машина для многих людей.",
+      "example": "Я е́ду на рабо́ту на авто́бусе.",
+      "translation": { "en": "bus", "uk": "автобус", "no": "buss", "de": "der Bus", "es": "el autobús", "fr": "le bus", "pt-BR": "o ônibus", "lt": "autobusas" }
+    },
+    {
+      "id": "poezd",
+      "word": "по́езд",
+      "partOfSpeech": "noun",
+      "explanation": "Он едет по рельсам из города в город.",
+      "example": "По́езд прихо́дит в пять.",
+      "translation": { "en": "train", "uk": "поїзд, потяг", "no": "tog", "de": "der Zug", "es": "el tren", "fr": "le train", "pt-BR": "o trem", "lt": "traukinys" }
+    },
+    {
+      "id": "metro",
+      "word": "метро́",
+      "partOfSpeech": "noun",
+      "explanation": "Оно. Поезд под землёй. Не меняется: в метро, на метро.",
+      "example": "В метро́ мно́го люде́й.",
+      "translation": { "en": "underground, subway", "uk": "метро", "no": "T-bane", "de": "die U-Bahn", "es": "el metro", "fr": "le métro", "pt-BR": "o metrô", "lt": "metro" }
+    },
+    {
+      "id": "mashina",
+      "word": "маши́на",
+      "partOfSpeech": "noun",
+      "explanation": "Ещё: автомобиль.",
+      "example": "У нас но́вая маши́на.",
+      "translation": { "en": "car", "uk": "машина, автомобіль", "no": "bil", "de": "das Auto", "es": "el coche", "fr": "la voiture", "pt-BR": "o carro", "lt": "automobilis, mašina" }
+    },
+    {
+      "id": "velosiped",
+      "word": "велосипе́д",
+      "partOfSpeech": "noun",
+      "explanation": "У него два колеса.",
+      "example": "Я е́зжу на рабо́ту на велосипе́де.",
+      "translation": { "en": "bicycle, bike", "uk": "велосипед", "no": "sykkel", "de": "das Fahrrad", "es": "la bicicleta", "fr": "le vélo", "pt-BR": "a bicicleta", "lt": "dviratis" }
+    },
+    {
+      "id": "vokzal",
+      "word": "вокза́л",
+      "partOfSpeech": "noun",
+      "explanation": "Отсюда уходят поезда.",
+      "example": "Как дое́хать до вокза́ла?",
+      "translation": { "en": "railway station", "uk": "вокзал", "no": "jernbanestasjon", "de": "der Bahnhof", "es": "la estación de tren", "fr": "la gare", "pt-BR": "a estação de trem", "lt": "geležinkelio stotis" }
+    },
+    {
+      "id": "samolyot",
+      "word": "самолёт",
+      "partOfSpeech": "noun",
+      "explanation": "На нём летают.",
+      "example": "Самолёт прилета́ет в во́семь.",
+      "translation": { "en": "plane", "uk": "літак", "no": "fly", "de": "das Flugzeug", "es": "el avión", "fr": "l'avion", "pt-BR": "o avião", "lt": "lėktuvas" }
+    },
+    {
+      "id": "aeroport",
+      "word": "аэропо́рт",
+      "partOfSpeech": "noun",
+      "explanation": "Отсюда летают самолёты.",
+      "example": "Аэропо́рт далеко́ от го́рода.",
+      "translation": { "en": "airport", "uk": "аеропорт", "no": "flyplass", "de": "der Flughafen", "es": "el aeropuerto", "fr": "l'aéroport", "pt-BR": "o aeroporto", "lt": "oro uostas" }
+    },
+    {
+      "id": "bilet",
+      "word": "биле́т",
+      "partOfSpeech": "noun",
+      "explanation": "Его покупают для поезда, автобуса или кино.",
+      "example": "Где мо́жно купи́ть биле́т?",
+      "translation": { "en": "ticket", "uk": "квиток", "no": "billett", "de": "die Fahrkarte, das Ticket", "es": "el billete, el boleto", "fr": "le billet", "pt-BR": "a passagem, o bilhete", "lt": "bilietas" }
+    },
+    {
+      "id": "karta",
+      "word": "ка́рта",
+      "partOfSpeech": "noun",
+      "explanation": "Рисунок города или страны.",
+      "example": "Посмотри́ на ка́рте.",
+      "translation": { "en": "map", "uk": "мапа", "no": "kart", "de": "der Stadtplan, die Landkarte", "es": "el mapa", "fr": "le plan, la carte (géographique)", "pt-BR": "o mapa", "lt": "žemėlapis" }
+    },
+    {
+      "id": "gostinitsa",
+      "word": "гости́ница",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь живут в поездке. Ещё: отель.",
+      "example": "Мы живём в гости́нице в це́нтре.",
+      "translation": { "en": "hotel", "uk": "готель", "no": "hotell", "de": "das Hotel", "es": "el hotel", "fr": "l'hôtel", "pt-BR": "o hotel", "lt": "viešbutis" }
+    },
+    {
+      "id": "park",
+      "word": "парк",
+      "partOfSpeech": "noun",
+      "explanation": "Место в городе с деревьями и травой.",
+      "example": "Пойдём гуля́ть в парк.",
+      "translation": { "en": "park", "uk": "парк", "no": "park", "de": "der Park", "es": "el parque", "fr": "le parc", "pt-BR": "o parque", "lt": "parkas" }
+    },
+    {
+      "id": "restoran",
+      "word": "рестора́н",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь едят и платят за еду.",
+      "example": "Ве́чером мы идём в рестора́н.",
+      "translation": { "en": "restaurant", "uk": "ресторан", "no": "restaurant", "de": "das Restaurant", "es": "el restaurante", "fr": "le restaurant", "pt-BR": "o restaurante", "lt": "restoranas" }
+    },
+    {
+      "id": "ostanovka",
+      "word": "остано́вка",
+      "partOfSpeech": "noun",
+      "explanation": "Место, где ждут автобус или трамвай.",
+      "example": "Где остано́вка авто́буса?",
+      "translation": { "en": "stop, bus stop", "uk": "автобусна зупинка", "no": "bussholdeplass", "de": "die Bushaltestelle", "es": "la parada de autobús", "fr": "l'arrêt de bus", "pt-BR": "o ponto de ônibus", "lt": "autobusų stotelė" }
+    },
+    {
+      "id": "ekhat",
+      "word": "е́хать / пое́хать",
+      "partOfSpeech": "verb",
+      "explanation": "На машине, автобусе, поезде. Я еду, ты едешь.",
+      "example": "Мы хоти́м пое́хать на мо́ре.",
+      "translation": { "en": "to go (by transport), to drive", "uk": "їхати, поїхати", "no": "å kjøre, å reise", "de": "fahren", "es": "ir (en transporte)", "fr": "aller (en transport)", "pt-BR": "ir (de carro, de ônibus)", "lt": "važiuoti" }
+    },
+    {
+      "id": "gde",
+      "word": "Где …?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают, в каком месте что-то.",
+      "example": "Извини́те, где вокза́л?",
+      "translation": { "en": "Where is …?", "uk": "Де …?", "no": "Hvor er …?", "de": "Wo ist …?", "es": "¿Dónde está …?", "fr": "Où est … ?", "pt-BR": "Onde fica …?", "lt": "Kur yra …?" }
+    },
+    {
+      "id": "nalevo",
+      "word": "нале́во",
+      "partOfSpeech": "adverb",
+      "explanation": "В сторону левой руки.",
+      "example": "Пото́м поверни́те нале́во.",
+      "translation": { "en": "to the left, left", "uk": "ліворуч, наліво", "no": "til venstre", "de": "links", "es": "a la izquierda", "fr": "à gauche", "pt-BR": "à esquerda", "lt": "į kairę" }
+    },
+    {
+      "id": "napravo",
+      "word": "напра́во",
+      "partOfSpeech": "adverb",
+      "explanation": "В сторону правой руки.",
+      "example": "Апте́ка напра́во.",
+      "translation": { "en": "to the right, right", "uk": "праворуч, направо", "no": "til høyre", "de": "rechts", "es": "a la derecha", "fr": "à droite", "pt-BR": "à direita", "lt": "į dešinę" }
+    },
+    {
+      "id": "pryamo",
+      "word": "пря́мо",
+      "partOfSpeech": "adverb",
+      "explanation": "Не налево и не направо.",
+      "example": "Иди́те пря́мо две мину́ты.",
+      "translation": { "en": "straight on, straight ahead", "uk": "прямо", "no": "rett fram", "de": "geradeaus", "es": "todo recto", "fr": "tout droit", "pt-BR": "em frente, reto", "lt": "tiesiai" }
+    }
+  ]
+}

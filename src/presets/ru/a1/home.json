@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "dom",
+      "word": "дом",
+      "partOfSpeech": "noun",
+      "explanation": "Здание, где живут люди.",
+      "example": "Наш дом о́чень ста́рый.",
+      "translation": { "en": "house", "uk": "будинок", "no": "hus", "de": "das Haus", "es": "la casa", "fr": "la maison", "pt-BR": "a casa", "lt": "namas" }
+    },
+    {
+      "id": "kvartira",
+      "word": "кварти́ра",
+      "partOfSpeech": "noun",
+      "explanation": "Где мы живём: несколько комнат в большом доме.",
+      "example": "У нас ма́ленькая кварти́ра.",
+      "translation": { "en": "flat, apartment", "uk": "квартира", "no": "leilighet", "de": "die Wohnung", "es": "el apartamento, el piso", "fr": "l'appartement", "pt-BR": "o apartamento", "lt": "butas" }
+    },
+    {
+      "id": "komnata",
+      "word": "ко́мната",
+      "partOfSpeech": "noun",
+      "explanation": "Часть квартиры или дома.",
+      "example": "В кварти́ре три ко́мнаты.",
+      "translation": { "en": "room", "uk": "кімната", "no": "rom", "de": "das Zimmer", "es": "la habitación", "fr": "la pièce", "pt-BR": "o cômodo", "lt": "kambarys" }
+    },
+    {
+      "id": "kukhnya",
+      "word": "ку́хня",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь готовят еду.",
+      "example": "Ма́ма на ку́хне.",
+      "translation": { "en": "kitchen", "uk": "кухня", "no": "kjøkken", "de": "die Küche", "es": "la cocina", "fr": "la cuisine", "pt-BR": "a cozinha", "lt": "virtuvė" }
+    },
+    {
+      "id": "vannaya",
+      "word": "ва́нная",
+      "partOfSpeech": "noun",
+      "explanation": "Комната, где душ или ванна.",
+      "example": "Ва́нная сле́ва.",
+      "translation": { "en": "bathroom", "uk": "ванна кімната", "no": "bad", "de": "das Badezimmer, das Bad", "es": "el baño", "fr": "la salle de bains", "pt-BR": "o banheiro", "lt": "vonios kambarys" }
+    },
+    {
+      "id": "gostinaya",
+      "word": "гости́ная",
+      "partOfSpeech": "noun",
+      "explanation": "Большая комната, где отдыхают и встречают гостей.",
+      "example": "Ве́чером мы сиди́м в гости́ной.",
+      "translation": { "en": "living room", "uk": "вітальня", "no": "stue", "de": "das Wohnzimmer", "es": "el salón, la sala de estar", "fr": "le salon", "pt-BR": "a sala de estar", "lt": "svetainė" }
+    },
+    {
+      "id": "spalnya",
+      "word": "спа́льня",
+      "partOfSpeech": "noun",
+      "explanation": "Комната, где спят.",
+      "example": "Спа́льня — са́мая ти́хая ко́мната.",
+      "translation": { "en": "bedroom", "uk": "спальня", "no": "soverom", "de": "das Schlafzimmer", "es": "el dormitorio", "fr": "la chambre", "pt-BR": "o quarto", "lt": "miegamasis" }
+    },
+    {
+      "id": "dver",
+      "word": "дверь",
+      "partOfSpeech": "noun",
+      "explanation": "Она. Через неё входят в комнату или в дом.",
+      "example": "Закро́й, пожа́луйста, дверь.",
+      "translation": { "en": "door", "uk": "двері", "no": "dør", "de": "die Tür", "es": "la puerta", "fr": "la porte", "pt-BR": "a porta", "lt": "durys" }
+    },
+    {
+      "id": "okno",
+      "word": "окно́",
+      "partOfSpeech": "noun",
+      "explanation": "Через него видно улицу.",
+      "example": "Откро́й окно́, здесь жа́рко.",
+      "translation": { "en": "window", "uk": "вікно", "no": "vindu", "de": "das Fenster", "es": "la ventana", "fr": "la fenêtre", "pt-BR": "a janela", "lt": "langas" }
+    },
+    {
+      "id": "stol",
+      "word": "стол",
+      "partOfSpeech": "noun",
+      "explanation": "За ним едят и работают.",
+      "example": "Кни́ги на столе́.",
+      "translation": { "en": "table", "uk": "стіл", "no": "bord", "de": "der Tisch", "es": "la mesa", "fr": "la table", "pt-BR": "a mesa", "lt": "stalas" }
+    },
+    {
+      "id": "stul",
+      "word": "стул",
+      "partOfSpeech": "noun",
+      "explanation": "На нём сидят.",
+      "example": "Сади́сь на стул.",
+      "translation": { "en": "chair", "uk": "стілець", "no": "stol", "de": "der Stuhl", "es": "la silla", "fr": "la chaise", "pt-BR": "a cadeira", "lt": "kėdė" }
+    },
+    {
+      "id": "krovat",
+      "word": "крова́ть",
+      "partOfSpeech": "noun",
+      "explanation": "Она. На ней спят.",
+      "example": "Крова́ть о́чень удо́бная.",
+      "translation": { "en": "bed", "uk": "ліжко", "no": "seng", "de": "das Bett", "es": "la cama", "fr": "le lit", "pt-BR": "a cama", "lt": "lova" }
+    },
+    {
+      "id": "divan",
+      "word": "дива́н",
+      "partOfSpeech": "noun",
+      "explanation": "Мягкое место, где сидят двое или трое.",
+      "example": "Кот спит на дива́не.",
+      "translation": { "en": "sofa", "uk": "диван", "no": "sofa", "de": "das Sofa", "es": "el sofá", "fr": "le canapé", "pt-BR": "o sofá", "lt": "sofa" }
+    },
+    {
+      "id": "kholodilnik",
+      "word": "холоди́льник",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь еда остаётся холодной.",
+      "example": "Положи́ сыр в холоди́льник.",
+      "translation": { "en": "fridge", "uk": "холодильник", "no": "kjøleskap", "de": "der Kühlschrank", "es": "la nevera", "fr": "le frigo", "pt-BR": "a geladeira", "lt": "šaldytuvas" }
+    },
+    {
+      "id": "lampa",
+      "word": "ла́мпа",
+      "partOfSpeech": "noun",
+      "explanation": "Она даёт свет.",
+      "example": "Включи́ ла́мпу, пожа́луйста.",
+      "translation": { "en": "lamp", "uk": "лампа", "no": "lampe", "de": "die Lampe", "es": "la lámpara", "fr": "la lampe", "pt-BR": "a luminária", "lt": "lempa" }
+    },
+    {
+      "id": "klyuch",
+      "word": "ключ",
+      "partOfSpeech": "noun",
+      "explanation": "Им открывают дверь.",
+      "example": "Я не могу́ найти́ ключ.",
+      "translation": { "en": "key", "uk": "ключ", "no": "nøkkel", "de": "der Schlüssel", "es": "la llave", "fr": "la clé", "pt-BR": "a chave", "lt": "raktas" }
+    },
+    {
+      "id": "dush",
+      "word": "душ",
+      "partOfSpeech": "noun",
+      "explanation": "Вода сверху: под ней моются.",
+      "example": "Я принима́ю душ ка́ждое у́тро.",
+      "translation": { "en": "shower", "uk": "душ", "no": "dusj", "de": "die Dusche", "es": "la ducha", "fr": "la douche", "pt-BR": "o chuveiro", "lt": "dušas" }
+    },
+    {
+      "id": "sad",
+      "word": "сад",
+      "partOfSpeech": "noun",
+      "explanation": "Деревья и цветы рядом с домом.",
+      "example": "За до́мом есть ма́ленький сад.",
+      "translation": { "en": "garden", "uk": "сад", "no": "hage", "de": "der Garten", "es": "el jardín", "fr": "le jardin", "pt-BR": "o jardim", "lt": "sodas" }
+    },
+    {
+      "id": "etazh",
+      "word": "эта́ж",
+      "partOfSpeech": "noun",
+      "explanation": "Уровень в доме: первый, второй…",
+      "example": "Я живу́ на тре́тьем этаже́.",
+      "translation": { "en": "floor, storey", "uk": "поверх", "no": "etasje", "de": "die Etage, der Stock", "es": "la planta, el piso", "fr": "l'étage", "pt-BR": "o andar", "lt": "aukštas" }
+    },
+    {
+      "id": "zhit",
+      "word": "жить",
+      "partOfSpeech": "verb",
+      "explanation": "Я живу, ты живёшь.",
+      "example": "Где ты хо́чешь жить?",
+      "translation": { "en": "to live", "uk": "жити", "no": "å bo", "de": "wohnen", "es": "vivir", "fr": "habiter", "pt-BR": "morar", "lt": "gyventi" }
+    },
+    {
+      "id": "doma",
+      "word": "до́ма",
+      "partOfSpeech": "adverb",
+      "explanation": "Не на работе, не на улице. Куда: домой.",
+      "example": "Я сего́дня весь день до́ма.",
+      "translation": { "en": "at home", "uk": "вдома", "no": "hjemme", "de": "zu Hause", "es": "en casa", "fr": "chez moi, à la maison", "pt-BR": "em casa", "lt": "namie" }
+    }
+  ]
+}

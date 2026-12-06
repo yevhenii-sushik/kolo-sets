@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "magazin",
+      "word": "магази́н",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь покупают вещи и еду.",
+      "example": "Где здесь магази́н?",
+      "translation": { "en": "shop, store", "uk": "магазин", "no": "butikk", "de": "das Geschäft, der Laden", "es": "la tienda", "fr": "le magasin", "pt-BR": "a loja", "lt": "parduotuvė" }
+    },
+    {
+      "id": "supermarket",
+      "word": "суперма́ркет",
+      "partOfSpeech": "noun",
+      "explanation": "Большой магазин с едой.",
+      "example": "Я покупа́ю проду́кты в суперма́ркете.",
+      "translation": { "en": "supermarket", "uk": "супермаркет", "no": "matbutikk, supermarked", "de": "der Supermarkt", "es": "el supermercado", "fr": "le supermarché", "pt-BR": "o supermercado", "lt": "prekybos centras" }
+    },
+    {
+      "id": "dengi",
+      "word": "де́ньги",
+      "partOfSpeech": "noun",
+      "explanation": "Ими платят.",
+      "example": "Где мои́ де́ньги?",
+      "translation": { "en": "money", "uk": "гроші", "no": "penger", "de": "das Geld", "es": "el dinero", "fr": "l'argent", "pt-BR": "o dinheiro", "lt": "pinigai" }
+    },
+    {
+      "id": "nalichnye",
+      "word": "нали́чные",
+      "partOfSpeech": "noun",
+      "explanation": "Деньги не на карте, а в руке.",
+      "example": "Мо́жно заплати́ть нали́чными?",
+      "translation": { "en": "cash", "uk": "готівка", "no": "kontanter", "de": "das Bargeld", "es": "el efectivo", "fr": "les espèces, le liquide", "pt-BR": "o dinheiro vivo", "lt": "grynieji pinigai" }
+    },
+    {
+      "id": "tsena",
+      "word": "цена́",
+      "partOfSpeech": "noun",
+      "explanation": "Сколько стоит вещь.",
+      "example": "Цена́ хоро́шая.",
+      "translation": { "en": "price", "uk": "ціна", "no": "pris", "de": "der Preis", "es": "el precio", "fr": "le prix", "pt-BR": "o preço", "lt": "kaina" }
+    },
+    {
+      "id": "skidka",
+      "word": "ски́дка",
+      "partOfSpeech": "noun",
+      "explanation": "Вещь сейчас стоит меньше, чем обычно.",
+      "example": "Сего́дня на о́вощи ски́дка.",
+      "translation": { "en": "discount", "uk": "знижка", "no": "rabatt", "de": "der Rabatt", "es": "el descuento", "fr": "la réduction", "pt-BR": "o desconto", "lt": "nuolaida" }
+    },
+    {
+      "id": "dorogoy",
+      "word": "дорого́й",
+      "partOfSpeech": "adjective",
+      "explanation": "Стоит много денег.",
+      "example": "Э́тот телефо́н о́чень дорого́й.",
+      "translation": { "en": "expensive", "uk": "дорогий", "no": "dyr", "de": "teuer", "es": "caro", "fr": "cher", "pt-BR": "caro", "lt": "brangus" }
+    },
+    {
+      "id": "deshyovyy",
+      "word": "дешёвый",
+      "partOfSpeech": "adjective",
+      "explanation": "Стоит мало денег.",
+      "example": "Здесь дешёвый ко́фе.",
+      "translation": { "en": "cheap", "uk": "дешевий", "no": "billig", "de": "billig", "es": "barato", "fr": "bon marché, pas cher", "pt-BR": "barato", "lt": "pigus" }
+    },
+    {
+      "id": "pokupat",
+      "word": "покупа́ть / купи́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Я покупаю. Я куплю.",
+      "example": "Что ты хо́чешь купи́ть?",
+      "translation": { "en": "to buy", "uk": "купувати, купити", "no": "å kjøpe", "de": "kaufen", "es": "comprar", "fr": "acheter", "pt-BR": "comprar", "lt": "pirkti, nupirkti" }
+    },
+    {
+      "id": "platit",
+      "word": "плати́ть / заплати́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Давать деньги за вещь. Я плачу, ты платишь.",
+      "example": "Где мо́жно заплати́ть?",
+      "translation": { "en": "to pay", "uk": "платити", "no": "å betale", "de": "bezahlen", "es": "pagar", "fr": "payer", "pt-BR": "pagar", "lt": "mokėti" }
+    },
+    {
+      "id": "stoit",
+      "word": "сто́ить",
+      "partOfSpeech": "verb",
+      "explanation": "Иметь цену. Он стоит, они стоят.",
+      "example": "Ско́лько сто́ит хлеб?",
+      "translation": { "en": "to cost", "uk": "коштувати", "no": "å koste", "de": "kosten", "es": "costar", "fr": "coûter", "pt-BR": "custar", "lt": "kainuoti" }
+    },
+    {
+      "id": "skolko-eto-stoit",
+      "word": "Ско́лько э́то сто́ит?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают цену.",
+      "example": "Извини́те, ско́лько э́то сто́ит?",
+      "translation": { "en": "How much is it?", "uk": "Скільки це коштує?", "no": "Hvor mye koster det?", "de": "Wie viel kostet das?", "es": "¿Cuánto cuesta?", "fr": "Combien ça coûte ?", "pt-BR": "Quanto custa?", "lt": "Kiek tai kainuoja?" }
+    },
+    {
+      "id": "kartochka",
+      "word": "ка́рточка",
+      "partOfSpeech": "noun",
+      "explanation": "Банковская карта.",
+      "example": "Мо́жно заплати́ть ка́рточкой?",
+      "translation": { "en": "card", "uk": "картка", "no": "kort, bankkort", "de": "die Karte (Bankkarte)", "es": "la tarjeta", "fr": "la carte (bancaire)", "pt-BR": "o cartão", "lt": "kortelė, banko kortelė" }
+    },
+    {
+      "id": "kassa",
+      "word": "ка́сса",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь платят в магазине.",
+      "example": "Оплати́те на ка́ссе, пожа́луйста.",
+      "translation": { "en": "checkout", "uk": "каса", "no": "kasse", "de": "die Kasse", "es": "la caja", "fr": "la caisse", "pt-BR": "o caixa", "lt": "kasa" }
+    },
+    {
+      "id": "paket",
+      "word": "паке́т",
+      "partOfSpeech": "noun",
+      "explanation": "В нём несут покупки.",
+      "example": "Вам ну́жен паке́т?",
+      "translation": { "en": "bag", "uk": "пакет, сумка", "no": "pose", "de": "die Tüte", "es": "la bolsa", "fr": "le sac", "pt-BR": "a sacola", "lt": "maišelis, krepšys" }
+    },
+    {
+      "id": "chek",
+      "word": "чек",
+      "partOfSpeech": "noun",
+      "explanation": "Бумага, где написано, что и за сколько купили.",
+      "example": "Вот ваш чек.",
+      "translation": { "en": "receipt", "uk": "чек", "no": "kvittering", "de": "der Kassenbon, die Quittung", "es": "el recibo, el tique", "fr": "le ticket de caisse, le reçu", "pt-BR": "o recibo, a nota", "lt": "čekis" }
+    },
+    {
+      "id": "otkryto",
+      "word": "откры́то",
+      "partOfSpeech": "adverb",
+      "explanation": "Можно войти. Так пишут на двери.",
+      "example": "Сего́дня всё откры́то до девяти́.",
+      "translation": { "en": "open", "uk": "відчинений, відчинено", "no": "åpen", "de": "geöffnet, offen", "es": "abierto", "fr": "ouvert", "pt-BR": "aberto", "lt": "atidarytas, atidaryta" }
+    },
+    {
+      "id": "zakryto",
+      "word": "закры́то",
+      "partOfSpeech": "adverb",
+      "explanation": "Нельзя войти. Так пишут на двери.",
+      "example": "Извини́те, сего́дня закры́то.",
+      "translation": { "en": "closed", "uk": "зачинений, зачинено", "no": "stengt", "de": "geschlossen", "es": "cerrado", "fr": "fermé", "pt-BR": "fechado", "lt": "uždarytas, uždaryta" }
+    },
+    {
+      "id": "mozhno",
+      "word": "Мо́жно …?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так вежливо просят: «Можно воды?», «Можно войти?»",
+      "example": "Мо́жно чай, пожа́луйста?",
+      "translation": { "en": "Can I have …?", "uk": "Можна мені …?", "no": "Kan jeg få …?", "de": "Kann ich … haben?", "es": "¿Me puede dar …?", "fr": "Je peux avoir … ?", "pt-BR": "Pode me dar …?", "lt": "Ar galėčiau gauti …?" }
+    },
+    {
+      "id": "ya-prosto-smotryu",
+      "word": "Я про́сто смотрю́.",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят продавцу, когда ничего не нужно.",
+      "example": "Спаси́бо, я про́сто смотрю́.",
+      "translation": { "en": "I'm just looking.", "uk": "Я просто дивлюся.", "no": "Jeg bare ser.", "de": "Ich schaue nur.", "es": "Solo estoy mirando.", "fr": "Je regarde seulement.", "pt-BR": "Só estou olhando.", "lt": "Aš tik žiūriu." }
+    }
+  ]
+}
