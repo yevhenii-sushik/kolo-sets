@@ -1,0 +1,35 @@
+{
+  "title": "Kas naujo",
+  "subtitle": "Visos Kolo versijos – nuo pirmosios iki šiandienos.",
+  "sidebarTitle": "Versijos",
+  "latest": "Naujausia",
+  "footer": {
+    "title": "Turi idėją Kolo?",
+    "subtitle": "Pasakyk, ko tau trūksta – skaitome kiekvieną žinutę.",
+    "button": "Pasiūlyti idėją"
+  },
+  "fixesTitle": "Maži, bet svarbūs pataisymai",
+  "versions": [
+    {
+      "number": "0.5.5",
+      "date": "2026 m. gruodis",
+      "title": "Kolo lietuviškai ir greitesnis paleidimas",
+      "intro": "Kolo prabilo lietuviškai, o programėlė atsidaro greičiau: kiekvienas atsisiunčia tik savo kalbą.",
+      "features": [
+        {
+          "title": "Lietuvių",
+          "text": "Lietuvių – devintoji sąsajos kalba: visi ekranai, priminimai, prisijungimo laiškai, Naudojimo sąlygos ir Privatumo politika. Lietuvoje Kolo iš karto atsidaro lietuviškai, o pasirinkti ją galima nustatymuose."
+        },
+        {
+          "title": "Lietuvių kalba Kolo rinkiniuose",
+          "text": "Kiekviena paruoštų anglų ir norvegų kalbos rinkinių kortelė dabar turi vertimą į lietuvių kalbą."
+        },
+        {
+          "title": "Atsidaro greičiau",
+          "text": "Anksčiau programėlė atsisiųsdavo visas kalbas iš karto. Dabar – tik tavo, todėl pirmasis paleidimas telefone pastebimai greitesnis. Kalbą pakeisti galima ir be interneto."
+        }
+      ],
+      "fixes": []
+    }
+  ]
+}

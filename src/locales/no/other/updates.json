@@ -10,6 +10,27 @@
   },
   "versions": [
     {
+      "number": "0.5.5",
+      "date": "Desember 2026",
+      "title": "Kolo på litauisk, og raskere oppstart",
+      "intro": "Kolo snakker nå litauisk, og appen åpner raskere: alle laster bare ned sitt eget språk.",
+      "features": [
+        {
+          "title": "Lietuvių",
+          "text": "Litauisk er det niende språket i appen: alle skjermer, påminnelser, e-poster for innlogging, vilkårene og personvernerklæringen. I Litauen åpner Kolo på litauisk med en gang, og alle kan velge det i innstillingene."
+        },
+        {
+          "title": "Litauisk i Kolo-settene",
+          "text": "Alle kortene i de ferdige settene for engelsk og norsk har nå litauisk oversettelse."
+        },
+        {
+          "title": "Åpner raskere",
+          "text": "Før lastet appen ned alle språkene på en gang. Nå laster den bare ned ditt, så første oppstart på mobilen går merkbart raskere. Du kan fortsatt bytte språk uten nett."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.4",
       "date": "Desember 2026",
       "title": "Ny profil og en egen orbitside",

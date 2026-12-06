@@ -10,6 +10,27 @@
   },
   "versions": [
     {
+      "number": "0.5.5",
+      "date": "December 2026",
+      "title": "Kolo in Lithuanian, and a faster start",
+      "intro": "Kolo now speaks Lithuanian, and the app opens faster: everyone downloads only their own language.",
+      "features": [
+        {
+          "title": "Lietuvių",
+          "text": "Lithuanian is the ninth interface language: every screen, reminders, sign-in emails, the Terms and the Privacy Policy. In Lithuania, Kolo opens in Lithuanian right away, and anyone can switch to it in Settings."
+        },
+        {
+          "title": "Lithuanian in Kolo sets",
+          "text": "Every card in the ready-made English and Norwegian sets now has a Lithuanian translation."
+        },
+        {
+          "title": "Opens faster",
+          "text": "Before, the app downloaded all its languages at once. Now it downloads only yours, so the first start on a phone is noticeably quicker. Switching language still works offline."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.4",
       "date": "December 2026",
       "title": "A new profile and an orbit page",

@@ -10,6 +10,27 @@
   },
   "versions": [
     {
+      "number": "0.5.5",
+      "date": "Décembre 2026",
+      "title": "Kolo en lituanien et un démarrage plus rapide",
+      "intro": "Kolo parle désormais lituanien, et l’appli s’ouvre plus vite : chacun ne télécharge que sa propre langue.",
+      "features": [
+        {
+          "title": "Lietuvių",
+          "text": "Le lituanien est la neuvième langue de l’appli : tous les écrans, les rappels, les e-mails de connexion, les Conditions et la Politique de confidentialité. En Lituanie, Kolo s’ouvre directement en lituanien, et tout le monde peut le choisir dans les Réglages."
+        },
+        {
+          "title": "Le lituanien dans les sets Kolo",
+          "text": "Chaque carte des sets prêts à l’emploi d’anglais et de norvégien a maintenant une traduction en lituanien."
+        },
+        {
+          "title": "Démarre plus vite",
+          "text": "Avant, l’appli téléchargeait toutes ses langues d’un coup. Maintenant, seulement la tienne : le premier démarrage sur téléphone est nettement plus rapide. Changer de langue marche toujours hors ligne."
+        }
+      ],
+      "fixes": []
+    },
+    {
       "number": "0.5.4",
       "date": "Décembre 2026",
       "title": "Un nouveau profil et une page de l’orbite",
