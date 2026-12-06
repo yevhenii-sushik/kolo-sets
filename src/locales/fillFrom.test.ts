@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { fillFrom } from "./fillFrom";
-import { translations } from "./index";
+import { getTranslations, loadTranslations } from "./index";
+import { LANGUAGES } from "./languages";
 
 describe("частичный перевод", () => {
   const en = { a: "A", nested: { b: "B", c: "C" }, list: ["x", "y"], count: { one: "{n} word", other: "{n} words" } };
@@ -19,17 +20,29 @@ describe("частичный перевод", () => {
     expect(fillFrom(en, { a: 5, nested: "oops" })).toEqual(en);
   });
 
-  it("переведённое — на языке, непереведённое — по-английски", () => {
-    expect(translations.de.words.flashcards.settings.title).toBe("Karteneinstellungen");
-    expect(translations.de.words.quiz.settings.title).toBe("Quiz-Einstellungen");
-    expect(translations.de.words.editCollection.modals.importTitle).toBe("Wörter importieren");
-    expect(translations.es.words.flashcards.levels.know).toBe("Lo sé");
-    expect(translations.de.close).toBe("Schließen");
-    expect(translations.fr.close).toBe("Fermer");
+  it("переведённое — на языке, непереведённое — по-английски", async () => {
+    const [en, de, es, fr] = await Promise.all((["en", "de", "es", "fr"] as const).map(loadTranslations));
+    expect(de.words.flashcards.settings.title).toBe("Karteneinstellungen");
+    expect(de.words.quiz.settings.title).toBe("Quiz-Einstellungen");
+    expect(de.words.editCollection.modals.importTitle).toBe("Wörter importieren");
+    expect(es.words.flashcards.levels.know).toBe("Lo sé");
+    expect(de.close).toBe("Schließen");
+    expect(fr.close).toBe("Fermer");
     // Совет дня и ежедневную игру не переводим — обе скрыты флагами (docs/roadmap.md, 2026-11-27),
     // так что они надёжно проверяют подстановку английского
-    expect(translations.fr.home.tips).toEqual(translations.en.home.tips);
-    expect(translations.de.home.tips).toEqual(translations.en.home.tips);
-    expect(translations.es.game).toEqual(translations.en.game);
+    expect(fr.home.tips).toEqual(en.home.tips);
+    expect(de.home.tips).toEqual(en.home.tips);
+    expect(es.game).toEqual(en.game);
+  });
+});
+
+// Шаг 18: каждый язык — свой файл, грузится по запросу (docs/specs/09-lithuanian.md)
+describe("переводы по языку", () => {
+  it("каждый язык из списка загружается", async () => {
+    for (const { code } of LANGUAGES) {
+      const t = await loadTranslations(code);
+      expect(typeof t.close).toBe("string");
+      expect(getTranslations(code)).toBe(t);
+    }
   });
 });
