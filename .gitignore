@@ -47,3 +47,6 @@ scripts/sounds/out
 !.claude/skills/live-check/
 skills-lock.json*
 .playwright-cli/
+
+# Граф кода от graphify: локальный, у каждого свой
+graphify-out/
