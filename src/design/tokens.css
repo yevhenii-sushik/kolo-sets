@@ -55,7 +55,8 @@
   --color-special-soft: #F3EEFF;
 
   /* Шрифты: Onest — интерфейс и текст, Nunito — заголовки, крупные цифры и логотип (раздаются с нашего сервера) */
-  --font-sans: "Onest Variable", "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Nunito сразу за Onest: им рисуется буква со знаком ударения (src/design/fonts.css) */
+  --font-sans: "Onest Variable", "Nunito Variable", "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: "Nunito Variable", "Nunito", "Onest Variable", system-ui, sans-serif;
 
   /* Самый мелкий размер — только для плотных меток; основной минимум — text-xs (12px) */

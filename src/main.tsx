@@ -1,7 +1,8 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
-// Шрифты бренда раздаются с нашего сервера (latin, latin-ext, cyrillic — по unicode-range)
-import "@fontsource-variable/onest";
+// Шрифты бренда раздаются с нашего сервера (latin, latin-ext, cyrillic — по unicode-range).
+// Onest — из своего файла: без знака ударения, его рисует Nunito (src/design/fonts.css)
+import "./design/fonts.css";
 import "@fontsource-variable/nunito";
 import "./index.css";
 import App from "./App.tsx";
