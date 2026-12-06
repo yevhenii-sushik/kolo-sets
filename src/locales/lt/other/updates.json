@@ -11,6 +11,25 @@
   "fixesTitle": "Maži, bet svarbūs pataisymai",
   "versions": [
     {
+      "number": "0.5.6",
+      "date": "2026 m. gruodis",
+      "title": "Paruošti rinkiniai rusų kalbai",
+      "intro": "Rusų kalba dabar turi savo Kolo rinkinius, kaip norvegų ir anglų: A1 lygis, kiekviename žodyje pažymėtas kirtis.",
+      "features": [
+        {
+          "title": "Rusų A1",
+          "text": "Šešiolika temų ir apie 350 žodžių, nuo pasisveikinimų iki mažųjų žodelių. Kiekvienas – su vertimu į tavo kalbą, paprastu paaiškinimu rusiškai ir pavyzdžiu. Žodžiuose ir pavyzdžiuose matyti, kur krinta kirtis, o veiksmažodžiai pateikiami veikslų poromis: „чита́ть / прочита́ть“. Pirmojo paleidimo metu pasirink rusų kalbą – ir pirmoji pamoka prasidės iškart."
+        },
+        {
+          "title": "Kirčiai netrukdo",
+          "text": "Rašytiniame atsakyme kirčio ženklo rašyti nereikia: „собака“ vietoj „соба́ка“ – tikslus atsakymas. е vietoj ё irgi įskaitoma, su užuomina apie ypatingas raides. Balsas skaito žodžius neužkliūdamas už ženklų, o tavo „молоко“ ir „молоко́“ iš Kolo rinkinio laikomi vienu žodžiu. Tai veikia ir tavo ukrainietiškose ar bulgariškose kortelėse."
+        }
+      ],
+      "fixes": [
+        "Užduotis su praleistu žodžiu sakinyje dabar būna ir žodžiams su variantais, pavyzdžiui, „bicycle, bike“."
+      ]
+    },
+    {
       "number": "0.5.5",
       "date": "2026 m. gruodis",
       "title": "Kolo lietuviškai ir greitesnis paleidimas",

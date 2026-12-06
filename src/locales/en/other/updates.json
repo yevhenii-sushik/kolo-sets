@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.6",
+      "date": "December 2026",
+      "title": "Ready-made sets for Russian",
+      "intro": "Russian joins Norwegian and English with its own Kolo sets: the A1 level, with the stress marked in every word.",
+      "features": [
+        {
+          "title": "Russian A1",
+          "text": "Sixteen topics and about 350 words, from greetings to small words, each with a translation into your language, a simple explanation in Russian and an example. Every word and example shows where the stress falls, and verbs come in aspect pairs: “чита́ть / прочита́ть”. Choose Russian on your first start, and your first lesson begins right away."
+        },
+        {
+          "title": "Stress marks don’t get in the way",
+          "text": "In a typed answer you don’t need the stress mark: “собака” is a perfect answer for “соба́ка”. е instead of ё counts too, with a hint about special letters. The voice reads words without stumbling over the marks, and your own “молоко” and “молоко́” from a Kolo set count as one word. This works in your own Ukrainian or Bulgarian cards too."
+        }
+      ],
+      "fixes": [
+        "Fill-in-the-blank steps now also appear for words with several variants, like “bicycle, bike”."
+      ]
+    },
+    {
       "number": "0.5.5",
       "date": "December 2026",
       "title": "Kolo in Lithuanian, and a faster start",

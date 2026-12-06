@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.6",
+      "date": "Dezembro de 2026",
+      "title": "Sets prontos para russo",
+      "intro": "O russo agora tem seus próprios sets do Kolo, como o norueguês e o inglês: nível A1, com a sílaba tônica marcada em cada palavra.",
+      "features": [
+        {
+          "title": "Russo A1",
+          "text": "Dezesseis temas e cerca de 350 palavras, das saudações às palavrinhas, cada uma com tradução para o seu idioma, uma explicação simples em russo e um exemplo. Nas palavras e nos exemplos você vê onde cai o acento, e os verbos vêm em pares de aspecto: “чита́ть / прочита́ть”. Escolha russo no primeiro acesso e a sua primeira lição começa na hora."
+        },
+        {
+          "title": "O acento não atrapalha",
+          "text": "Na resposta digitada não é preciso escrever o acento: “собака” é uma resposta perfeita para “соба́ка”. Escrever е no lugar de ё também vale, com uma dica sobre letras especiais. A voz lê as palavras sem tropeçar nos sinais, e o seu “молоко” e o “молоко́” de um set do Kolo contam como a mesma palavra. Funciona também nos seus próprios cartões em ucraniano ou búlgaro."
+        }
+      ],
+      "fixes": [
+        "Os exercícios de completar a frase agora também aparecem para palavras com variantes, como “bicycle, bike”."
+      ]
+    },
+    {
       "number": "0.5.5",
       "date": "Dezembro de 2026",
       "title": "Kolo em lituano e um início mais rápido",

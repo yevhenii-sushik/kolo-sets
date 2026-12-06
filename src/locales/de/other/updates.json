@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.6",
+      "date": "Dezember 2026",
+      "title": "Fertige Sets für Russisch",
+      "intro": "Russisch bekommt eigene Kolo-Sets, wie Norwegisch und Englisch: Niveau A1, bei jedem Wort ist die Betonung markiert.",
+      "features": [
+        {
+          "title": "Russisch A1",
+          "text": "Sechzehn Themen und rund 350 Wörter, von Begrüßungen bis zu kleinen Wörtern, jeweils mit Übersetzung in deine Sprache, einer einfachen Erklärung auf Russisch und einem Beispiel. In Wörtern und Beispielen siehst du, wo die Betonung liegt, und Verben kommen als Aspektpaar: „чита́ть / прочита́ть“. Wähle beim ersten Start Russisch, und deine erste Lektion beginnt sofort."
+        },
+        {
+          "title": "Betonungszeichen stören nicht",
+          "text": "Bei getippten Antworten brauchst du das Betonungszeichen nicht: „собака“ ist für „соба́ка“ eine perfekte Antwort. е statt ё zählt auch, mit einem Hinweis auf Sonderbuchstaben. Die Stimme liest die Wörter, ohne über die Zeichen zu stolpern, und dein eigenes „молоко“ und „молоко́“ aus einem Kolo-Set gelten als ein Wort. Das funktioniert auch in deinen eigenen ukrainischen oder bulgarischen Karten."
+        }
+      ],
+      "fixes": [
+        "Lückenaufgaben gibt es jetzt auch bei Wörtern mit mehreren Varianten, etwa „bicycle, bike“."
+      ]
+    },
+    {
       "number": "0.5.5",
       "date": "Dezember 2026",
       "title": "Kolo auf Litauisch und ein schnellerer Start",

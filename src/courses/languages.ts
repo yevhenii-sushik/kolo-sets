@@ -28,6 +28,7 @@ export const COURSE_LANGUAGES: CourseLanguage[] = [
   { code: "pt", popular: true, variants: [v("pt-BR", "🇧🇷"), v("pt-PT", "🇵🇹")] },
   { code: "pl", popular: true, variants: [v("pl-PL", "🇵🇱")] },
   { code: "uk", popular: true, variants: [v("uk-UA", "🇺🇦")] },
+  { code: "ru", popular: true, variants: [v("ru-RU", "🇷🇺")] }, // с готовыми наборами (docs/specs/10-russian-course.md)
   { code: "ja", popular: true, variants: [v("ja-JP", "🇯🇵")] },
   { code: "ko", popular: true, variants: [v("ko-KR", "🇰🇷")] },
   { code: "zh", popular: true, variants: [v("zh-CN", "🇨🇳"), v("zh-TW", "🇹🇼")] },
@@ -65,7 +66,6 @@ export const COURSE_LANGUAGES: CourseLanguage[] = [
   { code: "nl", variants: [v("nl-NL", "🇳🇱"), v("nl-BE", "🇧🇪")] },
   { code: "nn", variants: [v("nn-NO", "🇳🇴")] },
   { code: "ro", variants: [v("ro-RO", "🇷🇴")] },
-  { code: "ru", variants: [v("ru-RU", "🇷🇺")] },
   { code: "se", variants: [v("se-NO")] },
   { code: "sk", variants: [v("sk-SK", "🇸🇰")] },
   { code: "sl", variants: [v("sl-SI", "🇸🇮")] },

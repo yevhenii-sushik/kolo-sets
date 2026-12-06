@@ -10,6 +10,25 @@
   },
   "versions": [
     {
+      "number": "0.5.6",
+      "date": "Desember 2026",
+      "title": "Ferdige sett for russisk",
+      "intro": "Russisk har nå egne Kolo-sett, som norsk og engelsk: nivå A1, med trykket markert i hvert ord.",
+      "features": [
+        {
+          "title": "Russisk A1",
+          "text": "Seksten temaer og rundt 350 ord, fra hilsener til småord, hvert med oversettelse til ditt språk, en enkel forklaring på russisk og et eksempel. I ord og eksempler ser du hvor trykket ligger, og verb kommer i aspektpar: «чита́ть / прочита́ть». Velg russisk ved første oppstart, så begynner den første leksjonen med en gang."
+        },
+        {
+          "title": "Trykktegn er ikke i veien",
+          "text": "I et skrevet svar trenger du ikke trykktegnet: «собака» er et perfekt svar for «соба́ка». е i stedet for ё teller også, med et hint om spesialbokstaver. Stemmen leser ordene uten å snuble i tegnene, og ditt eget «молоко» og «молоко́» fra et Kolo-sett regnes som ett ord. Det virker også i dine egne ukrainske eller bulgarske kort."
+        }
+      ],
+      "fixes": [
+        "Oppgaver med tomrom i setningen dukker nå også opp for ord med flere varianter, som «bicycle, bike»."
+      ]
+    },
+    {
       "number": "0.5.5",
       "date": "Desember 2026",
       "title": "Kolo på litauisk, og raskere oppstart",
