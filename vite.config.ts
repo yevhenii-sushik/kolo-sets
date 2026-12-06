@@ -45,7 +45,8 @@ function bootSplashConfig(): Plugin {
       const en = read('en')
       const t: Record<string, Record<string, string>> = {}
       for (const entry of readdirSync(dir, { withFileTypes: true })) {
-        if (entry.isDirectory()) t[entry.name] = { ...en, ...read(entry.name) }
+        // Папка языка — та, где есть common.json (packs/ — сборка языков, не язык)
+        if (entry.isDirectory() && existsSync(`${dir}${entry.name}/common.json`)) t[entry.name] = { ...en, ...read(entry.name) }
       }
       // Внутри <script>: «<» экранируем, чтобы строка перевода не могла закрыть тег
       return html.replace('__KOLO_BOOT__', JSON.stringify({ ms: BOOT_MS, t }).replace(/</g, '\\u003c'))
