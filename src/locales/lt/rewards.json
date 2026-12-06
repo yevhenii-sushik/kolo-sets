@@ -173,7 +173,7 @@
     },
     "orbit": {
       "title": "Savaitės orbita",
-      "text": "Uždaryta orbita atneša kapsulę. {list} orbitų serijos atneša dar po vieną."
+      "text": "Uždaryta orbita atneša kapsulę. Orbitų serijos ({list} iš eilės) atneša dar po vieną."
     },
     "medals": {
       "title": "Dideli medaliai",

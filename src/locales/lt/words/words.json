@@ -1,0 +1,648 @@
+{
+  "title": "Mano biblioteka",
+  "addDeck": "Sukurti rinkinį",
+  "createModal": {
+    "title": "Naujas rinkinys",
+    "nameLabel": "Rinkinio pavadinimas",
+    "namePlaceholder": "pvz., Kelionių frazės",
+    "languageLabel": "Mokoma kalba",
+    "create": "Sukurti"
+  },
+  "collectionCard": {
+    "cards": "kortelės",
+    "lastStudied": "Paskutinį kartą mokytasi",
+    "edit": "Redaguoti",
+    "study": "Mokytis",
+    "masteryLevel": "Įvaldymo lygis",
+    "dueToday": "kartoti šiandien",
+    "confirmDelete": "Šis rinkinys ir visi jo žodžiai bus ištrinti visam laikui. To atšaukti negalima.",
+    "modal": {
+      "chooseMode": "Pasirink režimą",
+      "learn": "Mokytis",
+      "learnDesc": "Šio rinkinio Perigee sesija: laukiantys ir nauji žodžiai",
+      "learnDone": "Šiandien viskas padaryta – grįžk rytoj",
+      "flashcards": "Kortelės",
+      "flashcardsDesc": "Visas rinkinys iš eilės, po 20 kortelių",
+      "quiz": "Testas",
+      "quizDesc": "Pasitikrink: rezultatas ir klaidų peržiūra",
+      "quizNeedsMore": "Reikia 4+ kortelių",
+      "speed": "Blitz",
+      "speedDesc": "Minutė greito atpažinimo, pirmiausia silpni žodžiai",
+      "needMore": "Reikia bent 4 žodžių"
+    },
+    "words": {
+      "one": "{n} žodis",
+      "few": "{n} žodžiai",
+      "other": "{n} žodžių"
+    },
+    "favoriteAdd": "Pridėti prie mėgstamų",
+    "favoriteRemove": "Pašalinti iš mėgstamų",
+    "actions": "Rinkinio veiksmai",
+    "moveTo": "Perkelti į aplanką",
+    "noFolder": "Be aplanko"
+  },
+  "editCollection": {
+    "addCard": "Pridėti žodį",
+    "study": "Mokytis",
+    "import": "Importuoti",
+    "export": "Eksportuoti",
+    "rename": "Pervadinti",
+    "wordList": "Žodžių sąrašas",
+    "noCards": "Šiame rinkinyje dar nėra žodžių",
+    "noCardsDesc": "Pradžiai užtenka žodžio ir vertimo. Turi paruoštą sąrašą? Įklijuok jį visą iš karto per „Importuoti“.",
+    "exportSuccess": "Rinkinys eksportuotas",
+    "exportError": "Eksportuoti nepavyko",
+    "wordsAdded": {
+      "one": "Pridėtas {n} žodis",
+      "few": "Pridėti {n} žodžiai",
+      "other": "Pridėta {n} žodžių"
+    },
+    "modals": {
+      "editWord": "Redaguoti žodį",
+      "newWord": "Naujas žodis",
+      "addWord": "Pridėti",
+      "done": "Gerai",
+      "duplicateHere": "Jau yra šiame rinkinyje: {word} – {translation}",
+      "duplicateIn": "Jau yra rinkinyje „{set}“: {word} – {translation}",
+      "renameTitle": "Naujas rinkinio pavadinimas",
+      "deleteConfirm": "Ištrinti šį žodį?",
+      "importTitle": "Importuoti žodžius",
+      "importSubtitle": "Įklijuok sąrašą – po vieną žodį eilutėje",
+      "formatPattern": "žodis; vertimas; paaiškinimas; pavyzdys; kalbos dalis",
+      "formatHint": "Laukus atskirk tabuliacija (taip sąrašai įsiklijuoja iš Excel, Google Sheets ir Quizlet), kabliataškiu, brūkšniu arba „=“. Paaiškinimas, pavyzdys ir kalbos dalis rašomi mokoma kalba ({lang}).",
+      "copyPrompt": "Kopijuoti DI užklausą",
+      "promptCopied": "Nukopijuota",
+      "importFound": {
+        "one": "Atpažintas {n} žodis",
+        "few": "Atpažinti {n} žodžiai",
+        "other": "Atpažinta {n} žodžių"
+      },
+      "importSkipped": {
+        "one": "Neatpažinta {n} eilutė",
+        "few": "Neatpažintos {n} eilutės",
+        "other": "Neatpažinta {n} eilučių"
+      },
+      "importDuplicates": {
+        "one": "{n} jau yra rinkinyje",
+        "few": "{n} jau yra rinkinyje",
+        "other": "{n} jau yra rinkinyje"
+      },
+      "importNothing": "Žodžių kol kas nerasta. Kiekvienoje eilutėje turi būti žodis ir vertimas, atskirti tabuliacija, kabliataškiu, brūkšniu arba „=“.",
+      "importAllDuplicates": "Visi šio sąrašo žodžiai jau yra rinkinyje.",
+      "importPreview": "Kaip perskaitytos pirmos eilutės",
+      "importSkippedLines": "Neatpažinta",
+      "importLine": "{n} eilutė",
+      "importButton": {
+        "one": "Pridėti {n} žodį",
+        "few": "Pridėti {n} žodžius",
+        "other": "Pridėti {n} žodžių"
+      },
+      "importButtonIdle": "Pridėti žodžių",
+      "aiPrompt": "Sudaryk žodžių sąrašą mokymuisi CSV formatu (atskirta kabliataškiu „;“).\nSVARBU: žodis ir vertimas – kaip įprasta, bet PAAIŠKINIMAS, PAVYZDYS ir KALBOS DALIS turi būti griežtai mokoma kalba ({lang}).\n\nEilutės formatas: žodis; vertimas; paaiškinimas (mokoma kalba); pavyzdys (mokoma kalba); kalbos dalis (mokoma kalba).\n\nŠtai žodžių sąrašas: [ĮKLIJUOK SAVO ŽODŽIUS ČIA]"
+    },
+    "fields": {
+      "word": "Žodis",
+      "wordPlaceholder": "pvz., {word}",
+      "translation": "Vertimas",
+      "translationPlaceholder": "pvz., {translation}",
+      "partOfSpeech": "Kalbos dalis",
+      "partOfSpeechNone": "Nepasirinkta",
+      "explanation": "Paaiškinimas ({lang})",
+      "explanationPlaceholder": "Trumpai, savais žodžiais",
+      "example": "Sakinio pavyzdys",
+      "examplePlaceholder": "Sakinys su šiuo žodžiu"
+    },
+    "reviews": {
+      "one": "{n} kartojimas",
+      "few": "{n} kartojimai",
+      "other": "{n} kartojimų"
+    },
+    "accuracy": "{n} % teisingai",
+    "scrollTop": "Į viršų"
+  },
+  "share": {
+    "action": "Dalintis",
+    "title": "Dalintis žodžiu",
+    "style": "Stilius",
+    "styles": {
+      "light": "Šviesus",
+      "warm": "Šiltas",
+      "night": "Naktis"
+    },
+    "share": "Dalintis",
+    "download": "Atsisiųsti",
+    "copy": "Kopijuoti",
+    "copied": "Nukopijuota",
+    "error": "Nepavyko nupiešti paveikslėlio. Pabandyk dar kartą.",
+    "alt": "Kortelės paveikslėlis: {word}"
+  },
+  "shareSet": {
+    "action": "Dalintis",
+    "title": "Dalintis rinkiniu",
+    "intro": "Kiekvienas, turintis nuorodą, matys šio rinkinio žodžius ir galės pridėti kopiją į savo Kolo. Tavo pažanga lieka tavo.",
+    "create": "Sukurti nuorodą",
+    "live": "Nuoroda visada rodo rinkinį tokį, koks jis yra dabar: vėliau pridėti žodžiai irgi bus matomi. Jau pridėtos kitų kopijos nesikeičia.",
+    "linkLabel": "Nuoroda į rinkinį",
+    "copy": "Kopijuoti",
+    "copied": "Nukopijuota",
+    "send": "Siųsti",
+    "shareText": "Žodžiai mokytis su Kolo: {name}",
+    "revoke": "Išjungti nuorodą",
+    "revokeTitle": "Išjungti nuorodą?",
+    "revokeText": "Ji nustos veikti visiems, kas ją turi. Jau pridėtos kopijos lieka jų savininkams. Naują nuorodą gali sukurti bet kada.",
+    "revokeYes": "Išjungti",
+    "error": "Nepavyko susisiekti su Kolo. Patikrink ryšį ir pabandyk dar kartą.",
+    "needSave": "Dalintis rinkiniais galėsi, kai išsaugosi pažangą: nuoroda – tai viešas puslapis su tavo žodžiais.",
+    "needVerify": "Dalintis rinkiniais galėsi, kai patvirtinsi el. paštą. Nuorodą išsiuntėme adresu {email}."
+  },
+  "sharedSet": {
+    "eyebrow": "Žodžių rinkinys · {language}",
+    "add": "Pridėti prie mano rinkinių",
+    "toCourse": "Jis pateks į tavo kursą „{language}“. Žodžių mokysiesi nuo nulio, savo tempu.",
+    "toNewCourse": "Pridėsime kursą „{language}“ į tavo Kolo. Žodžių mokysiesi nuo nulio, savo tempu.",
+    "added": "Tavo rinkiniuose",
+    "addedText": "Kopija tavo: keisk ją kaip nori. Originalo pakeitimai jos nepalies.",
+    "addError": "Nepavyko pridėti rinkinio. Patikrink ryšį ir pabandyk dar kartą.",
+    "own": "Tai tavo rinkinys",
+    "ownText": "Taip jį mato tie, kas atidaro tavo nuorodą.",
+    "guestCta": "Mokytis šių žodžių su Kolo",
+    "guestSignIn": "Jau turiu paskyrą",
+    "guestPitch": "Kolo sugrąžina kiekvieną žodį prieš pat jį pamirštant, todėl užtenka kelių minučių per dieną.",
+    "signIn": "Prisijungti",
+    "openApp": "Atidaryti Kolo",
+    "goneTitle": "Ši nuoroda nebeveikia",
+    "goneText": "Galbūt ji buvo išjungta arba rinkinys ištrintas.",
+    "goHome": "Į Kolo",
+    "empty": "Šiame rinkinyje dar nėra žodžių."
+  },
+  "flashcards": {
+    "undo": "Atšaukti paskutinį įvertinimą",
+    "range": "Žodžiai {from}–{to} iš {total}",
+    "retryBadge": "Dar kartą",
+    "practiceTitle": "Sunkūs žodžiai",
+    "settings": {
+      "title": "Kortelių nustatymai",
+      "direction": "Kryptis",
+      "forward": "Žodis → vertimas",
+      "forwardHint": "Atpažink žodį ir prisimink jo reikšmę",
+      "reverse": "Vertimas → žodis",
+      "reverseHint": "Prisimink patį žodį – sunkiau, bet geriau kalbėjimui",
+      "mixed": "Abiem kryptimis",
+      "mixedHint": "Pusė keičiasi nuo kortelės prie kortelės",
+      "order": "Tvarka",
+      "inOrder": "Iš eilės",
+      "shuffled": "Sumaišyta",
+      "speak": "Perskaityti žodį garsiai",
+      "speakHint": "Žodis skamba, kai parodai atsakymą",
+      "noVoice": "Šiame įrenginyje nėra balso rinkinio kalbai",
+      "soundOff": "Garsas išjungtas programėlės nustatymuose"
+    },
+    "strength": {
+      "new": "Naujas",
+      "learning": "Mokomas",
+      "growing": "Auga",
+      "strong": "Tvirtas"
+    },
+    "back": "Atgal",
+    "explanation": "Paaiškinimas",
+    "example": "Pavyzdys",
+    "keyboardHint": "Tarpas – apversti · 1–4 – įvertinti · Backspace – atšaukti",
+    "hints": {
+      "clickToFlip": "Bakstelk kortelę, kad ją apverstum",
+      "rateKnowledge": "Kaip gerai žinai šį žodį?"
+    },
+    "levels": {
+      "dontKnow": "Nežinau",
+      "forgot": "Pamiršau",
+      "remember": "Prisimenu",
+      "know": "Žinau"
+    },
+    "interval": {
+      "again": "dar kartą",
+      "days": "{n} d.",
+      "months": "{n} mėn.",
+      "years": "{n} m."
+    },
+    "stats": {
+      "titles": {
+        "clean": "Nė vieno sunkaus žodžio",
+        "good": "Sekasi gerai",
+        "start": "Gera pradžia"
+      },
+      "notes": {
+        "clean": "Perigee sugrąžins šiuos žodžius, kai ateis laikas.",
+        "good": "Tavo sunkūs žodžiai – žemiau. Peržiūrėk juos dar kartą, kol švieži.",
+        "start": "Nauji žodžiai retai įsimena iš pirmo karto. Dar kartą peržiūrėk sunkiuosius – jie įsitvirtins greičiau."
+      },
+      "cards": "Kortelės",
+      "time": "Laikas",
+      "restart": "Visą rinkinį iš naujo",
+      "inSet": "Atlikta",
+      "setDone": "Perėjai visą rinkinį!",
+      "next": "Kiti {n}",
+      "fromStart": "Nuo pradžių",
+      "hard": "Sunkūs žodžiai",
+      "practise": "Kartoti sunkius žodžius",
+      "introduced": "Nauji kartojime: {n}",
+      "grew": "Sustiprėjo: {n}",
+      "compare": "Prisiminei {now} iš {total}, praėjusį kartą – {before}",
+      "exit": "Išeiti",
+      "min": "min",
+      "sec": "s",
+      "coach": "Perigee išsaugojo tavo įvertinimus. Kai ateis laikas kartoti šiuos žodžius, jie atsiras pradžios ekrane – grįžk rytoj."
+    },
+    "coach": {
+      "recall": "Pirma pabandyk prisiminti vertimą mintyse – tada parodyk atsakymą. Telefone tiesiog bakstelk kortelę.",
+      "rate": "Vertink sąžiningai – ant kiekvieno mygtuko parašyta, kada žodis grįš. „Nežinau“ sugrąžins jį šioje sesijoje, „Žinau“ nusiųs toliausiai. Telefone gali braukti: į dešinę – „Prisimenu“, į kairę – „Nežinau“."
+    },
+    "speak": "Paklausyti tarimo",
+    "ttsBeta": "Beta",
+    "ttsBetaHint": "Tarimas veikia beta režimu: balsas priklauso nuo tavo įrenginio ir naršyklės."
+  },
+  "quiz": {
+    "correct": "Teisingai!",
+    "incorrect": "Neteisingai",
+    "almost": "Beveik!",
+    "closeReasons": {
+      "article": "Įskaityta – bet atkreipk dėmesį į artikelį.",
+      "accents": "Įskaityta – bet patikrink ypatingas raides (pvz., å, é, ü).",
+      "typo": "Įskaityta – bet yra rašybos klaida. Ji pažymėta žemiau."
+    },
+    "correctAnswer": "Teisingas atsakymas:",
+    "yourAnswer": "Tavo atsakymas:",
+    "addVariant": "Pridėti „{answer}“ prie kortelės",
+    "addVariantHint": "Dabar tai vis tiek laikoma klaida, bet kitą kartą testas šį atsakymą priims.",
+    "variantAdded": "Pridėta prie kortelės: kitą kartą „{answer}“ bus įskaitytas.",
+    "synonym": "„{word}“ taip pat reiškia „{translation}“, bet klausiame kito žodžio. Pabandyk dar kartą.",
+    "moreInfo": "Daugiau informacijos",
+    "next": "Toliau",
+    "check": "Tikrinti",
+    "dontKnow": "Nežinau",
+    "dontRemember": "Neprisimenu",
+    "placeholder": "Įrašyk atsakymą...",
+    "practiceTitle": "Klaidų peržiūra",
+    "streak": "{n} iš eilės",
+    "setLine": "Šiame rinkinyje teisingai {n} iš {total}",
+    "listenAgain": "Bakstelk ir išklausyk dar kartą",
+    "speak": "Paklausyti žodžio",
+    "coach": "Po teisingo atsakymo iš karto pereinama prie kito klausimo. Nežinai? Taip ir sakyk – klaidas peržiūrėsime pabaigoje.",
+    "prompts": {
+      "word_by_translation": "Pasirink žodį",
+      "translation_by_word": "Pasirink vertimą",
+      "word_by_explanation": "Kuris žodis atitinka aprašymą?",
+      "write_word_by_translation": "Įrašyk žodį",
+      "write_word_by_explanation": "Įrašyk žodį pagal aprašymą",
+      "listen": "Ką girdi?"
+    },
+    "settings": {
+      "title": "Testo nustatymai",
+      "nextTest": "Testas vyksta – pakeitimai galios kitam.",
+      "length": "Klausimai",
+      "all": "Visas rinkinys",
+      "answers": "Kaip atsakyti",
+      "choice": "Pasirinkimas",
+      "choiceHint": "Rinkis iš 4 variantų – atpažinti lengviau",
+      "type": "Rašymas",
+      "typeHint": "Prisimink ir įrašyk – sunkiau, bet geriau įsimena",
+      "mixed": "Mišriai",
+      "mixedHint": "Silpni žodžiai daugiausia su pasirinkimu, tvirti – rašant",
+      "explanationNote": "Kartais klausime pagal žodžio aprašymą arba iš klausos – jei jis turi aprašymą, o tavo įrenginys turi balsą tai kalbai."
+    },
+    "stats": {
+      "great": "Puiku!",
+      "good": "Gerai!",
+      "ok": "Neblogai!",
+      "poor": "Mokykis toliau",
+      "correct": "Teisingai",
+      "wrong": "Klaidos",
+      "bestStreak": "Geriausia serija",
+      "accuracy": "Tikslumas",
+      "previous": "Praėjusį kartą: {pct} %",
+      "record": "Rinkinio rekordas",
+      "mistakes": "Tavo klaidos",
+      "yourAnswer": "Tavo atsakymas:",
+      "correctAnswer": "Teisingai:",
+      "done": "Gerai",
+      "practise": "Peržiūrėti klaidas",
+      "next": "Kiti {n}",
+      "introduced": "Nauji kartojime: {n}",
+      "grew": "Sustiprėjo: {n}",
+      "tomorrow": "Grįš rytoj: {n}",
+      "inSet": "Visas rinkinys",
+      "setCount": "Teisingai {n} iš {total}",
+      "legendRight": "Teisingai",
+      "legendWrong": "Klaida",
+      "legendNone": "Dar netikrinta",
+      "setPassed": "Rinkinys įveiktas!",
+      "setPassedNote": "Paskutinio patikrinimo metu visi rinkinio žodžiai buvo teisingi. Perigee juos sugrąžins, kai ateis laikas.",
+      "perfectFrom": "Premija už testą be klaidų – nuo {n} klausimų.",
+      "practiceDone": "Klaidos ištaisytos",
+      "practiceNote": "Dabar kiekvienas žodis turi teisingą atsakymą. Perigee juos vėl patikrins, kai ateis laikas.",
+      "words": "Žodžiai",
+      "firstTry": "Iš pirmo karto",
+      "min": "min",
+      "sec": "s"
+    }
+  },
+  "empty": {
+    "title": "Tuščia orbita. Kol kas.",
+    "description": "Kiekviena kalba prasideda nuo vieno žodžio. Sukurk rinkinį ir paleisk pirmuosius – arba įklijuok visą sąrašą iš karto.",
+    "button": "Sukurti pirmą rinkinį",
+    "ready": "Pasirinkti paruoštą rinkinį"
+  },
+  "toast": {
+    "deleted": "Rinkinys „{name}“ ištrintas"
+  },
+  "library": {
+    "newFolder": "Naujas aplankas",
+    "folders": "Aplankai",
+    "favorites": "Mėgstami",
+    "all": "Kiti rinkiniai",
+    "back": "Atgal į visus rinkinius",
+    "setsCount": {
+      "one": "{n} rinkinys",
+      "few": "{n} rinkiniai",
+      "other": "{n} rinkinių"
+    },
+    "emptyFolder": "Šis aplankas tuščias. Sukurk rinkinį čia arba atidaryk rinkinio meniu ir pasirink „Perkelti į aplanką“.",
+    "drag": "Tempk, kad pakeistum tvarką ar perkeltum į aplanką",
+    "deleteFolder": "Ištrinti aplanką",
+    "editFolder": "Redaguoti aplanką",
+    "deleteFolderTitle": "Ištrinti aplanką „{name}“?",
+    "deleteFolderText": "Rinkiniai viduje nebus ištrinti – jie grįš į pagrindinį sąrašą.",
+    "dropOut": "Paleisk čia, kad išimtum rinkinį iš aplanko",
+    "movedTo": "Perkelta į „{name}“",
+    "movedOut": "Išimta iš aplanko"
+  },
+  "folderModal": {
+    "title": "Naujas aplankas",
+    "name": "Pavadinimas",
+    "placeholder": "pvz., Kelionės",
+    "color": "Spalva",
+    "create": "Sukurti aplanką",
+    "editTitle": "Redaguoti aplanką",
+    "save": "Išsaugoti",
+    "colors": {
+      "orange": "Oranžinė",
+      "blue": "Mėlyna",
+      "green": "Žalia",
+      "purple": "Violetinė",
+      "amber": "Gintarinė",
+      "pink": "Rožinė",
+      "teal": "Žalsvai mėlyna",
+      "indigo": "Indigo"
+    }
+  },
+  "session": {
+    "showAnswer": "Rodyti atsakymą",
+    "score": "Taškai",
+    "correct": "Teisingai",
+    "answers": "Atsakymai",
+    "bestStreak": "Geriausia serija",
+    "exit": "Išeiti",
+    "again": "Žaisti dar",
+    "time": "Laikas",
+    "mistakes": "Klaidos",
+    "mistakesCount": {
+      "one": "{n} klaida",
+      "few": "{n} klaidos",
+      "other": "{n} klaidų"
+    },
+    "word": "Žodis",
+    "translation": "Vertimas",
+    "streak": "Serija",
+    "rate": "Kaip gerai žinai?",
+    "settings": "Nustatymai",
+    "leave": {
+      "title": "Išeiti iš sesijos?",
+      "left": {
+        "one": "Liko {n} žodis",
+        "few": "Liko {n} žodžiai",
+        "other": "Liko {n} žodžių"
+      },
+      "counted": {
+        "one": "Įskaitysime {n} žodį: XP ir dieną savaitės orbitai.",
+        "few": "Įskaitysime {n} žodžius: XP ir dieną savaitės orbitai.",
+        "other": "Įskaitysime {n} žodžių: XP ir dieną savaitės orbitai."
+      },
+      "countedAnswers": {
+        "one": "Įskaitysime {n} atsakymą: XP ir dieną savaitės orbitai.",
+        "few": "Įskaitysime {n} atsakymus: XP ir dieną savaitės orbitai.",
+        "other": "Įskaitysime {n} atsakymų: XP ir dieną savaitės orbitai."
+      },
+      "more": {
+        "one": "Dar {n} žodis – ir sesija bus įskaityta.",
+        "few": "Dar {n} žodžiai – ir sesija bus įskaityta.",
+        "other": "Dar {n} žodžių – ir sesija bus įskaityta."
+      },
+      "moreAnswers": {
+        "one": "Dar {n} atsakymas – ir raundas bus įskaitytas.",
+        "few": "Dar {n} atsakymai – ir raundas bus įskaitytas.",
+        "other": "Dar {n} atsakymų – ir raundas bus įskaitytas."
+      },
+      "kept": "Tavo atsakymai jau išsaugoti.",
+      "resume": "Tavo atsakymai jau išsaugoti. Grįžk šiandien ir tęsi nuo čia.",
+      "stay": "Tęsti",
+      "leave": "Išeiti"
+    },
+    "smallSet": "Sesija įskaitoma, kai rinkinyje yra bent 5 žodžiai.",
+    "cheer": [
+      "Liepsnoji!",
+      "Nesustabdomas tempas!",
+      "Atminties mašina!",
+      "Legenda!",
+      "Ne iš šios orbitos!"
+    ],
+    "loadError": {
+      "title": "Nepavyko įkelti žodžių",
+      "text": "Patikrink interneto ryšį ir pabandyk dar kartą.",
+      "retry": "Bandyti dar kartą"
+    }
+  },
+  "blitz": {
+    "title": "Blitz",
+    "ready": {
+      "label": "60 sekundžių",
+      "text": "Atpažink žodžius kuo greičiau. Teisingi atsakymai iš eilės daugina taškus, o klaida kainuoja laiko.",
+      "deck": {
+        "one": "Šiame raunde {n} žodis: pirmiausia laukiantys ir silpni",
+        "few": "Šiame raunde {n} žodžiai: pirmiausia laukiantys ir silpni",
+        "other": "Šiame raunde {n} žodžių: pirmiausia laukiantys ir silpni"
+      },
+      "newOnly": "Nauji žodžiai čia tik žaidimui: jie nepatenka į tavo grafiką, Perigee juos pristatys kaip reikiant.",
+      "record": "Rinkinio rekordas: {n}",
+      "last": "praėjusį kartą: {n}",
+      "start": "Pradėti"
+    },
+    "countdown": "Pasiruošk",
+    "paused": "Pauzė",
+    "pausedText": "Raundas tavęs laukia. Laikrodis vėl pradės eiti po trumpo atgalinio skaičiavimo.",
+    "resume": "Tęsti",
+    "streak": "×{m} · {n} iš eilės",
+    "recordShort": "rekordas {n}",
+    "newRecord": "naujas rekordas!",
+    "leftSeconds": {
+      "one": "Liko {n} sekundė",
+      "few": "Liko {n} sekundės",
+      "other": "Liko {n} sekundžių"
+    },
+    "settings": {
+      "title": "Blitz nustatymai",
+      "mode": "Kaip klausti",
+      "forward": "Žodis → vertimas",
+      "forwardHint": "Matai žodį, renkiesi reikšmę: akimirksnio atpažinimas",
+      "reverse": "Vertimas → žodis",
+      "reverseHint": "Sunkiau: rask žodį kalba, kurios mokaisi",
+      "mixed": "Abiem kryptimis",
+      "mixedHint": "Keičiasi nuo klausimo prie klausimo",
+      "listen": "Iš klausos",
+      "listenHint": "Girdi žodį, renkiesi reikšmę – kaip tikrame pokalbyje",
+      "listenOff": "Reikia balso šiai kalbai tavo įrenginyje ir įjungto garso",
+      "recordNote": "Kiekvienas būdas turi savo rinkinio rekordą."
+    },
+    "result": {
+      "record": "Naujas rekordas!",
+      "great": "Puikus raundas!",
+      "good": "Geras raundas",
+      "slow": "Pirmiausia tikslumas",
+      "slowNote": "Klaidos kainuoja laiko: geriau sekundę pagalvoti, nei spėlioti.",
+      "uncounted": "Raundas neįskaitytas",
+      "uncountedNote": "Raundas įskaitomas nuo {n} atsakymų. Šįkart: {k}.",
+      "accuracy": "Tikslumas: {pct} %",
+      "previousRecord": "Ankstesnis rekordas: {n}",
+      "best": "Rinkinio rekordas: {n}",
+      "last": "Praėjusį kartą: {n}",
+      "mistakes": "Tavo klaidos"
+    }
+  },
+  "setPlan": {
+    "title": "Rinkinio planas",
+    "strong": "Tvirti",
+    "growing": "Auga",
+    "learning": "Mokomi",
+    "fresh": "Nauji",
+    "eta": {
+      "one": "Kai per dieną pradedama {d} naujų žodžių, visas rinkinys bus kartojamas po {n} dienos",
+      "few": "Kai per dieną pradedama {d} naujų žodžių, visas rinkinys bus kartojamas po {n} dienų",
+      "other": "Kai per dieną pradedama {d} naujų žodžių, visas rinkinys bus kartojamas po {n} dienų"
+    },
+    "today": "Visus naujus šio rinkinio žodžius gali pradėti jau šiandien",
+    "allStarted": "Visi žodžiai jau kartojami: Perigee sugrąžina kiekvieną, kai ateina laikas",
+    "dailyNew": "Naujų žodžių per dieną",
+    "dailyNewHint": "Kiek naujų žodžių Perigee kasdien pradeda visame tavo kurse. Vienoje sesijoje – iki 6; ankstesnių žodžių kartojimai – papildomai."
+  },
+  "pos": {
+    "noun": "daiktavardis",
+    "verb": "veiksmažodis",
+    "adjective": "būdvardis",
+    "adverb": "prieveiksmis",
+    "pronoun": "įvardis",
+    "preposition": "prielinksnis",
+    "conjunction": "jungtukas",
+    "interjection": "jaustukas",
+    "numeral": "skaitvardis",
+    "phrase": "frazė"
+  },
+  "perigee": {
+    "title": "Perigee sesija",
+    "tagHint": "Tavo atsakymai čia papildo Perigee kartojimo grafiką",
+    "legend": "Visi režimai įrašo tavo atsakymus į Perigee grafiką",
+    "newWord": "Naujas žodis",
+    "gotIt": "Supratau",
+    "pickTranslation": "Pasirink vertimą",
+    "pickWord": "Pasirink žodį",
+    "typeWord": "Parašyk žodį",
+    "fillGap": "Kurio žodžio trūksta?",
+    "listen": "Ką girdi?",
+    "listenAgain": "Bakstelk ir išklausyk dar kartą",
+    "dontRemember": "Neprisimenu",
+    "continue": "Tęsti",
+    "due": {
+      "one": "{n} kartoti",
+      "few": "{n} kartoti",
+      "other": "{n} kartoti"
+    },
+    "fresh": {
+      "one": "{n} naujas",
+      "few": "{n} nauji",
+      "other": "{n} naujų"
+    },
+    "coach": "Nauji žodžiai ateina po tris: pirma su jais susipažįsti, tada Perigee patikrina kiekvieną. Klaida grįžta po kelių žingsnių. Nežinai? Taip ir sakyk: sąžiningas atsakymas tavo grafikui padeda labiau nei sėkmingas spėjimas.",
+    "result": {
+      "title": "Sesija baigta",
+      "reviewed": "Pakartota",
+      "learned": "Nauji žodžiai",
+      "accuracy": "Iš pirmo karto",
+      "tomorrow": {
+        "one": "Rytoj lauks {n} žodis",
+        "few": "Rytoj lauks {n} žodžiai",
+        "other": "Rytoj lauks {n} žodžių"
+      },
+      "tomorrowNone": "Rytoj nieko kartoti nereikia",
+      "again": "Dar viena sesija",
+      "extra": "Daugiau naujų žodžių",
+      "toSets": "Mano rinkiniai",
+      "clean": "Sesija be klaidų!",
+      "good": "Gera sesija",
+      "doneNote": "Klaidos grįžta greičiau – taip žodžiai įsitvirtina.",
+      "tough": "Sunkūs žodžiai",
+      "selfNote": "Žodžiai, kuriuos kortelėje įvertinai savo nuožiūra, į „Iš pirmo karto“ neįskaičiuojami."
+    }
+  },
+  "tabs": {
+    "label": "Rinkiniai",
+    "my": "Mano rinkiniai",
+    "kolo": "Kolo rinkiniai"
+  },
+  "ready": {
+    "subtitle": "Teminiai Kolo žodžių rinkiniai. Pridėk vieną ir iš karto pradėk mokytis: nauji žodžiai ateina tavo tempu.",
+    "translations": "Vertimai:",
+    "addLevel": "Pridėti visus",
+    "addLevelHint": "Rinkiniai pateks į aplanką „{folder}“. Nauji žodžiai ateina po kelis per dieną, tad niekas nesikaupia.",
+    "levelDone": "Visi pridėti",
+    "added": "Pridėta",
+    "add": "Pridėti rinkinį",
+    "learn": "Mokytis dabar",
+    "openSet": "Atidaryti rinkinį",
+    "addedToast": "Rinkinys pridėtas",
+    "levelToast": "Į aplanką „{folder}“ pridėta: {sets}",
+    "error": "Nepavyko pridėti. Patikrink ryšį ir pabandyk dar kartą.",
+    "folder": "{level} · Kolo",
+    "none": "Šiai kalbai paruoštų rinkinių dar nėra",
+    "noneText": "Pridedame juos kursas po kurso. Kol kas sukurk savo rinkinį: tai užtrunka minutę.",
+    "levels": {
+      "A1": "Pradedantiesiems",
+      "A2": "Pagrindai"
+    },
+    "topics": {
+      "greetings": "Pasisveikinimas ir prisistatymas",
+      "numbers": "Skaičiai 0–20",
+      "time": "Dienos ir laikas",
+      "people": "Šeima ir žmonės",
+      "food": "Maistas ir gėrimai",
+      "home": "Namai",
+      "city": "Miestas ir transportas",
+      "shopping": "Pirkiniai ir pinigai",
+      "health": "Kūnas ir sveikata",
+      "clothes": "Drabužiai ir spalvos",
+      "weather": "Orai, metų laikai ir mėnesiai",
+      "work": "Darbas ir mokslai",
+      "leisure": "Laisvalaikis",
+      "verbs": "Kasdieniai veiksmažodžiai",
+      "adjectives": "Kasdieniai būdvardžiai",
+      "small-words": "Mažieji žodeliai"
+    },
+    "report": {
+      "action": "Pranešti apie klaidą",
+      "title": "Klaida Kolo rinkinyje",
+      "intro": "Kolo rinkiniai visai nauji, todėl žodis, vertimas ar pavyzdys gali būti netikslus. Pasakyk, kas negerai, ir pataisysime visiems.",
+      "word": "Žodis",
+      "wordPick": "Pasirink žodį",
+      "message": "Kas negerai?",
+      "placeholder": "Pavyzdžiui: vertimas turėtų būti „duona“, o ne „bandelė“",
+      "send": "Siųsti",
+      "sent": "Ačiū! Pataisysime kitoje rinkinio versijoje.",
+      "error": "Nepavyko išsiųsti. Patikrink ryšį ir pabandyk dar kartą."
+    }
+  }
+}

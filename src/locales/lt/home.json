@@ -1,0 +1,231 @@
+{
+  "greeting": {
+    "morning": [
+      "Labas rytas",
+      "Švieži protas – švieži žodžiai",
+      "Pirma kava, paskui žodžiai?",
+      "Kas anksti keliasi, tam žodžiai sekasi"
+    ],
+    "afternoon": [
+      "Laba diena",
+      "Pietų pertrauka? Puiki proga penkiems žodžiams",
+      "Pusė dienos jau praėjo",
+      "Geras metas greitam ratui"
+    ],
+    "evening": [
+      "Labas vakaras",
+      "Vakarai skirti žodžiams",
+      "Atsipalaiduok su greitu kartojimu",
+      "Dar vienas ratas prieš dienos pabaigą?"
+    ],
+    "night": [
+      "Dar nemiegi?",
+      "Naktinės pelėdos režimas",
+      "Rami valanda žodžiams",
+      "Vidurnakčio žodžių klubas"
+    ]
+  },
+  "guest": "Svečias",
+  "tip": {
+    "title": "Patarimas"
+  },
+  "stats": {
+    "working": {
+      "one": "mokomas žodis",
+      "few": "mokomi žodžiai",
+      "other": "mokomų žodžių"
+    },
+    "workingHint": "atmintyje trumpiau nei mėnesį",
+    "strong": {
+      "one": "tvirtas žodis",
+      "few": "tvirti žodžiai",
+      "other": "tvirtų žodžių"
+    },
+    "strongHint": "atmintyje mėnesį ar ilgiau"
+  },
+  "achievements": "Pasiekimai",
+  "tipRefresh": "Kitas patarimas",
+  "review": {
+    "sessionTitle": {
+      "one": "~{n} min. sesija",
+      "few": "~{n} min. sesija",
+      "other": "~{n} min. sesija"
+    },
+    "dueOne": {
+      "one": "{n} žodis ant užmiršimo ribos. Prisimink jį, ir šiandienai viskas padaryta.",
+      "few": "{n} žodžiai ant užmiršimo ribos. Prisimink juos, ir šiandienai viskas padaryta.",
+      "other": "{n} žodžių ant užmiršimo ribos. Prisimink juos, ir šiandienai viskas padaryta."
+    },
+    "dueSome": {
+      "one": "Pirma – žodžiai, kurie laukė ilgiausiai ({w}). Liko {n} sesija, ir viskas bus padaryta.",
+      "few": "Pirma – žodžiai, kurie laukė ilgiausiai ({w}). Liko {n} sesijos, ir viskas bus padaryta.",
+      "other": "Pirma – žodžiai, kurie laukė ilgiausiai ({w}). Liko {n} sesijų, ir viskas bus padaryta."
+    },
+    "dueMany": "Žodžiai, kurie laukė ilgiausiai ({w}). Kiti palauks.",
+    "dueButton": "Pradėti sesiją",
+    "doneTitle": "Viskas padaryta. Pagarba.",
+    "doneText": "Tavo atmintis tvarkoje. Pridėk naujų žodžių – arba pasiek Blitz rekordą.",
+    "doneButton": "Į mano rinkinius",
+    "startTitle": "Kiekviena kalba prasideda nuo vieno žodžio",
+    "startText": "Sukurk rinkinį su norimais žodžiais – Perigee sugrąžins kiekvieną prieš pat jį pamirštant.",
+    "startButton": "Sukurti rinkinį",
+    "emptyTitle": "Tavo rinkinys dar tuščias",
+    "emptyText": "Pridėk kelis žodžius – ir pirmoji sesija paruošta.",
+    "emptyButton": "Pridėti žodžių",
+    "newText": {
+      "one": "{n} naujas žodis paruoštas startui. Perigee jį pristatys žingsnis po žingsnio.",
+      "few": "{n} nauji žodžiai paruošti startui. Perigee juos pristatys žingsnis po žingsnio.",
+      "other": "{n} naujų žodžių paruošta startui. Perigee juos pristatys žingsnis po žingsnio."
+    },
+    "newButton": "Pradėti mokytis",
+    "limitTitle": "Šiandien naujų žodžių užtenka",
+    "limitText": "Perigee rytoj sugrąžins šiandienos žodžius – taip jie įsitvirtina. Vis tiek nori daugiau? Pirmyn.",
+    "limitButton": "Daugiau naujų žodžių"
+  },
+  "week": {
+    "counted": "Šiandiena įskaityta",
+    "open": "Šiandiena dar priešaky",
+    "closed": "Orbita uždaryta"
+  },
+  "nudge": {
+    "away": {
+      "one": "{n} diena be mokymosi – tavo žodžiai slysta nuo orbitos.",
+      "few": "{n} dienos be mokymosi – tavo žodžiai slysta nuo orbitos.",
+      "other": "{n} dienų be mokymosi – tavo žodžiai slysta nuo orbitos."
+    },
+    "orbitToday": "Šiandiena lemia savaitę: viena sesija uždarys tavo orbitą.",
+    "orbitAtRisk": "Savaitė kabo ant plauko: iki sekmadienio jokių laisvų dienų.",
+    "orbitLastDay": "Dar viena diena – ir šios savaitės orbita uždaryta.",
+    "beatYesterday": {
+      "one": "Vakar: {n} kortelė. Pagerinsi?",
+      "few": "Vakar: {n} kortelės. Pagerinsi?",
+      "other": "Vakar: {n} kortelių. Pagerinsi?"
+    },
+    "dayCounted": "Šiandiena įskaityta. Smegenys įšilusios – kam sustoti dabar?",
+    "lateNight": "Diena beveik baigėsi. Penkios minutės dar įskaitomos.",
+    "oneAtATime": "Ne viskas iš karto. Viena sesija – ir jau lengviau.",
+    "generic": [
+      "Penkios minutės. Tai ir visas susitarimas.",
+      "Lažinkimės, kad prisimeni daugiau, nei manai.",
+      "Tavo smegenys pasiruošusios. O tu?",
+      "Kiekvienas šiandien išmoktas žodis – vienu mažiau ieškoti rytoj.",
+      "Niekas nežiūri – pats metas klysti.",
+      "Viena sesija – ir šiandiena įskaityta. Paprasta.",
+      "Tavo ateitis sako ačiū. Dviem kalbomis.",
+      "Maži žingsniai kasdien geriau nei dideli planai pirmadieniui."
+    ]
+  },
+  "milestone": {
+    "label": "Kitas etapas",
+    "left": {
+      "one": "Dar {n} žodis, išlaikytas savaitę ar ilgiau",
+      "few": "Dar {n} žodžiai, išlaikyti savaitę ar ilgiau",
+      "other": "Dar {n} žodžių, išlaikytų savaitę ar ilgiau"
+    },
+    "target": "Žodžių: {m}",
+    "done": "Visi etapai pasiekti",
+    "learn": "Mokytis"
+  },
+  "firstSteps": {
+    "title": "Pirmi žingsniai",
+    "subtitle": "Penki maži žingsniai, ir žinosi viską, ko reikia. Kiekvienas užtrunka mažiau nei minutę.",
+    "hide": "Slėpti pirmus žingsnius",
+    "progress": "{n} iš {total}",
+    "doneLabel": "atlikta",
+    "doneTitle": "Viskas paruošta!",
+    "doneText": "Toliau paprasta: atidaryk Kolo, kai jis primins, ir kartok žodžius. Užtenka kelių minučių per dieną – visa kita pasirūpins Perigee.",
+    "doneButton": "Supratau",
+    "steps": {
+      "language": {
+        "title": "Pasirink kalbą",
+        "titleDone": "Kalba: {lang}",
+        "text": "Kiekvienai kalbai, kurios mokaisi, Kolo laiko atskirą erdvę su rinkiniais."
+      },
+      "set": {
+        "title": "Sukurk rinkinį",
+        "text": "Rinkinys – tai vienos temos žodžių sąrašas, pavyzdžiui, „Maistas“ ar „Darbas“. Tiesiog duok jam pavadinimą."
+      },
+      "words": {
+        "title": "Pridėk 5 žodžius",
+        "text": "Užtenka žodžio ir vertimo. Paaiškinimas ir pavyzdys padeda geriau įsiminti."
+      },
+      "train": {
+        "title": "Atlik pirmą sesiją",
+        "text": "Peržiūrėk žodžius kortelėse: prisimink, apversk, sąžiningai įvertink. Tai užtrunka porą minučių."
+      },
+      "goal": {
+        "title": "Nusistatyk savaitės tikslą",
+        "text": "Kiek dienų per savaitę mokysiesi? 3 – puiki pradžia."
+      }
+    },
+    "guides": {
+      "later": "Vėliau",
+      "set": {
+        "title": "Tavo pirmasis rinkinys",
+        "intro": "Rinkinys – tai vienos temos žodžių sąrašas, pavyzdžiui, „Maistas“ ar „Kelionės“. Kaip pavadinsi savo?",
+        "nameLabel": "Rinkinio pavadinimas",
+        "suggestTitle": "Arba pasirink",
+        "suggestions": [
+          "Pirmieji žodžiai",
+          "Maistas",
+          "Kelionės",
+          "Namai",
+          "Darbas"
+        ],
+        "create": "Sukurti rinkinį",
+        "doneTitle": "„{name}“ paruoštas",
+        "doneText": "Dabar pridėkime pirmuosius žodžius – užtenka penkių.",
+        "next": "Pridėti žodžių",
+        "readyIntro": "Rinkinys – tai vienos temos žodžių sąrašas. Pradėk nuo paruošto Kolo rinkinio: žodžiai jau su vertimais ir pavyzdžiais.",
+        "take": "Imti šį rinkinį",
+        "own": "Sukurti savo rinkinį",
+        "allSets": "Visi Kolo rinkiniai",
+        "readyDoneText": "Viduje jau {words} su vertimais ir pavyzdžiais, tad žodžių žingsnis irgi atliktas. Laikas pirmajai sesijai!",
+        "nextTrain": "Į pirmąją sesiją"
+      },
+      "words": {
+        "title": "Pirmieji žodžiai",
+        "introStarter": "Štai penki žodžiai geram startui. Pasilik norimus – arba pridėk savų.",
+        "introOwn": "Pridėk penkis žodžius: žodį kalba, kurios mokaisi, ir jo vertimą. Paaiškinimą ir pavyzdį galėsi pridėti vėliau rinkinyje.",
+        "starter": [
+          "labas",
+          "ačiū",
+          "taip",
+          "ne",
+          "vanduo"
+        ],
+        "addStarter": "Pridėti pasirinktus ({n})",
+        "own": "Pridėsiu savo žodžius",
+        "wordLabel": "Žodis",
+        "translationLabel": "Vertimas",
+        "add": "Pridėti žodį",
+        "progress": "{n} iš {goal} žodžių",
+        "doneTitle": "Žodžiai pridėti!",
+        "doneText": "Penki žodžiai – kaip tik pirmajai sesijai. Štai kaip tai veikia.",
+        "next": "Kaip mokytis",
+        "finish": "Kol kas užteks"
+      },
+      "train": {
+        "title": "Tavo pirmoji sesija",
+        "intro": "Sesijoje rinkinio žodžiai rodomi po vieną kortelėje. Kiekvienoje kortelėje – trys dalykai:",
+        "steps": [
+          {
+            "title": "Prisimink",
+            "text": "Matai žodį – prisimink jo vertimą mintyse."
+          },
+          {
+            "title": "Apversk",
+            "text": "Bakstelk kortelę arba „Rodyti atsakymą“."
+          },
+          {
+            "title": "Įvertink sąžiningai",
+            "text": "Tavo įvertinimas lemia, kada žodis sugrįš:"
+          }
+        ],
+        "soon": "grįš greitai",
+        "later": "po kelių dienų",
+        "start": "Pradėti sesiją"
+      }
+    }
+  }
+}
