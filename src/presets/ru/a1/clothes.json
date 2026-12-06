@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "odezhda",
+      "word": "оде́жда",
+      "partOfSpeech": "noun",
+      "explanation": "Всё, что мы носим: куртка, брюки…",
+      "example": "Где мо́жно купи́ть оде́жду?",
+      "translation": { "en": "clothes", "uk": "одяг", "no": "klær", "de": "die Kleidung", "es": "la ropa", "fr": "les vêtements", "pt-BR": "a roupa", "lt": "drabužiai" }
+    },
+    {
+      "id": "kurtka",
+      "word": "ку́ртка",
+      "partOfSpeech": "noun",
+      "explanation": "Её носят на улице, когда прохладно.",
+      "example": "Наде́нь ку́ртку, на у́лице хо́лодно.",
+      "translation": { "en": "jacket", "uk": "куртка", "no": "jakke", "de": "die Jacke", "es": "la chaqueta", "fr": "la veste", "pt-BR": "a jaqueta, o casaco", "lt": "striukė" }
+    },
+    {
+      "id": "sviter",
+      "word": "сви́тер",
+      "partOfSpeech": "noun",
+      "explanation": "Тёплая одежда с длинными рукавами.",
+      "example": "Э́тот сви́тер о́чень тёплый.",
+      "translation": { "en": "jumper, sweater", "uk": "светр", "no": "genser", "de": "der Pullover", "es": "el jersey, el suéter", "fr": "le pull", "pt-BR": "o suéter", "lt": "megztinis" }
+    },
+    {
+      "id": "bryuki",
+      "word": "брю́ки",
+      "partOfSpeech": "noun",
+      "explanation": "Только много: брюки. Ещё: штаны.",
+      "example": "Мне нра́вятся э́ти брю́ки.",
+      "translation": { "en": "trousers", "uk": "штани", "no": "bukse", "de": "die Hose", "es": "el pantalón", "fr": "le pantalon", "pt-BR": "a calça", "lt": "kelnės" }
+    },
+    {
+      "id": "yubka",
+      "word": "ю́бка",
+      "partOfSpeech": "noun",
+      "explanation": "Её носят женщины и девочки.",
+      "example": "Она́ в дли́нной ю́бке.",
+      "translation": { "en": "skirt", "uk": "спідниця", "no": "skjørt", "de": "der Rock", "es": "la falda", "fr": "la jupe", "pt-BR": "a saia", "lt": "sijonas" }
+    },
+    {
+      "id": "platye",
+      "word": "пла́тье",
+      "partOfSpeech": "noun",
+      "explanation": "Оно. Юбка и верх вместе.",
+      "example": "Како́е краси́вое пла́тье!",
+      "translation": { "en": "dress", "uk": "сукня", "no": "kjole", "de": "das Kleid", "es": "el vestido", "fr": "la robe", "pt-BR": "o vestido", "lt": "suknelė" }
+    },
+    {
+      "id": "rubashka",
+      "word": "руба́шка",
+      "partOfSpeech": "noun",
+      "explanation": "Её носят с брюками, часто на работу.",
+      "example": "Он всегда́ хо́дит в бе́лой руба́шке.",
+      "translation": { "en": "shirt", "uk": "сорочка", "no": "skjorte", "de": "das Hemd", "es": "la camisa", "fr": "la chemise", "pt-BR": "a camisa", "lt": "marškiniai" }
+    },
+    {
+      "id": "futbolka",
+      "word": "футбо́лка",
+      "partOfSpeech": "noun",
+      "explanation": "Лёгкая одежда с короткими рукавами.",
+      "example": "Ле́том я ношу́ футбо́лку.",
+      "translation": { "en": "T-shirt", "uk": "футболка", "no": "T-skjorte", "de": "das T-Shirt", "es": "la camiseta", "fr": "le t-shirt", "pt-BR": "a camiseta", "lt": "marškinėliai" }
+    },
+    {
+      "id": "tufli",
+      "word": "ту́фли",
+      "partOfSpeech": "noun",
+      "explanation": "Обувь. Одна: туфля.",
+      "example": "Где мои́ чёрные ту́фли?",
+      "translation": { "en": "shoes", "uk": "туфлі", "no": "sko", "de": "die Schuhe", "es": "los zapatos", "fr": "les chaussures", "pt-BR": "os sapatos", "lt": "batai, bateliai" }
+    },
+    {
+      "id": "noski",
+      "word": "носки́",
+      "partOfSpeech": "noun",
+      "explanation": "Их носят под обувью. Один: носок.",
+      "example": "Мне нужны́ но́вые носки́.",
+      "translation": { "en": "socks", "uk": "шкарпетки", "no": "sokker", "de": "die Socken", "es": "los calcetines", "fr": "les chaussettes", "pt-BR": "as meias", "lt": "kojinės" }
+    },
+    {
+      "id": "shapka",
+      "word": "ша́пка",
+      "partOfSpeech": "noun",
+      "explanation": "Её носят на голове зимой.",
+      "example": "Без ша́пки зимо́й хо́лодно.",
+      "translation": { "en": "hat (warm)", "uk": "шапка", "no": "lue", "de": "die Mütze", "es": "el gorro", "fr": "le bonnet", "pt-BR": "o gorro", "lt": "kepurė" }
+    },
+    {
+      "id": "sharf",
+      "word": "шарф",
+      "partOfSpeech": "noun",
+      "explanation": "Его носят на шее, когда холодно.",
+      "example": "Возьми́ шарф, сего́дня ве́тер.",
+      "translation": { "en": "scarf", "uk": "шарф", "no": "skjerf", "de": "der Schal", "es": "la bufanda", "fr": "l'écharpe", "pt-BR": "o cachecol", "lt": "šalikas" }
+    },
+    {
+      "id": "razmer",
+      "word": "разме́р",
+      "partOfSpeech": "noun",
+      "explanation": "Большая или маленькая вещь: S, M, L.",
+      "example": "Како́й у вас разме́р?",
+      "translation": { "en": "size", "uk": "розмір", "no": "størrelse", "de": "die Größe", "es": "la talla", "fr": "la taille", "pt-BR": "o tamanho", "lt": "dydis" }
+    },
+    {
+      "id": "nosit",
+      "word": "носи́ть",
+      "partOfSpeech": "verb",
+      "explanation": "Быть в одежде. Я ношу, ты носишь.",
+      "example": "Что ты обы́чно но́сишь на рабо́ту?",
+      "translation": { "en": "to wear", "uk": "носити, бути вдягненим у", "no": "å ha på seg, å gå med", "de": "tragen, anhaben", "es": "llevar (puesto)", "fr": "porter", "pt-BR": "usar, vestir", "lt": "dėvėti, nešioti" }
+    },
+    {
+      "id": "tsvet",
+      "word": "цвет",
+      "partOfSpeech": "noun",
+      "explanation": "Например: красный, синий.",
+      "example": "Како́й твой люби́мый цвет?",
+      "translation": { "en": "colour, color", "uk": "колір", "no": "farge", "de": "die Farbe", "es": "el color", "fr": "la couleur", "pt-BR": "a cor", "lt": "spalva" }
+    },
+    {
+      "id": "krasnyy",
+      "word": "кра́сный",
+      "partOfSpeech": "adjective",
+      "explanation": "Цвет крови и помидора.",
+      "example": "У неё кра́сная су́мка.",
+      "translation": { "en": "red", "uk": "червоний", "no": "rød", "de": "rot", "es": "rojo", "fr": "rouge", "pt-BR": "vermelho", "lt": "raudonas" }
+    },
+    {
+      "id": "siniy",
+      "word": "си́ний",
+      "partOfSpeech": "adjective",
+      "explanation": "Тёмный цвет моря.",
+      "example": "Мо́ре си́нее.",
+      "translation": { "en": "blue (dark)", "uk": "синій", "no": "blå (mørk)", "de": "blau, dunkelblau", "es": "azul (oscuro)", "fr": "bleu (foncé)", "pt-BR": "azul (escuro)", "lt": "mėlynas" }
+    },
+    {
+      "id": "goluboy",
+      "word": "голубо́й",
+      "partOfSpeech": "adjective",
+      "explanation": "Светлый цвет неба.",
+      "example": "Сего́дня голубо́е не́бо.",
+      "translation": { "en": "light blue", "uk": "блакитний", "no": "lyseblå", "de": "hellblau", "es": "azul claro, celeste", "fr": "bleu clair", "pt-BR": "azul-claro", "lt": "žydras" }
+    },
+    {
+      "id": "zelyonyy",
+      "word": "зелёный",
+      "partOfSpeech": "adjective",
+      "explanation": "Цвет травы.",
+      "example": "Трава́ зелёная.",
+      "translation": { "en": "green", "uk": "зелений", "no": "grønn", "de": "grün", "es": "verde", "fr": "vert", "pt-BR": "verde", "lt": "žalias" }
+    },
+    {
+      "id": "zhyoltyy",
+      "word": "жёлтый",
+      "partOfSpeech": "adjective",
+      "explanation": "Цвет банана и солнца.",
+      "example": "Бана́н жёлтый.",
+      "translation": { "en": "yellow", "uk": "жовтий", "no": "gul", "de": "gelb", "es": "amarillo", "fr": "jaune", "pt-BR": "amarelo", "lt": "geltonas" }
+    },
+    {
+      "id": "belyy",
+      "word": "бе́лый",
+      "partOfSpeech": "adjective",
+      "explanation": "Цвет снега и молока.",
+      "example": "Зимо́й всё бе́лое.",
+      "translation": { "en": "white", "uk": "білий", "no": "hvit", "de": "weiß", "es": "blanco", "fr": "blanc", "pt-BR": "branco", "lt": "baltas" }
+    },
+    {
+      "id": "chyornyy",
+      "word": "чёрный",
+      "partOfSpeech": "adjective",
+      "explanation": "Цвет ночи.",
+      "example": "Я люблю́ чёрный ко́фе.",
+      "translation": { "en": "black", "uk": "чорний", "no": "svart", "de": "schwarz", "es": "negro", "fr": "noir", "pt-BR": "preto", "lt": "juodas" }
+    },
+    {
+      "id": "seryy",
+      "word": "се́рый",
+      "partOfSpeech": "adjective",
+      "explanation": "Между белым и чёрным.",
+      "example": "У меня́ се́рый кот.",
+      "translation": { "en": "grey, gray", "uk": "сірий", "no": "grå", "de": "grau", "es": "gris", "fr": "gris", "pt-BR": "cinza", "lt": "pilkas" }
+    },
+    {
+      "id": "korichnevyy",
+      "word": "кори́чневый",
+      "partOfSpeech": "adjective",
+      "explanation": "Цвет шоколада.",
+      "example": "Он купи́л кори́чневые боти́нки.",
+      "translation": { "en": "brown", "uk": "коричневий", "no": "brun", "de": "braun", "es": "marrón", "fr": "marron", "pt-BR": "marrom", "lt": "rudas" }
+    },
+    {
+      "id": "rozovyy",
+      "word": "ро́зовый",
+      "partOfSpeech": "adjective",
+      "explanation": "Светлый красный.",
+      "example": "Де́вочка в ро́зовом пла́тье.",
+      "translation": { "en": "pink", "uk": "рожевий", "no": "rosa", "de": "rosa", "es": "rosa", "fr": "rose", "pt-BR": "rosa", "lt": "rožinis" }
+    }
+  ]
+}

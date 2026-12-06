@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "kakaya-pogoda",
+      "word": "Кака́я сего́дня пого́да?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают о погоде.",
+      "example": "Кака́я сего́дня пого́да? Мне ну́жен зо́нтик?",
+      "translation": { "en": "What's the weather like?", "uk": "Яка погода?", "no": "Hvordan er været?", "de": "Wie ist das Wetter?", "es": "¿Qué tiempo hace?", "fr": "Quel temps fait-il ?", "pt-BR": "Como está o tempo?", "lt": "Koks oras?" }
+    },
+    {
+      "id": "solntse",
+      "word": "со́лнце",
+      "partOfSpeech": "noun",
+      "explanation": "Оно. Оно даёт свет и тепло.",
+      "example": "Сего́дня све́тит со́лнце.",
+      "translation": { "en": "sun", "uk": "сонце", "no": "sol", "de": "die Sonne", "es": "el sol", "fr": "le soleil", "pt-BR": "o sol", "lt": "saulė" }
+    },
+    {
+      "id": "dozhd",
+      "word": "дождь",
+      "partOfSpeech": "noun",
+      "explanation": "Вода с неба.",
+      "example": "Возьми́ зо́нтик, идёт дождь.",
+      "translation": { "en": "rain", "uk": "дощ", "no": "regn", "de": "der Regen", "es": "la lluvia", "fr": "la pluie", "pt-BR": "a chuva", "lt": "lietus" }
+    },
+    {
+      "id": "sneg",
+      "word": "снег",
+      "partOfSpeech": "noun",
+      "explanation": "Белый и холодный. Он идёт зимой.",
+      "example": "Зимо́й здесь мно́го сне́га.",
+      "translation": { "en": "snow", "uk": "сніг", "no": "snø", "de": "der Schnee", "es": "la nieve", "fr": "la neige", "pt-BR": "a neve", "lt": "sniegas" }
+    },
+    {
+      "id": "kholodno",
+      "word": "хо́лодно",
+      "partOfSpeech": "adverb",
+      "explanation": "Когда нужны куртка и шапка. Ещё: холодный.",
+      "example": "Сего́дня о́чень хо́лодно.",
+      "translation": { "en": "cold (it is cold)", "uk": "холодно", "no": "kald", "de": "kalt", "es": "frío", "fr": "froid", "pt-BR": "frio", "lt": "šalta" }
+    },
+    {
+      "id": "teplo",
+      "word": "тепло́",
+      "partOfSpeech": "adverb",
+      "explanation": "Не холодно и не жарко. Ещё: тёплый.",
+      "example": "Весно́й уже́ тепло́.",
+      "translation": { "en": "warm (it is warm)", "uk": "тепло", "no": "varm, lun", "de": "warm", "es": "templado, cálido", "fr": "doux, tiède", "pt-BR": "ameno, morno", "lt": "šilta" }
+    },
+    {
+      "id": "zharko",
+      "word": "жа́рко",
+      "partOfSpeech": "adverb",
+      "explanation": "Очень тепло. Ещё: жаркий.",
+      "example": "Ле́том в Испа́нии жа́рко.",
+      "translation": { "en": "hot (it is hot)", "uk": "жарко", "no": "het, veldig varm", "de": "heiß", "es": "caluroso, caliente", "fr": "chaud", "pt-BR": "quente", "lt": "karšta" }
+    },
+    {
+      "id": "zima",
+      "word": "зима́",
+      "partOfSpeech": "noun",
+      "explanation": "Самое холодное время года. Когда: зимой.",
+      "example": "Зима́ в Норве́гии дли́нная.",
+      "translation": { "en": "winter", "uk": "зима", "no": "vinter", "de": "der Winter", "es": "el invierno", "fr": "l'hiver", "pt-BR": "o inverno", "lt": "žiema" }
+    },
+    {
+      "id": "vesna",
+      "word": "весна́",
+      "partOfSpeech": "noun",
+      "explanation": "Время года между зимой и летом. Когда: весной.",
+      "example": "Весна́ — моё люби́мое вре́мя го́да.",
+      "translation": { "en": "spring", "uk": "весна", "no": "vår", "de": "der Frühling", "es": "la primavera", "fr": "le printemps", "pt-BR": "a primavera", "lt": "pavasaris" }
+    },
+    {
+      "id": "leto",
+      "word": "ле́то",
+      "partOfSpeech": "noun",
+      "explanation": "Самое тёплое время года. Когда: летом.",
+      "example": "Ле́то бы́стро прошло́.",
+      "translation": { "en": "summer", "uk": "літо", "no": "sommer", "de": "der Sommer", "es": "el verano", "fr": "l'été", "pt-BR": "o verão", "lt": "vasara" }
+    },
+    {
+      "id": "osen",
+      "word": "о́сень",
+      "partOfSpeech": "noun",
+      "explanation": "Она. Время года между летом и зимой. Когда: осенью.",
+      "example": "О́сенью ча́сто идёт дождь.",
+      "translation": { "en": "autumn, fall", "uk": "осінь", "no": "høst", "de": "der Herbst", "es": "el otoño", "fr": "l'automne", "pt-BR": "o outono", "lt": "ruduo" }
+    },
+    {
+      "id": "yanvar",
+      "word": "янва́рь",
+      "partOfSpeech": "noun",
+      "explanation": "Первый месяц года.",
+      "example": "В январе́ о́чень хо́лодно.",
+      "translation": { "en": "January", "uk": "січень", "no": "januar", "de": "der Januar", "es": "enero", "fr": "janvier", "pt-BR": "janeiro", "lt": "sausis" }
+    },
+    {
+      "id": "fevral",
+      "word": "февра́ль",
+      "partOfSpeech": "noun",
+      "explanation": "Второй месяц года.",
+      "example": "Февра́ль — са́мый коро́ткий ме́сяц.",
+      "translation": { "en": "February", "uk": "лютий", "no": "februar", "de": "der Februar", "es": "febrero", "fr": "février", "pt-BR": "fevereiro", "lt": "vasaris" }
+    },
+    {
+      "id": "mart",
+      "word": "март",
+      "partOfSpeech": "noun",
+      "explanation": "Третий месяц года.",
+      "example": "В ма́рте прихо́дит весна́.",
+      "translation": { "en": "March", "uk": "березень", "no": "mars", "de": "der März", "es": "marzo", "fr": "mars", "pt-BR": "março", "lt": "kovas" }
+    },
+    {
+      "id": "aprel",
+      "word": "апре́ль",
+      "partOfSpeech": "noun",
+      "explanation": "Четвёртый месяц года.",
+      "example": "В апре́ле ча́сто идёт дождь.",
+      "translation": { "en": "April", "uk": "квітень", "no": "april", "de": "der April", "es": "abril", "fr": "avril", "pt-BR": "abril", "lt": "balandis" }
+    },
+    {
+      "id": "may",
+      "word": "май",
+      "partOfSpeech": "noun",
+      "explanation": "Пятый месяц года.",
+      "example": "Май — мой люби́мый ме́сяц.",
+      "translation": { "en": "May", "uk": "травень", "no": "mai", "de": "der Mai", "es": "mayo", "fr": "mai", "pt-BR": "maio", "lt": "gegužė" }
+    },
+    {
+      "id": "iyun",
+      "word": "ию́нь",
+      "partOfSpeech": "noun",
+      "explanation": "Шестой месяц года.",
+      "example": "В ию́не начина́ется ле́то.",
+      "translation": { "en": "June", "uk": "червень", "no": "juni", "de": "der Juni", "es": "junio", "fr": "juin", "pt-BR": "junho", "lt": "birželis" }
+    },
+    {
+      "id": "iyul",
+      "word": "ию́ль",
+      "partOfSpeech": "noun",
+      "explanation": "Седьмой месяц года.",
+      "example": "Ию́ль — са́мый жа́ркий ме́сяц.",
+      "translation": { "en": "July", "uk": "липень", "no": "juli", "de": "der Juli", "es": "julio", "fr": "juillet", "pt-BR": "julho", "lt": "liepa" }
+    },
+    {
+      "id": "avgust",
+      "word": "а́вгуст",
+      "partOfSpeech": "noun",
+      "explanation": "Восьмой месяц года.",
+      "example": "В а́вгусте мы е́дем на мо́ре.",
+      "translation": { "en": "August", "uk": "серпень", "no": "august", "de": "der August", "es": "agosto", "fr": "août", "pt-BR": "agosto", "lt": "rugpjūtis" }
+    },
+    {
+      "id": "sentyabr",
+      "word": "сентя́брь",
+      "partOfSpeech": "noun",
+      "explanation": "Девятый месяц года.",
+      "example": "В сентябре́ де́ти иду́т в шко́лу.",
+      "translation": { "en": "September", "uk": "вересень", "no": "september", "de": "der September", "es": "septiembre", "fr": "septembre", "pt-BR": "setembro", "lt": "rugsėjis" }
+    },
+    {
+      "id": "oktyabr",
+      "word": "октя́брь",
+      "partOfSpeech": "noun",
+      "explanation": "Десятый месяц года.",
+      "example": "В октябре́ па́дают ли́стья.",
+      "translation": { "en": "October", "uk": "жовтень", "no": "oktober", "de": "der Oktober", "es": "octubre", "fr": "octobre", "pt-BR": "outubro", "lt": "spalis" }
+    },
+    {
+      "id": "noyabr",
+      "word": "ноя́брь",
+      "partOfSpeech": "noun",
+      "explanation": "Одиннадцатый месяц года.",
+      "example": "Ноя́брь — тёмный ме́сяц.",
+      "translation": { "en": "November", "uk": "листопад", "no": "november", "de": "der November", "es": "noviembre", "fr": "novembre", "pt-BR": "novembro", "lt": "lapkritis" }
+    },
+    {
+      "id": "dekabr",
+      "word": "дека́брь",
+      "partOfSpeech": "noun",
+      "explanation": "Последний месяц года.",
+      "example": "В декабре́ мы ждём Но́вый год.",
+      "translation": { "en": "December", "uk": "грудень", "no": "desember", "de": "der Dezember", "es": "diciembre", "fr": "décembre", "pt-BR": "dezembro", "lt": "gruodis" }
+    }
+  ]
+}

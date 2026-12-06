@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "telo",
+      "word": "те́ло",
+      "partOfSpeech": "noun",
+      "explanation": "Голова, руки, ноги — всё вместе.",
+      "example": "Спорт поле́зен для те́ла.",
+      "translation": { "en": "body", "uk": "тіло", "no": "kropp", "de": "der Körper", "es": "el cuerpo", "fr": "le corps", "pt-BR": "o corpo", "lt": "kūnas" }
+    },
+    {
+      "id": "golova",
+      "word": "голова́",
+      "partOfSpeech": "noun",
+      "explanation": "Она наверху тела. В ней мы думаем.",
+      "example": "Голова́ боли́т уже́ два дня.",
+      "translation": { "en": "head", "uk": "голова", "no": "hode", "de": "der Kopf", "es": "la cabeza", "fr": "la tête", "pt-BR": "a cabeça", "lt": "galva" }
+    },
+    {
+      "id": "glaz",
+      "word": "глаз",
+      "partOfSpeech": "noun",
+      "explanation": "Им мы видим. Много: глаза.",
+      "example": "У неё голубы́е глаза́.",
+      "translation": { "en": "eye", "uk": "око", "no": "øye", "de": "das Auge", "es": "el ojo", "fr": "l'œil", "pt-BR": "o olho", "lt": "akis" }
+    },
+    {
+      "id": "ukho",
+      "word": "у́хо",
+      "partOfSpeech": "noun",
+      "explanation": "Им мы слышим. Много: уши.",
+      "example": "Я пло́хо слы́шу на ле́вое у́хо.",
+      "translation": { "en": "ear", "uk": "вухо", "no": "øre", "de": "das Ohr", "es": "la oreja", "fr": "l'oreille", "pt-BR": "a orelha", "lt": "ausis" }
+    },
+    {
+      "id": "nos",
+      "word": "нос",
+      "partOfSpeech": "noun",
+      "explanation": "Им мы дышим и чувствуем запах.",
+      "example": "У него́ большо́й нос.",
+      "translation": { "en": "nose", "uk": "ніс", "no": "nese", "de": "die Nase", "es": "la nariz", "fr": "le nez", "pt-BR": "o nariz", "lt": "nosis" }
+    },
+    {
+      "id": "rot",
+      "word": "рот",
+      "partOfSpeech": "noun",
+      "explanation": "Им мы едим и говорим.",
+      "example": "Откро́й рот, пожа́луйста.",
+      "translation": { "en": "mouth", "uk": "рот", "no": "munn", "de": "der Mund", "es": "la boca", "fr": "la bouche", "pt-BR": "a boca", "lt": "burna" }
+    },
+    {
+      "id": "zub",
+      "word": "зуб",
+      "partOfSpeech": "noun",
+      "explanation": "Много: зубы.",
+      "example": "Я чи́щу зу́бы два ра́за в день.",
+      "translation": { "en": "tooth", "uk": "зуб", "no": "tann", "de": "der Zahn", "es": "el diente", "fr": "la dent", "pt-BR": "o dente", "lt": "dantis" }
+    },
+    {
+      "id": "ruka",
+      "word": "рука́",
+      "partOfSpeech": "noun",
+      "explanation": "От плеча до пальцев.",
+      "example": "Мой ру́ки пе́ред едо́й.",
+      "translation": { "en": "hand, arm", "uk": "рука", "no": "hånd, arm", "de": "die Hand, der Arm", "es": "la mano, el brazo", "fr": "la main, le bras", "pt-BR": "a mão, o braço", "lt": "ranka" }
+    },
+    {
+      "id": "noga",
+      "word": "нога́",
+      "partOfSpeech": "noun",
+      "explanation": "На ногах мы стоим и ходим.",
+      "example": "Он слома́л но́гу.",
+      "translation": { "en": "leg, foot", "uk": "нога", "no": "bein, fot", "de": "das Bein, der Fuß", "es": "la pierna, el pie", "fr": "la jambe, le pied", "pt-BR": "a perna, o pé", "lt": "koja" }
+    },
+    {
+      "id": "zhivot",
+      "word": "живо́т",
+      "partOfSpeech": "noun",
+      "explanation": "Часть тела, куда попадает еда.",
+      "example": "Не ешь так мно́го, бу́дет боле́ть живо́т.",
+      "translation": { "en": "stomach", "uk": "живіт", "no": "mage", "de": "der Bauch, der Magen", "es": "el estómago, la barriga", "fr": "le ventre, l'estomac", "pt-BR": "a barriga, o estômago", "lt": "pilvas" }
+    },
+    {
+      "id": "spina",
+      "word": "спина́",
+      "partOfSpeech": "noun",
+      "explanation": "Задняя часть тела.",
+      "example": "Спина́ боли́т по́сле рабо́ты.",
+      "translation": { "en": "back", "uk": "спина", "no": "rygg", "de": "der Rücken", "es": "la espalda", "fr": "le dos", "pt-BR": "as costas", "lt": "nugara" }
+    },
+    {
+      "id": "bolnoy",
+      "word": "больно́й",
+      "partOfSpeech": "adjective",
+      "explanation": "Когда плохо себя чувствуешь. Ещё: он болен.",
+      "example": "Больно́й ребёнок спит.",
+      "translation": { "en": "ill, sick", "uk": "хворий", "no": "syk", "de": "krank", "es": "enfermo", "fr": "malade", "pt-BR": "doente", "lt": "sergantis" }
+    },
+    {
+      "id": "zdorovyy",
+      "word": "здоро́вый",
+      "partOfSpeech": "adjective",
+      "explanation": "Не больной. Ещё: полезный для тела.",
+      "example": "Здоро́вая еда́ — э́то о́вощи и фру́кты.",
+      "translation": { "en": "healthy", "uk": "здоровий, корисний", "no": "frisk, sunn", "de": "gesund", "es": "sano", "fr": "en bonne santé, sain", "pt-BR": "saudável", "lt": "sveikas" }
+    },
+    {
+      "id": "vrach",
+      "word": "врач",
+      "partOfSpeech": "noun",
+      "explanation": "Он лечит людей. Ещё: доктор.",
+      "example": "Мне ну́жно к врачу́.",
+      "translation": { "en": "doctor", "uk": "лікар", "no": "lege", "de": "der Arzt, die Ärztin", "es": "el médico", "fr": "le médecin", "pt-BR": "o médico", "lt": "gydytojas" }
+    },
+    {
+      "id": "bolnitsa",
+      "word": "больни́ца",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь лечат больных людей.",
+      "example": "Ба́бушка в больни́це.",
+      "translation": { "en": "hospital", "uk": "лікарня", "no": "sykehus", "de": "das Krankenhaus", "es": "el hospital", "fr": "l'hôpital", "pt-BR": "o hospital", "lt": "ligoninė" }
+    },
+    {
+      "id": "apteka",
+      "word": "апте́ка",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь покупают лекарства.",
+      "example": "Апте́ка за угло́м.",
+      "translation": { "en": "pharmacy", "uk": "аптека", "no": "apotek", "de": "die Apotheke", "es": "la farmacia", "fr": "la pharmacie", "pt-BR": "a farmácia", "lt": "vaistinė" }
+    },
+    {
+      "id": "lekarstvo",
+      "word": "лека́рство",
+      "partOfSpeech": "noun",
+      "explanation": "Его пьют, когда болеют.",
+      "example": "Пей лека́рство три ра́за в день.",
+      "translation": { "en": "medicine", "uk": "ліки", "no": "medisin", "de": "das Medikament", "es": "el medicamento", "fr": "le médicament", "pt-BR": "o remédio", "lt": "vaistai" }
+    },
+    {
+      "id": "temperatura",
+      "word": "температу́ра",
+      "partOfSpeech": "noun",
+      "explanation": "Когда она высокая, человек болеет.",
+      "example": "У ребёнка высо́кая температу́ра.",
+      "translation": { "en": "temperature, fever", "uk": "температура", "no": "feber, temperatur", "de": "das Fieber, die Temperatur", "es": "la fiebre, la temperatura", "fr": "la fièvre, la température", "pt-BR": "a febre, a temperatura", "lt": "temperatūra, karščiavimas" }
+    },
+    {
+      "id": "u-menya-bolit",
+      "word": "У меня́ боли́т …",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят врачу, что болит.",
+      "example": "Мне пло́хо. У меня́ боли́т живо́т.",
+      "translation": { "en": "My … hurts.", "uk": "У мене болить …", "no": "Jeg har vondt i …", "de": "Mir tut … weh.", "es": "Me duele …", "fr": "J'ai mal à …", "pt-BR": "Estou com dor de …", "lt": "Man skauda …" }
+    },
+    {
+      "id": "bolno",
+      "word": "Бо́льно.",
+      "partOfSpeech": "phrase",
+      "explanation": "Так говорят, когда больно.",
+      "example": "Ой! Бо́льно!",
+      "translation": { "en": "It hurts.", "uk": "Боляче.", "no": "Det gjør vondt.", "de": "Es tut weh.", "es": "Duele.", "fr": "Ça fait mal.", "pt-BR": "Dói.", "lt": "Skauda." }
+    },
+    {
+      "id": "pomogite",
+      "word": "Помоги́те!",
+      "partOfSpeech": "phrase",
+      "explanation": "Так кричат, когда нужна помощь.",
+      "example": "Помоги́те! Вы́зовите врача́!",
+      "translation": { "en": "Help!", "uk": "Допоможіть!", "no": "Hjelp!", "de": "Hilfe!", "es": "¡Socorro!, ¡Ayuda!", "fr": "Au secours !", "pt-BR": "Socorro!", "lt": "Padėkite!" }
+    }
+  ]
+}

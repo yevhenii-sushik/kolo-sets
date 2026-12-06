@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "rabota",
+      "word": "рабо́та",
+      "partOfSpeech": "noun",
+      "explanation": "Место или дело, за которое платят.",
+      "example": "Я иду́ на рабо́ту.",
+      "translation": { "en": "job", "uk": "робота", "no": "jobb", "de": "die Arbeit, der Job", "es": "el trabajo", "fr": "le travail, l'emploi", "pt-BR": "o trabalho, o emprego", "lt": "darbas" }
+    },
+    {
+      "id": "rabotat",
+      "word": "рабо́тать",
+      "partOfSpeech": "verb",
+      "explanation": "Я работаю, ты работаешь.",
+      "example": "Где ты рабо́таешь?",
+      "translation": { "en": "to work", "uk": "працювати", "no": "å jobbe, å arbeide", "de": "arbeiten", "es": "trabajar", "fr": "travailler", "pt-BR": "trabalhar", "lt": "dirbti" }
+    },
+    {
+      "id": "kem-ty-rabotaesh",
+      "word": "Кем ты рабо́таешь?",
+      "partOfSpeech": "phrase",
+      "explanation": "Так спрашивают о профессии.",
+      "example": "— Кем ты рабо́таешь? — Я врач.",
+      "translation": { "en": "What do you do?", "uk": "Ким ти працюєш?", "no": "Hva jobber du med?", "de": "Was machst du beruflich?", "es": "¿En qué trabajas?", "fr": "Tu fais quoi dans la vie ?", "pt-BR": "Você trabalha com quê?", "lt": "Kuo tu dirbi?" }
+    },
+    {
+      "id": "ofis",
+      "word": "о́фис",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь работают за столом и компьютером.",
+      "example": "Наш о́фис в це́нтре.",
+      "translation": { "en": "office", "uk": "офіс", "no": "kontor", "de": "das Büro", "es": "la oficina", "fr": "le bureau", "pt-BR": "o escritório", "lt": "biuras" }
+    },
+    {
+      "id": "kollega",
+      "word": "колле́га",
+      "partOfSpeech": "noun",
+      "explanation": "Он или она. Человек, с которым ты работаешь.",
+      "example": "Мой колле́га из Шве́ции.",
+      "translation": { "en": "colleague", "uk": "колега", "no": "kollega", "de": "der Kollege, die Kollegin", "es": "el compañero de trabajo", "fr": "le collègue", "pt-BR": "o colega de trabalho", "lt": "kolega" }
+    },
+    {
+      "id": "nachalnik",
+      "word": "нача́льник",
+      "partOfSpeech": "noun",
+      "explanation": "Главный человек на работе.",
+      "example": "Нача́льник сего́дня в хоро́шем настрое́нии.",
+      "translation": { "en": "boss", "uk": "начальник", "no": "sjef", "de": "der Chef", "es": "el jefe", "fr": "le chef, le patron", "pt-BR": "o chefe", "lt": "viršininkas" }
+    },
+    {
+      "id": "vstrecha",
+      "word": "встре́ча",
+      "partOfSpeech": "noun",
+      "explanation": "Когда люди собираются поговорить.",
+      "example": "У меня́ встре́ча в три.",
+      "translation": { "en": "meeting", "uk": "зустріч, нарада", "no": "møte", "de": "das Treffen, die Besprechung", "es": "la reunión", "fr": "la réunion", "pt-BR": "a reunião", "lt": "susitikimas, pasitarimas" }
+    },
+    {
+      "id": "pereryv",
+      "word": "переры́в",
+      "partOfSpeech": "noun",
+      "explanation": "Короткий отдых на работе или в школе.",
+      "example": "Обе́денный переры́в в час.",
+      "translation": { "en": "break", "uk": "перерва", "no": "pause", "de": "die Pause", "es": "el descanso", "fr": "la pause", "pt-BR": "o intervalo, a pausa", "lt": "pertrauka" }
+    },
+    {
+      "id": "zarplata",
+      "word": "зарпла́та",
+      "partOfSpeech": "noun",
+      "explanation": "Деньги за работу.",
+      "example": "Когда́ у нас зарпла́та?",
+      "translation": { "en": "salary", "uk": "зарплата", "no": "lønn", "de": "das Gehalt", "es": "el sueldo, el salario", "fr": "le salaire", "pt-BR": "o salário", "lt": "atlyginimas" }
+    },
+    {
+      "id": "kompyuter",
+      "word": "компью́тер",
+      "partOfSpeech": "noun",
+      "explanation": "На нём работают и смотрят интернет.",
+      "example": "Я весь день рабо́таю за компью́тером.",
+      "translation": { "en": "computer", "uk": "комп'ютер", "no": "datamaskin, PC", "de": "der Computer", "es": "el ordenador, la computadora", "fr": "l'ordinateur", "pt-BR": "o computador", "lt": "kompiuteris" }
+    },
+    {
+      "id": "telefon",
+      "word": "телефо́н",
+      "partOfSpeech": "noun",
+      "explanation": "По нему звонят и пишут сообщения.",
+      "example": "Мой телефо́н не рабо́тает.",
+      "translation": { "en": "phone", "uk": "телефон", "no": "telefon", "de": "das Telefon, das Handy", "es": "el teléfono, el móvil", "fr": "le téléphone", "pt-BR": "o telefone, o celular", "lt": "telefonas" }
+    },
+    {
+      "id": "shkola",
+      "word": "шко́ла",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь учатся дети.",
+      "example": "Шко́ла ря́дом с до́мом.",
+      "translation": { "en": "school", "uk": "школа", "no": "skole", "de": "die Schule", "es": "la escuela", "fr": "l'école", "pt-BR": "a escola", "lt": "mokykla" }
+    },
+    {
+      "id": "universitet",
+      "word": "университе́т",
+      "partOfSpeech": "noun",
+      "explanation": "Здесь учатся после школы.",
+      "example": "Моя́ сестра́ у́чится в университе́те.",
+      "translation": { "en": "university", "uk": "університет", "no": "universitet", "de": "die Universität", "es": "la universidad", "fr": "l'université", "pt-BR": "a universidade", "lt": "universitetas" }
+    },
+    {
+      "id": "uchitel",
+      "word": "учи́тель",
+      "partOfSpeech": "noun",
+      "explanation": "Он учит детей в школе. Она: учительница.",
+      "example": "Наш учи́тель о́чень до́брый.",
+      "translation": { "en": "teacher", "uk": "учитель, викладач", "no": "lærer", "de": "der Lehrer, die Lehrerin", "es": "el profesor, el maestro", "fr": "le professeur", "pt-BR": "o professor", "lt": "mokytojas, dėstytojas" }
+    },
+    {
+      "id": "student",
+      "word": "студе́нт",
+      "partOfSpeech": "noun",
+      "explanation": "Он учится в университете. Она: студентка.",
+      "example": "Он студе́нт пе́рвого ку́рса.",
+      "translation": { "en": "student", "uk": "студент, учень", "no": "student, elev", "de": "der Student, der Schüler", "es": "el estudiante, el alumno", "fr": "l'étudiant, l'élève", "pt-BR": "o estudante, o aluno", "lt": "studentas, mokinys" }
+    },
+    {
+      "id": "urok",
+      "word": "уро́к",
+      "partOfSpeech": "noun",
+      "explanation": "Время, когда учатся в классе.",
+      "example": "Сего́дня у нас два уро́ка.",
+      "translation": { "en": "lesson", "uk": "урок", "no": "time, leksjon", "de": "die Unterrichtsstunde, die Lektion", "es": "la clase, la lección", "fr": "le cours, la leçon", "pt-BR": "a aula", "lt": "pamoka" }
+    },
+    {
+      "id": "uchit",
+      "word": "учи́ть / вы́учить",
+      "partOfSpeech": "verb",
+      "explanation": "Учить слова — запоминать. Учить детей — объяснять им.",
+      "example": "Мне ну́жно вы́учить э́ти слова́.",
+      "translation": { "en": "to learn, to teach", "uk": "вчити, вивчити", "no": "å lære", "de": "lernen, lehren", "es": "aprender, enseñar", "fr": "apprendre", "pt-BR": "aprender, ensinar", "lt": "mokytis, mokyti" }
+    },
+    {
+      "id": "uchitsya",
+      "word": "учи́ться",
+      "partOfSpeech": "verb",
+      "explanation": "Ходить в школу или университет. Я учусь, ты учишься.",
+      "example": "Я хочу́ учи́ться в Норве́гии.",
+      "translation": { "en": "to study", "uk": "вчитися, навчатися", "no": "å studere", "de": "studieren", "es": "estudiar", "fr": "étudier", "pt-BR": "estudar", "lt": "studijuoti, mokytis" }
+    },
+    {
+      "id": "domashnee-zadanie",
+      "word": "дома́шнее зада́ние",
+      "partOfSpeech": "phrase",
+      "explanation": "Работа, которую ученик делает дома.",
+      "example": "Де́ти де́лают дома́шнее зада́ние.",
+      "translation": { "en": "homework", "uk": "домашнє завдання", "no": "lekser", "de": "die Hausaufgaben", "es": "los deberes, la tarea", "fr": "les devoirs", "pt-BR": "a lição de casa", "lt": "namų darbai" }
+    },
+    {
+      "id": "kniga",
+      "word": "кни́га",
+      "partOfSpeech": "noun",
+      "explanation": "Её читают.",
+      "example": "Э́то о́чень интере́сная кни́га.",
+      "translation": { "en": "book", "uk": "книга, книжка", "no": "bok", "de": "das Buch", "es": "el libro", "fr": "le livre", "pt-BR": "o livro", "lt": "knyga" }
+    },
+    {
+      "id": "ruchka",
+      "word": "ру́чка",
+      "partOfSpeech": "noun",
+      "explanation": "Ей пишут.",
+      "example": "Дай мне, пожа́луйста, ру́чку.",
+      "translation": { "en": "pen", "uk": "ручка", "no": "penn", "de": "der Kugelschreiber, der Stift", "es": "el bolígrafo", "fr": "le stylo", "pt-BR": "a caneta", "lt": "rašiklis" }
+    }
+  ]
+}
