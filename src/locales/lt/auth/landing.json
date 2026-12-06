@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "title": "Kolo – mokykis žodžių beveik bet kuria kalba",
+    "description": "Pridėk savo žodžių, mokykis kelias minutes per dieną, o Kolo sugrąžins kiekvieną žodį prieš pat jį pamirštant. Nemokamai, be reklamų, naršyklėje ir telefone."
+  },
+  "learnMore": "Sužinoti daugiau",
+  "nav": {
+    "siteLanguage": "Svetainės kalba",
+    "login": "Prisijungti",
+    "start": "Pradėti",
+    "how": "Kaip tai veikia",
+    "modes": "Režimai",
+    "faq": "DUK",
+    "sections": "Puslapio skyriai"
+  },
+  "hero": {
+    "title": "Paprastas būdas išmokti žodžių bet kuria kalba – ir juos prisiminti.",
+    "subtitle": "Paimk paruoštą rinkinį arba pridėk savo žodžių, mokykis kelias minutes per dieną, o Kolo sugrąžins kiekvieną žodį kaip tik tada, kai jau beveik pamirši.",
+    "start": "Išbandyti be registracijos",
+    "promises": [
+      "Be reklamų",
+      "Visas mokymasis nemokamas",
+      "Paruošti rinkiniai norvegų ir anglų kalboms",
+      "Naršyklėje ir telefone"
+    ],
+    "ratings": [
+      "Nežinau",
+      "Pamiršau",
+      "Prisimenu",
+      "Žinau"
+    ],
+    "cards": [
+      {
+        "flag": "🇳🇴",
+        "pos": "daiktavardis",
+        "word": "bok",
+        "translation": "knyga",
+        "example": "Jeg leser en interessant bok."
+      },
+      {
+        "flag": "🇮🇹",
+        "pos": "daiktavardis",
+        "word": "amico",
+        "translation": "draugas",
+        "example": "Lui è il mio migliore amico."
+      },
+      {
+        "flag": "🇯🇵",
+        "pos": "daiktavardis",
+        "word": "旅行",
+        "translation": "kelionė",
+        "example": "夏に京都へ旅行します。"
+      }
+    ]
+  },
+  "languages": {
+    "label": "Kalbos, kurių gali mokytis su Kolo",
+    "more": "ir beveik bet kuri kita"
+  },
+  "how": {
+    "title": "Kiekvienas žodis – savo orbitoje",
+    "text": "Kolo seka, kaip gerai moki kiekvieną žodį, ir nusprendžia, kada laikas jį vėl pamatyti.",
+    "steps": [
+      {
+        "title": "Pridėk žodžių",
+        "text": "Savų – iš knygų, serialų ir pokalbių. Įklijuok visą sąrašą vienu kartu."
+      },
+      {
+        "title": "Mokykis po truputį",
+        "text": "Kortelės, testai ir žaidimai. Net penkios minutės per dieną turi reikšmės."
+      },
+      {
+        "title": "Kolo juos sugrąžina",
+        "text": "Sunkūs žodžiai grįžta rytoj, pažįstami – po savaitės ar mėnesio. Kartoji būtent tai, ką laikas kartoti."
+      }
+    ]
+  },
+  "modes": {
+    "title": "Viena išmani sesija, trys būdai mokytis",
+    "text": "Perigee kiekvienam žodžiui parenka tinkamą formą. Nori rinktis savarankiškai? Kortelės, testas arba Blitz.",
+    "items": {
+      "perigee": {
+        "name": "Perigee sesija",
+        "text": "Kelios minutės per dieną: Perigee nusprendžia, kuriuos žodžius kartoti ir kaip – pasirenkant, rašant, iš klausos ar įrašant į sakinį."
+      },
+      "flashcards": {
+        "name": "Kortelės",
+        "text": "Vienoje pusėje žodis, kitoje – vertimas. Pažymėk, kaip gerai jį žinojai."
+      },
+      "quiz": {
+        "name": "Testas",
+        "text": "Pasirink atsakymą arba įrašyk žodį – ir pamatyk, ką iš tiesų žinai."
+      },
+      "speed": {
+        "name": "Blitz",
+        "text": "Minutė greito atpažinimo, pirmiausia silpni žodžiai."
+      }
+    },
+    "preview": {
+      "question": "Pasirink vertimą",
+      "due": "šiandien",
+      "score": "atsakymai"
+    }
+  },
+  "method": {
+    "title": "Perigee žino, kada sugrąžinti žodį",
+    "text": "Perigee – Kolo kartojimo variklis. Orbitoje perigėjus yra taškas, kuriame palydovas priartėja arčiausiai, – ir būtent tuo momentu Perigee sugrąžina žodį, prieš pat jam išblėstant. Po kiekvienos kortelės pažymi, kaip gerai jį žinai: sunkūs žodžiai grįžta greičiau, o tarpai ilgėja, kai žodis įsitvirtina. Viduje – SM-2, patikrintas intervalinio kartojimo metodas.",
+    "memory": "Atmintis",
+    "time": "Laikas",
+    "withKolo": "Su Kolo",
+    "without": "Be kartojimo",
+    "intervals": [
+      "+1 d.",
+      "+3 d.",
+      "+7 d."
+    ],
+    "schematic": "Schematinė iliustracija"
+  },
+  "habit": {
+    "title": "Įprotis, tinkantis tavo savaitei",
+    "text": "Pasirink, kiek dienų per savaitę mokysiesi – nuo 3 iki 7. Pasieki tikslą – savaitės orbita užsidaro; praleista diena nieko nesudegina. Už mokymąsi gauni XP, o nauji lygiai atneša kapsules su apdovanojimais.",
+    "textWithDaily": "Pasirink, kiek dienų per savaitę mokysiesi – nuo 3 iki 7. Pasieki tikslą – savaitės orbita užsidaro; praleista diena nieko nesudegina. Dienos galvosūkis, XP ir kapsulės suteikia priežastį sugrįžti.",
+    "orbit": {
+      "title": "Savaitės orbita",
+      "text": "Tavo tikslas – dienos per savaitę, o ne kiekviena diena. Uždaryk orbitą, ir tavo savaičių serija augs."
+    },
+    "daily": {
+      "title": "Dienos galvosūkis",
+      "text": "Sudaryk žodžius iš septynių raidžių ir palygink savo rezultatą su kitais žaidėjais."
+    },
+    "rewards": {
+      "title": "Lygiai ir kapsulės",
+      "text": "Kiekviena sesija duoda XP. Nauji lygiai ir uždarytos orbitos atneša kapsules su palydovais, žiedų spalvomis ir titulais."
+    },
+    "thisWeek": "šią savaitę",
+    "week": [
+      "P",
+      "A",
+      "T",
+      "K",
+      "Pn",
+      "Š",
+      "S"
+    ],
+    "level": "{n} lygis"
+  },
+  "words": {
+    "title": "Tavo žodžiai, tavo tempas",
+    "text": "Mokykis žodžių, kuriuos iš tiesų sutinki – knygose, serialuose ir pokalbiuose.",
+    "sets": {
+      "title": "Rinkiniai ir aplankai",
+      "text": "Skirstyk žodžius į rinkinius ir aplankus. Įklijuok visą sąrašą – jis importuojamas vienu kartu."
+    },
+    "audio": {
+      "title": "Tarimas",
+      "text": "Bakstelk ir išgirsi žodį bei pavyzdį. Garsas jau veikia norvegų kalbai, kitos kalbos – pakeliui."
+    },
+    "folder": "Mano kalbos",
+    "setList": [
+      {
+        "flag": "🇳🇴",
+        "name": "Norvegų · Maistas",
+        "count": "24 žodžiai"
+      },
+      {
+        "flag": "🇮🇹",
+        "name": "Italų · Kelionės",
+        "count": "18 žodžių"
+      },
+      {
+        "flag": "🇯🇵",
+        "name": "Japonų · Pagrindai",
+        "count": "31 žodis"
+      }
+    ],
+    "import": "Įklijuok sąrašą – importuojama vienu kartu",
+    "importLines": [
+      "skrive; rašyti",
+      "lese; skaityti",
+      "snakke; kalbėti"
+    ],
+    "audioTranslation": "tarimas"
+  },
+  "team": {
+    "title": "Su ❤️ sukūrė Kolo komanda",
+    "text": "Kolo – Dakuta studijos produktas. Kolo komandos dizaineriai ir programuotojai jį kuria remdamiesi trimis principais: tikra nauda mokantis, rūpestingas elgesys su tavo duomenimis ir sąžiningas modelis – be reklamų ir mokamų sienų.",
+    "link": "Apie Dakuta"
+  },
+  "app": {
+    "title": "Mokykis bet kada ir bet kur",
+    "text": "Kolo veikia bet kurioje naršyklėje ir įdiegiamas telefone kaip įprasta programėlė – su savo piktograma, per visą ekraną. Tavo pažanga sinchronizuojama tarp įrenginių.",
+    "ios": {
+      "title": "iPhone ir iPad",
+      "hint": "Safari → Bendrinti → Į pagrindinį ekraną"
+    },
+    "android": {
+      "title": "Android",
+      "hint": "Chrome → meniu → Įdiegti programą"
+    },
+    "desktop": {
+      "title": "Kompiuteris",
+      "hint": "Bet kuri moderni naršyklė, nieko nereikia atsisiųsti"
+    },
+    "native": {
+      "title": "Programėlės iOS ir Android",
+      "badge": "Kuriama",
+      "text": "Telkiame komandą ir renkame lėšas joms išleisti. Kol kas įdiek Kolo iš naršyklės."
+    }
+  },
+  "faq": {
+    "title": "Klausimai ir atsakymai",
+    "askTitle": "Dar turi klausimų?",
+    "askText": "Parašyk mums, ir atsakysime el. paštu.",
+    "askButton": "Susisiekti su pagalba",
+    "items": [
+      {
+        "q": "Kam skirtas Kolo?",
+        "a": "Visiems, kurie mokosi užsienio kalbos – nuo visiškų pradedančiųjų iki tų, kurie jau kalba ir nori didesnio žodyno. Rinkinius kuri iš žodžių, kurių tau tikrai reikia."
+      },
+      {
+        "q": "Kokių kalbų galiu mokytis?",
+        "a": "Beveik bet kurios: kortelės veikia su bet kuria abėcėle ar rašto sistema, tad gali pridėti žodžių ispanų, japonų ar norvegų kalba. Tarimas jau yra norvegų kalbai, balsai kitoms kalboms – netrukus."
+      },
+      {
+        "q": "Kaip veikia intervalinis kartojimas?",
+        "a": "Po kiekvienos kortelės pažymi, kaip gerai ją žinojai. Perigee, Kolo kartojimo variklis, paremtas SM-2 algoritmu, pagal tai suplanuoja kitą kartojimą: sunkūs žodžiai grįžta greičiau, pažįstami – vėliau."
+      },
+      {
+        "q": "Ar reikia ką nors įdiegti?",
+        "a": "Ne. Kolo veikia naršyklėje. Jei nori, pridėk jį į pagrindinį ekraną, ir jis atsidarys kaip įprasta programėlė."
+      },
+      {
+        "q": "Ar mano pažanga bus išsaugota?",
+        "a": "Taip. Su paskyra tavo rinkiniai ir statistika saugomi debesyje ir sinchronizuojami tarp telefono, planšetės ir kompiuterio."
+      },
+      {
+        "q": "Kokiomis kalbomis yra sąsaja?",
+        "a": "Kolo galima naudoti šiomis kalbomis: {appLanguages}. Kalbą gali bet kada pakeisti nustatymuose arba šio puslapio apačioje."
+      }
+    ]
+  },
+  "more": {
+    "title": "Mokaisi norvegų kalbos?",
+    "text": "Dar du Dakuta įrankiai – gramatikai ir žodžių formoms."
+  },
+  "cta": {
+    "title": "Mokykis bet kurios kalbos su Kolo",
+    "text": "Pasirink kalbą ir iš karto pradėk nuo pirmųjų žodžių – paskyros nereikia. Pažangą išsaugosi, kada tik norėsi.",
+    "button": "Išbandyti be registracijos"
+  },
+  "footer": {
+    "tagline": "Mokykis žodžių bet kuria kalba – ir juos prisimink.",
+    "how": "Kaip tai veikia",
+    "modes": "Mokymosi režimai",
+    "engine": "Perigee variklis",
+    "help": "Pagalba",
+    "faq": "DUK",
+    "contact": "Susisiekti su pagalba",
+    "install": "Įdiegti telefone",
+    "about": "Apie studiją",
+    "woky": "Woky – gramatika",
+    "boey": "Bøy! – žodžių formos",
+    "preProduction": "kuriama",
+    "legal": "Teisinė informacija",
+    "siteLanguage": "Svetainės kalba:"
+  },
+  "alt": {
+    "hero": "Kolo telefone: kortelė su žodžiu, jo vertimu ir pavyzdžiu, o aplink ją orbitomis skrieja žodžiai kitomis kalbomis.",
+    "curve": "Schematinė diagrama: be kartojimo žodžio atmintis greitai blėsta; su kiekvienu kartojimu Kolo ji blėsta lėčiau, o intervalai ilgėja.",
+    "homeScreen": "Kolo, įdiegtas telefono pagrindiniame ekrane šalia kitų programėlių."
+  }
+}

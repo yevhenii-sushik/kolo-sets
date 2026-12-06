@@ -1,0 +1,282 @@
+{
+  "appName": "Kolo Sets",
+  "loading": "Įkeliama...",
+  "boot": {
+    "loading": "Įkeliamas Kolo…",
+    "slow": "Lėtas ryšys. Vis dar įkeliama…",
+    "offline": "Nėra ryšio. Kolo atsidarys, kai vėl būsi internete."
+  },
+  "save": "Išsaugoti",
+  "cancel": "Atšaukti",
+  "confirm": "Patvirtinti",
+  "delete": "Ištrinti",
+  "edit": "Redaguoti",
+  "create": "Sukurti",
+  "back": "Atgal",
+  "next": "Toliau",
+  "finish": "Baigti",
+  "close": "Uždaryti",
+  "saveFailed": {
+    "text": "Nepavyko išsaugoti pakeitimų.",
+    "undone": "Nepavyko išsaugoti – viskas grąžinta, kaip buvo.",
+    "retry": "Bandyti dar kartą"
+  },
+  "nav": {
+    "home": "Pradžia",
+    "words": "Žodžiai",
+    "stories": "Istorijos",
+    "dictionary": "Žodynas",
+    "profile": "Profilis",
+    "other": "Daugiau"
+  },
+  "shell": {
+    "menu": "Rodyti arba slėpti meniu",
+    "streak": {
+      "days": {
+        "one": "{n} diena",
+        "few": "{n} dienos",
+        "other": "{n} dienų"
+      }
+    },
+    "trial": {
+      "text": "Bandomoji versija: tavo pažanga yra tik šiame įrenginyje.",
+      "action": "Išsaugoti pažangą",
+      "dismiss": "Slėpti"
+    },
+    "verify": {
+      "text": "Patvirtink el. paštą, kad paskyra būtų saugi.",
+      "textDays": "Patvirtink el. paštą – liko {days}. Po to Kolo paprašys patvirtinti, kad galėtum tęsti.",
+      "resend": "Siųsti laišką dar kartą",
+      "sending": "Siunčiama…",
+      "sent": "Laiškas išsiųstas – patikrink paštą.",
+      "dismiss": "Slėpti"
+    },
+    "verifyGate": {
+      "title": "Patvirtink el. paštą, kad galėtum tęsti",
+      "text": "Nuo registracijos praėjo savaitė. Bakstelk nuorodą laiške, kurį išsiuntėme adresu {email} – tavo žodžiai ir pažanga čia ir laukia.",
+      "check": "Patikrinti ir tęsti",
+      "resend": "Siųsti laišką dar kartą",
+      "sent": "Laiškas išsiųstas – patikrink paštą ir šlamšto aplanką.",
+      "notYet": "El. paštas dar nepatvirtintas. Atidaryk nuorodą laiške, tada bakstelk „Patikrinti ir tęsti“.",
+      "sendError": "Kažkas nepavyko. Pabandyk po minutės.",
+      "logout": "Atsijungti",
+      "help": "Negavai laiško? Patikrink šlamšto aplanką arba parašyk adresu {email}."
+    },
+    "achievement": {
+      "unlocked": "Naujas pasiekimas"
+    },
+    "install": {
+      "title": "Įdiek Kolo",
+      "text": "Atidaryk iš pagrindinio ekrano, be adreso juostos",
+      "ios": "Bakstelk {share} ir pasirink {add} „Į pagrindinį ekraną“",
+      "install": "Įdiegti"
+    },
+    "legalUpdate": {
+      "text": "{date} atnaujinome Naudojimo sąlygas ir Privatumo politiką: dabar Kolo gali išbandyti be paskyros.",
+      "terms": "Sąlygos",
+      "privacy": "Privatumas",
+      "ok": "Supratau"
+    }
+  },
+  "wordSearch": {
+    "placeholder": "Rask žodį ar vertimą",
+    "clear": "Išvalyti",
+    "found": {
+      "one": "Rastas {n}",
+      "few": "Rasti {n}",
+      "other": "Rasta {n}"
+    },
+    "noResults": "Nieko nerasta",
+    "noResultsText": "Šiame kurse nė vienas žodis, vertimas ar paaiškinimas neturi „{q}“",
+    "limit": "Rodomi pirmi 50 – įvesk dar kelias raides"
+  },
+  "orbit": {
+    "label": "Savaitės orbita",
+    "inRow": {
+      "one": "{n} orbita iš eilės",
+      "few": "{n} orbitos iš eilės",
+      "other": "{n} orbitų iš eilės"
+    },
+    "daysOf": "{done} iš {goal} d.",
+    "best": "Rekordas",
+    "shields": "Skydai",
+    "shieldsHint": "Skydas uždaro savaitę už tave, jei nepasieki tikslo. Vieną gauni už kas 4 orbitas iš eilės.",
+    "status": {
+      "closed": "Orbita uždaryta! Kita prasideda pirmadienį.",
+      "onTrack": {
+        "one": "Dar {n} diena – ir orbita uždaryta.",
+        "few": "Dar {n} dienos – ir orbita uždaryta.",
+        "other": "Dar {n} dienų – ir orbita uždaryta."
+      },
+      "atRisk": "Kad uždarytum orbitą, mokykis kasdien iki sekmadienio.",
+      "lostShield": "Šios savaitės jau nebeuždarysi – seriją išgelbės skydas.",
+      "lostRepair": "Šios savaitės jau nebeuždarysi. Kitos savaitės pradžioje galėsi seriją atkurti.",
+      "lostNew": "Šios savaitės jau nebeuždarysi – nuo kitos savaitės prasidės nauja serija."
+    },
+    "repair": "Serijos atkūrimas: {done} iš {total} sesijų iki trečiadienio pabaigos",
+    "more": "Daugiau apie tavo orbitą",
+    "today": "Šiandien",
+    "goal": {
+      "title": "Tavo savaitės ritmas",
+      "intro": "Kasdienės liepsnos Kolo dabar tapo savaitės orbitomis. Pasirink, kiek dienų per savaitę nori mokytis: pasieki tikslą – orbita užsidaro, o tavo orbitų serija auga. Praleista diena nieko nesugadina.",
+      "introNew": "Kolo skaičiuoja savaites, ne dienas. Pasirink, kiek dienų per savaitę mokysiesi: pasieki tikslą – savaitės orbita užsidaro, o orbitų serija auga. Praleista diena nieko nesugadina.",
+      "ringCaption": "Kiekvienas taškas – diena, kai mokeisi. Užpildyk jų pakankamai, ir orbita užsidarys.",
+      "migrated": {
+        "one": "Perskaičiavome tavo istoriją: tavo serija – {n} orbita.",
+        "few": "Perskaičiavome tavo istoriją: tavo serija – {n} orbitos.",
+        "other": "Perskaičiavome tavo istoriją: tavo serija – {n} orbitų."
+      },
+      "legacy": "Tavo liepsnų rekordas – {days} – išsaugotas kaip medalis tavo profilyje.",
+      "perWeek": {
+        "one": "{n} diena per savaitę",
+        "few": "{n} dienos per savaitę",
+        "other": "{n} dienų per savaitę"
+      },
+      "levels": {
+        "3": "Ramiai",
+        "4": "Tolygiai",
+        "5": "Rimtai",
+        "6": "Beveik kasdien",
+        "7": "Kasdien"
+      },
+      "hint": "Tikslą gali pakeisti orbitos puslapyje – naujas tikslas įsigalioja pirmadienį.",
+      "nextWeek": "Naujas tikslas įsigalioja pirmadienį.",
+      "start": "Pradėti",
+      "save": "Išsaugoti",
+      "error": "Nepavyko išsaugoti tikslo. Patikrink ryšį ir pabandyk dar kartą."
+    },
+    "moments": {
+      "orbitTitle": "Orbita uždaryta!",
+      "xp": "+{n} XP",
+      "shieldEarned": "Ir skydas atsargai: jis uždaro savaitę už tave, jei nepasieki tikslo.",
+      "levelTitle": "Naujas lygis!",
+      "level": "{n} lygis",
+      "satelliteSlot": "Tavo orbitoje atsirado nauja vieta – gali užsidėti dar vieną palydovą.",
+      "repairedTitle": "Serija atkurta",
+      "shieldUsedTitle": "Skydas išgelbėjo tavo seriją",
+      "shieldUsedText": "Praėjusios savaitės orbita liko neuždaryta, bet ją pridengė skydas – tavo serija nepaliesta.",
+      "repairTitle": "Gali atkurti seriją",
+      "repairText": {
+        "one": "Praėjusi savaitė nepavyko. Atlik {n} sesiją iki trečiadienio pabaigos, ir serija sugrįš.",
+        "few": "Praėjusi savaitė nepavyko. Atlik {n} sesijas iki trečiadienio pabaigos, ir serija sugrįš.",
+        "other": "Praėjusi savaitė nepavyko. Atlik {n} sesijų iki trečiadienio pabaigos, ir serija sugrįš."
+      },
+      "tap": "Bakstelk, kad uždarytum"
+    },
+    "share": {
+      "action": "Dalintis",
+      "title": "Pasidalyk savo orbita",
+      "alt": "Tavo savaitės orbita paveikslėlyje",
+      "closed": "Šios savaitės orbita uždaryta",
+      "progress": "Šią savaitę {done} iš {goal} d."
+    },
+    "page": {
+      "title": "Orbita",
+      "subtitle": "Tavo savaitės ritmas: kiek dienų mokaisi ir kiek savaičių iš eilės jo laikaisi.",
+      "thisWeek": "Ši savaitė",
+      "calendar": "Orbitų kalendorius",
+      "calendarHint": "Kiekvienas žiedas – savaitė, taškai – dienos, kai mokeisi. Bakstelk savaitę, kad pamatytum jos dienas.",
+      "legend": {
+        "closed": "Uždaryta",
+        "open": "Neuždaryta",
+        "shield": "Išgelbėjo skydas",
+        "repaired": "Serija atkurta",
+        "early": "Anksčiau: tik dienos"
+      },
+      "status": {
+        "current": "Savaitė vyksta",
+        "closed": "Orbita uždaryta",
+        "open": "Orbita neuždaryta",
+        "shield": "Šią savaitę uždarė skydas",
+        "repaired": "Neuždaryta, bet serija atkurta",
+        "early": "Savaičių rezultatai fiksuojami nuo 2026 m. gruodžio – čia matai tik dienas, kai mokeisi"
+      },
+      "days": {
+        "one": "{n} mokymosi diena",
+        "few": "{n} mokymosi dienos",
+        "other": "{n} mokymosi dienų"
+      },
+      "activity": "Mokymosi dienos"
+    }
+  },
+  "onboarding": {
+    "skip": "Praleisti",
+    "back": "Atgal",
+    "next": "Toliau",
+    "start": "Pirmyn",
+    "step": "{n} iš {total}",
+    "createFirst": "Sukurti pirmą rinkinį",
+    "later": "Pirma apsižvalgysiu",
+    "loop": {
+      "add": "Pridėk žodžius",
+      "learn": "Mokykis",
+      "repeat": "Kartok",
+      "note": "Perigee parenka momentą"
+    },
+    "steps": [
+      {
+        "title": "Labas! Čia Kolo",
+        "text": "Tu renki žodžius, kuriuos nori išmokti, o Kolo padeda juos išlaikyti atmintyje. Štai kaip tai veikia – užtruks pusę minutės."
+      },
+      {
+        "title": "Kaip tai veikia",
+        "text": "Pridėk žodžių, mokykis jų su kortelėmis – o Perigee, mūsų kartojimo variklis, sugrąžina kiekvieną žodį kaip tik tada, kai jau beveik pamiršti. Kelios minutės per dieną – ir žodžiai įsitvirtina ilgam.",
+        "tip": "Turi paruoštą sąrašą? Įklijuok jį visą iš karto per „Importuoti“."
+      },
+      {
+        "title": "Tavo savaitės ritmas",
+        "text": "Pasirink, kiek dienų per savaitę mokysiesi. Pasieki tikslą – savaitės orbita užsidaro, serija auga, o už mokymąsi gauni XP, lygius ir kapsules su apdovanojimais."
+      }
+    ]
+  },
+  "courses": {
+    "switcher": "Kursas: {name}",
+    "menuTitle": "Tavo kursai",
+    "add": "Pridėti kursą",
+    "manage": "Tvarkyti kursus",
+    "pickTitle": "Kokios kalbos nori mokytis?",
+    "pickSubtitle": "Daugiau kalbų galėsi pridėti vėliau. Kiekviena turės savo rinkinius ir aplankus.",
+    "addTitle": "Naujas kursas",
+    "search": "Ieškoti kalbų",
+    "popular": "Populiarios",
+    "all": "Visos kalbos",
+    "noResults": "Nėra kalbos, atitinkančios „{q}“",
+    "added": "Jau pridėta",
+    "noVoice": "Šiame įrenginyje nėra balso šiai kalbai, todėl kortelės nebus skaitomos garsiai.",
+    "pronunciation": "Tarimas",
+    "start": "Pradėti mokytis",
+    "addButton": "Pridėti kursą",
+    "title": "Kursai",
+    "subtitle": "Kiekviena kalba turi savo rinkinius ir aplankus. Tavo lygis, orbita ir medaliai bendri.",
+    "current": "Dabartinis",
+    "switchTo": "Perjungti",
+    "remove": "Ištrinti kursą",
+    "removeTitle": "Ištrinti kursą „{name}“?",
+    "removeText": "{sets} ir visi juose esantys žodžiai bus ištrinti visam laikui. Pirma gali atsisiųsti atsarginę kopiją nustatymuose.",
+    "removeEmpty": "Kursas tuščias – bus pašalintas tik pats kursas.",
+    "removeError": "Nepavyko ištrinti kurso – pabandyk dar kartą",
+    "moveTo": "Perkelti į kursą",
+    "moved": "Perkelta į „{name}“",
+    "moveError": "Nepavyko perkelti rinkinio – pabandyk dar kartą",
+    "flow": {
+      "progress": "{n} žingsnis iš {total}",
+      "goalTitle": "Kiek dienų per savaitę mokysiesi?",
+      "goalHint": "Tikslą bet kada gali pakeisti savo profilyje.",
+      "lessonTitle": "Tavo pirmoji pamoka",
+      "lessonSteps": [
+        "Pirma pamatysi žodį, jo vertimą ir pavyzdį bei išgirsi, kaip jis skamba.",
+        "Tada Kolo patikrins, ar jį prisimeni.",
+        "Suklydai? Nieko tokio: žodis sugrįš šiek tiek vėliau."
+      ],
+      "lessonStart": "Pradėti pamoką",
+      "ownTitle": "Pradėkime nuo tavo žodžių",
+      "ownText": "Šiai kalbai paruoštų rinkinių dar nėra, todėl tavo pirmoji pamoka bus iš tavo žodžių.",
+      "ownSteps": [
+        "Sukurk rinkinį, pavyzdžiui, „Maistas“ arba „Darbas“.",
+        "Pridėk penkis žodžius su vertimais.",
+        "Tada iš karto į pirmąją pamoką."
+      ],
+      "ownStart": "Sukurti pirmą rinkinį"
+    }
+  }
+}
