@@ -61,9 +61,6 @@
       "logout": "Logg ut",
       "help": "Ingen e-post? Sjekk søppelposten eller skriv til {email}."
     },
-    "achievement": {
-      "unlocked": "Ny prestasjon"
-    },
     "install": {
       "title": "Installer Kolo",
       "text": "Åpne fra Hjem-skjermen, uten adressefelt",

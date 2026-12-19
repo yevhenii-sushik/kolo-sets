@@ -62,9 +62,6 @@
       "logout": "Atsijungti",
       "help": "Negavai laiško? Patikrink šlamšto aplanką arba parašyk adresu {email}."
     },
-    "achievement": {
-      "unlocked": "Naujas pasiekimas"
-    },
     "install": {
       "title": "Įdiek Kolo",
       "text": "Atidaryk iš pagrindinio ekrano, be adreso juostos",

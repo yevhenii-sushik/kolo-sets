@@ -61,9 +61,6 @@
       "logout": "Sign out",
       "help": "No email? Check your spam folder or write to {email}."
     },
-    "achievement": {
-      "unlocked": "New achievement"
-    },
     "install": {
       "title": "Install Kolo",
       "text": "Open it from your home screen, without the address bar",

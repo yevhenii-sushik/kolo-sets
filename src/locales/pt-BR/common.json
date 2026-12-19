@@ -61,9 +61,6 @@
       "logout": "Sair",
       "help": "Não chegou? Confira o spam ou escreva para {email}."
     },
-    "achievement": {
-      "unlocked": "Nova medalha"
-    },
     "install": {
       "title": "Instale o Kolo",
       "text": "Abra pela tela inicial, sem a barra de endereço",

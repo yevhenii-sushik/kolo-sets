@@ -61,9 +61,6 @@
       "logout": "Abmelden",
       "help": "Keine E-Mail? Schau in den Spam-Ordner oder schreib an {email}."
     },
-    "achievement": {
-      "unlocked": "Neuer Erfolg"
-    },
     "install": {
       "title": "Kolo installieren",
       "text": "Öffne Kolo vom Home-Bildschirm aus, ohne Adressleiste",

@@ -61,9 +61,6 @@
       "logout": "Cerrar sesión",
       "help": "¿No te llega? Revisa el spam o escribe a {email}."
     },
-    "achievement": {
-      "unlocked": "Nueva medalla"
-    },
     "install": {
       "title": "Instala Kolo",
       "text": "Ábrelo desde la pantalla de inicio, sin barra de direcciones",

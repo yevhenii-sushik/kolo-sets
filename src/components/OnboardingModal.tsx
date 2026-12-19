@@ -5,6 +5,7 @@ import { ArrowRight, Layers, Lightbulb, Plus, RotateCw } from "lucide-react";
 import { useI18n } from "../contexts/I18nContext";
 import { useData } from "../contexts/DataContext";
 import { finishOnboarding } from "../utils/firstRun";
+import { useDialogOpen } from "../utils/momentsHold";
 import { getLanguageInfo } from "../locales/languages";
 import { plural } from "../utils/plural";
 import { formatDuration } from "../utils/progress";
@@ -148,6 +149,8 @@ export default function OnboardingModal({ isOpen, onClose }: Props) {
   const o = t.onboarding;
   // Повторное знакомство (из настроек) у того, у кого наборы уже есть, — без призыва создать первый
   const [step, setStep] = useState(0);
+  // Вводное окно — тоже окно: праздники ждут, пока его закроют (шаг 14)
+  useDialogOpen(isOpen);
   const total = o.steps.length;
   const isLast = step === total - 1;
 

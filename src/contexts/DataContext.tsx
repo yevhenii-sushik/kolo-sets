@@ -21,10 +21,9 @@ import {
 } from '../firebase/firestore';
 import { getCollections, deleteCollection, updateCollection, updateCollectionMeta } from '../utils/storage';
 import { saveInBackground } from '../utils/backgroundSave';
-import { Achievement, AchievementType, Collection, Course, Folder } from '../types';
+import { AchievementType, Collection, Course, Folder } from '../types';
 import { COURSES_VERSION, planCourses } from '../courses/plan';
 import { courseCodeFromLanguage, defaultVoice } from '../courses/languages';
-import { getAchievement } from '../utils/achievements';
 import {
   flushPendingSessions,
   recheckAchievements,
@@ -36,7 +35,7 @@ import {
   type SessionPayload,
   type SessionReply,
 } from '../api/progress';
-import { announceFirstSession, announceMedals, announceProgress } from '../components/progress/ProgressMoments';
+import { announceFirstSession, announceMedals, announceProgress, clearProgressMoments } from '../components/progress/ProgressMoments';
 import { localDateKey } from '../utils/progress';
 import { readCache, writeCache, profileCacheKey, progressionCacheKey } from '../utils/profileCache';
 import {
@@ -72,6 +71,10 @@ interface DataContextType {
   contentReady: boolean;
   /** Папки активного курса */
   folders: Folder[];
+  /** Папки всех курсов — для резервной копии */
+  allFolders: Folder[];
+  /** Добавляет папки, которых ещё нет (восстановление из копии, src/backup/backup.ts). Сеть не ждёт */
+  addFolders: (folders: Folder[]) => void;
   setActiveCourse: (id: string) => Promise<void>;
   /** Добавить курс (или переключиться, если он уже есть) и сделать его активным */
   addCourse: (code: string, voice?: string) => Promise<void>;
@@ -95,10 +98,6 @@ interface DataContextType {
   refreshCollections: () => Promise<void>;
   /** Optimistic update — вызывать после мутации коллекций */
   setCollections: (c: Collection[] | ((prev: Collection[]) => Collection[])) => void;
-  /** Очередь разблокированных достижений для показа баннера */
-  pendingUnlocks: Achievement[];
-  /** Убрать первое достижение из очереди */
-  dismissUnlock: (id: AchievementType) => void;
   /** Тренировка завершена: прогресс начисляет сервер, празднование серии и баннеры — по его ответу */
   reportSession: (payload: SessionPayload) => Promise<void>;
   /** Достижения за наборы и слова — после создания набора, импорта или добавления слов */
@@ -139,7 +138,6 @@ export function DataProvider({ children }: { children: ReactNode }) {
   const [collectionsState, setCollectionsState] = useState<Collection[]>([]);
   const [profileLoading, setProfileLoading] = useState(true);
   const [collectionsLoading, setCollectionsLoading] = useState(true);
-  const [pendingUnlocks, setPendingUnlocks] = useState<Achievement[]>([]);
   const [progression, setProgressionState] = useState<Progression | null>(() =>
     user?.uid ? readCache(progressionCacheKey(user.uid)) : null
   );
@@ -279,22 +277,17 @@ export function DataProvider({ children }: { children: ReactNode }) {
     }
   }, [user, setCollections]);
 
-  const dismissUnlock = useCallback((id: AchievementType) => {
-    setPendingUnlocks(prev => prev.filter(a => a.id !== id));
-  }, []);
-
-  const showUnlocks = useCallback((ids: AchievementType[]) => {
-    const unlocked = ids.map(id => getAchievement(id)).filter(Boolean) as Achievement[];
-    if (unlocked.length > 0) setPendingUnlocks(prev => [...prev, ...unlocked]);
-  }, []);
-
-  // Празднуем то, что сообщил сервер: орбита замкнута, уровень, починка, щит
-  const applyProgression = useCallback((p: Progression | null | undefined, celebrate: boolean) => {
-    if (!p || !user) return;
-    setProgressionState(p);
-    writeCache(progressionCacheKey(user.uid), p);
-    if (p.capsules) patchProfile({ capsules: p.capsules.count });
-    if (celebrate) announceProgress(p);
+  // Празднуем то, что сообщил сервер: орбита замкнута, уровень, починка, щит. Новые медали — в той же очереди,
+  // после орбиты и уровня, одним окном (шаг 14 в docs/specs/06-audit-fixes.md); их показываем и без празднования
+  // прогресса — у тренировки, дошедшей позже (не было сети), медаль всё равно новая
+  const applyProgression = useCallback((p: Progression | null | undefined, celebrate: boolean, medals: AchievementType[] = []) => {
+    const live = p && user ? p : null;
+    if (live) {
+      setProgressionState(live);
+      writeCache(progressionCacheKey(user!.uid), live);
+      if (live.capsules) patchProfile({ capsules: live.capsules.count });
+    }
+    announceProgress(celebrate ? live : null, medals);
   }, [user, patchProfile]);
 
   const applyLoot = useCallback((l: Loot) => patchProfile({ ...l }), [patchProfile]);
@@ -313,13 +306,13 @@ export function DataProvider({ children }: { children: ReactNode }) {
     if (reply.loot) patchProfile({ ...reply.loot });
     // Первая тренировка: капсула, бета-медаль, уровень и первые медали — одним окном «Первые награды»
     const first = celebrate && !reply.duplicate && reply.firstSession && reply.progression;
-    if (!first) showUnlocks(reply.newAchievements);
-    // Повтор возвращает старый ответ — его орбита уже устарела
-    if (reply.duplicate) return;
-    applyProgression(reply.progression, celebrate && !first);
+    const medals = first ? [] : reply.newAchievements;
+    // Повтор возвращает старый ответ — его орбита уже устарела, медали — нет
+    if (reply.duplicate) return announceProgress(null, medals);
+    applyProgression(reply.progression, celebrate && !first, medals);
     if (first) announceFirstSession(reply.progression!, reply.granted ?? [], reply.newAchievements);
     else if (celebrate) announceMedals(reply.granted ?? []);
-  }, [showUnlocks, applyProgression, patchProfile]);
+  }, [applyProgression, patchProfile]);
 
   const setWeeklyGoal = useCallback(async (goal: number) => {
     applyProgression(await setOrbitGoal(goal), true);
@@ -334,11 +327,10 @@ export function DataProvider({ children }: { children: ReactNode }) {
   const checkAchievements = useCallback(async () => {
     const { newAchievements, progression: p } = await recheckAchievements();
     if (newAchievements.length > 0) {
-      showUnlocks(newAchievements);
-      applyProgression(p, true);
+      applyProgression(p, true, newAchievements);
       await refreshProfile();
     }
-  }, [showUnlocks, applyProgression, refreshProfile]);
+  }, [applyProgression, refreshProfile]);
 
   useEffect(() => {
     uidRef.current = user?.uid ?? null;
@@ -348,7 +340,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
       setProfileState(null);
       setProgressionState(null);
       setCollections([]);
-      setPendingUnlocks([]);
+      clearProgressMoments();
       setProfileLoading(false);
       setCollectionsLoading(false);
       return;
@@ -595,6 +587,15 @@ export function DataProvider({ children }: { children: ReactNode }) {
     [activeId, saveFolders],
   );
 
+  const addFolders = useCallback(
+    (incoming: Folder[]) => {
+      const have = new Set(foldersRef.current.map(f => f.id));
+      const fresh = incoming.filter(f => !have.has(f.id));
+      if (fresh.length > 0) saveFolders([...foldersRef.current, ...fresh]);
+    },
+    [saveFolders],
+  );
+
   const updateFolder = useCallback(
     async (folderId: string, fields: Pick<Folder, 'name' | 'color'>) => {
       saveFolders(foldersRef.current.map(f => (f.id === folderId ? { ...f, ...fields } : f)));
@@ -643,6 +644,8 @@ export function DataProvider({ children }: { children: ReactNode }) {
         moveCollectionToCourse,
         saveCollection,
         createFolder,
+        addFolders,
+        allFolders: plan.folders,
         updateFolder,
         deleteFolder,
         voiceForCollection,
@@ -651,8 +654,6 @@ export function DataProvider({ children }: { children: ReactNode }) {
         refreshProfile,
         refreshCollections,
         setCollections,
-        pendingUnlocks,
-        dismissUnlock,
         reportSession,
         checkAchievements,
         progression,

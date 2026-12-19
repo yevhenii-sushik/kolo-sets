@@ -10,7 +10,6 @@ import { forgetDevicePush, getPushAccess, syncDevicePush } from "./push/device";
 import { applyPendingUpdate } from "./utils/registerServiceWorker";
 import { afterSignInPath } from "./sharedSets/pending";
 
-import AchievementUnlockBanner from "./components/AchievementUnlockBanner";
 import { ProgressMomentsHost } from "./components/progress/ProgressMoments";
 import { ShareOrbitHost } from "./components/progress/ShareOrbitModal";
 import CookieConsentBanner from "./components/legal/CookieConsentBanner";
@@ -126,7 +125,6 @@ function AppContent() {
     <ScrollRestorer />
     <UpdateOnNavigate />
     <PushSync />
-    <AchievementUnlockBanner />
     <ProgressMomentsHost />
     <ShareOrbitHost />
     <CookieConsentBanner />

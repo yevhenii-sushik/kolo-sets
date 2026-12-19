@@ -61,9 +61,6 @@
       "logout": "Se déconnecter",
       "help": "Pas d’e-mail ? Regarde dans tes spams ou écris à {email}."
     },
-    "achievement": {
-      "unlocked": "Nouvelle médaille"
-    },
     "install": {
       "title": "Installe Kolo",
       "text": "Ouvre-le depuis ton écran d'accueil, sans barre d'adresse",

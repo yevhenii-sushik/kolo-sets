@@ -4,6 +4,7 @@ import { X } from "lucide-react";
 import { useI18n } from "../contexts/I18nContext";
 import { IconButton } from "./Button";
 import { cx } from "./cx";
+import { useDialogOpen } from "../utils/momentsHold";
 
 // Модальное окно: затемнение, закрытие по Esc и клику мимо, на телефоне — снизу
 export function Modal({
@@ -23,6 +24,8 @@ export function Modal({
 }) {
   const { t } = useI18n();
   const titleId = useId();
+  // Пока окно открыто, праздники (ProgressMoments) ждут его закрытия
+  useDialogOpen(open);
 
   useEffect(() => {
     if (!open) return;

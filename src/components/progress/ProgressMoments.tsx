@@ -15,6 +15,7 @@ import { REPAIR_SESSIONS } from "../../../server/core/orbit";
 import { SATELLITE_LEVELS } from "../../../server/core/loot";
 import { OrbitRing } from "./OrbitRing";
 import { CapsuleArt } from "../rewards/CapsuleArt";
+import { getAchievement } from "../../utils/achievements";
 import { openOrbitShare } from "./ShareOrbitModal";
 
 // Празднования этапа 2 (docs/specs/02-progression.md): орбита замкнута, новый уровень, починка удалась,
@@ -29,18 +30,25 @@ export type Moment =
   | { kind: "repair"; left: number }
   | { kind: "capsule"; count: number }
   | { kind: "beta" }
+  // Новые медали одной тренировки — одним окном, а не цепочкой баннеров (шаг 14, docs/specs/06-audit-fixes.md)
+  | { kind: "medals"; ids: AchievementType[] }
   // Первая тренировка: стартовая капсула, медаль бета-тестера и новый уровень — одним окном с объяснением,
   // а не три праздника подряд (решение пользователя 2026-11-28)
   | { kind: "welcome"; capsules: number; beta: boolean; level: number | null; medals: AchievementType[] };
 
-export function momentsOf(p: Progression): Moment[] {
-  const e = p.events;
+// Порядок в очереди: сначала неделя (щит, починка, орбита), потом уровень, медали и в конце капсула — её
+// окно зовёт в «Награды», это последний шаг
+export function momentsOf(p: Progression | null, medals: AchievementType[] = []): Moment[] {
   const out: Moment[] = [];
+  const known = medals.filter((id) => getAchievement(id));
+  if (!p) return known.length > 0 ? [{ kind: "medals", ids: known }] : [];
+  const e = p.events;
   if (e.includes("shieldUsed")) out.push({ kind: "shieldUsed" });
   if (e.includes("repairAvailable") && p.orbit.repair) out.push({ kind: "repair", left: REPAIR_SESSIONS - p.orbit.repair.sessions });
   if (e.includes("repaired")) out.push({ kind: "repaired", streak: p.orbit.streak });
   if (e.includes("orbitClosed")) out.push({ kind: "orbit", streak: p.orbit.streak, goal: p.orbit.goal, shield: e.includes("shieldEarned") });
   if (p.xp.levelUp) out.push({ kind: "level", level: p.xp.level });
+  if (known.length > 0) out.push({ kind: "medals", ids: known });
   if (p.capsules?.gained > 0) out.push({ kind: "capsule", count: p.capsules.gained });
   return out;
 }
@@ -51,9 +59,15 @@ export function announceMedals(granted: string[]) {
   if (moments.length > 0) window.dispatchEvent(new CustomEvent(PROGRESS_MOMENTS_EVENT, { detail: moments }));
 }
 
-export function announceProgress(p: Progression) {
-  const moments = momentsOf(p);
+// Итог тренировки или пересчёта: p — что праздновать по прогрессу (null — ничего), medals — новые медали
+export function announceProgress(p: Progression | null, medals: AchievementType[] = []) {
+  const moments = momentsOf(p, medals);
   if (moments.length > 0) window.dispatchEvent(new CustomEvent(PROGRESS_MOMENTS_EVENT, { detail: moments }));
+}
+
+// Выход из аккаунта: чужие праздники не должны достаться следующему
+export function clearProgressMoments() {
+  window.dispatchEvent(new CustomEvent(PROGRESS_MOMENTS_EVENT, { detail: "clear" }));
 }
 
 // Итог первой тренировки: капсула, бета-медаль, уровень и первые медали сливаются в «Первые награды», остальное —
@@ -78,6 +92,7 @@ const MOMENT_SOUND: Partial<Record<Moment["kind"], SoundId>> = {
   shieldUsed: "shield",
   capsule: "achievement",
   beta: "achievement",
+  medals: "achievement",
   welcome: "achievement",
 };
 
@@ -88,8 +103,11 @@ export function ProgressMomentsHost() {
   const [queue, setQueue] = useState<{ id: number; moment: Moment }[]>([]);
 
   useEffect(() => {
-    const handler = (e: Event) =>
-      setQueue((q) => [...q, ...((e as CustomEvent<Moment[]>).detail ?? []).map((moment) => ({ id: ++seq, moment }))]);
+    const handler = (e: Event) => {
+      const detail = (e as CustomEvent<Moment[] | "clear">).detail;
+      if (detail === "clear") return setQueue([]);
+      setQueue((q) => [...q, ...(detail ?? []).map((moment) => ({ id: ++seq, moment }))]);
+    };
     window.addEventListener(PROGRESS_MOMENTS_EVENT, handler);
     return () => window.removeEventListener(PROGRESS_MOMENTS_EVENT, handler);
   }, []);
@@ -122,15 +140,25 @@ function MomentCard({ moment, onClose }: { moment: Moment; onClose: () => void }
     if (sound) playSound(sound);
   }, [moment.kind]);
 
-  // Кольцо стартует пустым и замыкается; через 4,5 секунды карточка закрывается сама. «Первые награды» — нет:
-  // там объяснение, его надо успеть прочитать
+  // Кольцо стартует пустым и замыкается; через 4,5 секунды карточка закрывается сама. «Первые награды» и
+  // несколько медалей разом — нет: там список, его надо успеть прочитать
+  const reading = moment.kind === "welcome" || (moment.kind === "medals" && moment.ids.length > 1);
   useEffect(() => {
     const fill = setTimeout(() => setFilled(true), 150);
-    const close = moment.kind === "welcome" ? undefined : setTimeout(onClose, 4500);
+    const close = reading ? undefined : setTimeout(onClose, 4500);
     return () => {
       clearTimeout(fill);
       if (close) clearTimeout(close);
     };
+  }, [onClose, reading]);
+
+  // Esc закрывает, как любое окно. Но не тот Esc, что закрыл окно перед ним: праздник ждал этого окна, появился
+  // посреди того же нажатия и иначе закрылся бы, не показавшись
+  useEffect(() => {
+    const shownAt = performance.now();
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && e.timeStamp > shownAt && onClose();
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
   }, [onClose]);
 
   let visual: ReactNode;
@@ -235,6 +263,39 @@ function MomentCard({ moment, onClose }: { moment: Moment; onClose: () => void }
         </>
       );
       break;
+    case "medals": {
+      const list = moment.ids.map((id) => ({ id, icon: getAchievement(id)?.icon, ...t.profile.achievementsList[id] }));
+      if (list.length === 1) {
+        const [one] = list;
+        title = t.rewards.moment.medalTitle;
+        visual = <Emblem icon={<span className="text-6xl leading-none">{one.icon}</span>} />;
+        text = (
+          <>
+            <span className="font-display text-xl font-extrabold text-fg">{one.name}</span>
+            <span className="mt-1 text-sm text-muted">{one.description}</span>
+          </>
+        );
+      } else {
+        title = t.rewards.moment.medalsTitle;
+        visual = <Emblem icon={<Medal size={48} className="text-accent" />} />;
+        text = (
+          <span className="mt-1 grid gap-2 text-left">
+            {list.map((m) => (
+              <span key={m.id} className="flex items-start gap-3">
+                <span aria-hidden className="text-2xl leading-none">
+                  {m.icon}
+                </span>
+                <span className="grid">
+                  <span className="font-semibold leading-tight text-fg">{m.name}</span>
+                  <span className="text-sm leading-snug text-muted">{m.description}</span>
+                </span>
+              </span>
+            ))}
+          </span>
+        );
+      }
+      break;
+    }
     case "welcome":
       title = t.rewards.moment.welcomeTitle;
       visual = <CapsuleArt size={132} glow />;
@@ -316,7 +377,7 @@ function MomentCard({ moment, onClose }: { moment: Moment; onClose: () => void }
         animate={{ scale: 1, opacity: 1, y: 0 }}
         exit={{ scale: 0.9, opacity: 0 }}
         transition={{ type: "spring", damping: 20, stiffness: 200 }}
-        className="grid w-full max-w-xs justify-items-center gap-4 rounded-4xl border border-line bg-surface p-8 text-center shadow-2xl"
+        className="grid max-h-[calc(100dvh-2rem)] w-full max-w-xs justify-items-center gap-4 overflow-y-auto rounded-4xl border border-line bg-surface p-8 text-center shadow-2xl"
       >
         {visual}
         <div className="grid gap-1">
