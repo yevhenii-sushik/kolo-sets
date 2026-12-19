@@ -32,8 +32,9 @@ import { useI18n } from "../../contexts/I18nContext";
 import { useConfirm } from "../../hooks/useConfirm";
 import { useToast } from "../../hooks/useToast";
 import { getCollections, getThemePref, setTheme as saveTheme } from "../../utils/storage";
-import { exportCollectionsToJSON, downloadJSON, importCollectionsFromJSON, readJSONFile } from "../../utils/exportImport";
-import { saveUserCollection } from "../../firebase/firestore";
+import { downloadJSON, readJSONFile } from "../../utils/exportImport";
+import { buildBackup, parseBackup, planRestore, restoreConflicts, type Backup, type RestoreMode } from "../../backup/backup";
+import { getUserCollections, saveUserCollection } from "../../firebase/firestore";
 import { getPushAccess, requestPushPermission, syncDevicePush, type PushAccess } from "../../push/device";
 import type { ReminderPrefs } from "../../prefs/learning";
 import { withIcons } from "../../components/InstallPrompt";
@@ -41,7 +42,7 @@ import { playSound } from "../../utils/sounds";
 import { APP_LANGUAGES, getLanguageInfo } from "../../locales/languages";
 import { courseFlag, courseName } from "../../courses/languages";
 import { plural } from "../../utils/plural";
-import { Modal, Select, Switch, cx } from "../../ui";
+import { Button, Modal, Select, Switch, Text, cx } from "../../ui";
 import ConfirmDialog from "../../components/ConfirmDialog";
 import Toast from "../../components/ui/Toast";
 import { PageHeader } from "../../components/other/PageSection";
@@ -74,7 +75,7 @@ export default function SettingsPage() {
   const locale = getLanguageInfo(language).htmlLang;
   const { user, isTrial, logout, resetPassword, deleteAccount } = useAuth();
   // Настройки обучения — из аккаунта (src/prefs/learning.ts): одинаковые на всех устройствах
-  const { profile, activeCourse, refreshCollections, prefs, setPrefs } = useData();
+  const { profile, activeCourse, refreshCollections, prefs, setPrefs, allFolders, addFolders } = useData();
   const { sound: soundEnabled, dailyNew, reminder } = prefs;
   const { confirm, confirmState, handleConfirm, handleCancel } = useConfirm();
   const { success, error, toastState, hideToast } = useToast();
@@ -85,6 +86,10 @@ export default function SettingsPage() {
   const [picker, setPicker] = useState<"language" | null>(null);
   const [activeSection, setActiveSection] = useState<string>("account");
   const fileRef = useRef<HTMLInputElement>(null);
+  // Восстановление ждёт ответа: часть наборов из файла уже есть (шаг 19). Данные держим и после закрытия окна —
+  // оно ещё доигрывает анимацию
+  const [restore, setRestore] = useState<{ backup: Backup; existingIds: string[]; names: string[] } | null>(null);
+  const [restoreOpen, setRestoreOpen] = useState(false);
 
   const hasPassword = !!user?.providerData.some((p) => p.providerId === "password");
   const hasGoogle = !!user?.providerData.some((p) => p.providerId === "google.com");
@@ -212,10 +217,32 @@ export default function SettingsPage() {
         error(s.data.noCollections);
         return;
       }
-      downloadJSON(exportCollectionsToJSON(collections), `kolo-backup-${new Date().toISOString().split("T")[0]}.json`);
+      downloadJSON(buildBackup(collections, allFolders), `kolo-backup-${new Date().toISOString().split("T")[0]}.json`);
       success(s.data.exportSuccess);
     } catch {
       error(s.data.exportError);
+    } finally {
+      setBusy(null);
+    }
+  };
+
+  // Папки — первыми: иначе самолечение курсов (courses/plan.ts) увидит набор в несуществующей папке и вынет его
+  const runRestore = async (backup: Backup, existingIds: string[], mode: RestoreMode) => {
+    if (!user) return;
+    setBusy("import");
+    try {
+      const plan = planRestore(
+        backup,
+        { collectionIds: existingIds, folderIds: allFolders.map((f) => f.id) },
+        mode,
+        (name) => s.data.copyName.replace("{name}", name),
+      );
+      addFolders(plan.folders);
+      for (const coll of plan.collections) await saveUserCollection(user.uid, coll);
+      await refreshCollections();
+      success(plural(locale, plan.collections.length, s.data.importSuccess));
+    } catch {
+      error(s.data.importError);
     } finally {
       setBusy(null);
     }
@@ -230,17 +257,38 @@ export default function SettingsPage() {
       return;
     }
     setBusy("import");
+    let backup: Backup;
+    let existingIds: string[];
     try {
-      const imported = importCollectionsFromJSON(await readJSONFile(file));
-      // id из файла сохраняются: набор, который уже есть, перезапишется версией из копии
-      for (const coll of imported) await saveUserCollection(user.uid, coll);
-      await refreshCollections();
-      success(plural(locale, imported.length, s.data.importSuccess));
+      backup = parseBackup(await readJSONFile(file));
+      // Прямо с сервера и с ошибкой при сбое: пустой список вместо ошибки молча затёр бы живые наборы
+      existingIds = (await getUserCollections(user.uid)).map((c) => c.id);
     } catch {
       error(s.data.importError);
-    } finally {
       setBusy(null);
+      return;
     }
+    setBusy(null);
+    const conflicts = restoreConflicts(backup, existingIds);
+    if (conflicts.length === 0) return runRestore(backup, existingIds, "add");
+    setRestore({ backup, existingIds, names: conflicts.map((c) => c.name) });
+    setRestoreOpen(true);
+  };
+
+  const handleRestoreChoice = async (mode: RestoreMode) => {
+    if (!restore) return;
+    setRestoreOpen(false);
+    if (mode === "replace") {
+      const confirmed = await confirm({
+        title: s.data.replaceTitle,
+        message: s.data.replaceText,
+        type: "danger",
+        confirmText: s.data.replace,
+        cancelText: t.cancel,
+      });
+      if (!confirmed) return;
+    }
+    await runRestore(restore.backup, restore.existingIds, mode);
   };
 
   const method = [hasPassword && s.account.methods.password, hasGoogle && s.account.methods.google].filter(Boolean).join(" · ");
@@ -547,6 +595,38 @@ export default function SettingsPage() {
             );
           })}
         </div>
+      </Modal>
+
+      {/* Часть наборов из файла уже есть: копией рядом или заменить (шаг 19 в docs/specs/06-audit-fixes.md) */}
+      <Modal
+        open={restoreOpen}
+        onClose={() => setRestoreOpen(false)}
+        title={s.data.conflictTitle}
+        size="sm"
+        footer={
+          <>
+            <Button variant="danger" onClick={() => handleRestoreChoice("replace")}>
+              {s.data.replace}
+            </Button>
+            <Button onClick={() => handleRestoreChoice("add")}>{s.data.addCopies}</Button>
+          </>
+        }
+      >
+        {restore && (
+          <>
+            <Text>{plural(locale, restore.names.length, s.data.conflictText)}</Text>
+            <ul className="mt-2 grid gap-1">
+              {restore.names.map((name, i) => (
+                <li key={i} className="truncate font-semibold text-fg">
+                  {name}
+                </li>
+              ))}
+            </ul>
+            <Text tone="muted" size="sm" className="mt-3">
+              {s.data.conflictHint}
+            </Text>
+          </>
+        )}
       </Modal>
 
       <ConfirmDialog {...confirmState} onConfirm={handleConfirm} onCancel={handleCancel} />

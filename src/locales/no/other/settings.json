@@ -81,10 +81,10 @@
   "data": {
     "backup": "Sikkerhetskopi",
     "export": "Last ned sikkerhetskopi",
-    "exportDesc": "Alle settene og ordene dine i én .json-fil",
+    "exportDesc": "Alle settene, mappene og ordfremgangen din i én .json-fil",
     "exportButton": "Last ned",
     "import": "Gjenopprett fra fil",
-    "importDesc": "Nye sett legges til, og sett du allerede har, erstattes med versjonen fra filen",
+    "importDesc": "Nye sett legges til; har du allerede et sett, spør Kolo om det skal erstattes eller legges til som kopi",
     "importButton": "Velg fil",
     "importNote": "Bare sikkerhetskopifiler fra Kolo (.json) støttes.",
     "exportSuccess": "Sikkerhetskopien er lastet ned",
@@ -93,6 +93,17 @@
       "one": "{n} sett gjenopprettet",
       "other": "{n} sett gjenopprettet"
     },
+    "conflictTitle": "Disse settene har du allerede",
+    "conflictText": {
+      "one": "{n} sett fra filen finnes allerede i Kolo:",
+      "other": "{n} sett fra filen finnes allerede i Kolo:"
+    },
+    "conflictHint": "En kopi legges ved siden av settet og rører ikke fremgangen din. Erstatt setter settene tilbake slik de er i filen.",
+    "addCopies": "Legg til som kopi",
+    "replace": "Erstatt",
+    "replaceTitle": "Erstatte settene?",
+    "replaceText": "Ord og fremgang i disse settene blir som i filen: alt etter denne sikkerhetskopien går tapt.",
+    "copyName": "{name} (kopi)",
     "importError": "Denne filen er ikke en sikkerhetskopi fra Kolo",
     "noCollections": "Du har ingen sett å ta kopi av ennå",
     "signInToImport": "Logg inn for å gjenopprette sett"

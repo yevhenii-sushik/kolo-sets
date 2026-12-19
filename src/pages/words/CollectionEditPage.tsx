@@ -5,7 +5,8 @@ import { motion, AnimatePresence, useScroll, useTransform, useMotionValueEvent }
 import { Card, Collection } from "../../types";
 import { getCollection, createCard } from "../../utils/storage";
 import type { ImportedWord } from "../../utils/importText";
-import { exportCollectionToJSON, downloadJSON } from "../../utils/exportImport";
+import { downloadJSON } from "../../utils/exportImport";
+import { buildBackup } from "../../backup/backup";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
 import { useConfirm } from "../../hooks/useConfirm";
@@ -42,7 +43,7 @@ export default function CollectionEditPage() {
   const { confirm, confirmState, handleConfirm, handleCancel } = useConfirm();
   const { success, error, toastState, hideToast } = useToast();
 
-  const { allCollections, setCollections, saveCollection } = useData();
+  const { allCollections, allFolders, setCollections, saveCollection } = useData();
 
   // Набор уже есть в памяти (его загрузил DataContext) — показываем сразу, без скелетона,
   // а свежую версию из базы подтягиваем в фоне: вдруг слова меняли на другом устройстве
@@ -205,7 +206,8 @@ export default function CollectionEditPage() {
     if (!collection) return;
     setIsExporting(true);
     try {
-      const json = exportCollectionToJSON(collection);
+      // Тот же формат, что у резервной копии в настройках: набор восстанавливается со своей папкой
+      const json = buildBackup([collection], allFolders);
       const safeName = collection.name
         .replace(/[^a-zA-Zа-яА-Я0-9]/g, "-")
         .toLowerCase();

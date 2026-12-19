@@ -81,10 +81,10 @@
   "data": {
     "backup": "Copia de seguridad",
     "export": "Descargar una copia de seguridad",
-    "exportDesc": "Todos tus sets y palabras en un archivo .json",
+    "exportDesc": "Todos tus sets, carpetas y el progreso de tus palabras en un archivo .json",
     "exportButton": "Descargar",
     "import": "Restaurar desde un archivo",
-    "importDesc": "Los sets nuevos se añaden; los que ya tienes se sustituyen por la versión del archivo",
+    "importDesc": "Los sets nuevos se añaden; si ya tienes un set, Kolo te pregunta si quieres sustituirlo o añadir una copia",
     "importButton": "Elegir archivo",
     "importNote": "Solo se admiten copias de seguridad de Kolo (.json).",
     "exportSuccess": "Copia de seguridad descargada",
@@ -93,6 +93,17 @@
       "one": "{n} set restaurado",
       "other": "{n} sets restaurados"
     },
+    "conflictTitle": "Ya tienes estos sets",
+    "conflictText": {
+      "one": "{n} set del archivo ya está en Kolo:",
+      "other": "{n} sets del archivo ya están en Kolo:"
+    },
+    "conflictHint": "Una copia se añade junto al set y no toca tu progreso. Sustituir devuelve los sets al estado del archivo.",
+    "addCopies": "Añadir como copia",
+    "replace": "Sustituir",
+    "replaceTitle": "¿Sustituir los sets?",
+    "replaceText": "Las palabras y el progreso de estos sets quedarán como en el archivo: todo lo posterior a esta copia se perderá.",
+    "copyName": "{name} (copia)",
     "importError": "Este archivo no es una copia de seguridad de Kolo",
     "noCollections": "Aún no tienes sets que guardar",
     "signInToImport": "Inicia sesión para restaurar sets"

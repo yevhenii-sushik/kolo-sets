@@ -81,10 +81,10 @@
   "data": {
     "backup": "Sicherung",
     "export": "Sicherung herunterladen",
-    "exportDesc": "Alle deine Sets und Wörter in einer .json-Datei",
+    "exportDesc": "Alle deine Sets, Ordner und dein Wortfortschritt in einer .json-Datei",
     "exportButton": "Herunterladen",
     "import": "Aus Datei wiederherstellen",
-    "importDesc": "Neue Sets werden hinzugefügt, vorhandene durch die Version aus der Datei ersetzt",
+    "importDesc": "Neue Sets werden hinzugefügt; hast du ein Set schon, fragt Kolo, ob es ersetzt oder als Kopie hinzugefügt werden soll",
     "importButton": "Datei wählen",
     "importNote": "Nur Kolo-Sicherungsdateien (.json) werden unterstützt.",
     "exportSuccess": "Sicherung heruntergeladen",
@@ -93,6 +93,17 @@
       "one": "{n} Set wiederhergestellt",
       "other": "{n} Sets wiederhergestellt"
     },
+    "conflictTitle": "Diese Sets hast du schon",
+    "conflictText": {
+      "one": "{n} Set aus der Datei ist schon in Kolo:",
+      "other": "{n} Sets aus der Datei sind schon in Kolo:"
+    },
+    "conflictHint": "Eine Kopie kommt neben das Set und lässt deinen Fortschritt unberührt. Ersetzen setzt die Sets auf den Stand der Datei zurück.",
+    "addCopies": "Als Kopie hinzufügen",
+    "replace": "Ersetzen",
+    "replaceTitle": "Sets ersetzen?",
+    "replaceText": "Wörter und Fortschritt in diesen Sets werden wie in der Datei: Alles seit dieser Sicherung geht verloren.",
+    "copyName": "{name} (Kopie)",
     "importError": "Diese Datei ist keine Kolo-Sicherung",
     "noCollections": "Du hast noch keine Sets zum Sichern",
     "signInToImport": "Melde dich an, um Sets wiederherzustellen"

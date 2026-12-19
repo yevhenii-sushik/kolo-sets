@@ -85,10 +85,10 @@
   "data": {
     "backup": "Atsarginė kopija",
     "export": "Atsisiųsti atsarginę kopiją",
-    "exportDesc": "Visi tavo rinkiniai ir žodžiai viename .json faile",
+    "exportDesc": "Visi tavo rinkiniai, aplankai ir žodžių pažanga viename .json faile",
     "exportButton": "Atsisiųsti",
     "import": "Atkurti iš failo",
-    "importDesc": "Nauji rinkiniai pridedami, o jau turimi pakeičiami versija iš failo",
+    "importDesc": "Nauji rinkiniai pridedami, o jei rinkinį jau turi, Kolo paklaus, ar jį pakeisti, ar pridėti kopiją",
     "importButton": "Pasirinkti failą",
     "importNote": "Tinka tik Kolo atsarginių kopijų failai (.json).",
     "exportSuccess": "Atsarginė kopija atsisiųsta",
@@ -98,6 +98,18 @@
       "few": "Atkurti {n} rinkiniai",
       "other": "Atkurta {n} rinkinių"
     },
+    "conflictTitle": "Šiuos rinkinius jau turi",
+    "conflictText": {
+      "one": "{n} rinkinys iš failo jau yra Kolo:",
+      "few": "{n} rinkiniai iš failo jau yra Kolo:",
+      "other": "{n} rinkinių iš failo jau yra Kolo:"
+    },
+    "conflictHint": "Kopija atsiras šalia ir nepalies tavo pažangos. Pakeitimas grąžins rinkinius į būseną iš failo.",
+    "addCopies": "Pridėti kopiją",
+    "replace": "Pakeisti",
+    "replaceTitle": "Pakeisti rinkinius?",
+    "replaceText": "Žodžiai ir pažanga šiuose rinkiniuose bus tokie, kaip faile: viskas, kas buvo po šios kopijos, dings.",
+    "copyName": "{name} (kopija)",
     "importError": "Šis failas nėra Kolo atsarginė kopija",
     "noCollections": "Kol kas neturi rinkinių, kuriuos galėtum išsaugoti",
     "signInToImport": "Prisijunk, kad atkurtum rinkinius"

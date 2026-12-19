@@ -81,10 +81,10 @@
   "data": {
     "backup": "Backup",
     "export": "Download a backup",
-    "exportDesc": "All your sets and words in one .json file",
+    "exportDesc": "All your sets, folders and word progress in one .json file",
     "exportButton": "Download",
     "import": "Restore from file",
-    "importDesc": "New sets are added; sets you already have are replaced with the version from the file",
+    "importDesc": "New sets are added; if you already have a set, Kolo asks whether to replace it or add a copy",
     "importButton": "Choose file",
     "importNote": "Only Kolo backup files (.json) are supported.",
     "exportSuccess": "Backup downloaded",
@@ -93,6 +93,17 @@
       "one": "{n} set restored",
       "other": "{n} sets restored"
     },
+    "conflictTitle": "You already have these sets",
+    "conflictText": {
+      "one": "{n} set from the file is already in Kolo:",
+      "other": "{n} sets from the file are already in Kolo:"
+    },
+    "conflictHint": "A copy goes next to the set and leaves your progress alone. Replacing brings the sets back to how they are in the file.",
+    "addCopies": "Add as a copy",
+    "replace": "Replace",
+    "replaceTitle": "Replace these sets?",
+    "replaceText": "Words and progress in these sets will be as they are in the file: anything since this backup will be lost.",
+    "copyName": "{name} (copy)",
     "importError": "This file isn't a Kolo backup",
     "noCollections": "You don't have any sets to back up yet",
     "signInToImport": "Sign in to restore sets"
