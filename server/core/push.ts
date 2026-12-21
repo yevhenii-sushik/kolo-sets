@@ -13,6 +13,7 @@ import { DEFAULT_LANGUAGE, LANGUAGES, getLanguageInfo, type Language } from "../
 import type { Card } from "../../src/types";
 import { dayKey, minutesIn, safeTimeZone } from "./time";
 import { REMINDER_TEXTS } from "./reminderTexts";
+import { cardsOf } from "./cards";
 
 export interface PushDevice {
   endpoint: string;
@@ -111,7 +112,7 @@ export function dueCount(sets: readonly unknown[], now: Date, timeZone: string):
   const today = dayKey(now, timeZone);
   let n = 0;
   for (const set of sets) {
-    const cards: unknown[] = Array.isArray((set as { cards?: unknown } | null)?.cards) ? (set as { cards: unknown[] }).cards : [];
+    const cards: unknown[] = cardsOf((set as { cards?: unknown } | null)?.cards);
     for (const raw of cards) {
       if (!raw || typeof raw !== "object") continue;
       const card = raw as Card;

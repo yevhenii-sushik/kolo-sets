@@ -19,6 +19,7 @@ import { db } from './config';
 import { Collection } from '../types';
 import { DROPPED_PREF, type LearningPrefs, type PrefKey } from '../prefs/learning';
 import { generateUsername, normalizeUsername } from '../utils/username';
+import { cardsOf } from '../../server/core/cards';
 
 // Firestore отвергает undefined ('Unsupported field value: undefined').
 // Optional-поля (folderId, isFavorite, order) могут прийти как явный undefined
@@ -51,13 +52,14 @@ const collectionToFirestore = (coll: Collection) => {
   });
 };
 
-// Преобразование из Firestore в Collection
+// Преобразование из Firestore в Collection. Карточки — массивом или картой, как их разбирает cardsOf
+// (docs/specs/11-database.md, шаг 20)
 const firestoreToCollection = (data: any): Collection => {
   return {
     ...data,
     createdAt: data.createdAt.toDate(),
     lastStudied: data.lastStudied ? data.lastStudied.toDate() : undefined,
-    cards: data.cards.map((card: any) => ({
+    cards: cardsOf(data.cards).map((card: any) => ({
       ...card,
       createdAt: card.createdAt.toDate(),
       srsData: {

@@ -1,6 +1,8 @@
 // Набор по ссылке (docs/specs/07-shared-sets.md): id ссылки, разбор запросов и то, что из набора видно
 // по ссылке. Без ввода-вывода — Firestore в server/shareLinks.ts
 
+import { cardsOf } from "./cards";
+
 const ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
 export const SHARE_ID_LENGTH = 12; // 62^12 ≈ 2^71 — адрес не подобрать перебором
 const SHARE_ID = /^[A-Za-z0-9]{12}$/;
@@ -67,7 +69,7 @@ const text = (v: unknown): string => (typeof v === "string" ? v : "");
 
 // Документ набора из Firestore → то, что уходит по ссылке. Пустые карточки (без слова и перевода) не показываем
 export function publicSet(data: Record<string, unknown>): SharedSet {
-  const cards = Array.isArray(data.cards) ? (data.cards as Record<string, unknown>[]) : [];
+  const cards = cardsOf(data.cards);
   return {
     name: text(data.name),
     course: typeof data.courseId === "string" && data.courseId ? data.courseId : null,

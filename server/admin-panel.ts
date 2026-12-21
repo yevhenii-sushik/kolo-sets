@@ -17,6 +17,7 @@ import {
 import { excludedReason, metricUser, retentionMetrics, signedUpWithin, type MetricAccount, type MetricUser } from "./core/metrics";
 import type { Reply } from "./progress";
 import { TRIAL_STATS_DOC, UNVERIFIED_STATS_DOC } from "./trial";
+import { cardsOf } from "./core/cards";
 
 const DAY_MS = 86_400_000;
 // listUsers отдаёт по 1000 аккаунтов; 20 страниц — запас по времени функции (10 с) на 20 000 аккаунтов
@@ -102,7 +103,7 @@ export async function adminOverview(now = new Date()): Promise<Reply> {
   };
 }
 
-const cardCount = (data: FirebaseFirestore.DocumentData) => (Array.isArray(data.cards) ? data.cards.length : 0);
+const cardCount = (data: FirebaseFirestore.DocumentData) => cardsOf(data.cards).length;
 
 // ── Удержание (шаг 8 в docs/specs/06-audit-fixes.md) ──
 
