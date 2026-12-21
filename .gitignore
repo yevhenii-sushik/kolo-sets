@@ -50,3 +50,6 @@ skills-lock.json*
 
 # Граф кода от graphify: локальный, у каждого свой
 graphify-out/
+
+# Хранилище Obsidian в docs/: настройки и раскладка окон у каждого свои
+docs/.obsidian/
