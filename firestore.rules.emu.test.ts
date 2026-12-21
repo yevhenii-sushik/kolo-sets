@@ -1,8 +1,9 @@
 // Правила базы на эмуляторе Firestore. Запуск: npm run test:emu
 import { readFileSync } from "node:fs";
-import { afterAll, beforeAll, beforeEach, describe, it } from "vitest";
+import { afterAll, beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { assertFails, assertSucceeds, initializeTestEnvironment, type RulesTestEnvironment } from "@firebase/rules-unit-testing";
-import { deleteDoc, doc, getDoc, setDoc, updateDoc } from "firebase/firestore";
+import { deleteDoc, deleteField, doc, FieldPath, getDoc, setDoc, updateDoc } from "firebase/firestore";
+import { cardsOf } from "./server/core/cards";
 
 let env: RulesTestEnvironment;
 const blank = {
@@ -109,6 +110,30 @@ describe("наборы", () => {
     await assertSucceeds(setDoc(doc(me, "users/alice/collections/c1"), { name: "A", cards: [] }));
     await assertSucceeds(updateDoc(doc(me, "users/alice/collections/c1"), { courseId: "nb" }));
     await assertFails(getDoc(doc(as("mallory"), "users/alice/collections/c1")));
+  });
+
+  // Карточки картой и запись по одной (docs/specs/11-database.md, шаг 20): так пишет saveCollectionChanges
+  it("два устройства правят разные карточки одного набора — выживают обе правки, одну карточку — последняя", async () => {
+    const path = "users/alice/collections/c1";
+    const [a, b, c, d] = ["5f0c-a1", "5f0c-b2", "5f0c-c3", "5f0c-d4"]; // id с дефисами, как у crypto.randomUUID
+    const card = (id: string, pos: number, extra: Record<string, unknown> = {}) => ({ id, word: id, translation: "", pos, ...extra });
+    await setDoc(doc(as("alice"), path), { name: "A", cards: { [a]: card(a, 0), [b]: card(b, 1), [d]: card(d, 3) } });
+
+    // Телефон и ноутбук открыли набор, когда в нём было три слова, и пишут каждый своё
+    const phone = env.authenticatedContext("alice").firestore();
+    const laptop = env.authenticatedContext("alice").firestore();
+    await assertSucceeds(updateDoc(doc(phone, path), new FieldPath("cards", a), card(a, 0, { interval: 3 }), "lastStudied", null));
+    await assertSucceeds(updateDoc(doc(laptop, path), new FieldPath("cards", c), card(c, 2)));
+    await updateDoc(doc(phone, path), new FieldPath("cards", b), card(b, 1, { translation: "phone" }));
+    await updateDoc(doc(laptop, path), new FieldPath("cards", b), card(b, 1, { translation: "laptop" }));
+    await updateDoc(doc(laptop, path), new FieldPath("cards", d), deleteField());
+
+    const data = (await getDoc(doc(as("alice"), path))).data()!;
+    const cards = cardsOf(data.cards);
+    expect(cards.map((x) => x.id)).toEqual([a, b, c]);
+    expect(cards[0].interval).toBe(3);
+    expect(cards[1].translation).toBe("laptop");
+    expect(data.name).toBe("A");
   });
 });
 

@@ -19,7 +19,7 @@ import {
   dropOldLearningPref,
   saveLearningPref,
 } from '../firebase/firestore';
-import { getCollections, deleteCollection, updateCollection, updateCollectionMeta } from '../utils/storage';
+import { getCollections, deleteCollection, noteCollectionChanges, saveCollectionChanges, updateCollectionMeta } from '../utils/storage';
 import { saveInBackground } from '../utils/backgroundSave';
 import { AchievementType, Collection, Course, Folder } from '../types';
 import { COURSES_VERSION, planCourses } from '../courses/plan';
@@ -162,9 +162,11 @@ export function DataProvider({ children }: { children: ReactNode }) {
 
   // Запись набора в фоне (docs/specs/06-audit-fixes.md, шаг 4). Пишем версию из памяти на момент записи, а не
   // переданную: повтор после отказа не должен затереть то, что добавили позже. Набора в памяти уже нет
-  // (удалили, пока висел повтор) — не воскрешаем его
+  // (удалили, пока висел повтор) — не воскрешаем его. В базу уходят только изменения относительно прежней
+  // версии в памяти — по карточке (docs/specs/11-database.md, шаг 20)
   const saveCollection = useCallback(
     (collection: Collection) => {
+      noteCollectionChanges(collectionsRef.current.find(c => c.id === collection.id), collection);
       setCollections(prev =>
         prev.some(c => c.id === collection.id)
           ? prev.map(c => (c.id === collection.id ? collection : c))
@@ -173,7 +175,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
       return saveInBackground(
         () => {
           const latest = collectionsRef.current.find(c => c.id === collection.id);
-          return latest ? updateCollection(latest) : Promise.resolve();
+          return latest ? saveCollectionChanges(latest) : Promise.resolve();
         },
         { key: `set:${collection.id}` },
       );

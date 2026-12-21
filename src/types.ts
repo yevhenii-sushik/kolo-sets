@@ -169,12 +169,10 @@ export interface UserProfile {
   uid: string;
   displayName: string;
   email: string;
-  // Обязательное уникальное имя (фундамент для друзей/соц. функций) —
-  // если у аккаунта его не было, авто-назначается на бэкенде при загрузке
+  // @имя — только у аккаунтов, созданных до 0.5.8 (docs/specs/11-database.md); у новых пустая строка до соцфункций
   username: string;
   createdAt: Date;
   stats: UserStats;
-  lastStudyDate?: Date;
   achievements: AchievementType[];
   studyHistory: StudyDay[];
 }

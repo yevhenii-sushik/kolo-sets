@@ -8,6 +8,7 @@ import {
   updateDoc,
   deleteDoc,
   deleteField,
+  FieldPath,
   runTransaction,
   Timestamp,
   writeBatch,
@@ -16,10 +17,11 @@ import {
   limit,
 } from 'firebase/firestore';
 import { db } from './config';
-import { Collection } from '../types';
+import { Card, Collection } from '../types';
+import type { SetChanges } from '../utils/setChanges';
 import { DROPPED_PREF, type LearningPrefs, type PrefKey } from '../prefs/learning';
-import { generateUsername, normalizeUsername } from '../utils/username';
-import { cardsOf } from '../../server/core/cards';
+import { normalizeUsername } from '../utils/username';
+import { cardsOf, toCardMap } from '../../server/core/cards';
 
 // Firestore отвергает undefined ('Unsupported field value: undefined').
 // Optional-поля (folderId, isFavorite, order) могут прийти как явный undefined
@@ -32,29 +34,54 @@ const stripUndefined = <T extends Record<string, any>>(obj: T): T => {
   return out as T;
 };
 
-// Преобразование Collection в формат Firestore
-const collectionToFirestore = (coll: Collection) => {
+// Карточка и поля набора в формате Firestore
+const cardToFirestore = (card: Card) =>
+  stripUndefined({
+    ...card,
+    createdAt: Timestamp.fromDate(card.createdAt),
+    srsData: stripUndefined({
+      ...card.srsData,
+      nextReview: Timestamp.fromDate(card.srsData.nextReview),
+      lastReviewed: card.srsData.lastReviewed
+        ? Timestamp.fromDate(card.srsData.lastReviewed)
+        : null
+    })
+  });
+
+const metaToFirestore = (coll: Collection): Record<string, unknown> => {
+  const { cards: _cards, ...meta } = coll;
   return stripUndefined({
-    ...coll,
+    ...meta,
     createdAt: Timestamp.fromDate(coll.createdAt),
     lastStudied: coll.lastStudied ? Timestamp.fromDate(coll.lastStudied) : null,
-    cards: coll.cards.map(card => stripUndefined({
-      ...card,
-      createdAt: Timestamp.fromDate(card.createdAt),
-      srsData: stripUndefined({
-        ...card.srsData,
-        nextReview: Timestamp.fromDate(card.srsData.nextReview),
-        lastReviewed: card.srsData.lastReviewed
-          ? Timestamp.fromDate(card.srsData.lastReviewed)
-          : null
-      })
-    }))
   });
 };
 
+// С 0.5.8 карточки лежат картой { "<id>": { …карточка, pos } } и пишутся по одной (docs/specs/11-database.md,
+// шаг 20): правки с двух устройств в разные карточки сливаются, а не затирают друг друга. Набор-массив
+// переводится в карту при первой записи — она последний раз идёт целиком
+const collectionToFirestore = (coll: Collection) => ({
+  ...metaToFirestore(coll),
+  cards: toCardMap(coll.cards.map(cardToFirestore)),
+});
+
+// Какие наборы уже лежат картой и на каком месте (pos) в них каждая карточка — по чтению и по своим записям.
+// Набора здесь нет (массив из прежних версий или ещё не читали) — запись идёт целиком
+const mapSets = new Map<string, Map<string, number>>();
+const setKey = (userId: string, collectionId: string) => `${userId}/${collectionId}`;
+const rememberPositions = (userId: string, coll: Collection) =>
+  mapSets.set(setKey(userId, coll.id), new Map(coll.cards.map((c, i) => [c.id, i])));
+
 // Преобразование из Firestore в Collection. Карточки — массивом или картой, как их разбирает cardsOf
-// (docs/specs/11-database.md, шаг 20)
-const firestoreToCollection = (data: any): Collection => {
+// (docs/specs/11-database.md, шаг 20). userId — запомнить места карточек набора-карты для точечной записи
+const firestoreToCollection = (data: any, userId?: string): Collection => {
+  if (userId && data.cards && typeof data.cards === 'object' && !Array.isArray(data.cards)) {
+    const positions = new Map<string, number>();
+    for (const [id, card] of Object.entries(data.cards as Record<string, any>)) {
+      positions.set(id, typeof card?.pos === 'number' ? card.pos : 0);
+    }
+    mapSets.set(setKey(userId, data.id), positions);
+  }
   return {
     ...data,
     createdAt: data.createdAt.toDate(),
@@ -79,14 +106,14 @@ export const getUserCollections = async (userId: string): Promise<Collection[]> 
   const collectionsRef = collection(db, 'users', userId, 'collections');
   const snapshot = await getDocs(collectionsRef);
   
-  return snapshot.docs.map(doc => firestoreToCollection(doc.data()));
+  return snapshot.docs.map(doc => firestoreToCollection(doc.data(), userId));
 };
 
 // Наборы из локального кэша Firestore (IndexedDB) — без сети, за десятки миллисекунд.
 // Пусто, если на этом устройстве их ещё не загружали
 export const getUserCollectionsFromCache = async (userId: string): Promise<Collection[]> => {
   const snapshot = await getDocsFromCache(collection(db, 'users', userId, 'collections'));
-  return snapshot.docs.map(doc => firestoreToCollection(doc.data()));
+  return snapshot.docs.map(doc => firestoreToCollection(doc.data(), userId));
 };
 
 // Получить одну коллекцию
@@ -98,18 +125,47 @@ export const getUserCollection = async (
   const docSnap = await getDoc(docRef);
   
   if (docSnap.exists()) {
-    return firestoreToCollection(docSnap.data());
+    return firestoreToCollection(docSnap.data(), userId);
   }
   return null;
 };
 
-// Сохранить коллекцию
+// Сохранить набор целиком (новый, готовый, по ссылке, восстановление из копии, перевод массива в карту)
 export const saveUserCollection = async (
   userId: string,
   coll: Collection
 ): Promise<void> => {
   const docRef = doc(db, 'users', userId, 'collections', coll.id);
+  rememberPositions(userId, coll);
   await setDoc(docRef, collectionToFirestore(coll));
+};
+
+// Записать только изменения набора (src/utils/setChanges.ts): изменённые и новые карточки — каждая своим полем
+// cards.<id>, удалённые — deleteField, поля набора — по одному. Офлайн updateDoc ложится в кэш и уходит позже
+export const saveCollectionChanges = async (userId: string, latest: Collection, changes: SetChanges): Promise<void> => {
+  const positions = mapSets.get(setKey(userId, latest.id));
+  if (changes.whole || !positions) return saveUserCollection(userId, latest);
+  const meta = metaToFirestore(latest);
+  const pairs: unknown[] = [];
+  for (const key of changes.meta) pairs.push(key, key in meta ? meta[key] : deleteField());
+  let nextPos = 0;
+  for (const pos of positions.values()) nextPos = Math.max(nextPos, pos + 1);
+  const byId = new Map(latest.cards.map((c) => [c.id, c]));
+  for (const id of new Set([...changes.cards, ...changes.deleted])) {
+    const card = byId.get(id);
+    if (card) {
+      // Новая карточка — в конец: так же, как её добавил редактор
+      let pos = positions.get(id);
+      if (pos === undefined) positions.set(id, (pos = nextPos++));
+      pairs.push(new FieldPath('cards', id), { ...cardToFirestore(card), pos });
+    } else {
+      positions.delete(id);
+      pairs.push(new FieldPath('cards', id), deleteField());
+    }
+  }
+  if (pairs.length === 0) return;
+  const [field, value, ...more] = pairs;
+  await updateDoc(doc(db, 'users', userId, 'collections', latest.id), field as string | FieldPath, value, ...more);
 };
 
 // Точечно обновить метаданные коллекции (isFavorite, folderId, ...)
@@ -146,6 +202,7 @@ export const syncCollectionsToFirestore = async (
   
   collections.forEach(coll => {
     const docRef = doc(db, 'users', userId, 'collections', coll.id);
+    rememberPositions(userId, coll);
     batch.set(docRef, collectionToFirestore(coll));
   });
   
@@ -190,83 +247,20 @@ export const claimUsername = async (
   });
 };
 
-// Генерирует и резервирует авто-username для аккаунта, у которого его ещё
-// нет (бэкфилл старых пользователей). При коллизии — пробует другой рандом.
-export const assignAutoUsername = async (userId: string): Promise<string> => {
-  for (let attempt = 0; attempt < 5; attempt++) {
-    const candidate = generateUsername();
-    try {
-      await claimUsername(userId, candidate);
-      return candidate;
-    } catch (e) {
-      if (!(e instanceof UsernameTakenError)) throw e;
-    }
-  }
-  throw new Error('Could not assign a unique username after 5 attempts');
-};
+// Профиль нового пользователя — простой записью, без @имени (docs/specs/11-database.md, решение 2026-12-22): имя
+// спрятано до соцфункций, тогда человек выберет его сам; реестр usernames остаётся для тех, у кого оно уже есть.
+// Раньше профиль создавался транзакцией вместе с именем, AuthContext и DataContext запрашивали его почти
+// одновременно, транзакции сталкивались, и в консоли была ошибка 409. Теперь одновременные запросы одного профиля
+// получают один ответ, а профиль создаётся один раз
+const profileRequests = new Map<string, Promise<Record<string, any>>>();
 
-// Атомарно создаёт профиль нового пользователя вместе с резервацией username
-// в ОДНОЙ транзакции. Читает users/{userId} первым и абортит без побочных
-// эффектов, если документ уже существует — это защищает от гонки, когда
-// AuthContext и DataContext почти одновременно вызывают getUserProfile для
-// только что созданного аккаунта (иначе оба могли бы создать разные
-// usernames-резервации, и одна осталась бы "осиротевшей").
-const createProfileWithUniqueUsername = async (
-  userId: string,
-  buildProfile: (username: string) => Record<string, any>,
-): Promise<Record<string, any>> => {
-  const userRef = doc(db, 'users', userId);
-
-  for (let attempt = 0; attempt < 5; attempt++) {
-    const username = generateUsername();
-    const usernameRef = doc(db, 'usernames', normalizeUsername(username));
-    const profile = buildProfile(username);
-
-    try {
-      await runTransaction(db, async (tx) => {
-        const userSnap = await tx.get(userRef);
-        if (userSnap.exists()) {
-          throw new Error('PROFILE_ALREADY_EXISTS');
-        }
-        const usernameSnap = await tx.get(usernameRef);
-        if (usernameSnap.exists()) {
-          throw new UsernameTakenError();
-        }
-        tx.set(usernameRef, { uid: userId });
-        tx.set(userRef, profile);
-      });
-      return profile;
-    } catch (e) {
-      if (e instanceof UsernameTakenError) continue;
-      if ((e as Error).message === 'PROFILE_ALREADY_EXISTS') {
-        // Кто-то ещё выиграл гонку создания профиля — просто отдаём его версию
-        const snap = await getDoc(userRef);
-        return snap.data() as Record<string, any>;
-      }
-      throw e;
-    }
-  }
-  throw new Error('Could not create profile with a unique username after 5 attempts');
-};
-
-// Получить или создать профиль пользователя. username гарантированно
-// присутствует на выходе — либо был, либо назначается и резервируется здесь.
-export const getUserProfile = async (userId: string) => {
+const loadOrCreateProfile = async (userId: string): Promise<Record<string, any>> => {
   const docRef = doc(db, 'users', userId);
   const docSnap = await getDoc(docRef);
+  if (docSnap.exists()) return docSnap.data();
 
-  if (docSnap.exists()) {
-    const data = docSnap.data();
-    if (!data.username) {
-      const username = await assignAutoUsername(userId);
-      return { ...data, username, usernameLower: normalizeUsername(username) };
-    }
-    return data;
-  }
-
-  return createProfileWithUniqueUsername(userId, (username) => ({
+  const profile = {
     createdAt: Timestamp.now(),
-    lastStudyDate: null,
     achievements: [],
     studyHistory: [],
     stats: {
@@ -279,9 +273,18 @@ export const getUserProfile = async (userId: string) => {
     },
     photoURL: null,
     displayName: null,
-    username,
-    usernameLower: normalizeUsername(username),
-  }));
+  };
+  await setDoc(docRef, profile);
+  return profile;
+};
+
+// Получить или создать профиль пользователя
+export const getUserProfile = (userId: string): Promise<Record<string, any>> => {
+  const inFlight = profileRequests.get(userId);
+  if (inFlight) return inFlight;
+  const request = loadOrCreateProfile(userId).finally(() => profileRequests.delete(userId));
+  profileRequests.set(userId, request);
+  return request;
 };
 
 // Обновить профиль пользователя

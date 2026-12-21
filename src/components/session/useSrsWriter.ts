@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef } from "react";
 import { Card, Collection, KnowledgeLevel } from "../../types";
-import { updateCollection, updateSRSData } from "../../utils/storage";
+import { noteCollectionChanges, saveCollectionChanges, updateSRSData } from "../../utils/storage";
 import { useData } from "../../contexts/DataContext";
 
 // Запись ответов в расписание Perigee — общая для флэшкарт, повторения, теста, игр и сессии Perigee.
@@ -37,7 +37,7 @@ export function useSrsWriter(): SrsWriter {
     clearTimeout(timer.current);
     for (const id of dirty.current) {
       const col = cols.current.get(id);
-      if (col) updateCollection(col).catch((err) => console.error("Не удалось сохранить оценки", err));
+      if (col) saveCollectionChanges(col).catch((err) => console.error("Не удалось сохранить оценки", err));
     }
     dirty.current.clear();
   }, []);
@@ -69,11 +69,10 @@ export function useSrsWriter(): SrsWriter {
     (collectionId: string, card: Card) => {
       const col = cols.current.get(collectionId);
       if (!col) return;
-      cols.current.set(collectionId, {
-        ...col,
-        cards: col.cards.map((c) => (c.id === card.id ? card : c)),
-        lastStudied: new Date(),
-      });
+      const next = { ...col, cards: col.cards.map((c) => (c.id === card.id ? card : c)), lastStudied: new Date() };
+      // В базу уйдут только оценённые карточки и дата занятия (docs/specs/11-database.md, шаг 20)
+      noteCollectionChanges(col, next);
+      cols.current.set(collectionId, next);
       dirty.current.add(collectionId);
       touched.current.add(collectionId);
       clearTimeout(timer.current);

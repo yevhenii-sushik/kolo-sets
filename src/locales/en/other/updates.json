@@ -10,6 +10,21 @@
   },
   "versions": [
     {
+      "number": "0.5.8",
+      "date": "December 2026",
+      "title": "Two devices, one set",
+      "intro": "Kolo now saves each word in a set on its own. Study on your phone and add words on your laptop at the same time, and nothing gets lost.",
+      "features": [
+        {
+          "title": "Every word saved on its own",
+          "text": "Before, saving a set rewrote all of its words at once, so a phone that had the set open since the morning could quietly undo what you’d added on another device. Now only the words you rated or changed are saved. If two devices change the same word, the latest change wins. This works offline too: changes wait on the device and go out when you’re back online."
+        }
+      ],
+      "fixes": [
+        "Words added on another device no longer disappear when you study the same set somewhere else."
+      ]
+    },
+    {
       "number": "0.5.7",
       "date": "December 2026",
       "title": "Your sets as decks",

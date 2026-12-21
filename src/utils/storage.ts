@@ -4,6 +4,7 @@ import {
   getUserCollections,
   getUserCollection,
   saveUserCollection,
+  saveCollectionChanges as writeCollectionChanges,
   updateUserCollectionFields,
   deleteUserCollection as deleteFirestoreCollection
 } from '../firebase/firestore';
@@ -11,6 +12,7 @@ import {
 // SRS-логика живёт в чистом модуле srs.ts (с тестами); реэкспорт — для существующих импортов
 export { isNewCard, isDueCard, updateSRSData } from './srs';
 import { initialSRS } from './srs';
+import { diffSets, hasChanges, mergeChanges, type SetChanges } from './setChanges';
 
 const THEME_KEY = 'language_cards_theme';
 
@@ -62,9 +64,25 @@ export const addCollection = async (newCollection: Collection): Promise<void> =>
   await saveUserCollection(signedIn().uid, newCollection);
 };
 
-// Сохранить коллекцию целиком: новую или изменённую (setDoc в Firestore тоже создаёт или заменяет)
-export const updateCollection = async (updatedCollection: Collection): Promise<void> => {
-  await saveUserCollection(signedIn().uid, updatedCollection);
+// Изменения наборов, ещё не записанные в базу (docs/specs/11-database.md, шаг 20). noteCollectionChanges —
+// в момент правки (было → стало в этой вкладке), saveCollectionChanges пишет накопленное по последней версии.
+// Не дошло — изменения возвращаются в очередь и уйдут со следующей записью
+const pendingChanges = new Map<string, SetChanges>();
+
+export const noteCollectionChanges = (prev: Collection | undefined, next: Collection): void => {
+  pendingChanges.set(next.id, mergeChanges(pendingChanges.get(next.id), diffSets(prev, next)));
+};
+
+export const saveCollectionChanges = async (latest: Collection): Promise<void> => {
+  const changes = pendingChanges.get(latest.id);
+  if (!changes || !hasChanges(changes)) return;
+  pendingChanges.delete(latest.id);
+  try {
+    await writeCollectionChanges(signedIn().uid, latest, changes);
+  } catch (err) {
+    pendingChanges.set(latest.id, mergeChanges(changes, pendingChanges.get(latest.id)));
+    throw err;
+  }
 };
 
 // Точечно обновить метаданные коллекции (isFavorite, folderId, ...): updateDoc только изменённых полей

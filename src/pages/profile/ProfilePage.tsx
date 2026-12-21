@@ -67,12 +67,6 @@ export default function ProfilePage() {
   // Приводим сырые данные из контекста к типу UserProfile для компонента
   const profile = useMemo<UserProfile | null>(() => {
     if (!rawProfile || !user) return null;
-    const lastStudyDate =
-      typeof rawProfile.lastStudyDate?.toDate === "function"
-        ? rawProfile.lastStudyDate.toDate()
-        : rawProfile.lastStudyDate
-          ? new Date(rawProfile.lastStudyDate)
-          : null;
     return {
       uid: user.uid,
       // Без имени (пробный аккаунт, регистрация без имени с 0.5.0) — «Гость», как на главной: авто-имя вида
@@ -90,7 +84,6 @@ export default function ProfilePage() {
         perfectQuizzes: 0,
         gamesPlayed: 0,
       },
-      lastStudyDate,
       achievements: rawProfile.achievements ?? [],
       studyHistory: rawProfile.studyHistory ?? [],
     };
