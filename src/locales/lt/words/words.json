@@ -39,7 +39,9 @@
     "favoriteRemove": "Pašalinti iš mėgstamų",
     "actions": "Rinkinio veiksmai",
     "moveTo": "Perkelti į aplanką",
-    "noFolder": "Be aplanko"
+    "noFolder": "Be aplanko",
+    "ofTotal": "{x} iš {y}",
+    "started": "pradėta"
   },
   "editCollection": {
     "addCard": "Pridėti žodį",

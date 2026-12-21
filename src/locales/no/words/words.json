@@ -38,7 +38,9 @@
     "favoriteRemove": "Fjern fra favoritter",
     "actions": "Handlinger for settet",
     "moveTo": "Flytt til mappe",
-    "noFolder": "Ingen mappe"
+    "noFolder": "Ingen mappe",
+    "ofTotal": "{x} av {y}",
+    "started": "påbegynt"
   },
   "editCollection": {
     "addCard": "Legg til ord",

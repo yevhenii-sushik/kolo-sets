@@ -9,7 +9,6 @@ import {
   FolderPlus,
   Star,
   ArrowLeft,
-  GripVertical,
   Check,
   Pencil,
   Trash2,
@@ -35,7 +34,7 @@ import { useConfirm } from "../../hooks/useConfirm";
 import { useToast } from "../../hooks/useToast";
 import { Folder as FolderType, Collection } from "../../types";
 import CollectionCard from "../../components/cards/CollectionCard";
-import CreateCollectionModal from "../../components/CreateCollectionModal";
+import DraftBar from "../../components/ui/DraftBar";
 import ConfirmDialog from "../../components/ConfirmDialog";
 import Toast from "../../components/ui/Toast";
 import WordSearchResults from "../../components/cards/WordSearchResults";
@@ -66,6 +65,8 @@ import {
 } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
 import { hasPresets } from "../../presets";
+import { AnimatePresence, motion } from "framer-motion";
+import { DUR, tween } from "../../design/motion";
 
 type WordsTab = "my" | "kolo";
 
@@ -84,7 +85,15 @@ const FOLDER_COLORS = [
   { id: "teal", hex: "#14B8A6" },
   { id: "indigo", hex: "#6366F1" },
 ] as const;
-const DEFAULT_FOLDER_COLOR = FOLDER_COLORS[1].hex;
+// Новой папке — первый цвет, которого ещё нет у папок курса (начиная с синего), чтобы папки различались
+// без выбора: создаётся она прямо в ленте, без окна. Цвет потом меняется в «Изменить папку»
+const NEW_FOLDER_ORDER = [...FOLDER_COLORS.slice(1), FOLDER_COLORS[0]].map((c) => c.hex);
+const nextFolderColor = (folders: FolderType[]) =>
+  NEW_FOLDER_ORDER.find((hex) => !folders.some((f) => f.color === hex)) ?? NEW_FOLDER_ORDER[folders.length % NEW_FOLDER_ORDER.length];
+
+// Новое называют прямо в списке, без окна: черновик набора — карточкой в сетке, папки — плашкой в ленте.
+// folderId — где начали: набор создаётся в этой папке, черновик виден только в ней
+type Draft = { kind: "set" | "folder"; folderId: string | null; moveId?: string };
 
 // Цель «убрать из папки» — шапка открытой папки
 const ROOT_DROP = "root";
@@ -96,28 +105,27 @@ const collisionDetection: CollisionDetection = (args) => {
   return targets.length > 0 ? targets : closestCenter(args);
 };
 
-// Форма списка наборов на время загрузки — те же карточки, что у CollectionCard
+// Форма списка наборов на время загрузки — те же карты, что у CollectionCard (колода: min-h-56)
 const CollectionSkeleton = ({ label }: { label: string }) => (
   <Loading label={label}>
-    <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+    <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
       {[1, 2, 3, 4, 5, 6].map((i) => (
-        <div key={i} className="h-44 rounded-4xl border border-line bg-surface p-5">
-          <Skeleton className="mb-3 h-6 w-3/4" />
-          <Skeleton className="h-4 w-1/3" />
+        <div key={i} className="h-56 rounded-4xl border border-line bg-surface p-5">
+          <Skeleton className="mb-5 h-4 w-1/4" />
+          <Skeleton className="mb-3 h-7 w-3/4" />
+          <Skeleton className="h-4 w-1/2" />
         </div>
       ))}
     </div>
   </Loading>
 );
 
-// ── Окно папки: новая (folder = null) или изменить название и цвет ──
+// ── Окно папки: изменить название и цвет. Новую папку создают прямо в ленте (FolderDraftChip) ──
 function FolderModal({
-  open,
   folder,
   onClose,
   onSave,
 }: {
-  open: boolean;
   folder: FolderType | null;
   onClose: () => void;
   onSave: (name: string, color: string) => void;
@@ -125,14 +133,14 @@ function FolderModal({
   const { t } = useI18n();
   const f = t.words.folderModal;
   const [name, setName] = useState("");
-  const [color, setColor] = useState<string>(DEFAULT_FOLDER_COLOR);
+  const [color, setColor] = useState<string>(FOLDER_COLORS[1].hex);
 
-  // Каждое открытие — с данными этой папки или с чистого листа
+  // Каждое открытие — с данными этой папки
   useEffect(() => {
-    if (!open) return;
-    setName(folder?.name ?? "");
-    setColor(folder?.color ?? DEFAULT_FOLDER_COLOR);
-  }, [open, folder]);
+    if (!folder) return;
+    setName(folder.name);
+    setColor(folder.color);
+  }, [folder]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -141,7 +149,7 @@ function FolderModal({
   };
 
   return (
-    <Modal open={open} onClose={onClose} title={folder ? f.editTitle : f.title} size="sm">
+    <Modal open={folder !== null} onClose={onClose} title={f.editTitle} size="sm">
       <form onSubmit={handleSubmit} className="grid gap-5">
         <Field label={f.name} htmlFor="folder-name">
           <Input id="folder-name" autoFocus value={name} onChange={(e) => setName(e.target.value)} placeholder={f.placeholder} />
@@ -168,14 +176,102 @@ function FolderModal({
           </div>
         </fieldset>
         <Button type="submit" size="lg" fullWidth disabled={!name.trim()}>
-          {folder ? f.save : f.create}
+          {f.save}
         </Button>
       </form>
     </Modal>
   );
 }
 
-// ── Сортируемая карточка (dnd-kit): тянуть можно только за ручку ──
+// Enter в поле черновика сохраняет (кроме ввода иероглифов и т. п.: там Enter подтверждает слово)
+const enterSaves = (onSave: () => void) => (e: React.KeyboardEvent<HTMLInputElement>) => {
+  if (e.key === "Enter" && !e.nativeEvent.isComposing) {
+    e.preventDefault();
+    onSave();
+  }
+};
+
+// ── Новая папка — плашкой в ленте, той же формы, что FolderChip, с полем для названия ──
+function FolderDraftChip({
+  inputRef,
+  name,
+  color,
+  onChange,
+  onSave,
+}: {
+  inputRef: React.RefObject<HTMLInputElement>;
+  name: string;
+  color: string;
+  onChange: (name: string) => void;
+  onSave: () => void;
+}) {
+  const { t } = useI18n();
+  const f = t.words.folderModal;
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 4 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={tween(DUR.fast)}
+      className="flex h-11 w-60 max-w-full shrink-0 items-center gap-2 rounded-full border border-accent bg-surface pl-1.5 pr-4"
+    >
+      {/* Цвет — тот, что получит папка */}
+      <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full" style={{ backgroundColor: color + "1F", color }}>
+        <FolderPlus size={16} />
+      </span>
+      <input
+        ref={inputRef}
+        autoFocus
+        value={name}
+        onChange={(e) => onChange(e.target.value)}
+        onKeyDown={enterSaves(onSave)}
+        enterKeyHint="done"
+        aria-label={f.name}
+        placeholder={f.placeholder}
+        className="min-w-0 flex-1 bg-transparent text-sm font-semibold text-fg outline-none placeholder:text-hint"
+      />
+    </motion.div>
+  );
+}
+
+// ── Новый набор — карточкой в начале сетки, той же формы, что CollectionCard, с полем для названия ──
+function SetDraftCard({
+  inputRef,
+  name,
+  onChange,
+  onSave,
+}: {
+  inputRef: React.RefObject<HTMLInputElement>;
+  name: string;
+  onChange: (name: string) => void;
+  onSave: () => void;
+}) {
+  const { t, language } = useI18n();
+  const m = t.words.createModal;
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 6 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={tween(DUR.base)}
+      className="flex h-full min-h-56 flex-col rounded-4xl border border-accent bg-surface p-5 shadow-sm"
+    >
+      {/* Та же лицевая карта, что у колоды (CollectionCard), только вместо названия — поле */}
+      <p className="text-sm text-muted">{plural(getLanguageInfo(language).htmlLang, 0, t.words.collectionCard.words)}</p>
+      <input
+        ref={inputRef}
+        autoFocus
+        value={name}
+        onChange={(e) => onChange(e.target.value)}
+        onKeyDown={enterSaves(onSave)}
+        enterKeyHint="done"
+        aria-label={m.nameLabel}
+        placeholder={m.namePlaceholder}
+        className="-mx-2 mt-3 w-[calc(100%+1rem)] rounded-xl bg-inset px-2 py-1 font-display text-2xl font-extrabold leading-tight text-fg outline-none ring-accent placeholder:text-hint focus:ring-2"
+      />
+    </motion.div>
+  );
+}
+
+// ── Сортируемая колода (dnd-kit): тянуть можно только за язычок у верхнего края ──
 function SortableCollectionCard({
   collection,
   onDelete,
@@ -216,14 +312,16 @@ function SortableCollectionCard({
         onNewFolder={onNewFolder}
         onMoveToCourse={onMoveToCourse}
         dragHandle={
+          // Язычок, как у шторок: полоска по центру верхнего края карты. Взять можно за всю полосу над строкой
+          // с числом слов (поверх ссылки набора — z-10); на ощупь заметнее при наведении на колоду
           <span
             {...attributes}
             {...listeners}
             aria-label={t.words.library.drag}
             title={t.words.library.drag}
-            className="grid w-8 shrink-0 cursor-grab touch-none place-items-center rounded-full text-faint transition-colors hover:bg-inset hover:text-muted active:cursor-grabbing"
+            className="absolute inset-x-24 top-0 z-10 grid h-5 cursor-grab touch-none place-items-center active:cursor-grabbing"
           >
-            <GripVertical size={18} />
+            <span className="h-1 w-9 rounded-full bg-track transition-colors group-hover:bg-faint/50" />
           </span>
         }
       />
@@ -349,7 +447,6 @@ export default function WordsPage() {
   const { confirm, confirmState, handleConfirm, handleCancel } = useConfirm();
   const { success, error, toastState, hideToast } = useToast();
 
-  const [isCreateModalOpen, setIsCreateModalOpen] = useState(false);
   // /words?new=1 — сразу создать набор: из вступления и «Первых шагов» на главной
   const [searchParams, setSearchParams] = useSearchParams();
   const dropParam = useCallback(
@@ -364,16 +461,8 @@ export default function WordsPage() {
       ),
     [setSearchParams],
   );
-  useEffect(() => {
-    if (searchParams.get("new") !== "1") return;
-    setIsCreateModalOpen(true);
-    dropParam("new");
-  }, [searchParams, dropParam]);
-  // Окно папки: новая (folder: null; moveId — сразу положить в неё набор из его меню) или изменить
-  const [folderModal, setFolderModal] = useState<{ open: boolean; folder: FolderType | null; moveId?: string }>({
-    open: false,
-    folder: null,
-  });
+  // Окно «Изменить папку»; новая папка — черновиком в ленте
+  const [editingFolder, setEditingFolder] = useState<FolderType | null>(null);
   // Открытая папка — в адресе (/words?folder=id), как в Finder: «Назад» закрывает её,
   // а из тренировки (navigate(-1)) возвращаешься в неё же
   const openFolderId = searchParams.get("folder");
@@ -417,6 +506,15 @@ export default function WordsPage() {
     setSearchOpen(false);
   }, []);
   const searchShown = searchOpen || query.length > 0;
+
+  // Черновик нового набора или папки (см. Draft). Пока он есть, внизу — «Отмена» и «Сохранить»
+  const [draft, setDraft] = useState<Draft | null>(null);
+  const [draftName, setDraftName] = useState("");
+  const draftInputRef = useRef<HTMLInputElement>(null);
+  const cancelDraft = useCallback(() => {
+    setDraft(null);
+    setDraftName("");
+  }, []);
   const [orderedCollections, setOrderedCollections] = useState<Collection[]>(
     [],
   );
@@ -440,15 +538,15 @@ export default function WordsPage() {
   // в фоне. Отказ сервера — общее уведомление (components/SaveErrorToast.tsx); там, где есть откат, экран
   // возвращается как было, а свой тост об успехе прячем — иначе два уведомления друг на друге
 
-  const handleCreateCollection = (name: string) => {
+  // Набор создаётся «внутри» папки, где начали черновик, — как в Finder: новый файл появляется в текущей
+  // директории, а не в корне. Дальше — его страница: там добавляют слова
+  const handleCreateCollection = (name: string, folderId: string | null) => {
     if (!activeCourse) return;
-    // Создаём «внутри» открытой папки — как в Finder, новый файл появляется в текущей директории, а не в корне
-    const newCollection = buildCollection(name, activeCourse.voice, activeCourse.id, openFolder?.id);
+    const newCollection = buildCollection(name, activeCourse.voice, activeCourse.id, folderId ?? undefined);
     // Медаль за первый набор сервер считает по базе — проверяем, когда запись дошла
     void saveCollection(newCollection).then((ok) => {
       if (ok) checkAchievements().catch(() => {});
     });
-    setIsCreateModalOpen(false);
     navigate(`/collection/${newCollection.id}/edit`);
   };
 
@@ -534,15 +632,23 @@ export default function WordsPage() {
     else dropParam("folder");
   };
 
-  const handleSaveFolder = async (name: string, color: string) => {
-    const target = folderModal;
-    setFolderModal((m) => ({ ...m, open: false }));
-    if (target.folder) {
-      updateFolder(target.folder.id, { name, color });
+  const handleSaveFolder = (name: string, color: string) => {
+    const target = editingFolder;
+    setEditingFolder(null);
+    if (target) updateFolder(target.id, { name, color });
+  };
+
+  const saveDraft = async () => {
+    const name = draftName.trim();
+    if (!draft || !name) return;
+    const target = draft;
+    cancelDraft();
+    if (target.kind === "set") {
+      handleCreateCollection(name, target.folderId);
       return;
     }
     // createFolder сеть не ждёт — id новой папки приходит сразу, и набор из его меню кладём в неё
-    const id = await createFolder(name, color);
+    const id = await createFolder(name, nextFolderColor(folders));
     if (id && target.moveId) handleMoveToFolder(target.moveId, id, name);
   };
 
@@ -630,6 +736,44 @@ export default function WordsPage() {
     [setSearchParams],
   );
 
+  // Новый набор или папка — черновиком прямо в списке. Из вкладки Kolo («Создать свой») — сначала «Мои наборы»,
+  // поиск закрываем: черновик стоит среди наборов, а не среди найденных слов
+  const openDraft = (kind: Draft["kind"], moveId?: string) => {
+    const folderId = openFolder?.id ?? null;
+    if (draft && draft.kind === kind && draft.folderId === folderId && !moveId) {
+      draftInputRef.current?.focus();
+      return;
+    }
+    const start = () => {
+      setDraft({ kind, folderId, moveId });
+      setDraftName("");
+      setQuery("");
+      setSearchOpen(false);
+    };
+    if (tab !== "my") {
+      showTab("my");
+      start(); // поле само получит фокус, когда вкладка сменится (autoFocus)
+      return;
+    }
+    // Поле должно появиться до focus() в том же нажатии — иначе iOS не покажет клавиатуру
+    flushSync(start);
+    draftInputRef.current?.focus();
+  };
+  useEffect(() => {
+    if (searchParams.get("new") !== "1") return;
+    dropParam("new");
+    setDraft({ kind: "set", folderId: null });
+    setDraftName("");
+  }, [searchParams, dropParam]);
+  // Сменили курс или вышли из папки — черновик оттуда не переносим
+  const draftScope = useRef({ course: activeCourse?.id, folder: openFolderId });
+  useEffect(() => {
+    const prev = draftScope.current;
+    const course = activeCourse?.id ?? prev.course;
+    if ((prev.course && course !== prev.course) || openFolderId !== prev.folder) cancelDraft();
+    draftScope.current = { course, folder: openFolderId };
+  }, [activeCourse?.id, openFolderId, cancelDraft]);
+
   // Искать есть в чём — только когда в курсе есть слова; среди наборов Kolo поиска нет
   const reveal = useReveal(!contentReady);
   const canSearch = tab === "my" && contentReady && collections.some((c) => c.cards.length > 0);
@@ -656,6 +800,15 @@ export default function WordsPage() {
     setFindPending(false);
   }, [findPending, canSearch, focusSearch]);
 
+  // Черновик виден там, где его начали, и только в списке своих наборов
+  const draftHere = draft && tab === "my" && !search && contentReady && draft.folderId === (openFolder?.id ?? null) ? draft : null;
+  const setDraftCard = draftHere?.kind === "set" && (
+    <SetDraftCard inputRef={draftInputRef} name={draftName} onChange={setDraftName} onSave={saveDraft} />
+  );
+  const folderDraftChip = draftHere?.kind === "folder" && (
+    <FolderDraftChip inputRef={draftInputRef} name={draftName} color={nextFolderColor(folders)} onChange={setDraftName} onSave={saveDraft} />
+  );
+
   const folderCounts = useMemo(() => {
     const counts = new Map<string, number>();
     for (const c of orderedCollections) if (c.folderId) counts.set(c.folderId, (counts.get(c.folderId) ?? 0) + 1);
@@ -671,7 +824,7 @@ export default function WordsPage() {
       onToggleFavorite={handleToggleFavorite}
       folders={folders}
       onMoveToFolder={(folderId) => handleMoveToFolder(col.id, folderId)}
-      onNewFolder={() => setFolderModal({ open: true, folder: null, moveId: col.id })}
+      onNewFolder={() => openDraft("folder", col.id)}
       onMoveToCourse={(courseId) => handleMoveToCourse(col.id, courseId)}
     />
   );
@@ -716,37 +869,48 @@ export default function WordsPage() {
         </div>
 
         {/* Папки и свои наборы — дело вкладки «Мои наборы»; во вкладке Kolo кнопки только отвлекали бы.
-            На телефоне подписи прячутся, кнопки становятся круглыми; имя для скринридера — aria-label */}
-        {tab === "my" && (
-          <div className="flex shrink-0 items-center gap-2">
-            {!openFolder && (
+            На телефоне подписи прячутся, кнопки становятся круглыми; имя для скринридера — aria-label.
+            При смене вкладки кнопки растворяются, а не пропадают рывком */}
+        <AnimatePresence initial={false}>
+          {tab === "my" && (
+            <motion.div
+              key="my-actions"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={tween(DUR.fast)}
+              className="flex shrink-0 items-center gap-2"
+            >
+              {!openFolder && (
+                <Button
+                  variant="secondary"
+                  aria-label={lib.newFolder}
+                  iconLeft={<FolderPlus size={18} />}
+                  onClick={() => openDraft("folder")}
+                  className="max-sm:w-11 max-sm:px-0"
+                >
+                  <span className="max-sm:hidden">{lib.newFolder}</span>
+                </Button>
+              )}
               <Button
-                variant="secondary"
-                aria-label={lib.newFolder}
-                iconLeft={<FolderPlus size={18} />}
-                onClick={() => setFolderModal({ open: true, folder: null })}
+                aria-label={t.words.addDeck}
+                iconLeft={<Plus size={18} />}
+                onClick={() => openDraft("set")}
                 className="max-sm:w-11 max-sm:px-0"
               >
-                <span className="max-sm:hidden">{lib.newFolder}</span>
+                <span className="max-sm:hidden">{t.words.addDeck}</span>
               </Button>
-            )}
-            <Button
-              aria-label={t.words.addDeck}
-              iconLeft={<Plus size={18} />}
-              onClick={() => setIsCreateModalOpen(true)}
-              className="max-sm:w-11 max-sm:px-0"
-            >
-              <span className="max-sm:hidden">{t.words.addDeck}</span>
-            </Button>
-          </div>
-        )}
+            </motion.div>
+          )}
+        </AnimatePresence>
       </div>
 
       {/* ── Вкладки и поиск — одной строкой. На телефоне поиск свёрнут в значок рядом с вкладками и
            раскрывается на всю строку; пока он открыт, вкладок не видно. В открытой папке вкладок нет —
            там своя шапка с «Назад» ── */}
       {(showTabs || canSearch) && (
-        <div className="mb-6 flex items-center gap-2 sm:mb-8 sm:gap-3">
+        // min-h-12 — высота поля поиска: без него во вкладке Kolo строка ниже и содержимое подпрыгивает
+        <div className="mb-6 flex min-h-12 items-center gap-2 sm:mb-8 sm:gap-3">
           {showTabs && (
             <div className={cx("min-w-0 flex-1 sm:w-80 sm:flex-none", searchShown && "max-sm:hidden")}>
               <Segmented<WordsTab>
@@ -765,172 +929,193 @@ export default function WordsPage() {
               <Search size={18} />
             </IconButton>
           )}
-          {/* Найти слово: во всех наборах курса, в том числе в папках */}
-          {canSearch && (
-            <Input
-              ref={searchRef}
-              role="searchbox"
-              value={query}
-              onChange={(ev) => setQuery(ev.target.value)}
-              onKeyDown={(ev) => {
-                if (ev.key === "Escape") {
-                  if (query) setQuery("");
-                  else ev.currentTarget.blur();
-                }
-                // Enter прячет клавиатуру на телефоне — результаты уже на экране
-                if (ev.key === "Enter") ev.currentTarget.blur();
-              }}
-              // Пустое поле сворачивается обратно в значок, когда из него ушли
-              onBlur={() => {
-                if (!query.trim()) setSearchOpen(false);
-              }}
-              placeholder={t.wordSearch.placeholder}
-              aria-label={t.wordSearch.placeholder}
-              enterKeyHint="search"
-              autoComplete="off"
-              autoCorrect="off"
-              autoCapitalize="none"
-              spellCheck={false}
-              iconLeft={<Search size={18} />}
-              trailing={
-                <>
-                  {(query || searchShown) && (
-                    <IconButton size="sm" label={t.wordSearch.clear} onClick={closeSearch} className={query ? undefined : "sm:hidden"}>
-                      <X size={16} />
-                    </IconButton>
-                  )}
-                  {!query && (
-                    <kbd className="mr-2.5 hidden rounded-md border border-line bg-surface px-1.5 py-0.5 text-2xs font-semibold text-faint md:inline">
-                      {FIND_SHORTCUT}
-                    </kbd>
-                  )}
-                </>
-              }
-              className={cx("min-w-0 flex-1", showTabs && !searchShown && "max-sm:hidden")}
-            />
-          )}
+          {/* Найти слово: во всех наборах курса, в том числе в папках. Во вкладке Kolo поле растворяется */}
+          <AnimatePresence initial={false}>
+            {canSearch && (
+              <motion.div
+                key="search"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={tween(DUR.fast)}
+                className={cx("min-w-0 flex-1", showTabs && !searchShown && "max-sm:hidden")}
+              >
+                <Input
+                  ref={searchRef}
+                  role="searchbox"
+                  value={query}
+                  onChange={(ev) => setQuery(ev.target.value)}
+                  onKeyDown={(ev) => {
+                    if (ev.key === "Escape") {
+                      if (query) setQuery("");
+                      else ev.currentTarget.blur();
+                    }
+                    // Enter прячет клавиатуру на телефоне — результаты уже на экране
+                    if (ev.key === "Enter") ev.currentTarget.blur();
+                  }}
+                  // Пустое поле сворачивается обратно в значок, когда из него ушли
+                  onBlur={() => {
+                    if (!query.trim()) setSearchOpen(false);
+                  }}
+                  placeholder={t.wordSearch.placeholder}
+                  aria-label={t.wordSearch.placeholder}
+                  enterKeyHint="search"
+                  autoComplete="off"
+                  autoCorrect="off"
+                  autoCapitalize="none"
+                  spellCheck={false}
+                  iconLeft={<Search size={18} />}
+                  trailing={
+                    <>
+                      {(query || searchShown) && (
+                        <IconButton size="sm" label={t.wordSearch.clear} onClick={closeSearch} className={query ? undefined : "sm:hidden"}>
+                          <X size={16} />
+                        </IconButton>
+                      )}
+                      {!query && (
+                        <kbd className="mr-2.5 hidden rounded-md border border-line bg-surface px-1.5 py-0.5 text-2xs font-semibold text-faint md:inline">
+                          {FIND_SHORTCUT}
+                        </kbd>
+                      )}
+                    </>
+                  }
+                />
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
       )}
 
       {/* ── Content ── */}
+      {/* Смена вкладки — старая растворяется, новая проявляется с небольшим сдвигом (как вкладки вида в профиле) */}
       <div className="min-h-100">
-        {tab === "kolo" ? (
-          <ReadySets onCreate={() => setIsCreateModalOpen(true)} />
-        ) : !contentReady ? (
-          <CollectionSkeleton label={t.loading} />
-        ) : search ? (
-          <WordSearchResults query={query} results={search.results} total={search.total} />
-        ) : (
-          <div className={reveal}>
-            {collections.length === 0 && folders.length === 0 ? (
-              <Card tone="inset" padding="lg" className="grid justify-items-center gap-4 py-10 text-center">
-                {/* Пустая орбита со спутником-«плюсом»: курс ждёт первых слов (docs/roadmap.md, «Живой Kolo») */}
-                <OrbitScene kind="empty" className="-my-2 h-36 w-36" />
-                <div className="grid max-w-sm gap-2">
-                  <Heading size={3} as="h2">
-                    {t.words.empty.title}
-                  </Heading>
-                  <Text size="sm" tone="muted">
-                    {t.words.empty.description}
-                  </Text>
-                </div>
-                <div className="flex flex-wrap justify-center gap-2">
-                  {presetsAvailable && (
-                    <Button iconLeft={<Sparkles size={18} />} onClick={() => showTab("kolo")}>
-                      {t.words.empty.ready}
-                    </Button>
-                  )}
-                  <Button
-                    variant={presetsAvailable ? "secondary" : "primary"}
-                    iconLeft={<Plus size={18} />}
-                    onClick={() => setIsCreateModalOpen(true)}
-                  >
-                    {t.words.empty.button}
-                  </Button>
-                </div>
-              </Card>
-            ) : openFolder ? (
-              /* ── Открытая папка (как в Finder). Шапка — цель «убрать из папки» при перетаскивании ── */
-              <DndContext sensors={sensors} collisionDetection={collisionDetection} onDragStart={handleDragStart} onDragEnd={handleDragEnd}>
-                <FolderHeader
-                  folder={openFolder}
-                  count={setsCount(folderCollections.length)}
-                  dragging={draggedId !== null}
-                  onBack={closeFolder}
-                  onEdit={() => setFolderModal({ open: true, folder: openFolder })}
-                  onDelete={() => handleDeleteFolder(openFolder)}
-                />
-                {folderCollections.length === 0 ? (
-                  <Card tone="inset" className="grid justify-items-center gap-2 py-8 text-center">
-                    <OrbitScene kind="empty" className="h-24 w-24" />
-                    <Text size="sm" tone="muted" className="mx-auto max-w-sm">
-                      {lib.emptyFolder}
-                    </Text>
-                  </Card>
-                ) : (
-                  <SortableContext items={folderCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
-                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">{folderCollections.map(renderCard)}</div>
-                  </SortableContext>
-                )}
-                {dragOverlay}
-              </DndContext>
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div
+            key={tab}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -4 }}
+            transition={tween(DUR.fast)}
+          >
+            {tab === "kolo" ? (
+              <ReadySets onCreate={() => openDraft("set")} />
+            ) : !contentReady ? (
+              <CollectionSkeleton label={t.loading} />
+            ) : search ? (
+              <WordSearchResults query={query} results={search.results} total={search.total} />
             ) : (
-              /* ── Корень: папки, избранное и наборы без папки в одном DndContext —
-                   карточку можно перетащить на плитку папки ── */
-              <DndContext sensors={sensors} collisionDetection={collisionDetection} onDragStart={handleDragStart} onDragEnd={handleDragEnd}>
-                {/* Папки — лентой: на телефоне листается вбок до края экрана, на компьютере переносится */}
-                {folders.length > 0 && (
-                  <nav
-                    aria-label={lib.folders}
-                    className="no-scrollbar -mx-5 mb-8 flex gap-2 overflow-x-auto px-5 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
-                  >
-                    {folders.map((folder) => {
-                      const count = folderCounts.get(folder.id) ?? 0;
-                      return <FolderChip key={folder.id} folder={folder} count={count} countLabel={setsCount(count)} />;
-                    })}
-                  </nav>
-                )}
-
-                {favoriteCollections.length > 0 && (
-                  <div className="mb-8">
-                    <SectionLabel count={favoriteCollections.length} icon={<Star size={16} className="fill-warning text-warning" />}>
-                      {lib.favorites}
-                    </SectionLabel>
-                    <SortableContext items={favoriteCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
-                      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">{favoriteCollections.map(renderCard)}</div>
-                    </SortableContext>
-                  </div>
-                )}
-
-                {regularCollections.length > 0 && (
-                  <div>
-                    {/* «Остальные», а не «Все»: здесь нет ни избранных, ни наборов из папок */}
-                    {(folders.length > 0 || favoriteCollections.length > 0) && (
-                      <SectionLabel count={regularCollections.length}>{lib.all}</SectionLabel>
+              <div className={reveal}>
+                {collections.length === 0 && folders.length === 0 && !draftHere ? (
+                  <Card tone="inset" padding="lg" className="grid justify-items-center gap-4 py-10 text-center">
+                    {/* Пустая орбита со спутником-«плюсом»: курс ждёт первых слов (docs/roadmap.md, «Живой Kolo») */}
+                    <OrbitScene kind="empty" className="-my-2 h-36 w-36" />
+                    <div className="grid max-w-sm gap-2">
+                      <Heading size={3} as="h2">
+                        {t.words.empty.title}
+                      </Heading>
+                      <Text size="sm" tone="muted">
+                        {t.words.empty.description}
+                      </Text>
+                    </div>
+                    <div className="flex flex-wrap justify-center gap-2">
+                      {presetsAvailable && (
+                        <Button iconLeft={<Sparkles size={18} />} onClick={() => showTab("kolo")}>
+                          {t.words.empty.ready}
+                        </Button>
+                      )}
+                      <Button
+                        variant={presetsAvailable ? "secondary" : "primary"}
+                        iconLeft={<Plus size={18} />}
+                        onClick={() => openDraft("set")}
+                      >
+                        {t.words.empty.button}
+                      </Button>
+                    </div>
+                  </Card>
+                ) : openFolder ? (
+                  /* ── Открытая папка (как в Finder). Шапка — цель «убрать из папки» при перетаскивании ── */
+                  <DndContext sensors={sensors} collisionDetection={collisionDetection} onDragStart={handleDragStart} onDragEnd={handleDragEnd}>
+                    <FolderHeader
+                      folder={openFolder}
+                      count={setsCount(folderCollections.length)}
+                      dragging={draggedId !== null}
+                      onBack={closeFolder}
+                      onEdit={() => setEditingFolder(openFolder)}
+                      onDelete={() => handleDeleteFolder(openFolder)}
+                    />
+                    {/* Новая папка из меню набора: здесь — только черновик, остальные папки — в корне */}
+                    {folderDraftChip && <div className="mb-5 flex">{folderDraftChip}</div>}
+                    {folderCollections.length === 0 && !setDraftCard ? (
+                      <Card tone="inset" className="grid justify-items-center gap-2 py-8 text-center">
+                        <OrbitScene kind="empty" className="h-24 w-24" />
+                        <Text size="sm" tone="muted" className="mx-auto max-w-sm">
+                          {lib.emptyFolder}
+                        </Text>
+                      </Card>
+                    ) : (
+                      <SortableContext items={folderCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
+                        <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+                          {setDraftCard}
+                          {folderCollections.map(renderCard)}
+                        </div>
+                      </SortableContext>
                     )}
-                    <SortableContext items={regularCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
-                      <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">{regularCollections.map(renderCard)}</div>
-                    </SortableContext>
-                  </div>
+                    {dragOverlay}
+                  </DndContext>
+                ) : (
+                  /* ── Корень: папки, избранное и наборы без папки в одном DndContext —
+                       карточку можно перетащить на плитку папки ── */
+                  <DndContext sensors={sensors} collisionDetection={collisionDetection} onDragStart={handleDragStart} onDragEnd={handleDragEnd}>
+                    {/* Папки — лентой: на телефоне листается вбок до края экрана, на компьютере переносится */}
+                    {(folders.length > 0 || folderDraftChip) && (
+                      <nav
+                        aria-label={lib.folders}
+                        className="no-scrollbar -mx-5 mb-8 flex gap-2 overflow-x-auto px-5 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+                      >
+                        {folders.map((folder) => {
+                          const count = folderCounts.get(folder.id) ?? 0;
+                          return <FolderChip key={folder.id} folder={folder} count={count} countLabel={setsCount(count)} />;
+                        })}
+                        {folderDraftChip}
+                      </nav>
+                    )}
+
+                    {favoriteCollections.length > 0 && (
+                      <div className="mb-8">
+                        <SectionLabel count={favoriteCollections.length} icon={<Star size={16} className="fill-warning text-warning" />}>
+                          {lib.favorites}
+                        </SectionLabel>
+                        <SortableContext items={favoriteCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
+                          <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">{favoriteCollections.map(renderCard)}</div>
+                        </SortableContext>
+                      </div>
+                    )}
+
+                    {(regularCollections.length > 0 || setDraftCard) && (
+                      <div>
+                        {/* «Остальные», а не «Все»: здесь нет ни избранных, ни наборов из папок */}
+                        {(folders.length > 0 || favoriteCollections.length > 0) && (
+                          <SectionLabel count={regularCollections.length}>{lib.all}</SectionLabel>
+                        )}
+                        <SortableContext items={regularCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
+                          <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+                            {setDraftCard}
+                            {regularCollections.map(renderCard)}
+                          </div>
+                        </SortableContext>
+                      </div>
+                    )}
+                    {dragOverlay}
+                  </DndContext>
                 )}
-                {dragOverlay}
-              </DndContext>
+              </div>
             )}
-          </div>
-        )}
+          </motion.div>
+        </AnimatePresence>
       </div>
 
-      <CreateCollectionModal
-        isOpen={isCreateModalOpen}
-        onClose={() => setIsCreateModalOpen(false)}
-        onCreate={handleCreateCollection}
-      />
-      <FolderModal
-        open={folderModal.open}
-        folder={folderModal.folder}
-        onClose={() => setFolderModal((m) => ({ ...m, open: false }))}
-        onSave={handleSaveFolder}
-      />
+      <DraftBar open={draftHere !== null} canSave={draftName.trim().length > 0} onCancel={cancelDraft} onSave={saveDraft} />
+      <FolderModal folder={editingFolder} onClose={() => setEditingFolder(null)} onSave={handleSaveFolder} />
       <ConfirmDialog
         {...confirmState}
         onConfirm={handleConfirm}

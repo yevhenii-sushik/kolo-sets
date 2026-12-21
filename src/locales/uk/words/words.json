@@ -40,7 +40,9 @@
     "favoriteRemove": "Прибрати з обраного",
     "actions": "Дії з набором",
     "moveTo": "Перемістити в папку",
-    "noFolder": "Без папки"
+    "noFolder": "Без папки",
+    "ofTotal": "{x} з {y}",
+    "started": "у роботі"
   },
   "editCollection": {
     "addCard": "Додати слово",

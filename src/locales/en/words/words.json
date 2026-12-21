@@ -38,7 +38,9 @@
     "favoriteRemove": "Remove from favourites",
     "actions": "Set actions",
     "moveTo": "Move to folder",
-    "noFolder": "No folder"
+    "noFolder": "No folder",
+    "ofTotal": "{x} of {y}",
+    "started": "started"
   },
   "editCollection": {
     "addCard": "Add word",

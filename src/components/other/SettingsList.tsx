@@ -1,7 +1,9 @@
-import type { ReactNode } from "react";
+import { useId, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
+import { motion } from "framer-motion";
 import { Spinner, cx } from "../../ui";
+import { PILL_SPRING } from "../../design/motion";
 
 // Сгруппированный список настроек (как в системных настройках телефона): группы-карточки
 // со строками, подпись группы сверху, пояснение снизу. Одна строка — одна настройка
@@ -124,7 +126,8 @@ export function SettingsRow({
   );
 }
 
-// Переключатель на 2–4 варианта (тема): компактная замена плиткам
+// Переключатель на 2–4 варианта (тема, вкладки «Слов»): компактная замена плиткам.
+// Подложка выбранного варианта переезжает под новый, а не перескакивает (src/design/README.md, «Движение»)
 export function Segmented<T extends string>({
   value,
   options,
@@ -136,6 +139,7 @@ export function Segmented<T extends string>({
   onChange: (v: T) => void;
   label: string;
 }) {
+  const pill = useId();
   return (
     <div role="radiogroup" aria-label={label} className="grid auto-cols-fr grid-flow-col gap-1 rounded-2xl bg-inset p-1">
       {options.map((o) => {
@@ -148,13 +152,14 @@ export function Segmented<T extends string>({
             aria-checked={active}
             onClick={() => onChange(o.value)}
             className={cx(
-              "flex h-9 items-center justify-center gap-1.5 rounded-xl px-2 text-sm font-semibold transition-colors",
+              "relative flex h-9 items-center justify-center gap-1.5 rounded-xl px-2 text-sm font-semibold transition-colors",
               "focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent",
-              active ? "bg-surface text-fg shadow-sm" : "text-muted hover:text-fg",
+              active ? "text-fg" : "text-muted hover:text-fg",
             )}
           >
-            {o.icon && <span className="hidden sm:contents">{o.icon}</span>}
-            <span className="truncate">{o.label}</span>
+            {active && <motion.span layoutId={pill} transition={PILL_SPRING} aria-hidden className="absolute inset-0 rounded-xl bg-surface shadow-sm" />}
+            {o.icon && <span className="relative hidden sm:inline-flex">{o.icon}</span>}
+            <span className="relative truncate">{o.label}</span>
           </button>
         );
       })}

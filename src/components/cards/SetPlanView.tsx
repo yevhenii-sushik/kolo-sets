@@ -32,6 +32,42 @@ export function SetPlanBar({ plan, thin = false, className }: { plan: SetPlan; t
   );
 }
 
+const RING_STROKES = { strong: "stroke-success", growing: "stroke-info", learning: "stroke-accent" } as const;
+
+/** План кольцом — на колоде в списке «Слов» (docs/specs/12-deck-card.md): те же ступени и цвета, что у полосы,
+ *  дуги идут по часовой от верха одна за другой; пустая часть — ещё не начатые */
+export function SetPlanRing({ plan, label, size = 40, stroke = 5 }: { plan: SetPlan; label: string; size?: number; stroke?: number }) {
+  const r = (size - stroke) / 2;
+  const c = 2 * Math.PI * r;
+  let start = 0;
+  const arcs = (["strong", "growing", "learning"] as const).map((key) => {
+    const len = plan.total > 0 ? (plan[key] / plan.total) * c : 0;
+    const arc = { key, len, offset: -start };
+    start += len;
+    return arc;
+  });
+  return (
+    <svg role="img" aria-label={label} width={size} height={size} viewBox={`0 0 ${size} ${size}`} className="shrink-0 -rotate-90">
+      <circle cx={size / 2} cy={size / 2} r={r} fill="none" strokeWidth={stroke} className="stroke-track" />
+      {arcs
+        .filter((a) => a.len > 0)
+        .map((a) => (
+          <circle
+            key={a.key}
+            cx={size / 2}
+            cy={size / 2}
+            r={r}
+            fill="none"
+            strokeWidth={stroke}
+            strokeDasharray={`${a.len} ${c}`}
+            strokeDashoffset={a.offset}
+            className={RING_STROKES[a.key]}
+          />
+        ))}
+    </svg>
+  );
+}
+
 /** Легенда плана: точка, ступень и число слов — только ступени, где слова есть */
 export function SetPlanLegend({ plan, className }: { plan: SetPlan; className?: string }) {
   const { t } = useI18n();

@@ -38,7 +38,9 @@
     "favoriteRemove": "Aus Favoriten entfernen",
     "actions": "Aktionen für das Set",
     "moveTo": "In Ordner verschieben",
-    "noFolder": "Kein Ordner"
+    "noFolder": "Kein Ordner",
+    "ofTotal": "{x} von {y}",
+    "started": "begonnen"
   },
   "editCollection": {
     "addCard": "Wort hinzufügen",

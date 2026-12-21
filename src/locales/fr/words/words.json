@@ -39,7 +39,9 @@
     "favoriteRemove": "Retirer des favoris",
     "actions": "Actions du set",
     "moveTo": "Déplacer dans un dossier",
-    "noFolder": "Sans dossier"
+    "noFolder": "Sans dossier",
+    "ofTotal": "{x} sur {y}",
+    "started": "commencés"
   },
   "editCollection": {
     "addCard": "Ajouter un mot",
