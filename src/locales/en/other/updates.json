@@ -10,6 +10,34 @@
   },
   "versions": [
     {
+      "number": "0.5.7",
+      "date": "December 2026",
+      "title": "Your sets as decks",
+      "intro": "On Words, every set now looks like a deck of cards and shows what’s inside, new sets and folders are named right in the list, and rewards no longer pile up.",
+      "features": [
+        {
+          "title": "Decks instead of tiles",
+          "text": "Each set shows its first words, how many are due today, and a ring with how many of its words are already in progress. Bigger sets make a thicker deck. Right-click a deck, or long-press it on Android, to study it, add it to favourites, edit, move or delete it."
+        },
+        {
+          "title": "Name it right in the list",
+          "text": "“Create Set” puts a blank card at the start of your list, and “New folder” a blank chip in the folder row, already in its own colour. Type a name and press Enter or Save; Esc or Cancel takes it back."
+        },
+        {
+          "title": "Celebrations one at a time",
+          "text": "A finished session no longer throws everything at you at once: orbit, level and medals take turns, and new medals arrive together in one window. Nothing appears on top of a window you have open."
+        },
+        {
+          "title": "Backups keep everything",
+          "text": "A backup now keeps every word with its schedule and the folders your sets are in. If a set from the file is already in Kolo, you choose: add it as a copy or replace yours. Older backup files still open."
+        }
+      ],
+      "fixes": [
+        "Switching between “My sets” and “Kolo sets” is smooth: the highlight slides over instead of jumping.",
+        "If your sets can’t be loaded, restoring a backup stops instead of overwriting anything."
+      ]
+    },
+    {
       "number": "0.5.6",
       "date": "December 2026",
       "title": "Ready-made sets for Russian",

@@ -10,6 +10,34 @@
   },
   "versions": [
     {
+      "number": "0.5.7",
+      "date": "Décembre 2026",
+      "title": "Tes sets en paquets de cartes",
+      "intro": "Dans « Mots », chaque set ressemble maintenant à un paquet de cartes et montre ce qu’il contient, les nouveaux sets et dossiers se nomment directement dans la liste, et les récompenses ne s’empilent plus.",
+      "features": [
+        {
+          "title": "Des paquets au lieu de tuiles",
+          "text": "Chaque set montre ses premiers mots, combien sont à réviser aujourd’hui et un anneau indiquant combien de ses mots sont déjà commencés. Plus le set est grand, plus le paquet est épais. Clic droit sur un paquet, ou appui long sur Android, pour t’entraîner, l’ajouter aux favoris, le modifier, le déplacer ou le supprimer."
+        },
+        {
+          "title": "Un nom directement dans la liste",
+          "text": "« Créer un set » place une carte vierge en tête de ta liste, et « Nouveau dossier » une pastille vierge dans la rangée des dossiers, déjà dans sa propre couleur. Tape un nom et appuie sur Entrée ou « Enregistrer » ; Échap ou « Annuler » le retire."
+        },
+        {
+          "title": "Les célébrations, une à une",
+          "text": "Après une séance, l’orbite, le niveau et les médailles n’arrivent plus tous en même temps : ils passent à tour de rôle, et les nouvelles médailles arrivent ensemble dans une seule fenêtre. Rien n’apparaît par-dessus une fenêtre ouverte."
+        },
+        {
+          "title": "Des sauvegardes sans pertes",
+          "text": "Une sauvegarde garde maintenant chaque mot avec son calendrier et les dossiers où se trouvent tes sets. Si un set du fichier est déjà dans Kolo, tu choisis : l’ajouter comme copie ou remplacer le tien. Les anciens fichiers de sauvegarde s’ouvrent toujours."
+        }
+      ],
+      "fixes": [
+        "Passer de « Mes sets » à « Sets Kolo » est fluide : la surbrillance glisse au lieu de sauter.",
+        "Si tes sets ne peuvent pas être chargés, la restauration s’arrête au lieu d’écraser quoi que ce soit."
+      ]
+    },
+    {
       "number": "0.5.6",
       "date": "Décembre 2026",
       "title": "Des sets prêts à l’emploi pour le russe",

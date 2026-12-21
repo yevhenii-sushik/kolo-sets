@@ -10,6 +10,34 @@
   },
   "versions": [
     {
+      "number": "0.5.7",
+      "date": "Dezembro de 2026",
+      "title": "Seus sets como baralhos",
+      "intro": "Em “Palavras”, cada set agora parece um baralho e mostra o que tem dentro, sets e pastas novos ganham nome direto na lista, e as recompensas não se amontoam mais.",
+      "features": [
+        {
+          "title": "Baralhos no lugar de blocos",
+          "text": "Cada set mostra as primeiras palavras, quantas estão para revisar hoje e um anel com quantas das suas palavras já foram começadas. Quanto maior o set, mais grosso o baralho. Clique com o botão direito num baralho, ou segure o dedo nele no Android, para praticar, adicionar aos favoritos, editar, mover ou excluir."
+        },
+        {
+          "title": "Dê nome direto na lista",
+          "text": "“Criar set” coloca uma carta em branco no começo da lista, e “Nova pasta”, uma etiqueta em branco na fileira de pastas, já com a sua cor. Digite um nome e aperte Enter ou “Salvar”; Esc ou “Cancelar” desfaz."
+        },
+        {
+          "title": "Comemorações uma de cada vez",
+          "text": "Depois de uma sessão, órbita, nível e medalhas não aparecem mais todos de uma vez: eles vêm em sequência, e as medalhas novas chegam juntas numa só janela. Nada aparece por cima de uma janela aberta."
+        },
+        {
+          "title": "Backup sem perdas",
+          "text": "O backup agora guarda cada palavra com a sua programação e as pastas em que seus sets estão. Se um set do arquivo já estiver no Kolo, você escolhe: adicionar como cópia ou substituir o seu. Arquivos de backup antigos continuam abrindo."
+        }
+      ],
+      "fixes": [
+        "Trocar entre “Meus sets” e “Sets do Kolo” ficou suave: o destaque desliza em vez de pular.",
+        "Se seus sets não puderem ser carregados, a restauração para em vez de sobrescrever qualquer coisa."
+      ]
+    },
+    {
       "number": "0.5.6",
       "date": "Dezembro de 2026",
       "title": "Sets prontos para russo",

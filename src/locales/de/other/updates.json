@@ -10,6 +10,34 @@
   },
   "versions": [
     {
+      "number": "0.5.7",
+      "date": "Dezember 2026",
+      "title": "Deine Sets als Kartenstapel",
+      "intro": "Unter „Wörter“ sieht jedes Set jetzt aus wie ein Kartenstapel und zeigt, was drin ist, neue Sets und Ordner benennst du direkt in der Liste, und Belohnungen stapeln sich nicht mehr.",
+      "features": [
+        {
+          "title": "Stapel statt Kacheln",
+          "text": "Jedes Set zeigt seine ersten Wörter, wie viele heute fällig sind, und einen Ring: wie viele seiner Wörter schon begonnen sind. Je größer das Set, desto dicker der Stapel. Rechtsklick auf einen Stapel – auf Android lange drücken – öffnet das Menü: üben, zu Favoriten, bearbeiten, verschieben, löschen."
+        },
+        {
+          "title": "Direkt in der Liste benennen",
+          "text": "„Set erstellen“ legt eine leere Karte an den Anfang deiner Liste, „Neuer Ordner“ ein leeres Feld in die Ordnerleiste, schon in eigener Farbe. Gib einen Namen ein und drück Enter oder „Speichern“; Esc oder „Abbrechen“ nimmt den Entwurf zurück."
+        },
+        {
+          "title": "Feiern der Reihe nach",
+          "text": "Nach einer Übung kommen Orbit, Level und Medaillen nicht mehr alle auf einmal: Sie kommen nacheinander, und neue Medaillen erscheinen zusammen in einem Fenster. Über einem offenen Fenster taucht nichts auf."
+        },
+        {
+          "title": "Sicherung ohne Verluste",
+          "text": "Eine Sicherung behält jetzt jedes Wort mit seinem Plan und die Ordner, in denen deine Sets liegen. Ist ein Set aus der Datei schon in Kolo, entscheidest du: als Kopie hinzufügen oder deins ersetzen. Ältere Sicherungsdateien lassen sich weiter öffnen."
+        }
+      ],
+      "fixes": [
+        "Der Wechsel zwischen „Meine Sets“ und „Kolo-Sets“ ist fließend: Die Markierung gleitet hinüber, statt zu springen.",
+        "Wenn deine Sets nicht geladen werden können, bricht die Wiederherstellung ab, statt etwas zu überschreiben."
+      ]
+    },
+    {
       "number": "0.5.6",
       "date": "Dezember 2026",
       "title": "Fertige Sets für Russisch",

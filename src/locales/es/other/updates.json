@@ -10,6 +10,34 @@
   },
   "versions": [
     {
+      "number": "0.5.7",
+      "date": "Diciembre de 2026",
+      "title": "Tus sets como mazos",
+      "intro": "En «Palabras», cada set parece ahora un mazo de cartas y muestra lo que lleva dentro, los sets y carpetas nuevos se nombran directamente en la lista y las recompensas ya no se amontonan.",
+      "features": [
+        {
+          "title": "Mazos en lugar de fichas",
+          "text": "Cada set muestra sus primeras palabras, cuántas tocan hoy y un anillo con cuántas de sus palabras ya están empezadas. Cuanto más grande el set, más grueso el mazo. Haz clic derecho en un mazo, o mantenlo pulsado en Android, para practicar, añadirlo a favoritos, editarlo, moverlo o borrarlo."
+        },
+        {
+          "title": "Ponle nombre en la misma lista",
+          "text": "«Crear set» pone una carta en blanco al principio de tu lista, y «Nueva carpeta», una pastilla en blanco en la fila de carpetas, ya con su propio color. Escribe un nombre y pulsa Enter o «Guardar»; Esc o «Cancelar» lo deshacen."
+        },
+        {
+          "title": "Celebraciones de una en una",
+          "text": "Al terminar una sesión, la órbita, el nivel y las medallas ya no aparecen todos a la vez: van por turnos, y las medallas nuevas llegan juntas en una sola ventana. Nada aparece encima de una ventana que tengas abierta."
+        },
+        {
+          "title": "Copias de seguridad sin pérdidas",
+          "text": "Una copia de seguridad guarda ahora cada palabra con su calendario y las carpetas en las que están tus sets. Si un set del archivo ya está en Kolo, tú eliges: añadirlo como copia o reemplazar el tuyo. Los archivos de copia antiguos se siguen abriendo."
+        }
+      ],
+      "fixes": [
+        "Cambiar entre «Mis sets» y «Sets de Kolo» es fluido: el resaltado se desliza en lugar de saltar.",
+        "Si tus sets no se pueden cargar, la restauración se detiene en lugar de sobrescribir nada."
+      ]
+    },
+    {
       "number": "0.5.6",
       "date": "Diciembre de 2026",
       "title": "Sets listos para ruso",
