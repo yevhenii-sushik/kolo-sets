@@ -10,18 +10,46 @@
   },
   "versions": [
     {
-      "number": "0.5.8",
+      "number": "0.6.0",
       "date": "December 2026",
-      "title": "Two devices, one set",
-      "intro": "Kolo now saves each word in a set on its own. Study on your phone and add words on your laptop at the same time, and nothing gets lost.",
+      "title": "Levels, exams and Norwegian up to B2",
+      "intro": "The Norwegian course now goes all the way to B2, and each new level opens with an exam. Kolo sets show how far you’ve got, explanations can switch to your language, and every word in a set is saved on its own.",
       "features": [
+        {
+          "title": "Norwegian up to B2",
+          "text": "A2, B1 and B2 join A1: about 2,500 words in all, with Russian translations. Explanations and examples use words of the set’s level, so you learn Norwegian through Norwegian."
+        },
+        {
+          "title": "Levels open with an exam",
+          "text": "A1 is open to everyone. To open the next level, pass the exam of the one before: 40 questions from all of its words, 80% to pass, and a retake the next day if it doesn’t go well. Already know more? One combined exam takes you straight to B1 or B2, and a badge next to the course shows the level you’ve proved. When you start the course, you can tell Kolo your level and take its exam right away or later."
+        },
+        {
+          "title": "Explanations in your language",
+          "text": "At A1 and A2 every word is explained in Norwegian, with a quiet button to read it in Russian. Try the Norwegian first — words stick better that way. If you’d rather always read it in Russian, turn that on right from the button or in your learning settings."
+        },
+        {
+          "title": "Kolo sets, one level at a time",
+          "text": "Pick a level and see its sets as decks. A set you haven’t added has a “+”; once it’s yours, the deck shows how many of its words you’ve started, and “Learned” when all of them are strong. The level shows how much of it you’re learning, not just how many sets you’ve added."
+        },
+        {
+          "title": "Import without editing",
+          "text": "Ask an AI for words: copy a ready prompt for your own list or for a topic, paste the answer, and Kolo reads it as is — numbering, headings and code blocks included. Or pick a file: CSV, TSV, a text export from Anki or Quizlet, or a set you exported from Kolo."
+        },
+        {
+          "title": "Words edited in place, in your order",
+          "text": "Tap a word and the card itself becomes the form, right where it was. Drag words by the tab at the top to put them in any order."
+        },
         {
           "title": "Every word saved on its own",
           "text": "Before, saving a set rewrote all of its words at once, so a phone that had the set open since the morning could quietly undo what you’d added on another device. Now only the words you rated or changed are saved. If two devices change the same word, the latest change wins. This works offline too: changes wait on the device and go out when you’re back online."
         }
       ],
       "fixes": [
-        "Words added on another device no longer disappear when you study the same set somewhere else."
+        "Words added on another device no longer disappear when you study the same set somewhere else.",
+        "The word count and words due on a deck stay on one line, even on a narrow screen.",
+        "A set’s page has one header when you scroll, not two.",
+        "Pages no longer scroll sideways on tablets with the side menu open.",
+        "After “Add all”, Kolo sets stay on the level you were looking at."
       ]
     },
     {

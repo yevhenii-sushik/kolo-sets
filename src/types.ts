@@ -173,7 +173,7 @@ export interface UserProfile {
   uid: string;
   displayName: string;
   email: string;
-  // @имя — только у аккаунтов, созданных до 0.5.8 (docs/specs/11-database.md); у новых пустая строка до соцфункций
+  // @имя — только у аккаунтов, созданных до 0.6.0 (docs/specs/11-database.md); у новых пустая строка до соцфункций
   username: string;
   createdAt: Date;
   stats: UserStats;
