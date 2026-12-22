@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "dokument",
+      "word": "et dokument",
+      "partOfSpeech": "noun",
+      "explanation": "Et viktig papir eller en fil.",
+      "example": "Ta med alle dokumentene når du skal på møtet hos UDI.",
+      "translation": { "ru": "документ" }
+    },
+    {
+      "id": "soke-om",
+      "word": "å søke om",
+      "partOfSpeech": "phrase",
+      "explanation": "Å be offisielt om noe.",
+      "example": "Hun søkte om oppholdstillatelse og venter nå på svar.",
+      "translation": { "ru": "подавать заявление на" }
+    },
+    {
+      "id": "oppholdstillatelse",
+      "word": "en oppholdstillatelse",
+      "partOfSpeech": "noun",
+      "explanation": "Lov til å bo i Norge.",
+      "example": "Jeg har oppholdstillatelse i fem år.",
+      "translation": { "ru": "вид на жительство" }
+    },
+    {
+      "id": "arbeidstillatelse",
+      "word": "en arbeidstillatelse",
+      "partOfSpeech": "noun",
+      "explanation": "Lov til å jobbe i et land.",
+      "example": "Han venter på arbeidstillatelse før han kan begynne i jobben.",
+      "translation": { "ru": "разрешение на работу" }
+    },
+    {
+      "id": "legitimasjon",
+      "word": "en legitimasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som viser hvem du er, som pass eller førerkort.",
+      "example": "Ta med legitimasjon når du skal hente pakken på posten.",
+      "translation": { "ru": "удостоверение личности" }
+    },
+    {
+      "id": "vedtak",
+      "word": "et vedtak",
+      "partOfSpeech": "noun",
+      "explanation": "En offisiell beslutning.",
+      "example": "Vi fikk vedtak om barnehageplass for sønnen vår fra august.",
+      "translation": { "ru": "решение (официальное)" }
+    },
+    {
+      "id": "innvilge",
+      "word": "å innvilge",
+      "partOfSpeech": "verb",
+      "explanation": "Å si ja til en søknad. (innvilger – innvilget – har innvilget)",
+      "example": "Søknaden ble innvilget, så hun kan starte på kurset i høst.",
+      "translation": { "ru": "одобрить (заявление)" }
+    },
+    {
+      "id": "avsla",
+      "word": "å avslå",
+      "partOfSpeech": "verb",
+      "explanation": "Å si nei til en søknad. (avslår – avslo – har avslått)",
+      "example": "Søknaden ble avslått fordi det manglet noen dokumenter.",
+      "translation": { "ru": "отклонить" }
+    },
+    {
+      "id": "avslag",
+      "word": "et avslag",
+      "partOfSpeech": "noun",
+      "explanation": "Et nei på en søknad.",
+      "example": "Hun fikk avslag på søknaden, men hun skal klage.",
+      "translation": { "ru": "отказ" }
+    },
+    {
+      "id": "saksbehandler",
+      "word": "en saksbehandler",
+      "partOfSpeech": "noun",
+      "explanation": "En som jobber med søknader på et kontor.",
+      "example": "Saksbehandleren ringte meg for å spørre om flere opplysninger.",
+      "translation": { "ru": "сотрудник, ведущий дело" }
+    },
+    {
+      "id": "saksbehandlingstid",
+      "word": "en saksbehandlingstid",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor lang tid det tar å behandle en søknad.",
+      "example": "Saksbehandlingstiden er tre måneder, så du må være tålmodig.",
+      "translation": { "ru": "срок рассмотрения" }
+    },
+    {
+      "id": "vedlegg",
+      "word": "et vedlegg",
+      "partOfSpeech": "noun",
+      "explanation": "Et dokument som følger med en søknad eller en e-post.",
+      "example": "Husk å sende med vitnemål og CV som vedlegg.",
+      "translation": { "ru": "приложение (к письму)" }
+    },
+    {
+      "id": "signere",
+      "word": "å signere",
+      "partOfSpeech": "verb",
+      "explanation": "Å skrive under. (signerer – signerte – har signert)",
+      "example": "Du kan signere kontrakten elektronisk med BankID.",
+      "translation": { "ru": "подписывать" }
+    },
+    {
+      "id": "underskrift",
+      "word": "en underskrift",
+      "partOfSpeech": "noun",
+      "explanation": "Navnet ditt skrevet for hånd.",
+      "example": "Skjemaet er ikke gyldig fordi det mangler en underskrift.",
+      "translation": { "ru": "подпись" }
+    },
+    {
+      "id": "etat",
+      "word": "en etat",
+      "partOfSpeech": "noun",
+      "explanation": "En offentlig organisasjon, som Skatteetaten.",
+      "example": "Skatteetaten er den etaten som har ansvar for skatt.",
+      "translation": { "ru": "ведомство" }
+    },
+    {
+      "id": "kopi",
+      "word": "en kopi",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er helt likt originalen.",
+      "example": "Send en kopi av passet sammen med søknaden.",
+      "translation": { "ru": "копия" }
+    },
+    {
+      "id": "gyldig",
+      "word": "gyldig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gjelder, ikke gått ut.",
+      "example": "Passet mitt er ikke gyldig lenger.",
+      "translation": { "ru": "действительный" }
+    },
+    {
+      "id": "fornye",
+      "word": "å fornye",
+      "partOfSpeech": "verb",
+      "explanation": "Å få et nytt, for eksempel pass. (fornyer – fornyet – har fornyet)",
+      "example": "Jeg må fornye passet før vi reiser til USA i sommer.",
+      "translation": { "ru": "продлевать, обновлять" }
+    },
+    {
+      "id": "stonad",
+      "word": "en stønad",
+      "partOfSpeech": "noun",
+      "explanation": "Penger fra staten til de som trenger det.",
+      "example": "Hun får stønad fra NAV mens hun er alene med barna.",
+      "translation": { "ru": "пособие" }
+    },
+    {
+      "id": "registrere",
+      "word": "å registrere",
+      "partOfSpeech": "verb",
+      "explanation": "Å skrive inn i en offisiell liste. (registrerer – registrerte – har registrert)",
+      "example": "Når du kjøper bil fra utlandet, må du registrere den i Norge.",
+      "translation": { "ru": "регистрировать" }
+    },
+    {
+      "id": "skatteoppgjor",
+      "word": "et skatteoppgjør",
+      "partOfSpeech": "noun",
+      "explanation": "Oversikt over skatten for et år.",
+      "example": "Jeg fikk penger tilbake på skatteoppgjøret.",
+      "translation": { "ru": "налоговый расчёт" }
+    },
+    {
+      "id": "digital-postkasse",
+      "word": "en digital postkasse",
+      "partOfSpeech": "phrase",
+      "explanation": "En sikker postkasse på nett for brev fra det offentlige.",
+      "example": "Brevet kom i den digitale postkassen.",
+      "translation": { "ru": "электронный почтовый ящик (для госписем)" }
+    },
+    {
+      "id": "gebyr",
+      "word": "et gebyr",
+      "partOfSpeech": "noun",
+      "explanation": "En sum man betaler for en tjeneste.",
+      "example": "Det koster et gebyr å fornye passet.",
+      "translation": { "ru": "сбор, плата" }
+    }
+  ]
+}

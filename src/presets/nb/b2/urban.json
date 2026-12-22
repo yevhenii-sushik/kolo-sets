@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "byutvikling",
+      "word": "byutvikling",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan en by vokser og forandrer seg.",
+      "example": "Byutviklingen i Bjørvika har forandret hele området rundt Operaen.",
+      "translation": { "ru": "развитие города, градостроительство" }
+    },
+    {
+      "id": "arkitekt",
+      "word": "en arkitekt",
+      "partOfSpeech": "noun",
+      "explanation": "En som tegner bygninger.",
+      "example": "Arkitekten som tegnet operaen, ville at folk skulle kunne gå på taket.",
+      "translation": { "ru": "архитектор" }
+    },
+    {
+      "id": "arkitektur",
+      "word": "arkitektur",
+      "partOfSpeech": "noun",
+      "explanation": "Kunsten å tegne og bygge bygninger.",
+      "example": "Jeg liker moderne arkitektur, særlig bygg med mye glass og tre.",
+      "translation": { "ru": "архитектура" }
+    },
+    {
+      "id": "bygning",
+      "word": "en bygning",
+      "partOfSpeech": "noun",
+      "explanation": "Et hus eller et annet bygg.",
+      "example": "Bygningen er fra 1800-tallet og ble restaurert for noen år siden.",
+      "translation": { "ru": "здание" }
+    },
+    {
+      "id": "byggeplass",
+      "word": "en byggeplass",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der det bygges.",
+      "example": "Det er forbudt og farlig å gå inn på byggeplassen uten hjelm.",
+      "translation": { "ru": "стройплощадка" }
+    },
+    {
+      "id": "infrastruktur",
+      "word": "infrastruktur",
+      "partOfSpeech": "noun",
+      "explanation": "Veier, jernbane, strøm og vann som et samfunn trenger.",
+      "example": "Regjeringen investerer milliarder i infrastruktur som veier og jernbane.",
+      "translation": { "ru": "инфраструктура" }
+    },
+    {
+      "id": "jernbane",
+      "word": "en jernbane",
+      "partOfSpeech": "noun",
+      "explanation": "Spor og tog.",
+      "example": "Den nye jernbanen har kortet ned reisetiden mellom de to byene med en time.",
+      "translation": { "ru": "железная дорога" }
+    },
+    {
+      "id": "tunnel",
+      "word": "en tunnel",
+      "partOfSpeech": "noun",
+      "explanation": "En vei gjennom et fjell eller under vann.",
+      "example": "Lærdalstunnelen er over 24 kilometer lang og er verdens lengste veitunnel.",
+      "translation": { "ru": "туннель" }
+    },
+    {
+      "id": "reguleringsplan",
+      "word": "en reguleringsplan",
+      "partOfSpeech": "noun",
+      "explanation": "En plan for hvordan et område skal brukes.",
+      "example": "Kommunen vedtok en ny reguleringsplan som tillater høyere bygg i sentrum.",
+      "translation": { "ru": "план застройки" }
+    },
+    {
+      "id": "fortetting",
+      "word": "fortetting",
+      "partOfSpeech": "noun",
+      "explanation": "Når man bygger flere boliger tett i et område.",
+      "example": "Fortetting gir flere boliger, men også mindre grøntområder for barna.",
+      "translation": { "ru": "уплотнение застройки" }
+    },
+    {
+      "id": "grontomrade",
+      "word": "et grøntområde",
+      "partOfSpeech": "noun",
+      "explanation": "Et område med gress og trær i en by.",
+      "example": "Byen trenger flere grøntområder der folk kan gå tur og møtes.",
+      "translation": { "ru": "зелёная зона" }
+    },
+    {
+      "id": "byggesoknad",
+      "word": "en byggesøknad",
+      "partOfSpeech": "noun",
+      "explanation": "En søknad om å få bygge.",
+      "example": "Byggesøknaden ble avslått fordi huset ville blitt for høyt.",
+      "translation": { "ru": "заявка на строительство" }
+    },
+    {
+      "id": "verneverdig",
+      "word": "verneverdig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som bør tas vare på fordi det har historisk verdi.",
+      "example": "Bygården er verneverdig, så eieren har ikke lov til å endre fasaden.",
+      "translation": { "ru": "достойный охраны (как памятник)" }
+    },
+    {
+      "id": "fasade",
+      "word": "en fasade",
+      "partOfSpeech": "noun",
+      "explanation": "Forsiden av en bygning.",
+      "example": "Fasaden ble pusset opp i fjor, og nå ser huset ut som nytt.",
+      "translation": { "ru": "фасад" }
+    },
+    {
+      "id": "hoyblokk",
+      "word": "en høyblokk",
+      "partOfSpeech": "noun",
+      "explanation": "Et veldig høyt bygg.",
+      "example": "Mange naboer protesterer mot planene om å bygge en høyblokk i sentrum.",
+      "translation": { "ru": "высотка" }
+    },
+    {
+      "id": "sentrumsnaer",
+      "word": "sentrumsnær",
+      "partOfSpeech": "adjective",
+      "explanation": "Nær sentrum.",
+      "example": "De bor i en sentrumsnær leilighet, så de trenger ikke bil.",
+      "translation": { "ru": "близкий к центру" }
+    },
+    {
+      "id": "drabantby",
+      "word": "en drabantby",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort boligområde utenfor en by.",
+      "example": "Han vokste opp i en drabantby utenfor Oslo på 1970-tallet.",
+      "translation": { "ru": "спальный район" }
+    },
+    {
+      "id": "gentrifisering",
+      "word": "gentrifisering",
+      "partOfSpeech": "noun",
+      "explanation": "Når et billig område blir dyrere og nye folk flytter inn.",
+      "example": "Gentrifiseringen har endret bydelen, og mange av de opprinnelige beboerne har flyttet.",
+      "translation": { "ru": "джентрификация" }
+    },
+    {
+      "id": "urbanisering",
+      "word": "urbanisering",
+      "partOfSpeech": "noun",
+      "explanation": "At flere flytter fra landet til byene.",
+      "example": "Urbaniseringen øker over hele verden, og byene vokser raskt.",
+      "translation": { "ru": "урбанизация" }
+    },
+    {
+      "id": "bilfri",
+      "word": "bilfri",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten biler.",
+      "example": "Etter at sentrum ble bilfritt, har det kommet flere kafeer og benker.",
+      "translation": { "ru": "без автомобилей" }
+    },
+    {
+      "id": "byrom",
+      "word": "et byrom",
+      "partOfSpeech": "noun",
+      "explanation": "Et åpent område i byen der folk møtes.",
+      "example": "Det nye torget har blitt et populært byrom der folk møtes hele året.",
+      "translation": { "ru": "городское пространство" }
+    },
+    {
+      "id": "rive",
+      "word": "å rive",
+      "partOfSpeech": "verb",
+      "explanation": "Å ødelegge et bygg med vilje. (river – rev – har revet)",
+      "example": "Det gamle huset skal rives for å gi plass til nye leiligheter.",
+      "translation": { "ru": "сносить" }
+    },
+    {
+      "id": "bebyggelse",
+      "word": "bebyggelse",
+      "partOfSpeech": "noun",
+      "explanation": "Bygningene i et område.",
+      "example": "Bebyggelsen i sentrum er så tett at det er lite lys i gatene.",
+      "translation": { "ru": "застройка" }
+    },
+    {
+      "id": "kollektivfelt",
+      "word": "et kollektivfelt",
+      "partOfSpeech": "noun",
+      "explanation": "En fil bare for buss og taxi.",
+      "example": "Bussen kjører forbi bilkøen i kollektivfeltet og kommer fram i tide.",
+      "translation": { "ru": "полоса для общественного транспорта" }
+    }
+  ]
+}

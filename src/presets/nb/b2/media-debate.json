@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "samfunnsdebatt",
+      "word": "en samfunnsdebatt",
+      "partOfSpeech": "noun",
+      "explanation": "Diskusjon om saker som angår samfunnet.",
+      "example": "Hun deltar aktivt i samfunnsdebatten, særlig når det gjelder skole og utdanning.",
+      "translation": { "ru": "общественная дискуссия" }
+    },
+    {
+      "id": "debatt",
+      "word": "en debatt",
+      "partOfSpeech": "noun",
+      "explanation": "En diskusjon, ofte offentlig.",
+      "example": "Det ble en heftig debatt på TV mellom de to partilederne.",
+      "translation": { "ru": "дебаты" }
+    },
+    {
+      "id": "kronikk",
+      "word": "en kronikk",
+      "partOfSpeech": "noun",
+      "explanation": "En lengre meningsartikkel i en avis.",
+      "example": "Han skrev en kronikk i Aftenposten der han kritiserte den nye skolereformen.",
+      "translation": { "ru": "авторская колонка" }
+    },
+    {
+      "id": "leserinnlegg",
+      "word": "et leserinnlegg",
+      "partOfSpeech": "noun",
+      "explanation": "En tekst en leser sender til en avis.",
+      "example": "Hun skrev et leserinnlegg i lokalavisen om den farlige skoleveien.",
+      "translation": { "ru": "письмо читателя (в газету)" }
+    },
+    {
+      "id": "pressefrihet",
+      "word": "pressefrihet",
+      "partOfSpeech": "noun",
+      "explanation": "Retten for mediene til å skrive fritt.",
+      "example": "Pressefrihet er en forutsetning for et velfungerende demokrati.",
+      "translation": { "ru": "свобода прессы" }
+    },
+    {
+      "id": "sensur",
+      "word": "sensur",
+      "partOfSpeech": "noun",
+      "explanation": "Når myndighetene stopper informasjon.",
+      "example": "I land med streng sensur er det farlig for journalister å skrive kritisk om makthaverne.",
+      "translation": { "ru": "цензура" }
+    },
+    {
+      "id": "kritisk",
+      "word": "kritisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som vurderer nøye. Også: farlig, alvorlig.",
+      "example": "Når du leser nyheter på nett, må du være kritisk til hvor informasjonen kommer fra.",
+      "translation": { "ru": "критический" }
+    },
+    {
+      "id": "kildekritikk",
+      "word": "kildekritikk",
+      "partOfSpeech": "noun",
+      "explanation": "Å vurdere om en kilde er pålitelig.",
+      "example": "Kildekritikk er viktigere enn noen gang i en tid med mye falsk informasjon.",
+      "translation": { "ru": "критическая оценка источников" }
+    },
+    {
+      "id": "avslore",
+      "word": "å avsløre",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre kjent noe som var hemmelig. (avslører – avslørte – har avslørt)",
+      "example": "Journalistene avslørte omfattende korrupsjon i kommunen.",
+      "translation": { "ru": "разоблачать" }
+    },
+    {
+      "id": "avsloring",
+      "word": "en avsløring",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som blir avslørt.",
+      "example": "Avsløringen førte til at ministeren måtte gå av etter bare ett år.",
+      "translation": { "ru": "разоблачение" }
+    },
+    {
+      "id": "omdomme",
+      "word": "et omdømme",
+      "partOfSpeech": "noun",
+      "explanation": "Hva folk mener om noen eller noe.",
+      "example": "Saken har skadet selskapets omdømme, og mange kunder har gått over til konkurrentene.",
+      "translation": { "ru": "репутация" }
+    },
+    {
+      "id": "kontroversiell",
+      "word": "kontroversiell",
+      "partOfSpeech": "adjective",
+      "explanation": "Som mange er uenige om.",
+      "example": "Forslaget om å stenge skolen er svært kontroversielt blant innbyggerne.",
+      "translation": { "ru": "спорный" }
+    },
+    {
+      "id": "polarisere",
+      "word": "å polarisere",
+      "partOfSpeech": "verb",
+      "explanation": "Å dele folk i to motsatte grupper. (polariserer – polariserte – har polarisert)",
+      "example": "Debatten om innvandring har polarisert folket i flere europeiske land.",
+      "translation": { "ru": "поляризовать" }
+    },
+    {
+      "id": "propaganda",
+      "word": "propaganda",
+      "partOfSpeech": "noun",
+      "explanation": "Informasjon som skal påvirke folk i én retning.",
+      "example": "Regimet brukte propaganda for å få befolkningen til å støtte krigen.",
+      "translation": { "ru": "пропаганда" }
+    },
+    {
+      "id": "desinformasjon",
+      "word": "desinformasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Falsk informasjon som spres med vilje.",
+      "example": "Desinformasjon spres raskt på sosiale medier og kan påvirke valg.",
+      "translation": { "ru": "дезинформация" }
+    },
+    {
+      "id": "offentligheten",
+      "word": "offentligheten",
+      "partOfSpeech": "noun",
+      "explanation": "Folk flest; det som er åpent for alle.",
+      "example": "Saken ble kjent for offentligheten først etter at en ansatt varslet avisen.",
+      "translation": { "ru": "общественность" }
+    },
+    {
+      "id": "ytre-seg",
+      "word": "å ytre seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å si sin mening offentlig. (ytrer – ytret – har ytret)",
+      "example": "Mange er redde for å ytre seg om kontroversielle temaer på nett.",
+      "translation": { "ru": "высказываться" }
+    },
+    {
+      "id": "vinkling",
+      "word": "en vinkling",
+      "partOfSpeech": "noun",
+      "explanation": "Måten en sak blir presentert på.",
+      "example": "Avisen valgte en negativ vinkling på saken, noe mange reagerte på.",
+      "translation": { "ru": "подача, ракурс" }
+    },
+    {
+      "id": "mediedekning",
+      "word": "mediedekning",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye mediene skriver om noe.",
+      "example": "Rettssaken fikk enorm mediedekning, både i Norge og i utlandet.",
+      "translation": { "ru": "освещение в СМИ" }
+    },
+    {
+      "id": "sitere",
+      "word": "å sitere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjengi nøyaktig det noen har sagt. (siterer – siterte – har sitert)",
+      "example": "Avisen siterte statsministeren feil, og måtte senere beklage.",
+      "translation": { "ru": "цитировать" }
+    },
+    {
+      "id": "sitat",
+      "word": "et sitat",
+      "partOfSpeech": "noun",
+      "explanation": "Noe noen har sagt, gjengitt ordrett.",
+      "example": "Artikkelen startet med et sitat fra en av de ansatte på fabrikken.",
+      "translation": { "ru": "цитата" }
+    },
+    {
+      "id": "anonym-kilde",
+      "word": "en anonym kilde",
+      "partOfSpeech": "phrase",
+      "explanation": "En kilde som ikke vil oppgi navnet sitt.",
+      "example": "Saken bygger på flere anonyme kilder som ikke tør å stå fram med navn.",
+      "translation": { "ru": "анонимный источник" }
+    },
+    {
+      "id": "pressemelding",
+      "word": "en pressemelding",
+      "partOfSpeech": "noun",
+      "explanation": "En melding fra en organisasjon til pressen.",
+      "example": "Politiet sendte ut en pressemelding der de ba om tips fra publikum.",
+      "translation": { "ru": "пресс-релиз" }
+    }
+  ]
+}

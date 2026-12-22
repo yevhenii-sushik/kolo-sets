@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "demokrati",
+      "word": "et demokrati",
+      "partOfSpeech": "noun",
+      "explanation": "Et styresett der folket velger lederne sine.",
+      "example": "Norge er et demokrati der folket velger representanter til Stortinget hvert fjerde år.",
+      "translation": { "ru": "демократия" }
+    },
+    {
+      "id": "stortinget",
+      "word": "Stortinget",
+      "partOfSpeech": "noun",
+      "explanation": "Norges nasjonalforsamling, som vedtar lovene.",
+      "example": "Stortinget vedtok loven i går med et stort flertall.",
+      "translation": { "ru": "Стортинг (парламент Норвегии)" }
+    },
+    {
+      "id": "stortingsrepresentant",
+      "word": "en stortingsrepresentant",
+      "partOfSpeech": "noun",
+      "explanation": "En folkevalgt som sitter på Stortinget.",
+      "example": "Hun ble valgt som stortingsrepresentant for Hordaland i 2021.",
+      "translation": { "ru": "депутат Стортинга" }
+    },
+    {
+      "id": "statsminister",
+      "word": "en statsminister",
+      "partOfSpeech": "noun",
+      "explanation": "Lederen for regjeringen.",
+      "example": "Statsministeren holdt en tale til folket etter angrepet.",
+      "translation": { "ru": "премьер-министр" }
+    },
+    {
+      "id": "statsrad",
+      "word": "en statsråd",
+      "partOfSpeech": "noun",
+      "explanation": "Et medlem av regjeringen, leder for et departement.",
+      "example": "Helseministeren er en av statsrådene som har fått mest kritikk det siste året.",
+      "translation": { "ru": "министр" }
+    },
+    {
+      "id": "departement",
+      "word": "et departement",
+      "partOfSpeech": "noun",
+      "explanation": "En del av statsforvaltningen som ledes av en statsråd.",
+      "example": "Finansdepartementet har ansvar for å lage forslag til statsbudsjett.",
+      "translation": { "ru": "министерство" }
+    },
+    {
+      "id": "vedta",
+      "word": "å vedta",
+      "partOfSpeech": "verb",
+      "explanation": "Å bestemme formelt, for eksempel en lov. (vedtar – vedtok – har vedtatt)",
+      "example": "Kommunestyret vedtok å bygge en ny skole, selv om det vil koste mye.",
+      "translation": { "ru": "принимать (решение, закон)" }
+    },
+    {
+      "id": "lovforslag",
+      "word": "et lovforslag",
+      "partOfSpeech": "noun",
+      "explanation": "Et forslag til en ny lov.",
+      "example": "Regjeringen la fram et lovforslag om høyere skatt på formue.",
+      "translation": { "ru": "законопроект" }
+    },
+    {
+      "id": "flertall",
+      "word": "et flertall",
+      "partOfSpeech": "noun",
+      "explanation": "Mer enn halvparten.",
+      "example": "Forslaget fikk flertall i Stortinget, men flere partier stemte imot.",
+      "translation": { "ru": "большинство" }
+    },
+    {
+      "id": "mindretall",
+      "word": "et mindretall",
+      "partOfSpeech": "noun",
+      "explanation": "Mindre enn halvparten.",
+      "example": "Et mindretall stemte mot forslaget fordi de mente det var for dyrt.",
+      "translation": { "ru": "меньшинство (голосов)" }
+    },
+    {
+      "id": "opposisjon",
+      "word": "en opposisjon",
+      "partOfSpeech": "noun",
+      "explanation": "Partiene som ikke sitter i regjering.",
+      "example": "Opposisjonen kritiserte budsjettet og la fram sitt eget forslag.",
+      "translation": { "ru": "оппозиция" }
+    },
+    {
+      "id": "koalisjon",
+      "word": "en koalisjon",
+      "partOfSpeech": "noun",
+      "explanation": "Et samarbeid mellom flere partier.",
+      "example": "Etter valget dannet tre partier en koalisjon og satte sammen en ny regjering.",
+      "translation": { "ru": "коалиция" }
+    },
+    {
+      "id": "valgkamp",
+      "word": "en valgkamp",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden før et valg, når partiene kjemper om stemmene.",
+      "example": "Valgkampen ble hard, og partiene kritiserte hverandre i debattene.",
+      "translation": { "ru": "предвыборная кампания" }
+    },
+    {
+      "id": "velger",
+      "word": "en velger",
+      "partOfSpeech": "noun",
+      "explanation": "En som stemmer i et valg.",
+      "example": "Mange velgere er bekymret for økonomien og de høye strømprisene.",
+      "translation": { "ru": "избиратель" }
+    },
+    {
+      "id": "valgdeltakelse",
+      "word": "valgdeltakelse",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mange som stemmer i et valg.",
+      "example": "Valgdeltakelsen var høyere i år, særlig blant unge velgere.",
+      "translation": { "ru": "явка на выборах" }
+    },
+    {
+      "id": "styre",
+      "word": "å styre",
+      "partOfSpeech": "verb",
+      "explanation": "Å lede og bestemme over. (styrer – styrte – har styrt)",
+      "example": "Det er Stortinget og regjeringen som styrer landet, ikke kongen.",
+      "translation": { "ru": "управлять" }
+    },
+    {
+      "id": "makt",
+      "word": "makt",
+      "partOfSpeech": "noun",
+      "explanation": "Evnen til å bestemme over andre.",
+      "example": "Han har mye makt i partiet, men lite støtte blant velgerne.",
+      "translation": { "ru": "власть, сила" }
+    },
+    {
+      "id": "ytringsfrihet",
+      "word": "ytringsfrihet",
+      "partOfSpeech": "noun",
+      "explanation": "Retten til å si og skrive det man mener.",
+      "example": "Ytringsfrihet er en grunnleggende rettighet, men den har noen begrensninger.",
+      "translation": { "ru": "свобода слова" }
+    },
+    {
+      "id": "grunnloven",
+      "word": "grunnloven",
+      "partOfSpeech": "noun",
+      "explanation": "Den viktigste loven i et land.",
+      "example": "Grunnloven ble skrevet på Eidsvoll i 1814 og er en av de eldste i verden.",
+      "translation": { "ru": "конституция" }
+    },
+    {
+      "id": "ideologi",
+      "word": "en ideologi",
+      "partOfSpeech": "noun",
+      "explanation": "Et sett av politiske ideer.",
+      "example": "Partiene har ulike ideologier, men de er ofte enige i praktiske saker.",
+      "translation": { "ru": "идеология" }
+    },
+    {
+      "id": "konservativ",
+      "word": "konservativ",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil bevare det som er, og forandre lite.",
+      "example": "Han har konservative meninger og vil helst bevare tradisjonene.",
+      "translation": { "ru": "консервативный" }
+    },
+    {
+      "id": "liberal",
+      "word": "liberal",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil ha stor frihet for den enkelte.",
+      "example": "Partiet fører en liberal politikk med vekt på personlig frihet.",
+      "translation": { "ru": "либеральный" }
+    },
+    {
+      "id": "kritisere",
+      "word": "å kritisere",
+      "partOfSpeech": "verb",
+      "explanation": "Å si hva som er galt med noe. (kritiserer – kritiserte – har kritisert)",
+      "example": "Avisen kritiserte regjeringen for å ha brukt for mye penger på konsulenter.",
+      "translation": { "ru": "критиковать" }
+    },
+    {
+      "id": "kommunestyre",
+      "word": "et kommunestyre",
+      "partOfSpeech": "noun",
+      "explanation": "De folkevalgte som styrer en kommune.",
+      "example": "Kommunestyret møtes hver måned for å diskutere saker som angår innbyggerne.",
+      "translation": { "ru": "муниципальный совет" }
+    }
+  ]
+}

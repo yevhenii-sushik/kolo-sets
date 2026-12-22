@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "argumentere",
+      "word": "å argumentere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi grunner for en mening. (argumenterer – argumenterte – har argumentert)",
+      "example": "Hun argumenterte godt for at skolen burde få flere lærere.",
+      "translation": { "ru": "аргументировать" }
+    },
+    {
+      "id": "motargument",
+      "word": "et motargument",
+      "partOfSpeech": "noun",
+      "explanation": "Et argument mot noe.",
+      "example": "Før du skriver drøftingen, bør du tenke over hva de viktigste motargumentene er.",
+      "translation": { "ru": "контраргумент" }
+    },
+    {
+      "id": "hevde",
+      "word": "å hevde",
+      "partOfSpeech": "verb",
+      "explanation": "Å påstå med styrke. (hevder – hevdet – har hevdet)",
+      "example": "Forskerne hevder at stoffet er trygt, men mange er fortsatt skeptiske.",
+      "translation": { "ru": "утверждать" }
+    },
+    {
+      "id": "begrunne",
+      "word": "å begrunne",
+      "partOfSpeech": "verb",
+      "explanation": "Å forklare hvorfor. (begrunner – begrunnet – har begrunnet)",
+      "example": "På eksamen er det ikke nok å svare riktig; du må også begrunne svaret ditt.",
+      "translation": { "ru": "обосновывать" }
+    },
+    {
+      "id": "begrunnelse",
+      "word": "en begrunnelse",
+      "partOfSpeech": "noun",
+      "explanation": "Forklaringen på hvorfor.",
+      "example": "Kommunen avslo søknaden uten å gi noen begrunnelse for avslaget.",
+      "translation": { "ru": "обоснование" }
+    },
+    {
+      "id": "drofte",
+      "word": "å drøfte",
+      "partOfSpeech": "verb",
+      "explanation": "Å diskutere grundig fra flere sider. (drøfter – drøftet – har drøftet)",
+      "example": "I oppgaven skal du drøfte fordeler og ulemper ved hjemmekontor.",
+      "translation": { "ru": "обсуждать, рассматривать" }
+    },
+    {
+      "id": "tilbakevise",
+      "word": "å tilbakevise",
+      "partOfSpeech": "verb",
+      "explanation": "Å vise at noe ikke stemmer. (tilbakeviser – tilbakeviste – har tilbakevist)",
+      "example": "Ministeren tilbakeviste påstanden om at hun hadde holdt informasjon skjult.",
+      "translation": { "ru": "опровергать" }
+    },
+    {
+      "id": "pastand",
+      "word": "en påstand",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man påstår.",
+      "example": "Påstanden om at vaksinen er farlig, har blitt tilbakevist av flere studier.",
+      "translation": { "ru": "утверждение" }
+    },
+    {
+      "id": "underbygge",
+      "word": "å underbygge",
+      "partOfSpeech": "verb",
+      "explanation": "Å støtte med fakta eller argumenter. (underbygger – underbygde – har underbygd)",
+      "example": "Påstanden din er interessant, men du må underbygge den med fakta.",
+      "translation": { "ru": "подкреплять, обосновывать" }
+    },
+    {
+      "id": "faktum",
+      "word": "et faktum",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er sant og kan bevises. Flertall: fakta.",
+      "example": "Det er et faktum at klimaet endrer seg, selv om ikke alle vil innrømme det.",
+      "translation": { "ru": "факт" }
+    },
+    {
+      "id": "innvende",
+      "word": "å innvende",
+      "partOfSpeech": "verb",
+      "explanation": "Å komme med et argument mot. (innvender – innvendte – har innvendt)",
+      "example": "Noen vil kanskje innvende at forslaget er for dyrt, men det vil lønne seg på sikt.",
+      "translation": { "ru": "возражать" }
+    },
+    {
+      "id": "innvending",
+      "word": "en innvending",
+      "partOfSpeech": "noun",
+      "explanation": "Et argument mot noe.",
+      "example": "Hvis ingen har noen innvendinger, går vi videre til neste sak på dagsordenen.",
+      "translation": { "ru": "возражение" }
+    },
+    {
+      "id": "fremheve",
+      "word": "å fremheve",
+      "partOfSpeech": "verb",
+      "explanation": "Å legge vekt på. (fremhever – fremhevet – har fremhevet)",
+      "example": "Rapporten fremhever behovet for flere lærere i de minste klassene.",
+      "translation": { "ru": "выделять, подчёркивать" }
+    },
+    {
+      "id": "ta-stilling-til",
+      "word": "å ta stilling til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bestemme seg for hva man mener.",
+      "example": "Før valget må velgerne ta stilling til om de ønsker mer eller mindre skatt.",
+      "translation": { "ru": "определиться с позицией" }
+    },
+    {
+      "id": "standpunkt",
+      "word": "et standpunkt",
+      "partOfSpeech": "noun",
+      "explanation": "En fast mening om noe.",
+      "example": "Etter å ha lest rapporten endret han standpunkt i saken.",
+      "translation": { "ru": "позиция, точка зрения" }
+    },
+    {
+      "id": "veie-opp-for",
+      "word": "å veie opp for",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre at noe negativt blir mindre viktig.",
+      "example": "Turen var lang og dyr, men den flotte utsikten veide opp for alt.",
+      "translation": { "ru": "перевешивать, компенсировать" }
+    },
+    {
+      "id": "i-bunn-og-grunn",
+      "word": "i bunn og grunn",
+      "partOfSpeech": "phrase",
+      "explanation": "Egentlig, når alt kommer til alt.",
+      "example": "Diskusjonen virker komplisert, men i bunn og grunn handler den om penger.",
+      "translation": { "ru": "в сущности, по сути" }
+    },
+    {
+      "id": "uten-tvil",
+      "word": "uten tvil",
+      "partOfSpeech": "phrase",
+      "explanation": "Helt sikkert.",
+      "example": "Etter min mening er dette uten tvil den beste løsningen for både elever og lærere.",
+      "translation": { "ru": "без сомнения" }
+    },
+    {
+      "id": "det-er-verdt-a-merke-seg",
+      "word": "det er verdt å merke seg",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er viktig å legge merke til.",
+      "example": "Det er verdt å merke seg at prisene har steget mer enn lønningene.",
+      "translation": { "ru": "стоит отметить" }
+    },
+    {
+      "id": "legge-vekt-pa",
+      "word": "å legge vekt på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å mene at noe er viktig.",
+      "example": "Ved ansettelser legger vi stor vekt på samarbeidsevner og erfaring.",
+      "translation": { "ru": "придавать значение" }
+    },
+    {
+      "id": "tvilsom",
+      "word": "tvilsom",
+      "partOfSpeech": "adjective",
+      "explanation": "Som man kan tvile på.",
+      "example": "Kilden er tvilsom, så du bør sjekke informasjonen et annet sted før du bruker den.",
+      "translation": { "ru": "сомнительный" }
+    },
+    {
+      "id": "overbevisende",
+      "word": "overbevisende",
+      "partOfSpeech": "adjective",
+      "explanation": "Som overbeviser.",
+      "example": "Hun kom med et så overbevisende argument at selv motstanderne ble enige.",
+      "translation": { "ru": "убедительный" }
+    },
+    {
+      "id": "generalisere",
+      "word": "å generalisere",
+      "partOfSpeech": "verb",
+      "explanation": "Å trekke for brede konklusjoner. (generaliserer – generaliserte – har generalisert)",
+      "example": "Man bør ikke generalisere ut fra én dårlig erfaring med en gruppe mennesker.",
+      "translation": { "ru": "обобщать" }
+    },
+    {
+      "id": "konsensus",
+      "word": "en konsensus",
+      "partOfSpeech": "noun",
+      "explanation": "Enighet blant alle.",
+      "example": "Det er bred konsensus om at skolen trenger mer penger, men ikke om hvor de skal komme fra.",
+      "translation": { "ru": "консенсус" }
+    }
+  ]
+}

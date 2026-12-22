@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "ordstilling",
+      "word": "en ordstilling",
+      "partOfSpeech": "noun",
+      "explanation": "Rekkefølgen ordene står i, i en setning.",
+      "example": "På norsk kommer verbet på andreplass, og denne ordstillingen er vanskelig for mange innlærere.",
+      "translation": { "ru": "порядок слов" }
+    },
+    {
+      "id": "uttale",
+      "word": "en uttale",
+      "partOfSpeech": "noun",
+      "explanation": "Måten man sier ord på.",
+      "example": "Uttalen din er veldig god, men du snakker litt for fort.",
+      "translation": { "ru": "произношение" }
+    },
+    {
+      "id": "uttale-2",
+      "word": "å uttale",
+      "partOfSpeech": "verb",
+      "explanation": "Å si et ord på en bestemt måte. (uttaler – uttalte – har uttalt)",
+      "example": "Jeg vet hva ordet betyr, men jeg er usikker på hvordan man uttaler det.",
+      "translation": { "ru": "произносить" }
+    },
+    {
+      "id": "grammatikk",
+      "word": "grammatikk",
+      "partOfSpeech": "noun",
+      "explanation": "Reglene for hvordan et språk er bygd opp.",
+      "example": "Norsk grammatikk er ikke så vanskelig, men ordstillingen tar tid å lære.",
+      "translation": { "ru": "грамматика" }
+    },
+    {
+      "id": "ordforrad",
+      "word": "et ordforråd",
+      "partOfSpeech": "noun",
+      "explanation": "Alle ordene man kan.",
+      "example": "Den beste måten å øke ordforrådet på er å lese mye på norsk.",
+      "translation": { "ru": "словарный запас" }
+    },
+    {
+      "id": "uttrykk",
+      "word": "et uttrykk",
+      "partOfSpeech": "noun",
+      "explanation": "Flere ord som betyr noe sammen.",
+      "example": "Det er et vanlig uttrykk på norsk, men det er vanskelig å oversette direkte.",
+      "translation": { "ru": "выражение" }
+    },
+    {
+      "id": "uttrykke",
+      "word": "å uttrykke",
+      "partOfSpeech": "verb",
+      "explanation": "Å vise eller si hva man tenker eller føler. (uttrykker – uttrykte – har uttrykt)",
+      "example": "Hun uttrykker seg godt på norsk, selv om hun bare har bodd her i to år.",
+      "translation": { "ru": "выражать" }
+    },
+    {
+      "id": "aksent",
+      "word": "en aksent",
+      "partOfSpeech": "noun",
+      "explanation": "Måten man uttaler et språk på, som viser hvor man kommer fra.",
+      "example": "Han snakker flytende norsk, men med en tydelig russisk aksent.",
+      "translation": { "ru": "акцент" }
+    },
+    {
+      "id": "flytende",
+      "word": "flytende",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten problemer, om språk. Også: som renner.",
+      "example": "Hun snakker flytende engelsk fordi hun bodde i London i mange år.",
+      "translation": { "ru": "беглый, свободный (о языке); жидкий" }
+    },
+    {
+      "id": "tegnsprak",
+      "word": "et tegnspråk",
+      "partOfSpeech": "noun",
+      "explanation": "Et språk med tegn laget med hendene.",
+      "example": "Hun lærer tegnspråk for å kunne snakke med den døve nevøen sin.",
+      "translation": { "ru": "язык жестов" }
+    },
+    {
+      "id": "synonym",
+      "word": "et synonym",
+      "partOfSpeech": "noun",
+      "explanation": "Et ord som betyr det samme som et annet.",
+      "example": "«Glad» og «lykkelig» er nesten synonymer, men de brukes ikke alltid på samme måte.",
+      "translation": { "ru": "синоним" }
+    },
+    {
+      "id": "motsetning",
+      "word": "en motsetning",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er det motsatte.",
+      "example": "«Varm» er motsetningen til «kald», og «lys» er motsetningen til «mørk».",
+      "translation": { "ru": "противоположность" }
+    },
+    {
+      "id": "boye",
+      "word": "å bøye",
+      "partOfSpeech": "verb",
+      "explanation": "Å endre formen på et ord, for eksempel i tid eller tall. (bøyer – bøyde – har bøyd)",
+      "example": "Sterke verb bøyes uregelmessig, så de må læres utenat.",
+      "translation": { "ru": "склонять, спрягать" }
+    },
+    {
+      "id": "fremmedord",
+      "word": "et fremmedord",
+      "partOfSpeech": "noun",
+      "explanation": "Et ord fra et annet språk som ikke er helt tilpasset norsk.",
+      "example": "Teksten er full av fremmedord, så den er tung å lese for vanlige folk.",
+      "translation": { "ru": "иностранное слово" }
+    },
+    {
+      "id": "lanord",
+      "word": "et lånord",
+      "partOfSpeech": "noun",
+      "explanation": "Et ord som et språk har lånt fra et annet språk.",
+      "example": "«Weekend» er et engelsk lånord som de fleste nordmenn bruker uten å tenke over det.",
+      "translation": { "ru": "заимствованное слово" }
+    },
+    {
+      "id": "ordtak",
+      "word": "et ordtak",
+      "partOfSpeech": "noun",
+      "explanation": "En kjent, kort setning med en visdom.",
+      "example": "Et gammelt ordtak sier at borte bra, men hjemme best.",
+      "translation": { "ru": "пословица" }
+    },
+    {
+      "id": "stavelse",
+      "word": "en stavelse",
+      "partOfSpeech": "noun",
+      "explanation": "En del av et ord med én vokal.",
+      "example": "Ordet «banan» har to stavelser, mens «appelsin» har tre.",
+      "translation": { "ru": "слог" }
+    },
+    {
+      "id": "omformulere",
+      "word": "å omformulere",
+      "partOfSpeech": "verb",
+      "explanation": "Å si eller skrive det samme med andre ord. (omformulerer – omformulerte – har omformulert)",
+      "example": "Hvis spørsmålet er uklart, kan du be læreren om å omformulere det.",
+      "translation": { "ru": "перефразировать" }
+    },
+    {
+      "id": "sjargong",
+      "word": "en sjargong",
+      "partOfSpeech": "noun",
+      "explanation": "Et språk med egne ord som brukes i en bestemt gruppe eller et fag.",
+      "example": "Legene snakket en medisinsk sjargong som pasienten ikke forsto.",
+      "translation": { "ru": "жаргон" }
+    },
+    {
+      "id": "muntlig",
+      "word": "muntlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som blir sagt, ikke skrevet.",
+      "example": "Vi har muntlig eksamen i morgen, og jeg er nervøs for å snakke foran sensor.",
+      "translation": { "ru": "устный" }
+    },
+    {
+      "id": "skriftlig",
+      "word": "skriftlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som blir skrevet.",
+      "example": "Hvis du vil klage, må du gjøre det skriftlig innen tre uker.",
+      "translation": { "ru": "письменный" }
+    },
+    {
+      "id": "talemal",
+      "word": "et talemål",
+      "partOfSpeech": "noun",
+      "explanation": "Språket slik det blir snakket.",
+      "example": "Talemålet varierer så mye i Norge at selv nordmenn ikke alltid forstår hverandre.",
+      "translation": { "ru": "разговорная речь" }
+    },
+    {
+      "id": "morsmalstaler",
+      "word": "en morsmålstaler",
+      "partOfSpeech": "noun",
+      "explanation": "En som har språket som morsmål.",
+      "example": "Teksten ble sjekket av en morsmålstaler før den ble publisert.",
+      "translation": { "ru": "носитель языка" }
+    },
+    {
+      "id": "misforsta",
+      "word": "å misforstå",
+      "partOfSpeech": "verb",
+      "explanation": "Å forstå noe feil. (misforstår – misforsto – har misforstått)",
+      "example": "Du misforsto meg; jeg mente ikke at du hadde gjort noe galt.",
+      "translation": { "ru": "неправильно понять" }
+    },
+    {
+      "id": "misforstaelse",
+      "word": "en misforståelse",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen forstår noe feil.",
+      "example": "Det var bare en misforståelse, og nå er vi gode venner igjen.",
+      "translation": { "ru": "недоразумение" }
+    }
+  ]
+}

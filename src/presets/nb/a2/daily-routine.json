@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "vakne",
+      "word": "å våkne",
+      "partOfSpeech": "verb",
+      "explanation": "Å slutte å sove. (våkner – våknet – har våknet)",
+      "example": "Jeg våkner klokka sju hver dag.",
+      "translation": { "ru": "просыпаться" }
+    },
+    {
+      "id": "sta-opp",
+      "word": "å stå opp",
+      "partOfSpeech": "verb",
+      "explanation": "Å gå ut av sengen om morgenen. (står – sto – har stått)",
+      "example": "Når står du opp i helgene?",
+      "translation": { "ru": "вставать" }
+    },
+    {
+      "id": "vaske-seg",
+      "word": "å vaske seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre kroppen ren med vann og såpe. (vasker – vasket – har vasket)",
+      "example": "Han vasker seg før frokost.",
+      "translation": { "ru": "умываться, мыться" }
+    },
+    {
+      "id": "pusse-tennene",
+      "word": "å pusse tennene",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre tennene rene med en tannbørste.",
+      "example": "Husk å pusse tennene før du legger deg!",
+      "translation": { "ru": "чистить зубы" }
+    },
+    {
+      "id": "kle-pa-seg",
+      "word": "å kle på seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta på seg klærne. (kler – kledde – har kledd)",
+      "example": "Barna kler på seg og går til skolen.",
+      "translation": { "ru": "одеваться" }
+    },
+    {
+      "id": "kle-av-seg",
+      "word": "å kle av seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta av seg klærne. (kler – kledde – har kledd)",
+      "example": "Hun kler av seg og går i dusjen.",
+      "translation": { "ru": "раздеваться" }
+    },
+    {
+      "id": "dusje",
+      "word": "å dusje",
+      "partOfSpeech": "verb",
+      "explanation": "Å vaske seg under en dusj. (dusjer – dusjet – har dusjet)",
+      "example": "Jeg dusjer etter trening.",
+      "translation": { "ru": "принимать душ" }
+    },
+    {
+      "id": "legge-seg",
+      "word": "å legge seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å gå til sengs for å sove. (legger – la – har lagt)",
+      "example": "Vi legger oss sent på fredager.",
+      "translation": { "ru": "ложиться спать" }
+    },
+    {
+      "id": "sovne",
+      "word": "å sovne",
+      "partOfSpeech": "verb",
+      "explanation": "Å begynne å sove. (sovner – sovnet – har sovnet)",
+      "example": "Babyen sovnet i bilen.",
+      "translation": { "ru": "засыпать" }
+    },
+    {
+      "id": "vekkerklokke",
+      "word": "en vekkerklokke",
+      "partOfSpeech": "noun",
+      "explanation": "En klokke som vekker oss om morgenen.",
+      "example": "Vekkerklokken ringer halv sju.",
+      "translation": { "ru": "будильник" }
+    },
+    {
+      "id": "skynde-seg",
+      "word": "å skynde seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe fort fordi man har lite tid. (skynder – skyndte – har skyndt)",
+      "example": "Vi må skynde oss, bussen går snart!",
+      "translation": { "ru": "спешить, торопиться" }
+    },
+    {
+      "id": "rekke",
+      "word": "å rekke",
+      "partOfSpeech": "verb",
+      "explanation": "Å komme tidsnok til noe. (rekker – rakk – har rukket)",
+      "example": "Jeg rakk ikke toget i morges.",
+      "translation": { "ru": "успевать" }
+    },
+    {
+      "id": "komme-for-sent",
+      "word": "å komme for sent",
+      "partOfSpeech": "phrase",
+      "explanation": "Å komme etter at noe har begynt.",
+      "example": "Unnskyld at jeg kom for sent.",
+      "translation": { "ru": "опаздывать" }
+    },
+    {
+      "id": "pendle",
+      "word": "å pendle",
+      "partOfSpeech": "verb",
+      "explanation": "Å reise langt til og fra jobben hver dag. (pendler – pendlet – har pendlet)",
+      "example": "Hun pendler til Oslo med tog.",
+      "translation": { "ru": "ездить на работу издалека" }
+    },
+    {
+      "id": "vane",
+      "word": "en vane",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man gjør ofte, nesten uten å tenke.",
+      "example": "Det er en god vane å gå en tur hver dag.",
+      "translation": { "ru": "привычка" }
+    },
+    {
+      "id": "vanligvis",
+      "word": "vanligvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Det som skjer nesten alltid, de fleste dager.",
+      "example": "Vanligvis spiser jeg frokost hjemme.",
+      "translation": { "ru": "обычно" }
+    },
+    {
+      "id": "i-morges",
+      "word": "i morges",
+      "partOfSpeech": "adverb",
+      "explanation": "Tidligere i dag, om morgenen.",
+      "example": "Jeg drakk bare kaffe i morges.",
+      "translation": { "ru": "сегодня утром" }
+    },
+    {
+      "id": "i-kveld",
+      "word": "i kveld",
+      "partOfSpeech": "adverb",
+      "explanation": "Senere i dag, om kvelden.",
+      "example": "Hva skal du gjøre i kveld?",
+      "translation": { "ru": "сегодня вечером" }
+    },
+    {
+      "id": "i-natt",
+      "word": "i natt",
+      "partOfSpeech": "adverb",
+      "explanation": "Natten som kommer, eller natten som var.",
+      "example": "Jeg sov dårlig i natt.",
+      "translation": { "ru": "этой ночью" }
+    },
+    {
+      "id": "handle",
+      "word": "å handle",
+      "partOfSpeech": "verb",
+      "explanation": "Å kjøpe mat og ting i butikken. (handler – handlet – har handlet)",
+      "example": "Jeg handler på vei hjem fra jobben.",
+      "translation": { "ru": "делать покупки" }
+    },
+    {
+      "id": "rydde",
+      "word": "å rydde",
+      "partOfSpeech": "verb",
+      "explanation": "Å legge ting på plass. (rydder – ryddet – har ryddet)",
+      "example": "Kan du rydde rommet ditt?",
+      "translation": { "ru": "убирать, наводить порядок" }
+    },
+    {
+      "id": "hente",
+      "word": "å hente",
+      "partOfSpeech": "verb",
+      "explanation": "Å dra et sted og ta med noen eller noe tilbake. (henter – hentet – har hentet)",
+      "example": "Jeg henter barna i barnehagen klokka fire.",
+      "translation": { "ru": "забирать" }
+    },
+    {
+      "id": "matpakke",
+      "word": "en matpakke",
+      "partOfSpeech": "noun",
+      "explanation": "Brødskiver man tar med på jobb eller skole.",
+      "example": "Mange nordmenn har med matpakke på jobben.",
+      "translation": { "ru": "обед с собой, бутерброды" }
+    }
+  ]
+}

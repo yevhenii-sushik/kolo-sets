@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "mening",
+      "word": "en mening",
+      "partOfSpeech": "noun",
+      "explanation": "Det man tenker om noe.",
+      "example": "Hva er din mening om de nye reglene på jobben?",
+      "translation": { "ru": "мнение" }
+    },
+    {
+      "id": "etter-min-mening",
+      "word": "etter min mening",
+      "partOfSpeech": "phrase",
+      "explanation": "Slik jeg ser det.",
+      "example": "Etter min mening er det for dyrt.",
+      "translation": { "ru": "по-моему" }
+    },
+    {
+      "id": "synes",
+      "word": "å synes",
+      "partOfSpeech": "verb",
+      "explanation": "Å mene, ha en mening om noe. (synes – syntes – har syntes)",
+      "example": "Jeg synes filmen var bra, men slutten var litt rar.",
+      "translation": { "ru": "считать, находить" }
+    },
+    {
+      "id": "diskutere",
+      "word": "å diskutere",
+      "partOfSpeech": "verb",
+      "explanation": "Å snakke om noe der man har forskjellige meninger. (diskuterer – diskuterte – har diskutert)",
+      "example": "Vi diskuterte politikk hele kvelden uten å bli enige.",
+      "translation": { "ru": "обсуждать, спорить" }
+    },
+    {
+      "id": "diskusjon",
+      "word": "en diskusjon",
+      "partOfSpeech": "noun",
+      "explanation": "En samtale med forskjellige meninger.",
+      "example": "Det ble en lang diskusjon om hvor vi skulle reise i ferien.",
+      "translation": { "ru": "дискуссия" }
+    },
+    {
+      "id": "argument",
+      "word": "et argument",
+      "partOfSpeech": "noun",
+      "explanation": "En grunn for en mening.",
+      "example": "Det er et godt argument, men jeg er fortsatt ikke enig.",
+      "translation": { "ru": "аргумент" }
+    },
+    {
+      "id": "pa-den-ene-siden",
+      "word": "på den ene siden",
+      "partOfSpeech": "phrase",
+      "explanation": "Viser den første siden av en sak.",
+      "example": "På den ene siden er byen dyr.",
+      "translation": { "ru": "с одной стороны" }
+    },
+    {
+      "id": "pa-den-andre-siden",
+      "word": "på den andre siden",
+      "partOfSpeech": "phrase",
+      "explanation": "Viser den andre siden av en sak.",
+      "example": "På den andre siden er det mange jobber der.",
+      "translation": { "ru": "с другой стороны" }
+    },
+    {
+      "id": "fordel",
+      "word": "en fordel",
+      "partOfSpeech": "noun",
+      "explanation": "Noe positivt ved en sak eller et valg.",
+      "example": "En fordel med å bo i byen er at alt er nær.",
+      "translation": { "ru": "преимущество" }
+    },
+    {
+      "id": "ulempe",
+      "word": "en ulempe",
+      "partOfSpeech": "noun",
+      "explanation": "Noe negativt ved en sak eller et valg.",
+      "example": "Ulempen er at det er dyrt.",
+      "translation": { "ru": "недостаток" }
+    },
+    {
+      "id": "pasta",
+      "word": "å påstå",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at noe er sant uten å bevise det. (påstår – påsto – har påstått)",
+      "example": "Han påstår at han har rett.",
+      "translation": { "ru": "утверждать" }
+    },
+    {
+      "id": "ha-rett",
+      "word": "å ha rett",
+      "partOfSpeech": "phrase",
+      "explanation": "At det man sier, er riktig.",
+      "example": "Du har helt rett; jeg burde ha ringt før jeg kom.",
+      "translation": { "ru": "быть правым" }
+    },
+    {
+      "id": "ta-feil",
+      "word": "å ta feil",
+      "partOfSpeech": "phrase",
+      "explanation": "At det man tror, ikke er riktig.",
+      "example": "Jeg tok feil om tiden, så jeg kom en time for tidlig.",
+      "translation": { "ru": "ошибаться" }
+    },
+    {
+      "id": "overbevise",
+      "word": "å overbevise",
+      "partOfSpeech": "verb",
+      "explanation": "Å få noen til å tro på noe. (overbeviser – overbeviste – har overbevist)",
+      "example": "Hun overbeviste meg om å bli med.",
+      "translation": { "ru": "убеждать" }
+    },
+    {
+      "id": "synspunkt",
+      "word": "et synspunkt",
+      "partOfSpeech": "noun",
+      "explanation": "Måten man ser en sak på.",
+      "example": "Jeg forstår synspunktet ditt, men jeg ser det annerledes.",
+      "translation": { "ru": "точка зрения" }
+    },
+    {
+      "id": "vaere-for",
+      "word": "å være for",
+      "partOfSpeech": "phrase",
+      "explanation": "Å støtte en idé.",
+      "example": "Jeg er for flere sykkelveier fordi det er tryggere for barna.",
+      "translation": { "ru": "быть за" }
+    },
+    {
+      "id": "vaere-imot",
+      "word": "å være imot",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ikke støtte en idé.",
+      "example": "Mange er imot bompenger fordi de synes det er for dyrt.",
+      "translation": { "ru": "быть против" }
+    },
+    {
+      "id": "tydelig",
+      "word": "tydelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Lett å se eller forstå.",
+      "example": "Hun sa tydelig fra at hun ikke ville jobbe i helgene.",
+      "translation": { "ru": "ясный, чёткий" }
+    },
+    {
+      "id": "understreke",
+      "word": "å understreke",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at noe er spesielt viktig. (understreker – understreket – har understreket)",
+      "example": "Jeg vil understreke at dette er viktig.",
+      "translation": { "ru": "подчёркивать" }
+    },
+    {
+      "id": "si-seg-enig",
+      "word": "å si seg enig",
+      "partOfSpeech": "phrase",
+      "explanation": "Å si at man har samme mening.",
+      "example": "Jeg kan si meg enig i det.",
+      "translation": { "ru": "согласиться" }
+    },
+    {
+      "id": "poeng",
+      "word": "et poeng",
+      "partOfSpeech": "noun",
+      "explanation": "Et viktig punkt i det man sier.",
+      "example": "Det er et godt poeng som vi ikke hadde tenkt på.",
+      "translation": { "ru": "дельная мысль, смысл" }
+    },
+    {
+      "id": "tvile",
+      "word": "å tvile",
+      "partOfSpeech": "verb",
+      "explanation": "Å ikke være sikker. (tviler – tvilte – har tvilt)",
+      "example": "Jeg tviler på at det stemmer.",
+      "translation": { "ru": "сомневаться" }
+    },
+    {
+      "id": "det-stemmer",
+      "word": "Det stemmer.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er riktig.",
+      "example": "– Du bor i Bergen? – Det stemmer.",
+      "translation": { "ru": "Верно. Так и есть." }
+    }
+  ]
+}

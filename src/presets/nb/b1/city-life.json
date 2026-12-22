@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "bydel",
+      "word": "en bydel",
+      "partOfSpeech": "noun",
+      "explanation": "En del av en by.",
+      "example": "Grünerløkka er en populær bydel med mange kafeer og butikker.",
+      "translation": { "ru": "район города" }
+    },
+    {
+      "id": "forstad",
+      "word": "en forstad",
+      "partOfSpeech": "noun",
+      "explanation": "Et boligområde utenfor sentrum. Flertall: forsteder.",
+      "example": "De flyttet til en forstad fordi leilighetene i sentrum var for dyre.",
+      "translation": { "ru": "пригород" }
+    },
+    {
+      "id": "storby",
+      "word": "en storby",
+      "partOfSpeech": "noun",
+      "explanation": "En veldig stor by.",
+      "example": "Jeg liker livet i storbyen, men jeg savner naturen.",
+      "translation": { "ru": "большой город" }
+    },
+    {
+      "id": "pa-landet",
+      "word": "på landet",
+      "partOfSpeech": "phrase",
+      "explanation": "Utenfor byene, der det er gårder og natur.",
+      "example": "Hun vokste opp på landet og flyttet til byen for å studere.",
+      "translation": { "ru": "в деревне, за городом" }
+    },
+    {
+      "id": "tettsted",
+      "word": "et tettsted",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite sted der husene ligger tett.",
+      "example": "Vi bor på et lite tettsted.",
+      "translation": { "ru": "посёлок" }
+    },
+    {
+      "id": "kollektivtransport",
+      "word": "kollektivtransport",
+      "partOfSpeech": "noun",
+      "explanation": "Buss, trikk, tog og T-bane.",
+      "example": "Kollektivtransporten i Oslo er så god at mange ikke har bil.",
+      "translation": { "ru": "общественный транспорт" }
+    },
+    {
+      "id": "trikk",
+      "word": "en trikk",
+      "partOfSpeech": "noun",
+      "explanation": "Et elektrisk tog som går i gatene.",
+      "example": "Vi tok trikken til Frogner for å se Vigelandsparken.",
+      "translation": { "ru": "трамвай" }
+    },
+    {
+      "id": "manedskort",
+      "word": "et månedskort",
+      "partOfSpeech": "noun",
+      "explanation": "Et kort for buss og tog som gjelder i en måned.",
+      "example": "Månedskortet koster 900 kroner og gjelder på buss, trikk og T-bane.",
+      "translation": { "ru": "месячный проездной" }
+    },
+    {
+      "id": "rushtid",
+      "word": "en rushtid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden da mange skal til og fra jobb.",
+      "example": "Prøv å unngå rushtiden, for da er bussene helt fulle.",
+      "translation": { "ru": "час пик" }
+    },
+    {
+      "id": "sykkelvei",
+      "word": "en sykkelvei",
+      "partOfSpeech": "noun",
+      "explanation": "En vei bare for sykler.",
+      "example": "Det har blitt bygget mange nye sykkelveier i byen.",
+      "translation": { "ru": "велодорожка" }
+    },
+    {
+      "id": "torg",
+      "word": "et torg",
+      "partOfSpeech": "noun",
+      "explanation": "En åpen plass i byen.",
+      "example": "Det er marked på torget på lørdag.",
+      "translation": { "ru": "площадь" }
+    },
+    {
+      "id": "marked",
+      "word": "et marked",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der man selger varer ute.",
+      "example": "Vi kjøpte ferske grønnsaker på markedet på lørdag.",
+      "translation": { "ru": "рынок" }
+    },
+    {
+      "id": "utested",
+      "word": "et utested",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted man går ut om kvelden, som en bar.",
+      "example": "Det er mange utesteder i sentrum.",
+      "translation": { "ru": "бар, ночное заведение" }
+    },
+    {
+      "id": "nattliv",
+      "word": "nattliv",
+      "partOfSpeech": "noun",
+      "explanation": "Livet i byen om natten, med barer og klubber.",
+      "example": "Byen har et godt nattliv med mange barer og konserter.",
+      "translation": { "ru": "ночная жизнь" }
+    },
+    {
+      "id": "radhus",
+      "word": "et rådhus",
+      "partOfSpeech": "noun",
+      "explanation": "Bygget der kommunen styres fra.",
+      "example": "Rådhuset i Oslo er kjent for Nobels fredspris.",
+      "translation": { "ru": "ратуша" }
+    },
+    {
+      "id": "fotgjenger",
+      "word": "en fotgjenger",
+      "partOfSpeech": "noun",
+      "explanation": "En som går.",
+      "example": "Fotgjengere må passe seg for syklister.",
+      "translation": { "ru": "пешеход" }
+    },
+    {
+      "id": "syklist",
+      "word": "en syklist",
+      "partOfSpeech": "noun",
+      "explanation": "En som sykler.",
+      "example": "Syklister skal bruke sykkelveien når det finnes en.",
+      "translation": { "ru": "велосипедист" }
+    },
+    {
+      "id": "lekeplass",
+      "word": "en lekeplass",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der barn leker ute.",
+      "example": "Det er en lekeplass i parken.",
+      "translation": { "ru": "детская площадка" }
+    },
+    {
+      "id": "travel",
+      "word": "travel",
+      "partOfSpeech": "adjective",
+      "explanation": "Med mye å gjøre, eller mye folk.",
+      "example": "Det er travelt i sentrum før jul.",
+      "translation": { "ru": "оживлённый; занятой" }
+    },
+    {
+      "id": "parkeringshus",
+      "word": "et parkeringshus",
+      "partOfSpeech": "noun",
+      "explanation": "Et bygg der man parkerer.",
+      "example": "Vi parkerte i parkeringshuset fordi det ikke var plass på gaten.",
+      "translation": { "ru": "многоэтажная парковка" }
+    },
+    {
+      "id": "bompenger",
+      "word": "bompenger",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man betaler for å kjøre på en vei eller inn i byen.",
+      "example": "Det koster bompenger å kjøre inn i Bergen.",
+      "translation": { "ru": "плата за проезд" }
+    },
+    {
+      "id": "trives",
+      "word": "å trives",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha det bra et sted. (trives – trivdes – har trivdes)",
+      "example": "Jeg trives godt i byen, selv om det er mye trafikk.",
+      "translation": { "ru": "хорошо себя чувствовать, нравиться" }
+    },
+    {
+      "id": "gagate",
+      "word": "en gågate",
+      "partOfSpeech": "noun",
+      "explanation": "En gate bare for folk som går.",
+      "example": "Karl Johan er en kjent gågate.",
+      "translation": { "ru": "пешеходная улица" }
+    }
+  ]
+}

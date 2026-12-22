@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "ta-opp",
+      "word": "å ta opp",
+      "partOfSpeech": "phrase",
+      "explanation": "Å nevne et tema. Også: å spille inn lyd eller bilde.",
+      "example": "Hun tok opp saken på møtet, men ledelsen ville ikke diskutere den.",
+      "translation": { "ru": "поднимать (вопрос); записывать" }
+    },
+    {
+      "id": "ta-over",
+      "word": "å ta over",
+      "partOfSpeech": "phrase",
+      "explanation": "Å overta ansvar eller kontroll.",
+      "example": "Da faren ble pensjonist, tok datteren over bedriften.",
+      "translation": { "ru": "перенимать, брать на себя" }
+    },
+    {
+      "id": "ta-igjen",
+      "word": "å ta igjen",
+      "partOfSpeech": "phrase",
+      "explanation": "Å nå noen som er foran.",
+      "example": "Jeg startet sist, men tok igjen de andre før toppen.",
+      "translation": { "ru": "догнать" }
+    },
+    {
+      "id": "ta-seg-av",
+      "word": "å ta seg av",
+      "partOfSpeech": "phrase",
+      "explanation": "Å passe på, ordne.",
+      "example": "Kan du ta deg av barna i kveld mens jeg er på foreldremøte?",
+      "translation": { "ru": "позаботиться о" }
+    },
+    {
+      "id": "legge-ned",
+      "word": "å legge ned",
+      "partOfSpeech": "phrase",
+      "explanation": "Å stenge en virksomhet.",
+      "example": "Fabrikken ble lagt ned, og over to hundre mennesker mistet jobben.",
+      "translation": { "ru": "закрыть (предприятие)" }
+    },
+    {
+      "id": "legge-merke-til",
+      "word": "å legge merke til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å se eller oppdage.",
+      "example": "La du merke til at hun hadde klippet håret, eller var det bare jeg?",
+      "translation": { "ru": "замечать" }
+    },
+    {
+      "id": "sette-i-gang",
+      "word": "å sette i gang",
+      "partOfSpeech": "phrase",
+      "explanation": "Å starte.",
+      "example": "Nå som alle er her, kan vi sette i gang med møtet.",
+      "translation": { "ru": "начинать, запускать" }
+    },
+    {
+      "id": "sette-pris-pa",
+      "word": "å sette pris på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være glad for noe.",
+      "example": "Jeg setter stor pris på at du tok deg tid til å hjelpe meg.",
+      "translation": { "ru": "ценить" }
+    },
+    {
+      "id": "gi-opp",
+      "word": "å gi opp",
+      "partOfSpeech": "phrase",
+      "explanation": "Å slutte å prøve.",
+      "example": "Selv om det var vanskelig, ville hun ikke gi opp drømmen om å bli lege.",
+      "translation": { "ru": "сдаваться" }
+    },
+    {
+      "id": "ga-ut-pa",
+      "word": "å gå ut på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å handle om, ha som innhold.",
+      "example": "Jobben går ut på å hjelpe kunder som har problemer med regningene sine.",
+      "translation": { "ru": "заключаться в" }
+    },
+    {
+      "id": "ga-over",
+      "word": "å gå over",
+      "partOfSpeech": "phrase",
+      "explanation": "Å slutte, forsvinne.",
+      "example": "Hodepinen gikk over etter at jeg hadde sovet et par timer.",
+      "translation": { "ru": "проходить (о боли и т. п.)" }
+    },
+    {
+      "id": "komme-fram-til",
+      "word": "å komme fram til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å nå et resultat.",
+      "example": "Etter lange diskusjoner kom vi omsider fram til en løsning alle kunne godta.",
+      "translation": { "ru": "прийти к" }
+    },
+    {
+      "id": "komme-over",
+      "word": "å komme over",
+      "partOfSpeech": "phrase",
+      "explanation": "Å finne tilfeldig. Også: å komme seg etter noe vondt.",
+      "example": "Da jeg ryddet på loftet, kom jeg over en gammel bok fra bestefar.",
+      "translation": { "ru": "наткнуться; пережить" }
+    },
+    {
+      "id": "finne-ut",
+      "word": "å finne ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å oppdage, få vite.",
+      "example": "Jeg fant ut at hun bodde i Bergen, så jeg tok kontakt med henne.",
+      "translation": { "ru": "выяснить" }
+    },
+    {
+      "id": "finne-pa",
+      "word": "å finne på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å tenke ut noe nytt.",
+      "example": "Hva skal vi finne på i helgen hvis det regner hele tiden?",
+      "translation": { "ru": "придумать" }
+    },
+    {
+      "id": "sla-av",
+      "word": "å slå av",
+      "partOfSpeech": "phrase",
+      "explanation": "Å skru av.",
+      "example": "Husk å slå av lyset og datamaskinen før du går hjem.",
+      "translation": { "ru": "выключать" }
+    },
+    {
+      "id": "sla-seg-ned",
+      "word": "å slå seg ned",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bosette seg.",
+      "example": "Etter mange år i utlandet slo de seg ned i Tromsø.",
+      "translation": { "ru": "обосноваться" }
+    },
+    {
+      "id": "holde-ut",
+      "word": "å holde ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å klare noe vanskelig lenge.",
+      "example": "Jeg holder ikke ut mer støy fra naboene; nå må jeg si fra.",
+      "translation": { "ru": "выдерживать, терпеть" }
+    },
+    {
+      "id": "holde-med",
+      "word": "å holde med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å støtte et lag. Også: å være enig med.",
+      "example": "Hele familien holder med Rosenborg, men jeg holder med Brann.",
+      "translation": { "ru": "болеть за; соглашаться" }
+    },
+    {
+      "id": "se-fram-til",
+      "word": "å se fram til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å glede seg til.",
+      "example": "Jeg ser fram til å treffe deg når du kommer til Oslo.",
+      "translation": { "ru": "с нетерпением ждать" }
+    },
+    {
+      "id": "se-opp-til",
+      "word": "å se opp til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å beundre.",
+      "example": "Hun har alltid sett opp til moren sin, som var lege i mange år.",
+      "translation": { "ru": "равняться на, восхищаться" }
+    },
+    {
+      "id": "se-bort-fra",
+      "word": "å se bort fra",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ikke ta med i beregningen.",
+      "example": "Hvis vi ser bort fra prisen, er dette den perfekte bilen for oss.",
+      "translation": { "ru": "не принимать во внимание" }
+    },
+    {
+      "id": "sta-for",
+      "word": "å stå for",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha ansvar for. Også: å mene noe og stå ved det.",
+      "example": "Hvem står for maten på festen, og hvem tar seg av musikken?",
+      "translation": { "ru": "отвечать за; отстаивать" }
+    },
+    {
+      "id": "kjore-seg-fast",
+      "word": "å kjøre seg fast",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ikke komme videre.",
+      "example": "Prosjektet har kjørt seg fast fordi ingen vil ta ansvar.",
+      "translation": { "ru": "зайти в тупик" }
+    },
+    {
+      "id": "fa-til",
+      "word": "å få til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å klare.",
+      "example": "Jeg prøvde lenge, men til slutt fikk jeg det til!",
+      "translation": { "ru": "суметь, получиться" }
+    }
+  ]
+}

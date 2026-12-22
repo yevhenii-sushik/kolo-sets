@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "hva",
@@ -133,7 +133,7 @@
       "id": "ikke",
       "word": "ikke",
       "partOfSpeech": "adverb",
-      "explanation": "Står ofte etter verbet: Jeg snakker ikke …",
+      "explanation": "Står ofte etter «er», «har» eller «snakker»: Jeg snakker ikke …",
       "example": "Jeg snakker ikke tysk.",
       "translation": { "en": "not", "ru": "не", "uk": "не", "de": "nicht", "es": "no (+ verbo)", "fr": "ne … pas", "pt-BR": "não (+ verbo)", "lt": "ne" }
     },

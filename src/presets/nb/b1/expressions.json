@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "det-gjor-ikke-noe",
+      "word": "Det gjør ikke noe.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er ikke noe problem.",
+      "example": "– Beklager! – Det gjør ikke noe.",
+      "translation": { "ru": "Ничего страшного." }
+    },
+    {
+      "id": "det-spiller-ingen-rolle",
+      "word": "Det spiller ingen rolle.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er ikke viktig.",
+      "example": "Det spiller ingen rolle hvem som vinner.",
+      "translation": { "ru": "Это не имеет значения." }
+    },
+    {
+      "id": "ha-en-fin-dag",
+      "word": "Ha en fin dag!",
+      "partOfSpeech": "phrase",
+      "explanation": "Det man sier når man går.",
+      "example": "Takk for hjelpen, ha en fin dag!",
+      "translation": { "ru": "Хорошего дня!" }
+    },
+    {
+      "id": "takk-for-sist",
+      "word": "Takk for sist!",
+      "partOfSpeech": "phrase",
+      "explanation": "Det man sier når man møter noen man var sammen med sist.",
+      "example": "Hei, takk for sist! Det var en fin fest.",
+      "translation": { "ru": "Спасибо за прошлую встречу!" }
+    },
+    {
+      "id": "kos-deg",
+      "word": "Kos deg!",
+      "partOfSpeech": "phrase",
+      "explanation": "Ha det hyggelig!",
+      "example": "Skal du på konsert? Kos deg!",
+      "translation": { "ru": "Приятно провести время!" }
+    },
+    {
+      "id": "lykke-til",
+      "word": "Lykke til!",
+      "partOfSpeech": "phrase",
+      "explanation": "Det man sier før noe viktig.",
+      "example": "Lykke til på eksamen i morgen; jeg vet at du klarer det!",
+      "translation": { "ru": "Удачи!" }
+    },
+    {
+      "id": "sov-godt",
+      "word": "Sov godt!",
+      "partOfSpeech": "phrase",
+      "explanation": "Det man sier før noen legger seg.",
+      "example": "God natt og sov godt, så snakkes vi i morgen.",
+      "translation": { "ru": "Спи сладко!" }
+    },
+    {
+      "id": "det-er-ikke-sa-farlig",
+      "word": "Det er ikke så farlig.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er ikke så viktig.",
+      "example": "Glemte du det? Det er ikke så farlig.",
+      "translation": { "ru": "Ничего страшного." }
+    },
+    {
+      "id": "det-kommer-an-pa",
+      "word": "Det kommer an på.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er avhengig av situasjonen.",
+      "example": "– Kommer du? – Det kommer an på været.",
+      "translation": { "ru": "Зависит от …" }
+    },
+    {
+      "id": "hva-er-i-veien",
+      "word": "Hva er i veien?",
+      "partOfSpeech": "phrase",
+      "explanation": "Hva er problemet?",
+      "example": "Du ser trist ut. Hva er i veien?",
+      "translation": { "ru": "Что случилось?" }
+    },
+    {
+      "id": "det-gar-bra",
+      "word": "Det går bra.",
+      "partOfSpeech": "phrase",
+      "explanation": "Alt er i orden.",
+      "example": "Ikke tenk på det, det går bra.",
+      "translation": { "ru": "Всё в порядке." }
+    },
+    {
+      "id": "i-orden",
+      "word": "i orden",
+      "partOfSpeech": "phrase",
+      "explanation": "Bra, slik det skal være.",
+      "example": "Er alt i orden? Du ser litt lei deg ut.",
+      "translation": { "ru": "в порядке" }
+    },
+    {
+      "id": "ingen-arsak",
+      "word": "Ingen årsak!",
+      "partOfSpeech": "phrase",
+      "explanation": "Svar på «takk».",
+      "example": "– Takk for hjelpen! – Ingen årsak!",
+      "translation": { "ru": "Не за что!" }
+    },
+    {
+      "id": "det-var-sa-lite",
+      "word": "Det var så lite.",
+      "partOfSpeech": "phrase",
+      "explanation": "Svar på «takk», som «ingen årsak».",
+      "example": "– Tusen takk! – Det var så lite.",
+      "translation": { "ru": "Не за что." }
+    },
+    {
+      "id": "det-er-synd",
+      "word": "Det er synd.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er trist.",
+      "example": "Det er synd at du ikke kan komme.",
+      "translation": { "ru": "Жаль." }
+    },
+    {
+      "id": "holde-kjeft",
+      "word": "å holde kjeft",
+      "partOfSpeech": "phrase",
+      "explanation": "Å tie (uhøflig).",
+      "example": "Han ba broren holde kjeft fordi han prøvde å sove.",
+      "translation": { "ru": "заткнуться" }
+    },
+    {
+      "id": "det-tror-jeg-ikke",
+      "word": "Det tror jeg ikke!",
+      "partOfSpeech": "phrase",
+      "explanation": "Jeg blir overrasket, eller jeg er ikke enig.",
+      "example": "– Han vant? Det tror jeg ikke!",
+      "translation": { "ru": "Не может быть!" }
+    },
+    {
+      "id": "ikke-sant",
+      "word": "Ikke sant?",
+      "partOfSpeech": "phrase",
+      "explanation": "Er det ikke riktig?",
+      "example": "Du er fra Russland, ikke sant?",
+      "translation": { "ru": "Не так ли? Правда?" }
+    },
+    {
+      "id": "hva-med-deg",
+      "word": "Hva med deg?",
+      "partOfSpeech": "phrase",
+      "explanation": "Og du?",
+      "example": "Jeg har det bra. Hva med deg?",
+      "translation": { "ru": "А ты? А как у тебя?" }
+    },
+    {
+      "id": "ha-det-sa-lenge",
+      "word": "Ha det så lenge!",
+      "partOfSpeech": "phrase",
+      "explanation": "Ha det, vi sees snart.",
+      "example": "Ha det så lenge, vi sees i morgen!",
+      "translation": { "ru": "Пока, до скорого!" }
+    },
+    {
+      "id": "velbekomme",
+      "word": "Velbekomme!",
+      "partOfSpeech": "phrase",
+      "explanation": "Svar på «Takk for maten».",
+      "example": "– Takk for maten! – Velbekomme!",
+      "translation": { "ru": "На здоровье! (в ответ на «спасибо за еду»)" }
+    },
+    {
+      "id": "skal",
+      "word": "Skål!",
+      "partOfSpeech": "interjection",
+      "explanation": "Det man sier når man løfter glasset.",
+      "example": "Skål for oss og for alle gode år som kommer!",
+      "translation": { "ru": "Будем! За здоровье!" }
+    },
+    {
+      "id": "det-er-greit",
+      "word": "Det er greit.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er OK.",
+      "example": "– Kan vi møtes klokka fem? – Det er greit.",
+      "translation": { "ru": "Хорошо, ладно." }
+    },
+    {
+      "id": "kjempebra",
+      "word": "Kjempebra!",
+      "partOfSpeech": "interjection",
+      "explanation": "Veldig bra.",
+      "example": "– Jeg fikk jobben! – Kjempebra!",
+      "translation": { "ru": "Отлично!" }
+    }
+  ]
+}

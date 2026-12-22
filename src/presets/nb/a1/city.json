@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "by",
@@ -141,7 +141,7 @@
       "id": "kjore",
       "word": "å kjøre",
       "partOfSpeech": "verb",
-      "explanation": "Å styre en bil, eller å reise med bil eller buss. Nå: kjører.",
+      "explanation": "Å bruke en bil eller en buss for å komme et sted. Nå: kjører.",
       "example": "Pappa kjører meg til skolen.",
       "translation": { "en": "to drive", "ru": "ехать (на машине), водить", "uk": "їхати (машиною), керувати", "de": "fahren", "es": "conducir, ir en coche", "fr": "conduire, aller en voiture", "pt-BR": "dirigir", "lt": "važiuoti (automobiliu), vairuoti" }
     },

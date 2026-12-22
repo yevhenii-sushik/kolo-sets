@@ -1,4 +1,4 @@
-import type { Language } from './languages';
+import { LANGUAGES, type Language } from './languages';
 
 // Язык страны, где сейчас находится человек, — по часовому поясу устройства.
 // Пояс телефон и компьютер обычно ставят сами по месту, его можно прочитать сразу,
@@ -8,7 +8,8 @@ import type { Language } from './languages';
 // для них остаётся английский. Английские страны тоже не перечислены — английский и так по умолчанию.
 // Браузеры отдают имена поясов по CLDR, где живут старые написания (Europe/Kiev, America/Buenos_Aires),
 // поэтому держим и старые, и новые.
-const ZONES: Partial<Record<Language, readonly string[]>> = {
+// Пояса языков на паузе (de, fr, es, pt-BR, uk) не удаляем: BY_ZONE берёт только включённые языки
+const ZONES: Record<string, readonly string[]> = {
   no: ['Europe/Oslo', 'Arctic/Longyearbyen', 'Atlantic/Jan_Mayen'],
   lt: ['Europe/Vilnius'],
   uk: ['Europe/Kyiv', 'Europe/Kiev', 'Europe/Uzhgorod', 'Europe/Zaporozhye', 'Europe/Simferopol'],
@@ -65,14 +66,14 @@ const ZONES: Partial<Record<Language, readonly string[]>> = {
   ],
 };
 
-const BY_ZONE = new Map<string, Language>(
-  (Object.entries(ZONES) as [Language, readonly string[]][]).flatMap(([lang, zones]) =>
-    zones.map((zone) => [zone, lang] as const),
-  ),
-);
+// Таблица строится при первом вызове, а не при загрузке модуля: languages.ts и этот файл импортируют друг
+// друга, и при загрузке LANGUAGES ещё не готов
+let byZone: Map<string, Language> | undefined;
 
-export const languageForTimeZone = (timeZone: string | undefined): Language | undefined =>
-  timeZone ? BY_ZONE.get(timeZone) : undefined;
+export const languageForTimeZone = (timeZone: string | undefined): Language | undefined => {
+  byZone ??= new Map(LANGUAGES.flatMap(({ code }) => (ZONES[code] ?? []).map((zone) => [zone, code] as const)));
+  return timeZone ? byZone.get(timeZone) : undefined;
+};
 
 // Пояс устройства. В старых браузерах Intl может не знать пояс — тогда страну не определяем
 export const deviceTimeZone = (): string | undefined => {

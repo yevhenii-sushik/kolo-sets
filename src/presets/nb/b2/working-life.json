@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "fagforening",
+      "word": "en fagforening",
+      "partOfSpeech": "noun",
+      "explanation": "En organisasjon som jobber for arbeidstakernes rettigheter.",
+      "example": "Hun er medlem av en fagforening som hjelper henne hvis hun får problemer på jobben.",
+      "translation": { "ru": "профсоюз" }
+    },
+    {
+      "id": "streik",
+      "word": "en streik",
+      "partOfSpeech": "noun",
+      "explanation": "Når arbeidstakere slutter å jobbe for å få bedre vilkår.",
+      "example": "Det er streik i barnehagene, så mange foreldre må være hjemme med barna.",
+      "translation": { "ru": "забастовка" }
+    },
+    {
+      "id": "streike",
+      "word": "å streike",
+      "partOfSpeech": "verb",
+      "explanation": "Å delta i en streik. (streiker – streiket – har streiket)",
+      "example": "Lærerne streiket i to uker for å få høyere lønn.",
+      "translation": { "ru": "бастовать" }
+    },
+    {
+      "id": "lonnsoppgjor",
+      "word": "et lønnsoppgjør",
+      "partOfSpeech": "noun",
+      "explanation": "Forhandlinger om lønn for neste år.",
+      "example": "Årets lønnsoppgjør ga en økning på tre prosent, men prisene steg mer.",
+      "translation": { "ru": "переговоры о повышении зарплат" }
+    },
+    {
+      "id": "forhandle",
+      "word": "å forhandle",
+      "partOfSpeech": "verb",
+      "explanation": "Å diskutere for å bli enige om en avtale. (forhandler – forhandlet – har forhandlet)",
+      "example": "Partene forhandler om lønn og arbeidstid og håper å bli enige før fristen.",
+      "translation": { "ru": "вести переговоры" }
+    },
+    {
+      "id": "tariffavtale",
+      "word": "en tariffavtale",
+      "partOfSpeech": "noun",
+      "explanation": "En avtale om lønn og vilkår mellom fagforening og arbeidsgiver.",
+      "example": "Bedriften har tariffavtale, så de ansatte har ordnede lønns- og arbeidsvilkår.",
+      "translation": { "ru": "коллективный договор" }
+    },
+    {
+      "id": "vilkar",
+      "word": "et vilkår",
+      "partOfSpeech": "noun",
+      "explanation": "En betingelse i en avtale.",
+      "example": "Arbeidsvilkårene er gode, men lønnen kunne vært bedre.",
+      "translation": { "ru": "условие" }
+    },
+    {
+      "id": "oppsigelse",
+      "word": "en oppsigelse",
+      "partOfSpeech": "noun",
+      "explanation": "Når et arbeidsforhold blir avsluttet.",
+      "example": "Hun fikk oppsigelse i går etter at bedriften måtte kutte kostnader.",
+      "translation": { "ru": "увольнение" }
+    },
+    {
+      "id": "oppsigelsestid",
+      "word": "en oppsigelsestid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden fra oppsigelsen til siste arbeidsdag.",
+      "example": "Oppsigelsestiden er tre måneder, så hun må jobbe til slutten av mai.",
+      "translation": { "ru": "срок уведомления об увольнении" }
+    },
+    {
+      "id": "permittere",
+      "word": "å permittere",
+      "partOfSpeech": "verb",
+      "explanation": "Å sende ansatte midlertidig hjem uten lønn. (permitterer – permitterte – har permittert)",
+      "example": "Mange ble permittert under pandemien, særlig i reiselivet.",
+      "translation": { "ru": "временно отстранить от работы" }
+    },
+    {
+      "id": "sykefravaer",
+      "word": "sykefravær",
+      "partOfSpeech": "noun",
+      "explanation": "Når ansatte er borte fra jobben fordi de er syke.",
+      "example": "Sykefraværet er høyt i år, og ledelsen vil finne ut hvorfor.",
+      "translation": { "ru": "отсутствие на работе по болезни" }
+    },
+    {
+      "id": "arbeidsmiljoloven",
+      "word": "arbeidsmiljøloven",
+      "partOfSpeech": "noun",
+      "explanation": "Loven om forholdene på arbeidsplassen.",
+      "example": "Etter arbeidsmiljøloven har du krav på pauser hvis du jobber mer enn fem og en halv time.",
+      "translation": { "ru": "закон о рабочей среде" }
+    },
+    {
+      "id": "likelonn",
+      "word": "likelønn",
+      "partOfSpeech": "noun",
+      "explanation": "Lik lønn for likt arbeid.",
+      "example": "Kvinner kjemper fortsatt for likelønn, selv om forskjellene har blitt mindre.",
+      "translation": { "ru": "равная оплата труда" }
+    },
+    {
+      "id": "minstelonn",
+      "word": "en minstelønn",
+      "partOfSpeech": "noun",
+      "explanation": "Den laveste lønnen man har lov til å betale.",
+      "example": "I noen bransjer finnes det en minstelønn som arbeidsgiverne må følge.",
+      "translation": { "ru": "минимальная зарплата" }
+    },
+    {
+      "id": "arbeidskraft",
+      "word": "arbeidskraft",
+      "partOfSpeech": "noun",
+      "explanation": "Folk som kan jobbe.",
+      "example": "Det er stor mangel på arbeidskraft i helsevesenet og i byggebransjen.",
+      "translation": { "ru": "рабочая сила" }
+    },
+    {
+      "id": "bemanningsbyra",
+      "word": "et bemanningsbyrå",
+      "partOfSpeech": "noun",
+      "explanation": "Et firma som leier ut arbeidskraft.",
+      "example": "Han jobber gjennom et bemanningsbyrå og vet sjelden hvor han skal jobbe neste uke.",
+      "translation": { "ru": "кадровое агентство" }
+    },
+    {
+      "id": "hms",
+      "word": "HMS",
+      "partOfSpeech": "noun",
+      "explanation": "Helse, miljø og sikkerhet: regler som beskytter arbeidstakere.",
+      "example": "Alle nye ansatte får HMS-opplæring før de begynner å jobbe på byggeplassen.",
+      "translation": { "ru": "охрана труда" }
+    },
+    {
+      "id": "yrkesskade",
+      "word": "en yrkesskade",
+      "partOfSpeech": "noun",
+      "explanation": "En skade man får på jobben.",
+      "example": "Han fikk en yrkesskade da han falt fra stillaset, og ble sykmeldt i et halvt år.",
+      "translation": { "ru": "производственная травма" }
+    },
+    {
+      "id": "pensjonsalder",
+      "word": "en pensjonsalder",
+      "partOfSpeech": "noun",
+      "explanation": "Alderen da man kan gå av med pensjon.",
+      "example": "Pensjonsalderen er 67 år, men mange velger å gå av tidligere.",
+      "translation": { "ru": "пенсионный возраст" }
+    },
+    {
+      "id": "ga-av-med-pensjon",
+      "word": "å gå av med pensjon",
+      "partOfSpeech": "phrase",
+      "explanation": "Å slutte å jobbe på grunn av alder.",
+      "example": "Hun gikk av med pensjon i fjor etter førti år i samme bedrift.",
+      "translation": { "ru": "выйти на пенсию" }
+    },
+    {
+      "id": "lonnsslipp",
+      "word": "en lønnsslipp",
+      "partOfSpeech": "noun",
+      "explanation": "En oversikt over lønn og trekk.",
+      "example": "Sjekk lønnsslippen hver måned, så du ser at skattetrekket er riktig.",
+      "translation": { "ru": "расчётный лист" }
+    },
+    {
+      "id": "feriepenger",
+      "word": "feriepenger",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får utbetalt før ferien i stedet for vanlig lønn.",
+      "example": "Feriepengene blir utbetalt i juni, så de fleste får ikke vanlig lønn den måneden.",
+      "translation": { "ru": "отпускные" }
+    },
+    {
+      "id": "arbeidsforhold",
+      "word": "et arbeidsforhold",
+      "partOfSpeech": "noun",
+      "explanation": "Forholdet mellom arbeidsgiver og arbeidstaker.",
+      "example": "Arbeidsforholdet varte i ti år, og de skiltes som gode venner.",
+      "translation": { "ru": "трудовые отношения" }
+    },
+    {
+      "id": "varsler",
+      "word": "en varsler",
+      "partOfSpeech": "noun",
+      "explanation": "En som sier fra om kritikkverdige forhold på jobben.",
+      "example": "Varsleren er beskyttet av loven og kan ikke bli straffet for å si fra.",
+      "translation": { "ru": "информатор (о нарушениях)" }
+    }
+  ]
+}

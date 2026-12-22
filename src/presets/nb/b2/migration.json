@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "innvandrer",
+      "word": "en innvandrer",
+      "partOfSpeech": "noun",
+      "explanation": "En som har flyttet til et nytt land.",
+      "example": "Mange innvandrere jobber i helsesektoren, som ikke ville fungert uten dem.",
+      "translation": { "ru": "иммигрант" }
+    },
+    {
+      "id": "innvandre",
+      "word": "å innvandre",
+      "partOfSpeech": "verb",
+      "explanation": "Å flytte til et annet land for å bo der. (innvandrer – innvandret – har innvandret)",
+      "example": "Familien innvandret til Norge i 2015 og har nå norsk statsborgerskap.",
+      "translation": { "ru": "иммигрировать" }
+    },
+    {
+      "id": "utvandre",
+      "word": "å utvandre",
+      "partOfSpeech": "verb",
+      "explanation": "Å flytte fra sitt eget land. (utvandrer – utvandret – har utvandret)",
+      "example": "På 1800-tallet utvandret over 800 000 nordmenn til Amerika.",
+      "translation": { "ru": "эмигрировать" }
+    },
+    {
+      "id": "flyktning",
+      "word": "en flyktning",
+      "partOfSpeech": "noun",
+      "explanation": "En som har flyktet fra krig eller forfølgelse.",
+      "example": "Norge tok imot mange flyktninger fra Ukraina etter at krigen brøt ut.",
+      "translation": { "ru": "беженец" }
+    },
+    {
+      "id": "flykte",
+      "word": "å flykte",
+      "partOfSpeech": "verb",
+      "explanation": "Å komme seg bort fra fare. (flykter – flyktet – har flyktet)",
+      "example": "De flyktet fra krigen med bare det de klarte å bære.",
+      "translation": { "ru": "бежать, спасаться" }
+    },
+    {
+      "id": "asylsoker",
+      "word": "en asylsøker",
+      "partOfSpeech": "noun",
+      "explanation": "En som søker beskyttelse i et annet land.",
+      "example": "Asylsøkerne bor på et mottak mens de venter på svar på søknaden.",
+      "translation": { "ru": "соискатель убежища" }
+    },
+    {
+      "id": "asyl",
+      "word": "asyl",
+      "partOfSpeech": "noun",
+      "explanation": "Beskyttelse i et annet land.",
+      "example": "Han fikk asyl i Norge fordi det var for farlig for ham å reise hjem.",
+      "translation": { "ru": "убежище" }
+    },
+    {
+      "id": "integrering",
+      "word": "integrering",
+      "partOfSpeech": "noun",
+      "explanation": "Det å bli en del av samfunnet.",
+      "example": "Språk og arbeid er de viktigste faktorene for vellykket integrering.",
+      "translation": { "ru": "интеграция" }
+    },
+    {
+      "id": "integrere",
+      "word": "å integrere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noen til en del av noe. (integrerer – integrerte – har integrert)",
+      "example": "Det tar tid å bli integrert i et nytt samfunn, særlig hvis man ikke kan språket.",
+      "translation": { "ru": "интегрировать" }
+    },
+    {
+      "id": "introduksjonsprogram",
+      "word": "et introduksjonsprogram",
+      "partOfSpeech": "noun",
+      "explanation": "Et program for nyankomne flyktninger med norsk og arbeidstrening.",
+      "example": "Hun deltar i introduksjonsprogrammet og lærer norsk fem dager i uken.",
+      "translation": { "ru": "вводная программа (для беженцев)" }
+    },
+    {
+      "id": "morsmal",
+      "word": "et morsmål",
+      "partOfSpeech": "noun",
+      "explanation": "Det første språket man lærer.",
+      "example": "Morsmålet mitt er russisk, men jeg drømmer stadig oftere på norsk.",
+      "translation": { "ru": "родной язык" }
+    },
+    {
+      "id": "tospraklig",
+      "word": "tospråklig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som kan to språk.",
+      "example": "Barna våre er tospråklige fordi vi snakker russisk hjemme og de snakker norsk på skolen.",
+      "translation": { "ru": "двуязычный" }
+    },
+    {
+      "id": "bakgrunn",
+      "word": "en bakgrunn",
+      "partOfSpeech": "noun",
+      "explanation": "Det man kommer fra: land, familie, utdanning.",
+      "example": "Hun har innvandrerbakgrunn og jobber nå med å hjelpe nyankomne familier.",
+      "translation": { "ru": "происхождение, бэкграунд" }
+    },
+    {
+      "id": "hjemland",
+      "word": "et hjemland",
+      "partOfSpeech": "noun",
+      "explanation": "Landet man kommer fra.",
+      "example": "Selv etter tjue år i Norge savner han fortsatt hjemlandet sitt.",
+      "translation": { "ru": "родина" }
+    },
+    {
+      "id": "tilpasse-seg",
+      "word": "å tilpasse seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å endre seg for å passe inn. (tilpasser – tilpasset – har tilpasset)",
+      "example": "Det tok tid å tilpasse seg det norske klimaet og de mørke vintrene.",
+      "translation": { "ru": "приспосабливаться" }
+    },
+    {
+      "id": "diskriminering",
+      "word": "diskriminering",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen blir behandlet dårligere på grunn av hvem de er.",
+      "example": "Diskriminering i arbeidslivet er forbudt, men det forekommer likevel.",
+      "translation": { "ru": "дискриминация" }
+    },
+    {
+      "id": "fordom",
+      "word": "en fordom",
+      "partOfSpeech": "noun",
+      "explanation": "En negativ mening om noen uten å kjenne dem.",
+      "example": "Den beste måten å kjempe mot fordommer på er å bli kjent med hverandre.",
+      "translation": { "ru": "предрассудок" }
+    },
+    {
+      "id": "familiegjenforening",
+      "word": "en familiegjenforening",
+      "partOfSpeech": "noun",
+      "explanation": "Når familiemedlemmer får komme etter til landet.",
+      "example": "De søkte om familiegjenforening, slik at barna kunne komme til Norge.",
+      "translation": { "ru": "воссоединение семьи" }
+    },
+    {
+      "id": "utlending",
+      "word": "en utlending",
+      "partOfSpeech": "noun",
+      "explanation": "En som er fra et annet land.",
+      "example": "Utlendinger som vil jobbe i Norge, trenger ofte en oppholdstillatelse.",
+      "translation": { "ru": "иностранец" }
+    },
+    {
+      "id": "visum",
+      "word": "et visum",
+      "partOfSpeech": "noun",
+      "explanation": "Tillatelse til å reise inn i et land.",
+      "example": "Du trenger visum for å reise til enkelte land utenfor Europa.",
+      "translation": { "ru": "виза" }
+    },
+    {
+      "id": "bosette-seg",
+      "word": "å bosette seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å slå seg ned et sted. (bosetter – bosatte – har bosatt)",
+      "example": "Etter mange år i Oslo bestemte de seg for å bosette seg i Stavanger.",
+      "translation": { "ru": "поселиться" }
+    },
+    {
+      "id": "norskprove",
+      "word": "en norskprøve",
+      "partOfSpeech": "noun",
+      "explanation": "En prøve i norsk for voksne innvandrere.",
+      "example": "Hun besto norskprøven på B2-nivå og kan nå søke på universitetet.",
+      "translation": { "ru": "экзамен по норвежскому языку" }
+    },
+    {
+      "id": "kultursjokk",
+      "word": "et kultursjokk",
+      "partOfSpeech": "noun",
+      "explanation": "Forvirring når man møter en ny kultur.",
+      "example": "Jeg fikk kultursjokk det første året, særlig fordi nordmenn er så stille på bussen.",
+      "translation": { "ru": "культурный шок" }
+    },
+    {
+      "id": "utvise",
+      "word": "å utvise",
+      "partOfSpeech": "verb",
+      "explanation": "Å sende noen ut av landet. (utviser – utviste – har utvist)",
+      "example": "Han ble utvist fra Norge etter å ha blitt dømt for en alvorlig forbrytelse.",
+      "translation": { "ru": "выслать, депортировать" }
+    }
+  ]
+}

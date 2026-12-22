@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "roman",
+      "word": "en roman",
+      "partOfSpeech": "noun",
+      "explanation": "En lang fortelling i en bok.",
+      "example": "Jeg leser en roman av Jo Nesbø.",
+      "translation": { "ru": "роман" }
+    },
+    {
+      "id": "forfatter",
+      "word": "en forfatter",
+      "partOfSpeech": "noun",
+      "explanation": "En som skriver bøker.",
+      "example": "Hvem er forfatteren av boken du leser nå?",
+      "translation": { "ru": "писатель, автор" }
+    },
+    {
+      "id": "novelle",
+      "word": "en novelle",
+      "partOfSpeech": "noun",
+      "explanation": "En kort fortelling.",
+      "example": "Vi leste en novelle på norskkurset.",
+      "translation": { "ru": "рассказ, новелла" }
+    },
+    {
+      "id": "dikt",
+      "word": "et dikt",
+      "partOfSpeech": "noun",
+      "explanation": "En kort tekst med rytme, ofte med rim.",
+      "example": "Hun skrev et dikt til moren sin.",
+      "translation": { "ru": "стихотворение" }
+    },
+    {
+      "id": "krim",
+      "word": "en krim",
+      "partOfSpeech": "noun",
+      "explanation": "En bok eller film om en kriminell sak, ofte et mord.",
+      "example": "Å lese påskekrim er en norsk tradisjon som mange liker.",
+      "translation": { "ru": "детектив" }
+    },
+    {
+      "id": "handling",
+      "word": "en handling",
+      "partOfSpeech": "noun",
+      "explanation": "Det som skjer i en bok eller film. Også: noe man gjør.",
+      "example": "Handlingen i romanen foregår i Oslo på 1950-tallet.",
+      "translation": { "ru": "сюжет; действие, поступок" }
+    },
+    {
+      "id": "hovedperson",
+      "word": "en hovedperson",
+      "partOfSpeech": "noun",
+      "explanation": "Den viktigste personen i en bok eller film.",
+      "example": "Hovedpersonen i serien er en ung lege som jobber på et sykehus.",
+      "translation": { "ru": "главный герой" }
+    },
+    {
+      "id": "handle-om",
+      "word": "å handle om",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha et tema.",
+      "example": "Hva handler boken om, og vil du anbefale den?",
+      "translation": { "ru": "быть о, рассказывать о" }
+    },
+    {
+      "id": "forega",
+      "word": "å foregå",
+      "partOfSpeech": "verb",
+      "explanation": "Å skje, finne sted. (foregår – foregikk – har foregått)",
+      "example": "Filmen foregår i Norge under andre verdenskrig.",
+      "translation": { "ru": "происходить" }
+    },
+    {
+      "id": "slutt",
+      "word": "en slutt",
+      "partOfSpeech": "noun",
+      "explanation": "Det siste i noe.",
+      "example": "Slutten på filmen var så trist at jeg begynte å gråte.",
+      "translation": { "ru": "конец" }
+    },
+    {
+      "id": "serie",
+      "word": "en serie",
+      "partOfSpeech": "noun",
+      "explanation": "Mange episoder av et program, eller bøker i en rekke.",
+      "example": "Jeg ser på en ny serie.",
+      "translation": { "ru": "сериал; серия" }
+    },
+    {
+      "id": "episode",
+      "word": "en episode",
+      "partOfSpeech": "noun",
+      "explanation": "En del av en serie.",
+      "example": "Vi så tre episoder i går.",
+      "translation": { "ru": "эпизод, серия" }
+    },
+    {
+      "id": "regissor",
+      "word": "en regissør",
+      "partOfSpeech": "noun",
+      "explanation": "Den som leder arbeidet med en film eller forestilling.",
+      "example": "Regissøren vant en pris for sin første film.",
+      "translation": { "ru": "режиссёр" }
+    },
+    {
+      "id": "rolle",
+      "word": "en rolle",
+      "partOfSpeech": "noun",
+      "explanation": "Personen en skuespiller spiller. Også: en funksjon.",
+      "example": "Hun har hovedrollen i den nye serien på NRK.",
+      "translation": { "ru": "роль" }
+    },
+    {
+      "id": "undertekst",
+      "word": "en undertekst",
+      "partOfSpeech": "noun",
+      "explanation": "Tekst nederst på skjermen som oversetter det de sier.",
+      "example": "Jeg ser filmer med norsk undertekst.",
+      "translation": { "ru": "субтитры" }
+    },
+    {
+      "id": "anmeldelse",
+      "word": "en anmeldelse",
+      "partOfSpeech": "noun",
+      "explanation": "En tekst som sier om noe er bra eller dårlig.",
+      "example": "Filmen fikk gode anmeldelser i alle de store avisene.",
+      "translation": { "ru": "рецензия, отзыв" }
+    },
+    {
+      "id": "rorende",
+      "word": "rørende",
+      "partOfSpeech": "adjective",
+      "explanation": "Gir sterke, ofte triste følelser.",
+      "example": "Det var en rørende film om en far og sønnen hans.",
+      "translation": { "ru": "трогательный" }
+    },
+    {
+      "id": "tegneserie",
+      "word": "en tegneserie",
+      "partOfSpeech": "noun",
+      "explanation": "En historie fortalt med tegninger.",
+      "example": "Barna leser tegneserier i stedet for å se på TV.",
+      "translation": { "ru": "комикс" }
+    },
+    {
+      "id": "kapittel",
+      "word": "et kapittel",
+      "partOfSpeech": "noun",
+      "explanation": "En del av en bok.",
+      "example": "Les kapittel tre til i morgen.",
+      "translation": { "ru": "глава" }
+    },
+    {
+      "id": "side",
+      "word": "en side",
+      "partOfSpeech": "noun",
+      "explanation": "En av flatene i en bok. Også: en del av noe.",
+      "example": "Boken har over 300 sider, så det tar tid å lese den.",
+      "translation": { "ru": "страница; сторона" }
+    },
+    {
+      "id": "forlag",
+      "word": "et forlag",
+      "partOfSpeech": "noun",
+      "explanation": "Et firma som gir ut bøker.",
+      "example": "Forlaget gir ut boken i høst.",
+      "translation": { "ru": "издательство" }
+    },
+    {
+      "id": "gi-ut",
+      "word": "å gi ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å publisere en bok eller en plate.",
+      "example": "Hun ga ut sin første roman i fjor.",
+      "translation": { "ru": "издавать, выпускать" }
+    },
+    {
+      "id": "strommetjeneste",
+      "word": "en strømmetjeneste",
+      "partOfSpeech": "noun",
+      "explanation": "En tjeneste der man ser filmer og serier på nett.",
+      "example": "Hvilken strømmetjeneste bruker du til å se filmer og serier?",
+      "translation": { "ru": "стриминговый сервис" }
+    }
+  ]
+}

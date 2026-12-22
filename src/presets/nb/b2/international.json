@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "utenrikspolitikk",
+      "word": "utenrikspolitikk",
+      "partOfSpeech": "noun",
+      "explanation": "Et lands politikk overfor andre land.",
+      "example": "Utenrikspolitikken ble diskutert på Stortinget etter krigsutbruddet.",
+      "translation": { "ru": "внешняя политика" }
+    },
+    {
+      "id": "diplomati",
+      "word": "diplomati",
+      "partOfSpeech": "noun",
+      "explanation": "Kontakt og forhandlinger mellom land.",
+      "example": "Konflikten ble til slutt løst med diplomati i stedet for med våpen.",
+      "translation": { "ru": "дипломатия" }
+    },
+    {
+      "id": "diplomat",
+      "word": "en diplomat",
+      "partOfSpeech": "noun",
+      "explanation": "En som representerer landet sitt i utlandet.",
+      "example": "Diplomaten har jobbet på ambassader i fem forskjellige land.",
+      "translation": { "ru": "дипломат" }
+    },
+    {
+      "id": "konflikt",
+      "word": "en konflikt",
+      "partOfSpeech": "noun",
+      "explanation": "En alvorlig uenighet eller kamp.",
+      "example": "Konflikten har vart i mange år, og det finnes ingen enkel løsning.",
+      "translation": { "ru": "конфликт" }
+    },
+    {
+      "id": "traktat",
+      "word": "en traktat",
+      "partOfSpeech": "noun",
+      "explanation": "En skriftlig avtale mellom land.",
+      "example": "Landene signerte en traktat som skal begrense bruken av atomvåpen.",
+      "translation": { "ru": "(международный) договор" }
+    },
+    {
+      "id": "allianse",
+      "word": "en allianse",
+      "partOfSpeech": "noun",
+      "explanation": "Et samarbeid mellom land.",
+      "example": "NATO er en militær allianse der medlemmene lover å forsvare hverandre.",
+      "translation": { "ru": "альянс" }
+    },
+    {
+      "id": "forsvaret",
+      "word": "forsvaret",
+      "partOfSpeech": "noun",
+      "explanation": "Et lands militære styrker.",
+      "example": "Forsvaret gjennomførte en stor øvelse i Nord-Norge sammen med allierte land.",
+      "translation": { "ru": "вооружённые силы, оборона" }
+    },
+    {
+      "id": "sanksjon",
+      "word": "en sanksjon",
+      "partOfSpeech": "noun",
+      "explanation": "Straff mot et land, for eksempel forbud mot handel.",
+      "example": "EU innførte nye sanksjoner mot landet etter angrepet.",
+      "translation": { "ru": "санкция" }
+    },
+    {
+      "id": "bistand",
+      "word": "bistand",
+      "partOfSpeech": "noun",
+      "explanation": "Hjelp til fattige land.",
+      "example": "Norge gir mye bistand til fattige land, særlig innen helse og utdanning.",
+      "translation": { "ru": "помощь (развитию)" }
+    },
+    {
+      "id": "nodhjelp",
+      "word": "nødhjelp",
+      "partOfSpeech": "noun",
+      "explanation": "Rask hjelp etter en katastrofe.",
+      "example": "Røde Kors sendte nødhjelp til området bare timer etter jordskjelvet.",
+      "translation": { "ru": "экстренная помощь" }
+    },
+    {
+      "id": "katastrofe",
+      "word": "en katastrofe",
+      "partOfSpeech": "noun",
+      "explanation": "En stor ulykke med store skader.",
+      "example": "Jordskjelvet var en katastrofe som tok livet av tusenvis av mennesker.",
+      "translation": { "ru": "катастрофа" }
+    },
+    {
+      "id": "grense",
+      "word": "en grense",
+      "partOfSpeech": "noun",
+      "explanation": "Linjen mellom to land.",
+      "example": "Vi kjørte over grensen til Sverige for å handle billigere mat.",
+      "translation": { "ru": "граница" }
+    },
+    {
+      "id": "eu",
+      "word": "EU",
+      "partOfSpeech": "noun",
+      "explanation": "Den europeiske union.",
+      "example": "Norge er ikke medlem av EU, men samarbeider tett med unionen gjennom EØS-avtalen.",
+      "translation": { "ru": "Евросоюз" }
+    },
+    {
+      "id": "fn",
+      "word": "FN",
+      "partOfSpeech": "noun",
+      "explanation": "De forente nasjoner, en organisasjon for nesten alle land i verden.",
+      "example": "FN ble opprettet etter andre verdenskrig for å sikre fred i verden.",
+      "translation": { "ru": "ООН" }
+    },
+    {
+      "id": "menneskerettigheter",
+      "word": "menneskerettigheter",
+      "partOfSpeech": "noun",
+      "explanation": "Rettigheter alle mennesker har.",
+      "example": "Organisasjonen mener at landet bryter menneskerettighetene på flere områder.",
+      "translation": { "ru": "права человека" }
+    },
+    {
+      "id": "globalisering",
+      "word": "globalisering",
+      "partOfSpeech": "noun",
+      "explanation": "At verden blir tettere knyttet sammen.",
+      "example": "Globaliseringen har gjort mange varer billigere, men også flyttet jobber til andre land.",
+      "translation": { "ru": "глобализация" }
+    },
+    {
+      "id": "supermakt",
+      "word": "en supermakt",
+      "partOfSpeech": "noun",
+      "explanation": "Et land med svært stor makt i verden.",
+      "example": "USA og Kina er supermakter som konkurrerer om innflytelse i verden.",
+      "translation": { "ru": "сверхдержава" }
+    },
+    {
+      "id": "toppmote",
+      "word": "et toppmøte",
+      "partOfSpeech": "noun",
+      "explanation": "Et møte mellom ledere fra flere land.",
+      "example": "Statsministeren deltok på toppmøtet der klima og sikkerhet sto på dagsordenen.",
+      "translation": { "ru": "саммит" }
+    },
+    {
+      "id": "terror",
+      "word": "terror",
+      "partOfSpeech": "noun",
+      "explanation": "Vold for å skape frykt, ofte av politiske grunner.",
+      "example": "Landet ble rammet av terror, og hele befolkningen var i sjokk.",
+      "translation": { "ru": "терроризм, террор" }
+    },
+    {
+      "id": "vapenhvile",
+      "word": "en våpenhvile",
+      "partOfSpeech": "noun",
+      "explanation": "Når partene i en krig slutter å skyte for en tid.",
+      "example": "Partene ble enige om en våpenhvile, men det er usikkert om den vil holde.",
+      "translation": { "ru": "перемирие" }
+    },
+    {
+      "id": "fredsavtale",
+      "word": "en fredsavtale",
+      "partOfSpeech": "noun",
+      "explanation": "En avtale som avslutter en krig.",
+      "example": "Fredsavtalen ble forhandlet fram i Oslo og signert i Washington.",
+      "translation": { "ru": "мирный договор" }
+    },
+    {
+      "id": "naboland",
+      "word": "et naboland",
+      "partOfSpeech": "noun",
+      "explanation": "Et land som grenser til et annet.",
+      "example": "Sverige og Finland er våre naboland, og vi har et tett samarbeid med dem.",
+      "translation": { "ru": "соседняя страна" }
+    },
+    {
+      "id": "innflytelse",
+      "word": "en innflytelse",
+      "partOfSpeech": "noun",
+      "explanation": "Makt til å påvirke.",
+      "example": "Landet har stor innflytelse i regionen på grunn av sin økonomiske styrke.",
+      "translation": { "ru": "влияние" }
+    },
+    {
+      "id": "vapen",
+      "word": "et våpen",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man bruker til å skade eller forsvare seg.",
+      "example": "I Norge er det strenge regler for hvem som kan eie våpen.",
+      "translation": { "ru": "оружие" }
+    }
+  ]
+}

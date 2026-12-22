@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "litteratur",
+      "word": "litteratur",
+      "partOfSpeech": "noun",
+      "explanation": "Bøker, dikt og andre skrevne verk.",
+      "example": "Hun studerer nordisk litteratur og skriver masteroppgave om Sigrid Undset.",
+      "translation": { "ru": "литература" }
+    },
+    {
+      "id": "forfatterskap",
+      "word": "et forfatterskap",
+      "partOfSpeech": "noun",
+      "explanation": "Alt en forfatter har skrevet.",
+      "example": "Ibsens forfatterskap er kjent over hele verden og blir fortsatt spilt på mange teatre.",
+      "translation": { "ru": "творчество (писателя)" }
+    },
+    {
+      "id": "verk",
+      "word": "et verk",
+      "partOfSpeech": "noun",
+      "explanation": "Noe en kunstner har laget.",
+      "example": "Mange av Munchs mest kjente verk kan man se på det nye museet i Oslo.",
+      "translation": { "ru": "произведение" }
+    },
+    {
+      "id": "lyrikk",
+      "word": "lyrikk",
+      "partOfSpeech": "noun",
+      "explanation": "Dikt og poesi.",
+      "example": "Hun skrev lyrikk i mange år før hun ga ut sin første roman.",
+      "translation": { "ru": "лирика, поэзия" }
+    },
+    {
+      "id": "sjanger",
+      "word": "en sjanger",
+      "partOfSpeech": "noun",
+      "explanation": "En type kunst eller litteratur, som krim eller drama.",
+      "example": "Krim er en populær sjanger i Norge, særlig rundt påske.",
+      "translation": { "ru": "жанр" }
+    },
+    {
+      "id": "drama",
+      "word": "et drama",
+      "partOfSpeech": "noun",
+      "explanation": "Et skuespill. Også: en dramatisk situasjon.",
+      "example": "«Et dukkehjem» er et drama som skapte stor debatt da det kom ut i 1879.",
+      "translation": { "ru": "драма" }
+    },
+    {
+      "id": "metafor",
+      "word": "en metafor",
+      "partOfSpeech": "noun",
+      "explanation": "Et bilde i språket der man sier at noe er noe annet.",
+      "example": "Når poeten kaller livet «en reise», bruker han en metafor.",
+      "translation": { "ru": "метафора" }
+    },
+    {
+      "id": "forteller",
+      "word": "en forteller",
+      "partOfSpeech": "noun",
+      "explanation": "Den som forteller historien i en bok.",
+      "example": "I romanen er fortelleren en ung jente som ikke alltid forstår det hun ser.",
+      "translation": { "ru": "рассказчик" }
+    },
+    {
+      "id": "symbol",
+      "word": "et symbol",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som står for noe annet.",
+      "example": "Duen har i lang tid vært et symbol på fred.",
+      "translation": { "ru": "символ" }
+    },
+    {
+      "id": "tolkning",
+      "word": "en tolkning",
+      "partOfSpeech": "noun",
+      "explanation": "En måte å forstå noe på.",
+      "example": "Diktet er kort, men det finnes mange mulige tolkninger av det.",
+      "translation": { "ru": "интерпретация, толкование" }
+    },
+    {
+      "id": "tolke",
+      "word": "å tolke",
+      "partOfSpeech": "verb",
+      "explanation": "Å forklare hva noe betyr. (tolker – tolket – har tolket)",
+      "example": "Hvordan tolker du slutten av filmen: overlevde han eller ikke?",
+      "translation": { "ru": "интерпретировать" }
+    },
+    {
+      "id": "kunstform",
+      "word": "en kunstform",
+      "partOfSpeech": "noun",
+      "explanation": "En type kunst, som musikk eller dans.",
+      "example": "Film er en forholdsvis ung kunstform sammenlignet med teater og musikk.",
+      "translation": { "ru": "вид искусства" }
+    },
+    {
+      "id": "kunstverk",
+      "word": "et kunstverk",
+      "partOfSpeech": "noun",
+      "explanation": "Et maleri, en skulptur eller annen kunst.",
+      "example": "Kunstverket ble solgt for flere millioner kroner på en auksjon i London.",
+      "translation": { "ru": "произведение искусства" }
+    },
+    {
+      "id": "abstrakt",
+      "word": "abstrakt",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke konkret. Om kunst: viser ikke ting slik de ser ut.",
+      "example": "Hun maler abstrakte bilder som mange synes er vanskelige å forstå.",
+      "translation": { "ru": "абстрактный" }
+    },
+    {
+      "id": "estetisk",
+      "word": "estetisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med skjønnhet å gjøre.",
+      "example": "Bygget er praktisk, men mange mener at det ikke er særlig estetisk vakkert.",
+      "translation": { "ru": "эстетический" }
+    },
+    {
+      "id": "skape",
+      "word": "å skape",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage noe nytt. (skaper – skapte – har skapt)",
+      "example": "Kunstneren ønsker å skape noe som får folk til å tenke annerledes.",
+      "translation": { "ru": "создавать, творить" }
+    },
+    {
+      "id": "kreativ",
+      "word": "kreativ",
+      "partOfSpeech": "adjective",
+      "explanation": "Flink til å finne på nye ting.",
+      "example": "Hun er så kreativ at hun alltid finner nye løsninger på gamle problemer.",
+      "translation": { "ru": "творческий" }
+    },
+    {
+      "id": "inspirasjon",
+      "word": "inspirasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som gir lyst og ideer til å skape.",
+      "example": "Den norske naturen har vært en stor inspirasjon for mange komponister.",
+      "translation": { "ru": "вдохновение" }
+    },
+    {
+      "id": "kritiker",
+      "word": "en kritiker",
+      "partOfSpeech": "noun",
+      "explanation": "En som skriver anmeldelser.",
+      "example": "Kritikerne elsket filmen, men publikum var mindre begeistret.",
+      "translation": { "ru": "критик" }
+    },
+    {
+      "id": "premiere",
+      "word": "en premiere",
+      "partOfSpeech": "noun",
+      "explanation": "Første gang noe blir vist.",
+      "example": "Filmen har premiere på fredag, og billettene er allerede utsolgt.",
+      "translation": { "ru": "премьера" }
+    },
+    {
+      "id": "kulturarv",
+      "word": "en kulturarv",
+      "partOfSpeech": "noun",
+      "explanation": "Kultur som er arvet fra tidligere generasjoner.",
+      "example": "Stavkirkene er en viktig del av den norske kulturarven og må tas vare på.",
+      "translation": { "ru": "культурное наследие" }
+    },
+    {
+      "id": "folkemusikk",
+      "word": "folkemusikk",
+      "partOfSpeech": "noun",
+      "explanation": "Tradisjonell musikk fra et folk.",
+      "example": "Hardingfele er et instrument som brukes mye i norsk folkemusikk.",
+      "translation": { "ru": "народная музыка" }
+    },
+    {
+      "id": "samtidskunst",
+      "word": "samtidskunst",
+      "partOfSpeech": "noun",
+      "explanation": "Kunst fra vår egen tid.",
+      "example": "Museet viser hovedsakelig samtidskunst, men har også noen eldre verk.",
+      "translation": { "ru": "современное искусство" }
+    },
+    {
+      "id": "dikter",
+      "word": "en dikter",
+      "partOfSpeech": "noun",
+      "explanation": "En som skriver dikt.",
+      "example": "Henrik Wergeland var en kjent dikter som også kjempet for jødenes rettigheter.",
+      "translation": { "ru": "поэт" }
+    }
+  ]
+}

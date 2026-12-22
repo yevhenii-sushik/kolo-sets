@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "naeringslivet",
+      "word": "næringslivet",
+      "partOfSpeech": "noun",
+      "explanation": "Alle bedriftene i et land.",
+      "example": "Næringslivet trenger mer kompetanse innen teknologi og digitalisering.",
+      "translation": { "ru": "деловой мир, бизнес" }
+    },
+    {
+      "id": "aksjeselskap",
+      "word": "et aksjeselskap",
+      "partOfSpeech": "noun",
+      "explanation": "Et selskap eid av aksjonærer; AS.",
+      "example": "De startet et aksjeselskap for å begrense den personlige risikoen.",
+      "translation": { "ru": "акционерное общество" }
+    },
+    {
+      "id": "grunder",
+      "word": "en gründer",
+      "partOfSpeech": "noun",
+      "explanation": "En som starter en ny bedrift.",
+      "example": "Hun er en kjent gründer som har startet tre vellykkede bedrifter.",
+      "translation": { "ru": "основатель (компании), стартапер" }
+    },
+    {
+      "id": "etablere",
+      "word": "å etablere",
+      "partOfSpeech": "verb",
+      "explanation": "Å starte noe nytt, for eksempel en bedrift. (etablerer – etablerte – har etablert)",
+      "example": "Bedriften ble etablert i 1995 og har i dag over hundre ansatte.",
+      "translation": { "ru": "основывать" }
+    },
+    {
+      "id": "omsetning",
+      "word": "en omsetning",
+      "partOfSpeech": "noun",
+      "explanation": "Den totale verdien av salget.",
+      "example": "Omsetningen økte med 20 prosent i fjor, men fortjenesten ble likevel lavere.",
+      "translation": { "ru": "оборот" }
+    },
+    {
+      "id": "fortjeneste",
+      "word": "en fortjeneste",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man tjener etter at kostnadene er betalt.",
+      "example": "Fortjenesten var lav i år fordi strømprisene økte så mye.",
+      "translation": { "ru": "прибыль" }
+    },
+    {
+      "id": "konkurs",
+      "word": "en konkurs",
+      "partOfSpeech": "noun",
+      "explanation": "Når en bedrift ikke kan betale gjelden og må stenge.",
+      "example": "Butikken gikk konkurs etter at et stort kjøpesenter åpnet like ved.",
+      "translation": { "ru": "банкротство" }
+    },
+    {
+      "id": "konkurrent",
+      "word": "en konkurrent",
+      "partOfSpeech": "noun",
+      "explanation": "En som konkurrerer med deg.",
+      "example": "Da konkurrentene senket prisene, måtte vi gjøre det samme.",
+      "translation": { "ru": "конкурент" }
+    },
+    {
+      "id": "strategi",
+      "word": "en strategi",
+      "partOfSpeech": "noun",
+      "explanation": "En plan for å nå et mål.",
+      "example": "Selskapet har en ny strategi for å nå flere unge kunder.",
+      "translation": { "ru": "стратегия" }
+    },
+    {
+      "id": "markedsforing",
+      "word": "markedsføring",
+      "partOfSpeech": "noun",
+      "explanation": "Arbeid for å få folk til å kjøpe noe.",
+      "example": "De bruker mye penger på markedsføring i sosiale medier.",
+      "translation": { "ru": "маркетинг" }
+    },
+    {
+      "id": "produkt",
+      "word": "et produkt",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er laget for å selges.",
+      "example": "Produktet ble lansert i mai og ble raskt en suksess.",
+      "translation": { "ru": "продукт" }
+    },
+    {
+      "id": "lansere",
+      "word": "å lansere",
+      "partOfSpeech": "verb",
+      "explanation": "Å presentere noe nytt på markedet. (lanserer – lanserte – har lansert)",
+      "example": "De skal lansere en ny app i høst som skal gjøre det lettere å bestille time.",
+      "translation": { "ru": "запускать (продукт)" }
+    },
+    {
+      "id": "produksjon",
+      "word": "en produksjon",
+      "partOfSpeech": "noun",
+      "explanation": "Det å lage varer.",
+      "example": "Produksjonen ble flyttet til Asia for å redusere kostnadene.",
+      "translation": { "ru": "производство" }
+    },
+    {
+      "id": "produsere",
+      "word": "å produsere",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage varer. (produserer – produserte – har produsert)",
+      "example": "Fabrikken produserer møbler som selges over hele Skandinavia.",
+      "translation": { "ru": "производить" }
+    },
+    {
+      "id": "fabrikk",
+      "word": "en fabrikk",
+      "partOfSpeech": "noun",
+      "explanation": "Et bygg der man lager varer.",
+      "example": "Han har jobbet på den samme fabrikken i over tjue år.",
+      "translation": { "ru": "фабрика, завод" }
+    },
+    {
+      "id": "investor",
+      "word": "en investor",
+      "partOfSpeech": "noun",
+      "explanation": "En som investerer penger.",
+      "example": "Gründeren fant omsider en investor som var villig til å satse på ideen.",
+      "translation": { "ru": "инвестор" }
+    },
+    {
+      "id": "styreleder",
+      "word": "en styreleder",
+      "partOfSpeech": "noun",
+      "explanation": "Den som leder styret i et selskap.",
+      "example": "Hun er styreleder i to selskaper ved siden av jobben sin.",
+      "translation": { "ru": "председатель правления" }
+    },
+    {
+      "id": "styre",
+      "word": "et styre",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe som har ansvar for å lede en organisasjon.",
+      "example": "Styret møtes én gang i måneden for å diskutere økonomien og strategien.",
+      "translation": { "ru": "правление, совет" }
+    },
+    {
+      "id": "daglig-leder",
+      "word": "en daglig leder",
+      "partOfSpeech": "phrase",
+      "explanation": "Den som leder den daglige driften av et selskap.",
+      "example": "Som daglig leder har hun ansvar for driften og for alle de ansatte.",
+      "translation": { "ru": "генеральный директор" }
+    },
+    {
+      "id": "drive",
+      "word": "å drive",
+      "partOfSpeech": "verb",
+      "explanation": "Å lede og holde i gang, for eksempel en bedrift. (driver – drev – har drevet)",
+      "example": "De har drevet en restaurant i Bergen i femten år.",
+      "translation": { "ru": "вести (дело), управлять" }
+    },
+    {
+      "id": "leverandor",
+      "word": "en leverandør",
+      "partOfSpeech": "noun",
+      "explanation": "Et firma som leverer varer til et annet.",
+      "example": "Vi har byttet leverandør fordi den forrige leverte for sent.",
+      "translation": { "ru": "поставщик" }
+    },
+    {
+      "id": "anbud",
+      "word": "et anbud",
+      "partOfSpeech": "noun",
+      "explanation": "Et tilbud om å gjøre en jobb til en bestemt pris.",
+      "example": "Firmaet vant anbudet om å bygge den nye skolen.",
+      "translation": { "ru": "тендерное предложение" }
+    },
+    {
+      "id": "bransje",
+      "word": "en bransje",
+      "partOfSpeech": "noun",
+      "explanation": "Et område i næringslivet.",
+      "example": "Hun har jobbet i reiselivsbransjen siden hun var nitten.",
+      "translation": { "ru": "отрасль" }
+    }
+  ]
+}

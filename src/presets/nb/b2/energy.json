@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "energiforbruk",
+      "word": "et energiforbruk",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye energi som blir brukt.",
+      "example": "Energiforbruket i norske hjem er høyt fordi de fleste varmer opp med strøm.",
+      "translation": { "ru": "энергопотребление" }
+    },
+    {
+      "id": "vannkraft",
+      "word": "vannkraft",
+      "partOfSpeech": "noun",
+      "explanation": "Strøm laget av vann som renner.",
+      "example": "Norge får det meste av strømmen sin fra vannkraft, som er en fornybar energikilde.",
+      "translation": { "ru": "гидроэнергия" }
+    },
+    {
+      "id": "vindkraft",
+      "word": "vindkraft",
+      "partOfSpeech": "noun",
+      "explanation": "Strøm laget av vind.",
+      "example": "Det bygges stadig mer vindkraft, men mange protesterer mot inngrep i naturen.",
+      "translation": { "ru": "ветровая энергия" }
+    },
+    {
+      "id": "vindmolle",
+      "word": "en vindmølle",
+      "partOfSpeech": "noun",
+      "explanation": "En høy maskin som lager strøm av vind.",
+      "example": "Vindmøllene på fjellet kan sees fra flere mils avstand.",
+      "translation": { "ru": "ветряк" }
+    },
+    {
+      "id": "solenergi",
+      "word": "solenergi",
+      "partOfSpeech": "noun",
+      "explanation": "Energi fra solen.",
+      "example": "Solenergi har blitt så mye billigere at mange nå monterer paneler på taket.",
+      "translation": { "ru": "солнечная энергия" }
+    },
+    {
+      "id": "solcellepanel",
+      "word": "et solcellepanel",
+      "partOfSpeech": "noun",
+      "explanation": "En plate som gjør sollys til strøm.",
+      "example": "Vi har satt opp solcellepaneler på hytta, så vi slipper å bruke aggregat.",
+      "translation": { "ru": "солнечная панель" }
+    },
+    {
+      "id": "petroleum",
+      "word": "petroleum",
+      "partOfSpeech": "noun",
+      "explanation": "Olje og gass fra under havbunnen eller bakken.",
+      "example": "Petroleum har i over femti år vært Norges viktigste eksportvare.",
+      "translation": { "ru": "нефть и газ, углеводороды" }
+    },
+    {
+      "id": "naturgass",
+      "word": "naturgass",
+      "partOfSpeech": "noun",
+      "explanation": "Gass fra under bakken eller havbunnen, som brukes til energi.",
+      "example": "Norge leverer en stor del av naturgassen som brukes i Europa.",
+      "translation": { "ru": "природный газ" }
+    },
+    {
+      "id": "oljeplattform",
+      "word": "en oljeplattform",
+      "partOfSpeech": "noun",
+      "explanation": "En stor konstruksjon i havet der man henter olje.",
+      "example": "Han jobber på en oljeplattform i Nordsjøen, to uker på og fire uker av.",
+      "translation": { "ru": "нефтяная платформа" }
+    },
+    {
+      "id": "kraftverk",
+      "word": "et kraftverk",
+      "partOfSpeech": "noun",
+      "explanation": "Et anlegg som produserer strøm.",
+      "example": "Kraftverket ved fossen har levert strøm til bygda i over hundre år.",
+      "translation": { "ru": "электростанция" }
+    },
+    {
+      "id": "stromnett",
+      "word": "et strømnett",
+      "partOfSpeech": "noun",
+      "explanation": "Ledningene som fører strøm.",
+      "example": "Strømnettet må bygges ut for å tåle at stadig flere kjører elbil.",
+      "translation": { "ru": "электросеть" }
+    },
+    {
+      "id": "strompris",
+      "word": "en strømpris",
+      "partOfSpeech": "noun",
+      "explanation": "Prisen på strøm.",
+      "example": "Strømprisene var så høye i vinter at mange slet med å betale regningene.",
+      "translation": { "ru": "цена на электричество" }
+    },
+    {
+      "id": "kilowattime",
+      "word": "en kilowattime",
+      "partOfSpeech": "noun",
+      "explanation": "Et mål på strøm; kWh.",
+      "example": "I fjor vinter kostet strømmen over fem kroner per kilowattime i perioder.",
+      "translation": { "ru": "киловатт-час" }
+    },
+    {
+      "id": "varme-opp",
+      "word": "å varme opp",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre varmere.",
+      "example": "Det koster mye å varme opp et gammelt hus som er dårlig isolert.",
+      "translation": { "ru": "отапливать, разогревать" }
+    },
+    {
+      "id": "varmepumpe",
+      "word": "en varmepumpe",
+      "partOfSpeech": "noun",
+      "explanation": "En maskin som henter varme fra luften og varmer huset.",
+      "example": "Etter at vi installerte varmepumpe, har strømregningen gått kraftig ned.",
+      "translation": { "ru": "тепловой насос" }
+    },
+    {
+      "id": "isolere",
+      "word": "å isolere",
+      "partOfSpeech": "verb",
+      "explanation": "Å hindre at varme slipper ut. Også: å holde noen for seg selv. (isolerer – isolerte – har isolert)",
+      "example": "Vi har isolert loftet, så nå forsvinner ikke varmen ut gjennom taket.",
+      "translation": { "ru": "утеплять; изолировать" }
+    },
+    {
+      "id": "ravare",
+      "word": "en råvare",
+      "partOfSpeech": "noun",
+      "explanation": "Et stoff fra naturen som brukes til å lage ting.",
+      "example": "Olje er en viktig råvare, ikke bare for drivstoff, men også for plast.",
+      "translation": { "ru": "сырьё" }
+    },
+    {
+      "id": "mineral",
+      "word": "et mineral",
+      "partOfSpeech": "noun",
+      "explanation": "Et naturlig stoff i jorden.",
+      "example": "Fjellene i Nord-Norge inneholder verdifulle mineraler som brukes i elektronikk.",
+      "translation": { "ru": "минерал" }
+    },
+    {
+      "id": "utvinne",
+      "word": "å utvinne",
+      "partOfSpeech": "verb",
+      "explanation": "Å hente ut av naturen. (utvinner – utvant – har utvunnet)",
+      "example": "Selskapet utvinner olje og gass fra felt langt ute i havet.",
+      "translation": { "ru": "добывать" }
+    },
+    {
+      "id": "energikilde",
+      "word": "en energikilde",
+      "partOfSpeech": "noun",
+      "explanation": "Der energien kommer fra.",
+      "example": "Sol og vind er rene energikilder, men de gir ikke strøm hele tiden.",
+      "translation": { "ru": "источник энергии" }
+    },
+    {
+      "id": "effektiv",
+      "word": "effektiv",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gir godt resultat uten å sløse.",
+      "example": "Den nye ovnen er mye mer effektiv og bruker halvparten så mye strøm.",
+      "translation": { "ru": "эффективный" }
+    },
+    {
+      "id": "det-gronne-skiftet",
+      "word": "det grønne skiftet",
+      "partOfSpeech": "phrase",
+      "explanation": "Overgangen fra fossil til fornybar energi.",
+      "example": "Det grønne skiftet skaper nye jobber, men noen bransjer vil forsvinne.",
+      "translation": { "ru": "зелёный переход" }
+    },
+    {
+      "id": "hydrogen",
+      "word": "hydrogen",
+      "partOfSpeech": "noun",
+      "explanation": "Et grunnstoff som kan brukes som drivstoff.",
+      "example": "Den nye fergen går på hydrogen og slipper bare ut vann.",
+      "translation": { "ru": "водород" }
+    },
+    {
+      "id": "drivstoff",
+      "word": "et drivstoff",
+      "partOfSpeech": "noun",
+      "explanation": "Det som får en motor til å gå.",
+      "example": "Prisen på drivstoff har steget så mye at mange vurderer å kjøpe elbil.",
+      "translation": { "ru": "топливо" }
+    }
+  ]
+}

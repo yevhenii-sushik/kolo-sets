@@ -1,4 +1,5 @@
-import { PRESET_LEVELS, comparePresets, presetId, type PresetFile, type PresetLevel, type PresetSet } from "./levels";
+import { PRESET_LEVELS, comparePresets, levelTranslationLanguages, presetId, type PresetFile, type PresetLevel, type PresetSet } from "./levels";
+import type { Language } from "../locales/languages";
 
 export * from "./levels";
 
@@ -39,9 +40,9 @@ export async function loadCoursePresets(course: string): Promise<PresetSet[]> {
 }
 
 // Первая тема курса, которой ещё нет у человека (по порядку уровней и тем) — без загрузки наборов.
-// Её предлагает сценарий «Первый набор» в «Первых шагах»
-export const firstMissingPreset = (course: string, added: ReadonlySet<string>) => {
-  const ref = REFS.find((r) => r.course === course && !added.has(r.id));
+// Её предлагает сценарий «Первый набор» в «Первых шагах». Уровни без перевода на lang пропускаем
+export const firstMissingPreset = (course: string, added: ReadonlySet<string>, lang: Language) => {
+  const ref = REFS.find((r) => r.course === course && !added.has(r.id) && levelTranslationLanguages(course, r.level).includes(lang));
   return ref ? { id: ref.id, level: ref.level, topic: ref.topic } : null;
 };
 

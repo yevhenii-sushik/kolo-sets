@@ -1,8 +1,8 @@
 // Литовский — свой файл сборки: грузится, только когда выбран этот язык (docs/specs/09-lithuanian.md).
 // Переведён целиком, кроме совета дня (home.tips) и ежедневной игры (game) — обе скрыты флагами, как у de/es/fr/pt-BR, —
-// и старых записей «Что нового». Их, как и любую новую строку без перевода, fillFrom берёт из английского.
+// Записи «Что нового» у всех языков английские. Любую строку без перевода fillFrom берёт из английского.
 // Гид «О Kolo» грузится отдельно (pages/guide/guideContent.ts) и до своего перевода показывается по-английски
-import { partial, versionsFrom } from '../base';
+import { englishVersions, partial } from '../base';
 import common from '../lt/common.json';
 import auth from '../lt/auth.json';
 import landing from '../lt/auth/landing.json';
@@ -17,6 +17,6 @@ import explore from '../lt/other/explore.json';
 import legal from '../lt/legal.json';
 import error from '../lt/error.json';
 
-const pack = partial({ ...common, auth, landing, updates: versionsFrom(updates), home, words, profile, rewards, other, settings, explore, legal, error });
+const pack = partial({ ...common, auth, landing, updates: englishVersions(updates), home, words, profile, rewards, other, settings, explore, legal, error });
 
 export default pack;

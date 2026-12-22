@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "tom",
+      "word": "tom",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten noe inni.",
+      "example": "Flasken er tom.",
+      "translation": { "ru": "пустой" }
+    },
+    {
+      "id": "full",
+      "word": "full",
+      "partOfSpeech": "adjective",
+      "explanation": "Det er ikke plass til mer.",
+      "example": "Bussen er full.",
+      "translation": { "ru": "полный" }
+    },
+    {
+      "id": "myk",
+      "word": "myk",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke hard.",
+      "example": "Puten er myk.",
+      "translation": { "ru": "мягкий" }
+    },
+    {
+      "id": "hard",
+      "word": "hard",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke myk.",
+      "example": "Brødet er hardt.",
+      "translation": { "ru": "твёрдый, жёсткий" }
+    },
+    {
+      "id": "vat",
+      "word": "våt",
+      "partOfSpeech": "adjective",
+      "explanation": "Full av vann.",
+      "example": "Håret mitt er vått.",
+      "translation": { "ru": "мокрый" }
+    },
+    {
+      "id": "torr",
+      "word": "tørr",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke våt.",
+      "example": "Klærne er tørre.",
+      "translation": { "ru": "сухой" }
+    },
+    {
+      "id": "bred",
+      "word": "bred",
+      "partOfSpeech": "adjective",
+      "explanation": "Stor fra side til side.",
+      "example": "Veien er bred.",
+      "translation": { "ru": "широкий" }
+    },
+    {
+      "id": "smal",
+      "word": "smal",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke bred.",
+      "example": "Gaten er veldig smal.",
+      "translation": { "ru": "узкий" }
+    },
+    {
+      "id": "dyp",
+      "word": "dyp",
+      "partOfSpeech": "adjective",
+      "explanation": "Går langt ned.",
+      "example": "Vannet er dypt her.",
+      "translation": { "ru": "глубокий" }
+    },
+    {
+      "id": "farlig",
+      "word": "farlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Kan skade deg.",
+      "example": "Det er farlig å bade her.",
+      "translation": { "ru": "опасный" }
+    },
+    {
+      "id": "trygg",
+      "word": "trygg",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke farlig.",
+      "example": "Norge er et trygt land.",
+      "translation": { "ru": "безопасный" }
+    },
+    {
+      "id": "sunn",
+      "word": "sunn",
+      "partOfSpeech": "adjective",
+      "explanation": "Bra for kroppen.",
+      "example": "Fisk er sunn mat.",
+      "translation": { "ru": "полезный, здоровый" }
+    },
+    {
+      "id": "enkel",
+      "word": "enkel",
+      "partOfSpeech": "adjective",
+      "explanation": "Lett, ikke komplisert.",
+      "example": "Oppgaven er enkel.",
+      "translation": { "ru": "простой" }
+    },
+    {
+      "id": "mulig",
+      "word": "mulig",
+      "partOfSpeech": "adjective",
+      "explanation": "Kan skje.",
+      "example": "Er det mulig å få et glass vann?",
+      "translation": { "ru": "возможный" }
+    },
+    {
+      "id": "umulig",
+      "word": "umulig",
+      "partOfSpeech": "adjective",
+      "explanation": "Kan ikke skje.",
+      "example": "Det er umulig å rekke toget nå.",
+      "translation": { "ru": "невозможный" }
+    },
+    {
+      "id": "forskjellig",
+      "word": "forskjellig",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke lik.",
+      "example": "Vi er veldig forskjellige.",
+      "translation": { "ru": "разный" }
+    },
+    {
+      "id": "lik",
+      "word": "lik",
+      "partOfSpeech": "adjective",
+      "explanation": "Ser ut som, er den samme.",
+      "example": "Tvillingene er helt like.",
+      "translation": { "ru": "одинаковый, похожий" }
+    },
+    {
+      "id": "spennende",
+      "word": "spennende",
+      "partOfSpeech": "adjective",
+      "explanation": "Gjør at man vil vite mer.",
+      "example": "Boken er veldig spennende.",
+      "translation": { "ru": "захватывающий" }
+    },
+    {
+      "id": "interessant",
+      "word": "interessant",
+      "partOfSpeech": "adjective",
+      "explanation": "Noe man vil vite mer om.",
+      "example": "Det var et interessant program.",
+      "translation": { "ru": "интересный" }
+    },
+    {
+      "id": "rar",
+      "word": "rar",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke som vanlig.",
+      "example": "Maten smaker rart.",
+      "translation": { "ru": "странный" }
+    },
+    {
+      "id": "vanlig",
+      "word": "vanlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Slik det pleier å være.",
+      "example": "Det er vanlig å ta av seg skoene inne.",
+      "translation": { "ru": "обычный" }
+    },
+    {
+      "id": "populaer",
+      "word": "populær",
+      "partOfSpeech": "adjective",
+      "explanation": "Mange liker den.",
+      "example": "Kafeen er veldig populær.",
+      "translation": { "ru": "популярный" }
+    },
+    {
+      "id": "ledig",
+      "word": "ledig",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke opptatt, fri.",
+      "example": "Er denne plassen ledig?",
+      "translation": { "ru": "свободный" }
+    }
+  ]
+}

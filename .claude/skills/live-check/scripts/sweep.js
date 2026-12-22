@@ -3,7 +3,7 @@
 async page => {
   const BASE = 'http://localhost:5173';
   const PATHS = ['/welcome'];
-  const LANGS = ['en', 'ru', 'de', 'fr', 'pt-BR'];
+  const LANGS = ['en', 'ru', 'no', 'lt']; // de, es, fr, pt-BR, uk на паузе с 2026-12-22
   const WIDTHS = [360, 1280];
   const THEMES = ['light', 'dark'];
   const PAUSE = 2500; // страницам после входа нужно 5000–12000: Firestore отвечает не сразу

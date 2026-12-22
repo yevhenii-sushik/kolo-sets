@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "begrep",
+      "word": "et begrep",
+      "partOfSpeech": "noun",
+      "explanation": "En idé, eller et ord for en idé.",
+      "example": "Begrepet «frihet» kan bety svært forskjellige ting, avhengig av hvem du spør.",
+      "translation": { "ru": "понятие" }
+    },
+    {
+      "id": "fenomen",
+      "word": "et fenomen",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som skjer eller finnes, og som man kan observere.",
+      "example": "Nordlys er et naturfenomen som tiltrekker seg tusenvis av turister hver vinter.",
+      "translation": { "ru": "явление" }
+    },
+    {
+      "id": "forutsetning",
+      "word": "en forutsetning",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som må være på plass for at noe annet skal skje.",
+      "example": "God helse er en forutsetning for at man skal kunne jobbe fullt i mange år.",
+      "translation": { "ru": "предпосылка, условие" }
+    },
+    {
+      "id": "perspektiv",
+      "word": "et perspektiv",
+      "partOfSpeech": "noun",
+      "explanation": "En måte å se noe på.",
+      "example": "Hvis du prøver å se saken fra et annet perspektiv, blir det kanskje lettere å forstå ham.",
+      "translation": { "ru": "перспектива, точка зрения" }
+    },
+    {
+      "id": "dimensjon",
+      "word": "en dimensjon",
+      "partOfSpeech": "noun",
+      "explanation": "En side eller del av en sak som man bør ta med i vurderingen.",
+      "example": "Debatten om kunstig intelligens har også en etisk dimensjon som ofte blir glemt.",
+      "translation": { "ru": "измерение, аспект" }
+    },
+    {
+      "id": "aspekt",
+      "word": "et aspekt",
+      "partOfSpeech": "noun",
+      "explanation": "En bestemt side ved en sak eller et problem.",
+      "example": "Før vi tar en beslutning, må vi vurdere alle aspekter ved forslaget.",
+      "translation": { "ru": "аспект" }
+    },
+    {
+      "id": "helhet",
+      "word": "en helhet",
+      "partOfSpeech": "noun",
+      "explanation": "Alle delene sett sammen, som én sammenheng.",
+      "example": "Det er viktig å se elevens utvikling som en helhet, ikke bare karakterene.",
+      "translation": { "ru": "целое" }
+    },
+    {
+      "id": "prioritet",
+      "word": "en prioritet",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er viktigst.",
+      "example": "Regjeringen sier at psykisk helse skal være en prioritet i neste års budsjett.",
+      "translation": { "ru": "приоритет" }
+    },
+    {
+      "id": "troverdighet",
+      "word": "troverdighet",
+      "partOfSpeech": "noun",
+      "explanation": "Det at man blir trodd.",
+      "example": "Etter skandalen har partiet mistet mye av troverdigheten blant velgerne.",
+      "translation": { "ru": "доверие, достоверность" }
+    },
+    {
+      "id": "usikkerhet",
+      "word": "en usikkerhet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å ikke vite sikkert.",
+      "example": "Den store usikkerheten rundt økonomien gjør at mange venter med å kjøpe bolig.",
+      "translation": { "ru": "неопределённость" }
+    },
+    {
+      "id": "risiko",
+      "word": "en risiko",
+      "partOfSpeech": "noun",
+      "explanation": "Fare for at noe går galt.",
+      "example": "Ekspertene mener at risikoen for flom øker når det regner så mye på kort tid.",
+      "translation": { "ru": "риск" }
+    },
+    {
+      "id": "potensial",
+      "word": "et potensial",
+      "partOfSpeech": "noun",
+      "explanation": "Mulighet for å utvikle seg.",
+      "example": "Treneren mener at hun har et stort potensial, men at hun må trene mer systematisk.",
+      "translation": { "ru": "потенциал" }
+    },
+    {
+      "id": "ambisjon",
+      "word": "en ambisjon",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man har lyst til å oppnå.",
+      "example": "Han har store ambisjoner og drømmer om å starte sin egen bedrift før han fyller tretti.",
+      "translation": { "ru": "амбиция, стремление" }
+    },
+    {
+      "id": "privilegium",
+      "word": "et privilegium",
+      "partOfSpeech": "noun",
+      "explanation": "En fordel ikke alle har.",
+      "example": "Vi glemmer ofte at det er et privilegium å kunne leve i fred og frihet.",
+      "translation": { "ru": "привилегия" }
+    },
+    {
+      "id": "identitet",
+      "word": "en identitet",
+      "partOfSpeech": "noun",
+      "explanation": "Hvem man er.",
+      "example": "For mange innvandrere er morsmålet en viktig del av identiteten deres.",
+      "translation": { "ru": "идентичность" }
+    },
+    {
+      "id": "tilhorighet",
+      "word": "en tilhørighet",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av å høre til.",
+      "example": "Barn som ikke føler tilhørighet på skolen, trives dårligere og lærer mindre.",
+      "translation": { "ru": "принадлежность" }
+    },
+    {
+      "id": "motstand",
+      "word": "en motstand",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være imot noe. Også: en kraft som virker mot.",
+      "example": "Forslaget om bompenger møtte sterk motstand fra både innbyggere og næringsliv.",
+      "translation": { "ru": "сопротивление" }
+    },
+    {
+      "id": "virkelighet",
+      "word": "en virkelighet",
+      "partOfSpeech": "noun",
+      "explanation": "Det som virkelig finnes eller skjer.",
+      "example": "Det som lenge bare var en drøm, ble omsider virkelighet da de åpnet kafeen.",
+      "translation": { "ru": "реальность" }
+    },
+    {
+      "id": "illusjon",
+      "word": "en illusjon",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som virker sant, men ikke er det.",
+      "example": "Mange tror de har full kontroll over økonomien sin, men det er ofte en illusjon.",
+      "translation": { "ru": "иллюзия" }
+    },
+    {
+      "id": "prinsipp",
+      "word": "et prinsipp",
+      "partOfSpeech": "noun",
+      "explanation": "En grunnleggende regel.",
+      "example": "Likhet for loven er et grunnleggende prinsipp i et demokratisk samfunn.",
+      "translation": { "ru": "принцип" }
+    },
+    {
+      "id": "struktur",
+      "word": "en struktur",
+      "partOfSpeech": "noun",
+      "explanation": "Måten noe er bygd opp på.",
+      "example": "Teksten din har gode argumenter, men den mangler en tydelig struktur.",
+      "translation": { "ru": "структура" }
+    },
+    {
+      "id": "prosess",
+      "word": "en prosess",
+      "partOfSpeech": "noun",
+      "explanation": "En rekke steg som fører fram til noe.",
+      "example": "Søknadsprosessen tar ofte flere måneder, så det lønner seg å søke tidlig.",
+      "translation": { "ru": "процесс" }
+    },
+    {
+      "id": "innsats",
+      "word": "en innsats",
+      "partOfSpeech": "noun",
+      "explanation": "Arbeid og energi man legger i noe.",
+      "example": "Takk for den store innsatsen dere har lagt ned i prosjektet det siste året!",
+      "translation": { "ru": "вклад, усилия" }
+    },
+    {
+      "id": "omfang",
+      "word": "et omfang",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor stort noe er.",
+      "example": "Det er fortsatt for tidlig å si noe om omfanget av skadene etter stormen.",
+      "translation": { "ru": "масштаб, объём" }
+    }
+  ]
+}

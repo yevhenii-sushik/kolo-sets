@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "klasse",
+      "word": "en klasse",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe elever som har timer sammen.",
+      "example": "Det er 25 elever i klassen.",
+      "translation": { "ru": "класс" }
+    },
+    {
+      "id": "klasserom",
+      "word": "et klasserom",
+      "partOfSpeech": "noun",
+      "explanation": "Rommet der klassen har timer.",
+      "example": "Klasserommet er i andre etasje.",
+      "translation": { "ru": "классная комната" }
+    },
+    {
+      "id": "fag",
+      "word": "et fag",
+      "partOfSpeech": "noun",
+      "explanation": "Det man lærer om på skolen, for eksempel matte.",
+      "example": "Hva er favorittfaget ditt?",
+      "translation": { "ru": "предмет" }
+    },
+    {
+      "id": "matematikk",
+      "word": "matematikk",
+      "partOfSpeech": "noun",
+      "explanation": "Faget med tall og regning. Kort: matte.",
+      "example": "Matematikk er vanskelig for meg.",
+      "translation": { "ru": "математика" }
+    },
+    {
+      "id": "prove",
+      "word": "en prøve",
+      "partOfSpeech": "noun",
+      "explanation": "En liten test på skolen.",
+      "example": "Vi har prøve i engelsk på fredag.",
+      "translation": { "ru": "контрольная, тест" }
+    },
+    {
+      "id": "eksamen",
+      "word": "en eksamen",
+      "partOfSpeech": "noun",
+      "explanation": "En stor prøve.",
+      "example": "Eksamenen er i juni.",
+      "translation": { "ru": "экзамен" }
+    },
+    {
+      "id": "karakter",
+      "word": "en karakter",
+      "partOfSpeech": "noun",
+      "explanation": "Tallet man får for en prøve.",
+      "example": "Hun fikk en god karakter.",
+      "translation": { "ru": "оценка" }
+    },
+    {
+      "id": "besta",
+      "word": "å bestå",
+      "partOfSpeech": "verb",
+      "explanation": "Å klare en prøve eller eksamen. (består – besto – har bestått)",
+      "example": "Jeg besto eksamen!",
+      "translation": { "ru": "сдать (экзамен)" }
+    },
+    {
+      "id": "ove",
+      "word": "å øve",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe mange ganger for å bli flinkere. (øver – øvde – har øvd)",
+      "example": "Jeg øver på norsk hver dag.",
+      "translation": { "ru": "упражняться" }
+    },
+    {
+      "id": "forklare",
+      "word": "å forklare",
+      "partOfSpeech": "verb",
+      "explanation": "Å si hvordan noe er, slik at andre forstår. (forklarer – forklarte – har forklart)",
+      "example": "Kan du forklare det en gang til?",
+      "translation": { "ru": "объяснять" }
+    },
+    {
+      "id": "sporre",
+      "word": "å spørre",
+      "partOfSpeech": "verb",
+      "explanation": "Å si noe fordi man vil vite svaret. (spør – spurte – har spurt)",
+      "example": "Kan jeg spørre deg om noe?",
+      "translation": { "ru": "спрашивать" }
+    },
+    {
+      "id": "svare",
+      "word": "å svare",
+      "partOfSpeech": "verb",
+      "explanation": "Å si noe tilbake når noen spør. (svarer – svarte – har svart)",
+      "example": "Han svarte ikke på spørsmålet.",
+      "translation": { "ru": "отвечать" }
+    },
+    {
+      "id": "sporsmal",
+      "word": "et spørsmål",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man spør om.",
+      "example": "Har dere noen spørsmål?",
+      "translation": { "ru": "вопрос" }
+    },
+    {
+      "id": "svar",
+      "word": "et svar",
+      "partOfSpeech": "noun",
+      "explanation": "Det man sier når noen spør.",
+      "example": "Svaret er riktig.",
+      "translation": { "ru": "ответ" }
+    },
+    {
+      "id": "riktig",
+      "word": "riktig",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke feil.",
+      "example": "Det er helt riktig.",
+      "translation": { "ru": "правильный" }
+    },
+    {
+      "id": "feil",
+      "word": "feil",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke riktig. Også: en feil.",
+      "example": "Det er feil. Prøv igjen.",
+      "translation": { "ru": "неправильный; ошибка" }
+    },
+    {
+      "id": "ordbok",
+      "word": "en ordbok",
+      "partOfSpeech": "noun",
+      "explanation": "En bok som forklarer eller oversetter ord.",
+      "example": "Slå opp ordet i ordboken.",
+      "translation": { "ru": "словарь" }
+    },
+    {
+      "id": "ungdomsskole",
+      "word": "en ungdomsskole",
+      "partOfSpeech": "noun",
+      "explanation": "Skolen for barn mellom 13 og 16 år.",
+      "example": "Sønnen min går på ungdomsskolen.",
+      "translation": { "ru": "средняя школа (8–10 классы)" }
+    },
+    {
+      "id": "videregaende-skole",
+      "word": "en videregående skole",
+      "partOfSpeech": "noun",
+      "explanation": "Skolen etter ungdomsskolen, for ungdom fra 16 til 19 år.",
+      "example": "Hun går på videregående.",
+      "translation": { "ru": "старшая школа" }
+    },
+    {
+      "id": "universitet",
+      "word": "et universitet",
+      "partOfSpeech": "noun",
+      "explanation": "Der man studerer etter videregående.",
+      "example": "Han studerer ved Universitetet i Oslo.",
+      "translation": { "ru": "университет" }
+    },
+    {
+      "id": "notere",
+      "word": "å notere",
+      "partOfSpeech": "verb",
+      "explanation": "Å skrive ned noe man vil huske. (noterer – noterte – har notert)",
+      "example": "Noter det viktigste.",
+      "translation": { "ru": "записывать" }
+    },
+    {
+      "id": "emne",
+      "word": "et emne",
+      "partOfSpeech": "noun",
+      "explanation": "Det noe handler om.",
+      "example": "Dagens emne er norsk historie.",
+      "translation": { "ru": "тема" }
+    },
+    {
+      "id": "glemme",
+      "word": "å glemme",
+      "partOfSpeech": "verb",
+      "explanation": "Å ikke huske. (glemmer – glemte – har glemt)",
+      "example": "Jeg glemte boken hjemme.",
+      "translation": { "ru": "забывать" }
+    },
+    {
+      "id": "huske",
+      "word": "å huske",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha noe i hodet. (husker – husket – har husket)",
+      "example": "Husker du navnet hennes?",
+      "translation": { "ru": "помнить" }
+    }
+  ]
+}

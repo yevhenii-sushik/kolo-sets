@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "vedrorende",
+      "word": "vedrørende",
+      "partOfSpeech": "preposition",
+      "explanation": "Om, angående (formelt).",
+      "example": "Jeg skriver vedrørende søknaden min om permisjon, som jeg sendte forrige uke.",
+      "translation": { "ru": "касательно" }
+    },
+    {
+      "id": "angaende",
+      "word": "angående",
+      "partOfSpeech": "preposition",
+      "explanation": "Om.",
+      "example": "Jeg ringer angående annonsen for leiligheten som jeg så på nett.",
+      "translation": { "ru": "относительно" }
+    },
+    {
+      "id": "herved",
+      "word": "herved",
+      "partOfSpeech": "adverb",
+      "explanation": "Med dette (formelt).",
+      "example": "Du innkalles herved til møte tirsdag 12. mars klokka 10.",
+      "translation": { "ru": "настоящим" }
+    },
+    {
+      "id": "ovennevnt",
+      "word": "ovennevnt",
+      "partOfSpeech": "adjective",
+      "explanation": "Som er nevnt over.",
+      "example": "Ovennevnte person har rett til stønad fra og med neste måned.",
+      "translation": { "ru": "вышеуказанный" }
+    },
+    {
+      "id": "i-henhold-til",
+      "word": "i henhold til",
+      "partOfSpeech": "preposition",
+      "explanation": "Etter, slik det står i.",
+      "example": "I henhold til kontrakten må leien betales innen den første i hver måned.",
+      "translation": { "ru": "согласно, в соответствии с" }
+    },
+    {
+      "id": "med-vennlig-hilsen",
+      "word": "med vennlig hilsen",
+      "partOfSpeech": "phrase",
+      "explanation": "Vanlig avslutning i et brev.",
+      "example": "Takk for et godt samarbeid. Med vennlig hilsen Anna Hansen",
+      "translation": { "ru": "с уважением" }
+    },
+    {
+      "id": "henvende-seg",
+      "word": "å henvende seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å kontakte. (henvender – henvendte – har henvendt)",
+      "example": "Hvis du har spørsmål, kan du henvende deg i resepsjonen i første etasje.",
+      "translation": { "ru": "обращаться" }
+    },
+    {
+      "id": "henvendelse",
+      "word": "en henvendelse",
+      "partOfSpeech": "noun",
+      "explanation": "En kontakt med et spørsmål eller ønske.",
+      "example": "Takk for henvendelsen; vi vil svare deg innen tre virkedager.",
+      "translation": { "ru": "обращение, запрос" }
+    },
+    {
+      "id": "bekrefte",
+      "word": "å bekrefte",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at noe er riktig. (bekrefter – bekreftet – har bekreftet)",
+      "example": "Vi bekrefter herved at vi har mottatt bestillingen din.",
+      "translation": { "ru": "подтверждать" }
+    },
+    {
+      "id": "bekreftelse",
+      "word": "en bekreftelse",
+      "partOfSpeech": "noun",
+      "explanation": "Et svar som viser at noe stemmer.",
+      "example": "Du får en bekreftelse på e-post så snart betalingen er registrert.",
+      "translation": { "ru": "подтверждение" }
+    },
+    {
+      "id": "innkalle",
+      "word": "å innkalle",
+      "partOfSpeech": "verb",
+      "explanation": "Å be noen formelt om å komme. (innkaller – innkalte – har innkalt)",
+      "example": "Hun ble innkalt til møte med sjefen uten å få vite hva det gjaldt.",
+      "translation": { "ru": "вызывать, созывать" }
+    },
+    {
+      "id": "fremlegge",
+      "word": "å fremlegge",
+      "partOfSpeech": "verb",
+      "explanation": "Å vise fram, for eksempel dokumenter. (fremlegger – fremla – har fremlagt)",
+      "example": "Du må fremlegge gyldig legitimasjon når du henter pakken på postkontoret.",
+      "translation": { "ru": "предъявлять" }
+    },
+    {
+      "id": "oppgi",
+      "word": "å oppgi",
+      "partOfSpeech": "verb",
+      "explanation": "Å si eller skrive en opplysning. (oppgir – oppga – har oppgitt)",
+      "example": "Vennligst oppgi navn, adresse og fødselsnummer i skjemaet.",
+      "translation": { "ru": "указывать (данные)" }
+    },
+    {
+      "id": "opplysning",
+      "word": "en opplysning",
+      "partOfSpeech": "noun",
+      "explanation": "En informasjon.",
+      "example": "Vi trenger noen flere opplysninger fra deg før vi kan behandle søknaden.",
+      "translation": { "ru": "сведение" }
+    },
+    {
+      "id": "foreligge",
+      "word": "å foreligge",
+      "partOfSpeech": "verb",
+      "explanation": "Å finnes, være klar (formelt). (foreligger – forelå – har foreligget)",
+      "example": "Resultatet av undersøkelsen vil foreligge i løpet av neste uke.",
+      "translation": { "ru": "иметься, быть готовым" }
+    },
+    {
+      "id": "iverksette",
+      "word": "å iverksette",
+      "partOfSpeech": "verb",
+      "explanation": "Å sette i gang. (iverksetter – iverksatte – har iverksatt)",
+      "example": "De nye tiltakene iverksettes fra 1. januar og gjelder for hele landet.",
+      "translation": { "ru": "вводить в действие" }
+    },
+    {
+      "id": "gjelde",
+      "word": "å gjelde",
+      "partOfSpeech": "verb",
+      "explanation": "Å være gyldig. Også: å handle om. (gjelder – gjaldt – har gjeldt)",
+      "example": "De nye reglene gjelder for alle ansatte, også dem som jobber hjemmefra.",
+      "translation": { "ru": "действовать (о правилах); касаться" }
+    },
+    {
+      "id": "tre-i-kraft",
+      "word": "å tre i kraft",
+      "partOfSpeech": "phrase",
+      "explanation": "Å begynne å gjelde.",
+      "example": "Den nye loven trer i kraft 1. juli og erstatter den gamle fra 1999.",
+      "translation": { "ru": "вступать в силу" }
+    },
+    {
+      "id": "forplikte-seg",
+      "word": "å forplikte seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å love å gjøre noe. (forplikter – forpliktet – har forpliktet)",
+      "example": "Når du signerer avtalen, forplikter du deg til å betale i minst tolv måneder.",
+      "translation": { "ru": "обязываться" }
+    },
+    {
+      "id": "i-forbindelse-med",
+      "word": "i forbindelse med",
+      "partOfSpeech": "preposition",
+      "explanation": "Som har med noe å gjøre.",
+      "example": "I forbindelse med flyttingen trenger vi hjelp til å bære møbler.",
+      "translation": { "ru": "в связи с" }
+    },
+    {
+      "id": "med-hensyn-til",
+      "word": "med hensyn til",
+      "partOfSpeech": "preposition",
+      "explanation": "Når det gjelder.",
+      "example": "Med hensyn til lønnen er det ingen endringer i den nye avtalen.",
+      "translation": { "ru": "что касается" }
+    },
+    {
+      "id": "vennligst",
+      "word": "vennligst",
+      "partOfSpeech": "adverb",
+      "explanation": "Vær så snill (formelt).",
+      "example": "Vennligst lukk døren etter deg når du forlater rommet.",
+      "translation": { "ru": "пожалуйста (официально)" }
+    },
+    {
+      "id": "beklage",
+      "word": "å beklage",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man er lei seg for noe. (beklager – beklaget – har beklaget)",
+      "example": "Vi beklager ulempene dette kan medføre for våre kunder.",
+      "translation": { "ru": "сожалеть, приносить извинения" }
+    },
+    {
+      "id": "forbehold",
+      "word": "et forbehold",
+      "partOfSpeech": "noun",
+      "explanation": "En begrensning eller et vilkår.",
+      "example": "Prisene gjelder med forbehold om endringer og trykkfeil.",
+      "translation": { "ru": "оговорка" }
+    },
+    {
+      "id": "snarest",
+      "word": "snarest",
+      "partOfSpeech": "adverb",
+      "explanation": "Så fort som mulig.",
+      "example": "Vennligst svar snarest, slik at vi kan bekrefte reservasjonen.",
+      "translation": { "ru": "как можно скорее" }
+    }
+  ]
+}

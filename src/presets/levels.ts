@@ -1,9 +1,9 @@
-import { LANGUAGES, type Language } from "../locales/languages";
+import { LANGUAGES, PAUSED_LANGUAGES, type Language } from "../locales/languages";
 
 // Готовые наборы Kolo: уровни, темы и языки перевода. Чистый модуль — им пользуются и страница,
 // и тест содержимого. Спецификация — docs/specs/05-ready-sets.md
 
-export const PRESET_LEVELS = ["A1", "A2"] as const;
+export const PRESET_LEVELS = ["A1", "A2", "B1", "B2"] as const;
 export type PresetLevel = (typeof PRESET_LEVELS)[number];
 
 // Темы уровня. Порядок — порядок в списке, в папке уровня и в том, как Perigee вводит новые слова.
@@ -27,7 +27,109 @@ export const PRESET_TOPICS: Record<PresetLevel, readonly string[]> = {
     "adjectives",
     "small-words",
   ],
-  A2: [],
+  A2: [
+    "daily-routine",
+    "dates-numbers",
+    "appearance",
+    "housework",
+    "furniture",
+    "cooking",
+    "restaurant",
+    "travel",
+    "roads",
+    "directions",
+    "doctor",
+    "sport",
+    "nature",
+    "jobs",
+    "school",
+    "communication",
+    "feelings",
+    "celebrations",
+    "services",
+    "in-the-shop",
+    "friends",
+    "frequency",
+    "verbs-a2",
+    "adjectives-a2",
+    "linking-words",
+  ],
+  B1: [
+    "career",
+    "job-search",
+    "workplace",
+    "education",
+    "media",
+    "technology",
+    "environment",
+    "outdoors",
+    "society",
+    "life-in-norway",
+    "money",
+    "housing",
+    "lifestyle",
+    "nutrition",
+    "emergencies",
+    "relationships",
+    "family-life",
+    "opinions",
+    "travel-trouble",
+    "culture",
+    "books-films",
+    "city-life",
+    "paperwork",
+    "science",
+    "personality",
+    "hobbies",
+    "complaints",
+    "abstract",
+    "connectors",
+    "expressions",
+    "verbs-b1",
+    "adjectives-b1",
+  ],
+  B2: [
+    "politics",
+    "economy",
+    "law",
+    "crime",
+    "healthcare",
+    "psychology",
+    "migration",
+    "working-life",
+    "business",
+    "consumption",
+    "housing-market",
+    "climate",
+    "energy",
+    "landscape",
+    "research",
+    "digital",
+    "education-system",
+    "media-debate",
+    "history",
+    "beliefs",
+    "arts",
+    "urban",
+    "welfare",
+    "equality",
+    "international",
+    "argumentation",
+    "emotions-b2",
+    "behaviour",
+    "language",
+    "trends",
+    "formal",
+    "particle-verbs",
+    "prepositions",
+    "idioms",
+    "connectors-b2",
+    "abstract-b2",
+    "verbs-b2",
+    "verbs-b2-more",
+    "adjectives-b2",
+    "adverbs-b2",
+  ],
 };
 
 export interface PresetCard {
@@ -36,7 +138,9 @@ export interface PresetCard {
   partOfSpeech: string; // ключ из words.pos
   explanation: string; // на изучаемом языке, может быть пустым
   example: string;
-  translation: Partial<Record<Language, string>>;
+  // Ключ — код языка интерфейса. Переводы на языки на паузе (PAUSED_LANGUAGES) в старых наборах остаются,
+  // но не показываются
+  translation: Partial<Record<Language | (typeof PAUSED_LANGUAGES)[number], string>>;
 }
 
 // Файл набора: src/presets/<курс>/<уровень>/<тема>.json — курс, уровень и тема берутся из пути
@@ -64,7 +168,7 @@ export const comparePresets = (a: { level: PresetLevel; topic: string }, b: { le
   PRESET_LEVELS.indexOf(a.level) - PRESET_LEVELS.indexOf(b.level) || topicRank(a.level, a.topic) - topicRank(b.level, b.topic);
 
 // Язык интерфейса и курс одного языка: у норвежского интерфейс 'no', курс 'nb'; у португальского — 'pt-BR' и 'pt'
-const UI_COURSE: Partial<Record<Language, string>> = { no: "nb", "pt-BR": "pt" };
+const UI_COURSE: Record<string, string> = { no: "nb", "pt-BR": "pt" };
 
 // На какие языки переведены слова набора: все языки интерфейса, кроме языка самого курса
 export const translationLanguages = (course: string): Language[] =>
@@ -76,4 +180,17 @@ export const defaultTranslationLanguage = (course: string, ui: Language): Langua
   const langs = translationLanguages(course);
   if (langs.includes(ui)) return ui;
   return langs.includes("en") ? "en" : langs[0];
+};
+
+// Языки перевода уровня. По умолчанию — все языки перевода курса; норвежский A2–B2 — только на русский
+// (решение пользователя 2026-12-22, docs/specs/13-norwegian-b2.md). Уровень без перевода на выбранный язык
+// на вкладке «Наборы Kolo» не показывается, а «Первые шаги» его не предлагают
+const LEVEL_TRANSLATIONS: Record<string, Partial<Record<PresetLevel, readonly Language[]>>> = {
+  nb: { A2: ["ru"], B1: ["ru"], B2: ["ru"] },
+};
+
+export const levelTranslationLanguages = (course: string, level: PresetLevel): Language[] => {
+  const all = translationLanguages(course);
+  const only = LEVEL_TRANSLATIONS[course]?.[level];
+  return only ? all.filter((code) => only.includes(code)) : all;
 };

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "butikk",
@@ -149,7 +149,7 @@
       "id": "kan-jeg-fa",
       "word": "Kan jeg få …?",
       "partOfSpeech": "phrase",
-      "explanation": "Vi ber om noe, høflig.",
+      "explanation": "Vi sier det når vi vil ha noe i en butikk eller på en kafé.",
       "example": "Kan jeg få en kaffe, takk?",
       "translation": { "en": "Can I have …?", "ru": "Можно мне …?", "uk": "Можна мені …?", "de": "Kann ich … haben?", "es": "¿Me puede dar …?", "fr": "Je peux avoir … ?", "pt-BR": "Pode me dar …?", "lt": "Ar galėčiau gauti …?" }
     },

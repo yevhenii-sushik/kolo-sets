@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "livsstil",
+      "word": "en livsstil",
+      "partOfSpeech": "noun",
+      "explanation": "Måten man lever på.",
+      "example": "Etter at han ble syk, har han fått en mye sunnere livsstil.",
+      "translation": { "ru": "образ жизни" }
+    },
+    {
+      "id": "mosjonere",
+      "word": "å mosjonere",
+      "partOfSpeech": "verb",
+      "explanation": "Å trene for helsen. (mosjonerer – mosjonerte – har mosjonert)",
+      "example": "Det er viktig å mosjonere hver dag.",
+      "translation": { "ru": "заниматься физкультурой" }
+    },
+    {
+      "id": "royke",
+      "word": "å røyke",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke sigaretter. (røyker – røykte – har røykt)",
+      "example": "Hun sluttet å røyke for to år siden.",
+      "translation": { "ru": "курить" }
+    },
+    {
+      "id": "alkohol",
+      "word": "alkohol",
+      "partOfSpeech": "noun",
+      "explanation": "Det som er i øl, vin og brennevin.",
+      "example": "Han drikker ikke alkohol fordi han skal kjøre hjem.",
+      "translation": { "ru": "алкоголь" }
+    },
+    {
+      "id": "sovn",
+      "word": "søvn",
+      "partOfSpeech": "noun",
+      "explanation": "Det å sove.",
+      "example": "De fleste voksne trenger sju til åtte timers søvn hver natt.",
+      "translation": { "ru": "сон" }
+    },
+    {
+      "id": "overvektig",
+      "word": "overvektig",
+      "partOfSpeech": "adjective",
+      "explanation": "Veier mer enn det som er sunt.",
+      "example": "Mange barn er overvektige fordi de beveger seg for lite.",
+      "translation": { "ru": "с избыточным весом" }
+    },
+    {
+      "id": "ga-ned-i-vekt",
+      "word": "å gå ned i vekt",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bli lettere.",
+      "example": "Hun har gått ned fem kilo.",
+      "translation": { "ru": "худеть" }
+    },
+    {
+      "id": "legge-pa-seg",
+      "word": "å legge på seg",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bli tyngre.",
+      "example": "Jeg la på meg i julen.",
+      "translation": { "ru": "набрать вес" }
+    },
+    {
+      "id": "vekt",
+      "word": "en vekt",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor tung noe er. Også: en ting man veier seg på.",
+      "example": "Vekten min har vært stabil siden jeg begynte å trene.",
+      "translation": { "ru": "вес; весы" }
+    },
+    {
+      "id": "stress",
+      "word": "stress",
+      "partOfSpeech": "noun",
+      "explanation": "Når man føler press og har for mye å gjøre.",
+      "example": "For mye stress over lang tid kan gjøre deg syk.",
+      "translation": { "ru": "стресс" }
+    },
+    {
+      "id": "balanse",
+      "word": "en balanse",
+      "partOfSpeech": "noun",
+      "explanation": "Når ting er i likevekt.",
+      "example": "Det er viktig med balanse mellom jobb og fritid.",
+      "translation": { "ru": "баланс" }
+    },
+    {
+      "id": "kutte-ut",
+      "word": "å kutte ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å slutte helt med noe.",
+      "example": "Jeg har kuttet ut sukker, og nå sover jeg bedre.",
+      "translation": { "ru": "исключить, бросить" }
+    },
+    {
+      "id": "sykdom",
+      "word": "en sykdom",
+      "partOfSpeech": "noun",
+      "explanation": "Når man er syk.",
+      "example": "Diabetes er en vanlig sykdom som mange lever godt med.",
+      "translation": { "ru": "болезнь" }
+    },
+    {
+      "id": "forebygge",
+      "word": "å forebygge",
+      "partOfSpeech": "verb",
+      "explanation": "Å hindre at noe skjer. (forebygger – forebygde – har forebygd)",
+      "example": "Regelmessig trening kan forebygge mange sykdommer.",
+      "translation": { "ru": "предотвращать" }
+    },
+    {
+      "id": "psykisk",
+      "word": "psykisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med tankene og følelsene å gjøre.",
+      "example": "Psykisk helse er like viktig som fysisk helse.",
+      "translation": { "ru": "психический" }
+    },
+    {
+      "id": "fysisk",
+      "word": "fysisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med kroppen å gjøre.",
+      "example": "Han er i god fysisk form.",
+      "translation": { "ru": "физический" }
+    },
+    {
+      "id": "uvane",
+      "word": "en uvane",
+      "partOfSpeech": "noun",
+      "explanation": "En dårlig vane.",
+      "example": "Å spise sent er en uvane.",
+      "translation": { "ru": "вредная привычка" }
+    },
+    {
+      "id": "puste",
+      "word": "å puste",
+      "partOfSpeech": "verb",
+      "explanation": "Å trekke luft inn og ut. (puster – pustet – har pustet)",
+      "example": "Pust dypt inn og ut når du føler deg nervøs.",
+      "translation": { "ru": "дышать" }
+    },
+    {
+      "id": "avhengig",
+      "word": "avhengig",
+      "partOfSpeech": "adjective",
+      "explanation": "Kan ikke klare seg uten noe.",
+      "example": "Han er så avhengig av kaffe at han får hodepine uten.",
+      "translation": { "ru": "зависимый" }
+    },
+    {
+      "id": "helsestasjon",
+      "word": "en helsestasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der barn og unge får sjekket helsen.",
+      "example": "Vi var på helsestasjonen med babyen.",
+      "translation": { "ru": "детская поликлиника" }
+    },
+    {
+      "id": "sjekke",
+      "word": "å sjekke",
+      "partOfSpeech": "verb",
+      "explanation": "Å se om noe er i orden. (sjekker – sjekket – har sjekket)",
+      "example": "Jeg må sjekke e-posten før jeg går hjem fra jobben.",
+      "translation": { "ru": "проверять" }
+    },
+    {
+      "id": "blodtrykk",
+      "word": "et blodtrykk",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor hardt blodet presser i årene.",
+      "example": "Legen målte blodtrykket mitt og sa at alt var normalt.",
+      "translation": { "ru": "давление (кровяное)" }
+    }
+  ]
+}

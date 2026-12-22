@@ -72,8 +72,12 @@ export function SetGuide({
   // Предлагаемая тема — первая по порядку, которой у человека ещё нет. Грузится только она
   const offer = useMemo(() => {
     if (!course || !hasPresets(course)) return null;
-    return firstMissingPreset(course, new Set(collections.flatMap((c) => (c.preset ? [c.preset.id] : []))));
-  }, [course, collections]);
+    return firstMissingPreset(
+      course,
+      new Set(collections.flatMap((c) => (c.preset ? [c.preset.id] : []))),
+      defaultTranslationLanguage(course, language),
+    );
+  }, [course, collections, language]);
   const [preset, setPreset] = useState<PresetSet | null>(null);
   const [presetFailed, setPresetFailed] = useState(false);
 

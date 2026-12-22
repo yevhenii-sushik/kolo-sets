@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "kriminalitet",
+      "word": "kriminalitet",
+      "partOfSpeech": "noun",
+      "explanation": "Handlinger som er mot loven.",
+      "example": "Ifølge politiet har kriminaliteten i byen gått ned de siste fem årene.",
+      "translation": { "ru": "преступность" }
+    },
+    {
+      "id": "forbrytelse",
+      "word": "en forbrytelse",
+      "partOfSpeech": "noun",
+      "explanation": "En alvorlig handling mot loven.",
+      "example": "Drap er en av de mest alvorlige forbrytelsene man kan begå.",
+      "translation": { "ru": "преступление" }
+    },
+    {
+      "id": "forbryter",
+      "word": "en forbryter",
+      "partOfSpeech": "noun",
+      "explanation": "En som har begått en forbrytelse.",
+      "example": "Forbryteren ble arrestert bare få timer etter at ranet skjedde.",
+      "translation": { "ru": "преступник" }
+    },
+    {
+      "id": "bega",
+      "word": "å begå",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe galt eller ulovlig. (begår – begikk – har begått)",
+      "example": "Mannen innrømmet at han hadde begått flere innbrudd i området.",
+      "translation": { "ru": "совершать (преступление)" }
+    },
+    {
+      "id": "drap",
+      "word": "et drap",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen tar livet av et annet menneske.",
+      "example": "Politiet etterforsker et drap som skjedde i en leilighet natt til søndag.",
+      "translation": { "ru": "убийство" }
+    },
+    {
+      "id": "vold",
+      "word": "vold",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen bruker makt og skader andre.",
+      "example": "Vold i nære relasjoner er et stort problem som ofte holdes skjult.",
+      "translation": { "ru": "насилие" }
+    },
+    {
+      "id": "ran",
+      "word": "et ran",
+      "partOfSpeech": "noun",
+      "explanation": "Tyveri med vold eller trusler.",
+      "example": "Det ble begått et ran i banken i går, men ingen ble skadet.",
+      "translation": { "ru": "ограбление" }
+    },
+    {
+      "id": "svindel",
+      "word": "svindel",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen lurer andre for å tjene penger.",
+      "example": "Pass deg for svindel på nett, særlig når noen ber om bankopplysningene dine.",
+      "translation": { "ru": "мошенничество" }
+    },
+    {
+      "id": "lure",
+      "word": "å lure",
+      "partOfSpeech": "verb",
+      "explanation": "Å få noen til å tro noe som ikke er sant. Å lure på: å tenke over. (lurer – lurte – har lurt)",
+      "example": "Svindleren lurte henne for 10 000 kroner ved å late som han var fra banken.",
+      "translation": { "ru": "обманывать; (lure på) задаваться вопросом" }
+    },
+    {
+      "id": "arrestere",
+      "word": "å arrestere",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta noen med til politiet. (arresterer – arresterte – har arrestert)",
+      "example": "Politiet arresterte to menn som var mistenkt for å ha solgt narkotika.",
+      "translation": { "ru": "арестовывать" }
+    },
+    {
+      "id": "etterforske",
+      "word": "å etterforske",
+      "partOfSpeech": "verb",
+      "explanation": "Å undersøke en forbrytelse. (etterforsker – etterforsket – har etterforsket)",
+      "example": "Saken etterforskes nå av politiet, som ber om tips fra publikum.",
+      "translation": { "ru": "расследовать" }
+    },
+    {
+      "id": "mistenkt",
+      "word": "en mistenkt",
+      "partOfSpeech": "noun",
+      "explanation": "En som politiet tror har gjort noe ulovlig.",
+      "example": "Den mistenkte ble avhørt i flere timer, men nektet straffskyld.",
+      "translation": { "ru": "подозреваемый" }
+    },
+    {
+      "id": "avhore",
+      "word": "å avhøre",
+      "partOfSpeech": "verb",
+      "explanation": "Å stille spørsmål til en mistenkt eller et vitne. (avhører – avhørte – har avhørt)",
+      "example": "Politiet avhørte vitnene for å finne ut hva som egentlig hadde skjedd.",
+      "translation": { "ru": "допрашивать" }
+    },
+    {
+      "id": "offer",
+      "word": "et offer",
+      "partOfSpeech": "noun",
+      "explanation": "En som er rammet av en forbrytelse eller ulykke.",
+      "example": "Offeret ble sendt til sykehus med alvorlige skader etter angrepet.",
+      "translation": { "ru": "жертва" }
+    },
+    {
+      "id": "trussel",
+      "word": "en trussel",
+      "partOfSpeech": "noun",
+      "explanation": "En advarsel om at noen vil skade deg.",
+      "example": "Politikeren fikk så mange trusler på nett at hun måtte få politibeskyttelse.",
+      "translation": { "ru": "угроза" }
+    },
+    {
+      "id": "narkotika",
+      "word": "narkotika",
+      "partOfSpeech": "noun",
+      "explanation": "Ulovlige stoffer som påvirker hjernen.",
+      "example": "Han ble dømt til to års fengsel for salg av narkotika.",
+      "translation": { "ru": "наркотики" }
+    },
+    {
+      "id": "overvakingskamera",
+      "word": "et overvåkingskamera",
+      "partOfSpeech": "noun",
+      "explanation": "Et kamera som filmer et område.",
+      "example": "Et overvåkingskamera filmet tyven mens han tok med seg sykkelen.",
+      "translation": { "ru": "камера видеонаблюдения" }
+    },
+    {
+      "id": "sikkerhet",
+      "word": "sikkerhet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være trygg.",
+      "example": "Etter angrepet ble sikkerheten på flyplassen skjerpet betydelig.",
+      "translation": { "ru": "безопасность" }
+    },
+    {
+      "id": "kriminell",
+      "word": "kriminell",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med forbrytelser å gjøre.",
+      "example": "Han har en kriminell fortid, men nå prøver han å starte et nytt liv.",
+      "translation": { "ru": "преступный, криминальный" }
+    },
+    {
+      "id": "gjerningsperson",
+      "word": "en gjerningsperson",
+      "partOfSpeech": "noun",
+      "explanation": "Den som har begått en kriminell handling.",
+      "example": "Politiet har fortsatt ikke funnet gjerningspersonen, men har fått flere tips.",
+      "translation": { "ru": "преступник, исполнитель" }
+    },
+    {
+      "id": "lommetyv",
+      "word": "en lommetyv",
+      "partOfSpeech": "noun",
+      "explanation": "En som stjeler fra lommer og vesker.",
+      "example": "Om sommeren er det mange lommetyver på toget og i turistområdene.",
+      "translation": { "ru": "карманник" }
+    },
+    {
+      "id": "haerverk",
+      "word": "hærverk",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen ødelegger ting med vilje.",
+      "example": "Busskuret har blitt utsatt for hærverk tre ganger bare denne måneden.",
+      "translation": { "ru": "вандализм" }
+    },
+    {
+      "id": "motiv",
+      "word": "et motiv",
+      "partOfSpeech": "noun",
+      "explanation": "Grunnen til at noen gjør noe.",
+      "example": "Politiet vet fortsatt ikke hva som var motivet bak angrepet.",
+      "translation": { "ru": "мотив" }
+    },
+    {
+      "id": "identitetstyveri",
+      "word": "et identitetstyveri",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen bruker identiteten din ulovlig.",
+      "example": "Hun ble utsatt for identitetstyveri og oppdaget at noen hadde tatt opp lån i hennes navn.",
+      "translation": { "ru": "кража личных данных" }
+    }
+  ]
+}

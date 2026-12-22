@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "bolig",
+      "word": "en bolig",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted å bo.",
+      "example": "Det er vanskelig å finne bolig i Oslo.",
+      "translation": { "ru": "жильё" }
+    },
+    {
+      "id": "enebolig",
+      "word": "en enebolig",
+      "partOfSpeech": "noun",
+      "explanation": "Et hus for én familie.",
+      "example": "De bor i en enebolig med hage.",
+      "translation": { "ru": "частный дом" }
+    },
+    {
+      "id": "rekkehus",
+      "word": "et rekkehus",
+      "partOfSpeech": "noun",
+      "explanation": "Hus som står i en rekke, vegg i vegg.",
+      "example": "Vi kjøpte et rekkehus i fjor.",
+      "translation": { "ru": "таунхаус" }
+    },
+    {
+      "id": "blokk",
+      "word": "en blokk",
+      "partOfSpeech": "noun",
+      "explanation": "Et høyt hus med mange leiligheter.",
+      "example": "Hun bor i en blokk i fjerde etasje.",
+      "translation": { "ru": "многоквартирный дом" }
+    },
+    {
+      "id": "nabolag",
+      "word": "et nabolag",
+      "partOfSpeech": "noun",
+      "explanation": "Området rundt der man bor.",
+      "example": "Vi bor i et rolig nabolag med mange barnefamilier.",
+      "translation": { "ru": "район, соседство" }
+    },
+    {
+      "id": "eier",
+      "word": "en eier",
+      "partOfSpeech": "noun",
+      "explanation": "En som eier noe.",
+      "example": "Vet du hvem som er eieren av bilen som står utenfor?",
+      "translation": { "ru": "владелец" }
+    },
+    {
+      "id": "eie",
+      "word": "å eie",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha noe som er ditt. (eier – eide – har eid)",
+      "example": "Vi eier leiligheten, men vi leier ut et av rommene.",
+      "translation": { "ru": "владеть" }
+    },
+    {
+      "id": "leietaker",
+      "word": "en leietaker",
+      "partOfSpeech": "noun",
+      "explanation": "En som leier en bolig.",
+      "example": "Leietakeren betaler husleie den første i hver måned.",
+      "translation": { "ru": "арендатор, жилец" }
+    },
+    {
+      "id": "leiekontrakt",
+      "word": "en leiekontrakt",
+      "partOfSpeech": "noun",
+      "explanation": "En avtale om å leie en bolig.",
+      "example": "Leiekontrakten gjelder i tre år, og etter det kan vi forlenge den.",
+      "translation": { "ru": "договор аренды" }
+    },
+    {
+      "id": "visning",
+      "word": "en visning",
+      "partOfSpeech": "noun",
+      "explanation": "Når man ser på en bolig som skal selges eller leies ut.",
+      "example": "Det var mange folk på visningen.",
+      "translation": { "ru": "просмотр (жилья)" }
+    },
+    {
+      "id": "moblert",
+      "word": "møblert",
+      "partOfSpeech": "adjective",
+      "explanation": "Med møbler.",
+      "example": "Leiligheten leies ut møblert, så du trenger ikke å kjøpe noe.",
+      "translation": { "ru": "меблированный" }
+    },
+    {
+      "id": "vaskeri",
+      "word": "et vaskeri",
+      "partOfSpeech": "noun",
+      "explanation": "Et felles rom til å vaske klær.",
+      "example": "Vaskeriet er i kjelleren, og alle beboerne kan bruke det.",
+      "translation": { "ru": "прачечная" }
+    },
+    {
+      "id": "kjeller",
+      "word": "en kjeller",
+      "partOfSpeech": "noun",
+      "explanation": "Etasjen under bakken.",
+      "example": "Vi har en bod i kjelleren.",
+      "translation": { "ru": "подвал" }
+    },
+    {
+      "id": "loft",
+      "word": "et loft",
+      "partOfSpeech": "noun",
+      "explanation": "Rommet under taket.",
+      "example": "Julepynten står på loftet sammen med gamle leker.",
+      "translation": { "ru": "чердак" }
+    },
+    {
+      "id": "oppgang",
+      "word": "en oppgang",
+      "partOfSpeech": "noun",
+      "explanation": "Trappen og inngangen i en blokk.",
+      "example": "Jeg bor i oppgang B, tredje etasje til venstre.",
+      "translation": { "ru": "подъезд" }
+    },
+    {
+      "id": "brake",
+      "word": "å bråke",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage mye lyd. (bråker – bråket – har bråket)",
+      "example": "Naboene bråker hver helg, så det er vanskelig å sove.",
+      "translation": { "ru": "шуметь" }
+    },
+    {
+      "id": "stoy",
+      "word": "støy",
+      "partOfSpeech": "noun",
+      "explanation": "Høy, plagsom lyd.",
+      "example": "Det er mye støy fra veien.",
+      "translation": { "ru": "шум" }
+    },
+    {
+      "id": "husorden",
+      "word": "en husorden",
+      "partOfSpeech": "noun",
+      "explanation": "Regler for hvordan man skal oppføre seg i et bygg.",
+      "example": "Etter husordenen skal det være ro etter klokka elleve.",
+      "translation": { "ru": "правила проживания" }
+    },
+    {
+      "id": "klage",
+      "word": "å klage",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man ikke er fornøyd. (klager – klaget – har klaget)",
+      "example": "Vi klaget på støyen til styret i borettslaget.",
+      "translation": { "ru": "жаловаться" }
+    },
+    {
+      "id": "vaktmester",
+      "word": "en vaktmester",
+      "partOfSpeech": "noun",
+      "explanation": "En som passer på og reparerer i et bygg.",
+      "example": "Ring vaktmesteren hvis vasken lekker eller lyset ikke virker.",
+      "translation": { "ru": "смотритель здания" }
+    },
+    {
+      "id": "lekke",
+      "word": "å lekke",
+      "partOfSpeech": "verb",
+      "explanation": "Når vann renner ut der det ikke skal. (lekker – lekket – har lekket)",
+      "example": "Taket lekker, så vi må ringe en håndverker.",
+      "translation": { "ru": "протекать" }
+    },
+    {
+      "id": "pusse-opp",
+      "word": "å pusse opp",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre en bolig ny og fin.",
+      "example": "Vi pusser opp kjøkkenet og må spise ute i noen uker.",
+      "translation": { "ru": "делать ремонт" }
+    },
+    {
+      "id": "strombrudd",
+      "word": "et strømbrudd",
+      "partOfSpeech": "noun",
+      "explanation": "Når strømmen blir borte.",
+      "example": "Det var strømbrudd i hele byen.",
+      "translation": { "ru": "отключение электричества" }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "helsevesenet",
+      "word": "helsevesenet",
+      "partOfSpeech": "noun",
+      "explanation": "Alle sykehus, leger og helsetjenester i et land.",
+      "example": "Det norske helsevesenet er stort sett offentlig og finansiert gjennom skatt.",
+      "translation": { "ru": "здравоохранение" }
+    },
+    {
+      "id": "parorende",
+      "word": "en pårørende",
+      "partOfSpeech": "noun",
+      "explanation": "Et nært familiemedlem til en som er syk.",
+      "example": "Sykehuset informerte de pårørende om at operasjonen hadde gått bra.",
+      "translation": { "ru": "близкий родственник (больного)" }
+    },
+    {
+      "id": "behandling",
+      "word": "en behandling",
+      "partOfSpeech": "noun",
+      "explanation": "Det legen gjør for å gjøre deg frisk.",
+      "example": "Behandlingen tok seks uker, men nå er hun helt frisk.",
+      "translation": { "ru": "лечение" }
+    },
+    {
+      "id": "innleggelse",
+      "word": "en innleggelse",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen blir lagt inn på sykehus.",
+      "example": "Etter innleggelsen måtte hun ligge på sykehuset i nesten to uker.",
+      "translation": { "ru": "госпитализация" }
+    },
+    {
+      "id": "henvisning",
+      "word": "en henvisning",
+      "partOfSpeech": "noun",
+      "explanation": "Et brev fra fastlegen som sender deg videre til en spesialist.",
+      "example": "Du trenger en henvisning fra fastlegen for å få time hos en spesialist.",
+      "translation": { "ru": "направление" }
+    },
+    {
+      "id": "spesialist",
+      "word": "en spesialist",
+      "partOfSpeech": "noun",
+      "explanation": "En lege som kan mye om ett område.",
+      "example": "Fastlegen henviste henne til en spesialist fordi smertene ikke ga seg.",
+      "translation": { "ru": "специалист" }
+    },
+    {
+      "id": "ventetid",
+      "word": "en ventetid",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor lenge man må vente.",
+      "example": "Ventetiden på operasjon er så lang at noen velger å betale for privat behandling.",
+      "translation": { "ru": "время ожидания" }
+    },
+    {
+      "id": "operasjon",
+      "word": "en operasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Når en lege åpner kroppen for å reparere noe.",
+      "example": "Operasjonen gikk bra, og han kan sannsynligvis reise hjem om noen dager.",
+      "translation": { "ru": "операция" }
+    },
+    {
+      "id": "operere",
+      "word": "å operere",
+      "partOfSpeech": "verb",
+      "explanation": "Å utføre en operasjon. (opererer – opererte – har operert)",
+      "example": "Han ble operert i kneet etter en skade han fikk på fotballtreningen.",
+      "translation": { "ru": "оперировать" }
+    },
+    {
+      "id": "diagnose",
+      "word": "en diagnose",
+      "partOfSpeech": "noun",
+      "explanation": "Navnet på sykdommen legen finner.",
+      "example": "Hun fikk diagnosen diabetes etter en rutinemessig blodprøve.",
+      "translation": { "ru": "диагноз" }
+    },
+    {
+      "id": "symptom",
+      "word": "et symptom",
+      "partOfSpeech": "noun",
+      "explanation": "Et tegn på sykdom.",
+      "example": "Feber og hodepine er vanlige symptomer på influensa.",
+      "translation": { "ru": "симптом" }
+    },
+    {
+      "id": "kronisk",
+      "word": "kronisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som varer lenge eller hele livet.",
+      "example": "Han har hatt kroniske ryggsmerter i mange år og kan ikke jobbe fullt.",
+      "translation": { "ru": "хронический" }
+    },
+    {
+      "id": "smerte",
+      "word": "en smerte",
+      "partOfSpeech": "noun",
+      "explanation": "Når noe gjør vondt.",
+      "example": "Smertene ble verre om natten, så hun måtte dra til legevakten.",
+      "translation": { "ru": "боль" }
+    },
+    {
+      "id": "egenandel",
+      "word": "en egenandel",
+      "partOfSpeech": "noun",
+      "explanation": "Den delen av prisen pasienten betaler selv.",
+      "example": "Egenandelen hos fastlegen er rundt 200 kroner per konsultasjon.",
+      "translation": { "ru": "доплата пациента" }
+    },
+    {
+      "id": "frikort",
+      "word": "et frikort",
+      "partOfSpeech": "noun",
+      "explanation": "Et kort som gjør at du slipper egenandel resten av året.",
+      "example": "Etter at jeg fikk frikort, slipper jeg å betale egenandel resten av året.",
+      "translation": { "ru": "карта освобождения от доплат" }
+    },
+    {
+      "id": "vaksine",
+      "word": "en vaksine",
+      "partOfSpeech": "noun",
+      "explanation": "En medisin som beskytter mot sykdom.",
+      "example": "Barna får de fleste vaksinene sine på helsestasjonen.",
+      "translation": { "ru": "вакцина" }
+    },
+    {
+      "id": "vaksinere",
+      "word": "å vaksinere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi vaksine. (vaksinerer – vaksinerte – har vaksinert)",
+      "example": "Eldre anbefales å vaksinere seg mot influensa hver høst.",
+      "translation": { "ru": "вакцинировать" }
+    },
+    {
+      "id": "smitte",
+      "word": "smitte",
+      "partOfSpeech": "noun",
+      "explanation": "Når sykdom går fra en person til en annen.",
+      "example": "Vask hendene ofte for å unngå smitte, særlig i influensasesongen.",
+      "translation": { "ru": "инфекция, заражение" }
+    },
+    {
+      "id": "smittsom",
+      "word": "smittsom",
+      "partOfSpeech": "adjective",
+      "explanation": "Som kan gå fra person til person.",
+      "example": "Sykdommen er svært smittsom, så du bør holde deg hjemme til du er frisk.",
+      "translation": { "ru": "заразный" }
+    },
+    {
+      "id": "bivirkning",
+      "word": "en bivirkning",
+      "partOfSpeech": "noun",
+      "explanation": "En uønsket virkning av en medisin.",
+      "example": "Medisinen har få bivirkninger, men noen kan oppleve kvalme.",
+      "translation": { "ru": "побочный эффект" }
+    },
+    {
+      "id": "sykehjem",
+      "word": "et sykehjem",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der eldre og syke bor og får pleie.",
+      "example": "Bestemor flyttet på sykehjem da hun ikke lenger klarte seg alene.",
+      "translation": { "ru": "дом престарелых" }
+    },
+    {
+      "id": "hjemmetjenesten",
+      "word": "hjemmetjenesten",
+      "partOfSpeech": "noun",
+      "explanation": "Hjelp og pleie som kommunen gir hjemme hos folk.",
+      "example": "Hjemmetjenesten kommer to ganger om dagen for å hjelpe ham med medisinene.",
+      "translation": { "ru": "помощь на дому" }
+    },
+    {
+      "id": "komme-seg",
+      "word": "å komme seg",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bli frisk igjen.",
+      "example": "Hun kommer seg bra etter operasjonen og kan snart begynne å jobbe igjen.",
+      "translation": { "ru": "поправиться, прийти в себя" }
+    },
+    {
+      "id": "akuttmottak",
+      "word": "et akuttmottak",
+      "partOfSpeech": "noun",
+      "explanation": "Avdelingen på sykehuset som tar imot akutt syke.",
+      "example": "Etter ulykken ble han kjørt rett til akuttmottaket.",
+      "translation": { "ru": "приёмное (экстренное) отделение" }
+    }
+  ]
+}

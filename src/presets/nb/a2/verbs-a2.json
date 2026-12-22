@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "begynne",
+      "word": "å begynne",
+      "partOfSpeech": "verb",
+      "explanation": "Å starte. (begynner – begynte – har begynt)",
+      "example": "Filmen begynner klokka ni.",
+      "translation": { "ru": "начинать" }
+    },
+    {
+      "id": "slutte",
+      "word": "å slutte",
+      "partOfSpeech": "verb",
+      "explanation": "Å stoppe med noe. (slutter – sluttet – har sluttet)",
+      "example": "Han sluttet å røyke.",
+      "translation": { "ru": "прекращать, бросать" }
+    },
+    {
+      "id": "apne",
+      "word": "å åpne",
+      "partOfSpeech": "verb",
+      "explanation": "Motsatt av å lukke. (åpner – åpnet – har åpnet)",
+      "example": "Kan du åpne vinduet?",
+      "translation": { "ru": "открывать" }
+    },
+    {
+      "id": "lukke",
+      "word": "å lukke",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre at noe ikke er åpent. (lukker – lukket – har lukket)",
+      "example": "Lukk døren, er du snill.",
+      "translation": { "ru": "закрывать" }
+    },
+    {
+      "id": "sette",
+      "word": "å sette",
+      "partOfSpeech": "verb",
+      "explanation": "Å plassere noe. (setter – satte – har satt)",
+      "example": "Sett vesken på stolen.",
+      "translation": { "ru": "ставить, сажать" }
+    },
+    {
+      "id": "legge",
+      "word": "å legge",
+      "partOfSpeech": "verb",
+      "explanation": "Å plassere noe ned. (legger – la – har lagt)",
+      "example": "Legg nøklene på bordet.",
+      "translation": { "ru": "класть" }
+    },
+    {
+      "id": "ligge",
+      "word": "å ligge",
+      "partOfSpeech": "verb",
+      "explanation": "Å være med hele kroppen ned, som i sengen. (ligger – lå – har ligget)",
+      "example": "Boken ligger på bordet.",
+      "translation": { "ru": "лежать" }
+    },
+    {
+      "id": "sta",
+      "word": "å stå",
+      "partOfSpeech": "verb",
+      "explanation": "Å være på beina, ikke sitte eller ligge. (står – sto – har stått)",
+      "example": "Flasken står i kjøleskapet.",
+      "translation": { "ru": "стоять" }
+    },
+    {
+      "id": "sitte",
+      "word": "å sitte",
+      "partOfSpeech": "verb",
+      "explanation": "Å være på en stol. (sitter – satt – har sittet)",
+      "example": "Vi sitter i stuen.",
+      "translation": { "ru": "сидеть" }
+    },
+    {
+      "id": "bruke",
+      "word": "å bruke",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe med en ting. (bruker – brukte – har brukt)",
+      "example": "Hvilken app bruker du?",
+      "translation": { "ru": "использовать" }
+    },
+    {
+      "id": "trenge",
+      "word": "å trenge",
+      "partOfSpeech": "verb",
+      "explanation": "Å måtte ha. (trenger – trengte – har trengt)",
+      "example": "Jeg trenger hjelp.",
+      "translation": { "ru": "нуждаться" }
+    },
+    {
+      "id": "tro",
+      "word": "å tro",
+      "partOfSpeech": "verb",
+      "explanation": "Å mene at noe er sant. (tror – trodde – har trodd)",
+      "example": "Jeg tror det blir regn.",
+      "translation": { "ru": "думать, верить" }
+    },
+    {
+      "id": "tenke",
+      "word": "å tenke",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke hodet. (tenker – tenkte – har tenkt)",
+      "example": "Hva tenker du på?",
+      "translation": { "ru": "думать" }
+    },
+    {
+      "id": "mene",
+      "word": "å mene",
+      "partOfSpeech": "verb",
+      "explanation": "Å tenke noe om noe og si det: Jeg mener at det er bra. (mener – mente – har ment)",
+      "example": "Hva mener du?",
+      "translation": { "ru": "считать; иметь в виду" }
+    },
+    {
+      "id": "bli",
+      "word": "å bli",
+      "partOfSpeech": "verb",
+      "explanation": "Å begynne å være noe: Han blir lærer. Også: å være igjen. (blir – ble – har blitt)",
+      "example": "Hun ble lege. Vi blir hjemme i dag.",
+      "translation": { "ru": "становиться; оставаться" }
+    },
+    {
+      "id": "baere",
+      "word": "å bære",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha noe i hendene og flytte det. (bærer – bar – har båret)",
+      "example": "Kan du bære kofferten?",
+      "translation": { "ru": "нести" }
+    },
+    {
+      "id": "folge",
+      "word": "å følge",
+      "partOfSpeech": "verb",
+      "explanation": "Å gå med eller etter noen. (følger – fulgte – har fulgt)",
+      "example": "Jeg følger deg hjem.",
+      "translation": { "ru": "следовать, провожать" }
+    },
+    {
+      "id": "miste",
+      "word": "å miste",
+      "partOfSpeech": "verb",
+      "explanation": "Å ikke ha noe lenger. (mister – mistet – har mistet)",
+      "example": "Jeg har mistet nøkkelen.",
+      "translation": { "ru": "терять" }
+    },
+    {
+      "id": "vise",
+      "word": "å vise",
+      "partOfSpeech": "verb",
+      "explanation": "Å la noen se. (viser – viste – har vist)",
+      "example": "Kan du vise meg veien?",
+      "translation": { "ru": "показывать" }
+    },
+    {
+      "id": "skje",
+      "word": "å skje",
+      "partOfSpeech": "verb",
+      "explanation": "Å hende. (skjer – skjedde – har skjedd)",
+      "example": "Hva skjedde?",
+      "translation": { "ru": "происходить, случаться" }
+    },
+    {
+      "id": "bestemme",
+      "word": "å bestemme",
+      "partOfSpeech": "verb",
+      "explanation": "Å velge hva som skal skje. (bestemmer – bestemte – har bestemt)",
+      "example": "Vi har bestemt oss for å flytte.",
+      "translation": { "ru": "решать" }
+    },
+    {
+      "id": "velge",
+      "word": "å velge",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta en av flere. (velger – valgte – har valgt)",
+      "example": "Velg en farge.",
+      "translation": { "ru": "выбирать" }
+    },
+    {
+      "id": "forsta",
+      "word": "å forstå",
+      "partOfSpeech": "verb",
+      "explanation": "Å skjønne. (forstår – forsto – har forstått)",
+      "example": "Forstår du meg?",
+      "translation": { "ru": "понимать" }
+    },
+    {
+      "id": "holde",
+      "word": "å holde",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha noe i hånden. (holder – holdt – har holdt)",
+      "example": "Hold hånden min.",
+      "translation": { "ru": "держать" }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "miljo",
+      "word": "et miljø",
+      "partOfSpeech": "noun",
+      "explanation": "Naturen og verden rundt oss. Også: stemningen et sted.",
+      "example": "Vi må ta vare på miljøet.",
+      "translation": { "ru": "окружающая среда; среда" }
+    },
+    {
+      "id": "miljovennlig",
+      "word": "miljøvennlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Bra for naturen.",
+      "example": "Å ta toget er et mer miljøvennlig valg enn å fly.",
+      "translation": { "ru": "экологичный" }
+    },
+    {
+      "id": "forurensning",
+      "word": "forurensning",
+      "partOfSpeech": "noun",
+      "explanation": "Skitt og gift i luft, vann eller jord.",
+      "example": "Forurensningen i byen er verst om vinteren.",
+      "translation": { "ru": "загрязнение" }
+    },
+    {
+      "id": "forurense",
+      "word": "å forurense",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre luft, vann eller jord skitten. (forurenser – forurenset – har forurenset)",
+      "example": "Bilene forurenser luften, særlig om vinteren.",
+      "translation": { "ru": "загрязнять" }
+    },
+    {
+      "id": "klima",
+      "word": "et klima",
+      "partOfSpeech": "noun",
+      "explanation": "Vanlig vær i et område over lang tid.",
+      "example": "Klimaet blir varmere, og vintrene har mindre snø enn før.",
+      "translation": { "ru": "климат" }
+    },
+    {
+      "id": "klimaendringer",
+      "word": "klimaendringer",
+      "partOfSpeech": "noun",
+      "explanation": "At klimaet på jorden forandrer seg.",
+      "example": "Klimaendringer er en av de største utfordringene i vår tid.",
+      "translation": { "ru": "изменения климата" }
+    },
+    {
+      "id": "utslipp",
+      "word": "et utslipp",
+      "partOfSpeech": "noun",
+      "explanation": "Gass eller skitt som slippes ut i naturen.",
+      "example": "Vi må kutte utslippene hvis vi vil stoppe global oppvarming.",
+      "translation": { "ru": "выброс" }
+    },
+    {
+      "id": "resirkulere",
+      "word": "å resirkulere",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke noe på nytt, for eksempel plast. (resirkulerer – resirkulerte – har resirkulert)",
+      "example": "Vi resirkulerer flasker og bokser og får litt penger tilbake.",
+      "translation": { "ru": "перерабатывать" }
+    },
+    {
+      "id": "pant",
+      "word": "pant",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får tilbake for flasker og bokser.",
+      "example": "Jeg leverte flaskene og fikk 30 kroner i pant.",
+      "translation": { "ru": "залог за тару" }
+    },
+    {
+      "id": "plast",
+      "word": "plast",
+      "partOfSpeech": "noun",
+      "explanation": "Et lett materiale som brukes til mye.",
+      "example": "Det er mye plast i havet.",
+      "translation": { "ru": "пластик" }
+    },
+    {
+      "id": "avfall",
+      "word": "avfall",
+      "partOfSpeech": "noun",
+      "explanation": "Søppel og ting vi kaster.",
+      "example": "Matavfall skal i den grønne posen.",
+      "translation": { "ru": "отходы" }
+    },
+    {
+      "id": "spare-energi",
+      "word": "å spare energi",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bruke mindre strøm.",
+      "example": "Slå av lyset for å spare energi.",
+      "translation": { "ru": "экономить энергию" }
+    },
+    {
+      "id": "fornybar",
+      "word": "fornybar",
+      "partOfSpeech": "adjective",
+      "explanation": "Som ikke tar slutt, som sol og vind.",
+      "example": "Norge har mye fornybar energi fra vann og vind.",
+      "translation": { "ru": "возобновляемый" }
+    },
+    {
+      "id": "naturen",
+      "word": "naturen",
+      "partOfSpeech": "noun",
+      "explanation": "Alt som ikke er laget av mennesker: skog, fjell, dyr.",
+      "example": "Vi må ta vare på naturen.",
+      "translation": { "ru": "природа" }
+    },
+    {
+      "id": "verne",
+      "word": "å verne",
+      "partOfSpeech": "verb",
+      "explanation": "Å beskytte, ofte med lov. (verner – vernet – har vernet)",
+      "example": "Området er vernet, så det er ikke lov å bygge hus her.",
+      "translation": { "ru": "охранять (законом)" }
+    },
+    {
+      "id": "beskytte",
+      "word": "å beskytte",
+      "partOfSpeech": "verb",
+      "explanation": "Å passe på at ingenting skader noe. (beskytter – beskyttet – har beskyttet)",
+      "example": "Solkrem beskytter huden mot solen om sommeren.",
+      "translation": { "ru": "защищать" }
+    },
+    {
+      "id": "art",
+      "word": "en art",
+      "partOfSpeech": "noun",
+      "explanation": "En type dyr eller plante.",
+      "example": "Mange arter er truet fordi naturen blir ødelagt.",
+      "translation": { "ru": "вид (биол.)" }
+    },
+    {
+      "id": "truet",
+      "word": "truet",
+      "partOfSpeech": "adjective",
+      "explanation": "I fare for å forsvinne.",
+      "example": "Isbjørnen er en truet art fordi isen smelter.",
+      "translation": { "ru": "находящийся под угрозой" }
+    },
+    {
+      "id": "forsvinne",
+      "word": "å forsvinne",
+      "partOfSpeech": "verb",
+      "explanation": "Å bli borte. (forsvinner – forsvant – har forsvunnet)",
+      "example": "Isen i Arktis forsvinner raskere enn forskerne trodde.",
+      "translation": { "ru": "исчезать" }
+    },
+    {
+      "id": "torke",
+      "word": "en tørke",
+      "partOfSpeech": "noun",
+      "explanation": "En lang periode uten regn.",
+      "example": "Tørken ødela avlingene, og bøndene fikk mindre korn.",
+      "translation": { "ru": "засуха" }
+    },
+    {
+      "id": "flom",
+      "word": "en flom",
+      "partOfSpeech": "noun",
+      "explanation": "Når det kommer for mye vann i elver og på land.",
+      "example": "Flommen tok med seg veien, og bygda ble isolert i to dager.",
+      "translation": { "ru": "наводнение" }
+    },
+    {
+      "id": "ressurs",
+      "word": "en ressurs",
+      "partOfSpeech": "noun",
+      "explanation": "Noe nyttig man har, for eksempel vann eller olje.",
+      "example": "Rent vann er en viktig ressurs som vi må ta vare på.",
+      "translation": { "ru": "ресурс" }
+    }
+  ]
+}

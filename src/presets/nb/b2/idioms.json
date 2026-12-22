@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "ha-hjertet-pa-rett-sted",
+      "word": "å ha hjertet på rett sted",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være en god person.",
+      "example": "Han kan virke streng og sur, men han har hjertet på rett sted.",
+      "translation": { "ru": "быть добрым человеком" }
+    },
+    {
+      "id": "sla-to-fluer-i-en-smekk",
+      "word": "å slå to fluer i en smekk",
+      "partOfSpeech": "phrase",
+      "explanation": "Å få gjort to ting på én gang.",
+      "example": "Jeg handlet på vei hjem fra treningen og slo dermed to fluer i en smekk.",
+      "translation": { "ru": "убить двух зайцев" }
+    },
+    {
+      "id": "ta-noe-med-en-klype-salt",
+      "word": "å ta noe med en klype salt",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ikke tro helt på noe.",
+      "example": "Han overdriver ofte, så du bør ta det han sier, med en klype salt.",
+      "translation": { "ru": "относиться скептически" }
+    },
+    {
+      "id": "ikke-noe-a-skrive-hjem-om",
+      "word": "ikke noe å skrive hjem om",
+      "partOfSpeech": "phrase",
+      "explanation": "Ikke spesielt bra.",
+      "example": "Hotellet var fint, men maten var ikke noe å skrive hjem om.",
+      "translation": { "ru": "ничего особенного" }
+    },
+    {
+      "id": "ga-som-hand-i-hanske",
+      "word": "å gå som hånd i hanske",
+      "partOfSpeech": "phrase",
+      "explanation": "Å passe perfekt sammen.",
+      "example": "Det nye prosjektet og hennes erfaring går som hånd i hanske.",
+      "translation": { "ru": "идеально подходить друг к другу" }
+    },
+    {
+      "id": "vaere-pa-baertur",
+      "word": "å være på bærtur",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ta helt feil.",
+      "example": "Hvis du tror at du kan lære et språk på en uke, er du på bærtur.",
+      "translation": { "ru": "сильно ошибаться" }
+    },
+    {
+      "id": "ha-en-finger-med-i-spillet",
+      "word": "å ha en finger med i spillet",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være involvert i noe.",
+      "example": "Jeg mistenker at sjefen hadde en finger med i spillet da avgjørelsen ble tatt.",
+      "translation": { "ru": "быть причастным" }
+    },
+    {
+      "id": "legge-seg-flat",
+      "word": "å legge seg flat",
+      "partOfSpeech": "phrase",
+      "explanation": "Å innrømme feil og beklage.",
+      "example": "Etter skandalen la direktøren seg flat og beklaget overfor alle kundene.",
+      "translation": { "ru": "признать вину, повиниться" }
+    },
+    {
+      "id": "snakke-rett-fra-levra",
+      "word": "å snakke rett fra levra",
+      "partOfSpeech": "phrase",
+      "explanation": "Å si ærlig hva man mener.",
+      "example": "Hun snakker alltid rett fra levra, selv når det ikke er det folk vil høre.",
+      "translation": { "ru": "говорить напрямую" }
+    },
+    {
+      "id": "ta-beina-fatt",
+      "word": "å ta beina fatt",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gå til fots.",
+      "example": "Bussen kom aldri, så vi tok beina fatt og gikk de fem kilometerne hjem.",
+      "translation": { "ru": "пойти пешком" }
+    },
+    {
+      "id": "kaste-bort-tiden",
+      "word": "å kaste bort tiden",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bruke tiden på noe unyttig.",
+      "example": "Ikke kast bort tiden på å krangle om ting du ikke kan gjøre noe med.",
+      "translation": { "ru": "терять время зря" }
+    },
+    {
+      "id": "henge-med",
+      "word": "å henge med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å følge med og forstå.",
+      "example": "Foreleseren snakket så fort at jeg ikke klarte å henge med.",
+      "translation": { "ru": "поспевать, понимать" }
+    },
+    {
+      "id": "vaere-i-sitt-ess",
+      "word": "å være i sitt ess",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være i godt humør og i sitt rette element.",
+      "example": "Hun var i sitt ess på festen og danset hele kvelden.",
+      "translation": { "ru": "быть в своей стихии" }
+    },
+    {
+      "id": "skjaere-alle-over-en-kam",
+      "word": "å skjære alle over én kam",
+      "partOfSpeech": "phrase",
+      "explanation": "Å behandle alle likt uten å se forskjeller.",
+      "example": "Selv om noen få har oppført seg dårlig, kan man ikke skjære alle over én kam.",
+      "translation": { "ru": "грести всех под одну гребёнку" }
+    },
+    {
+      "id": "ha-mange-baller-i-luften",
+      "word": "å ha mange baller i luften",
+      "partOfSpeech": "phrase",
+      "explanation": "Å holde på med mange ting samtidig.",
+      "example": "Med full jobb, to små barn og studier har jeg mange baller i luften for tiden.",
+      "translation": { "ru": "заниматься многим одновременно" }
+    },
+    {
+      "id": "midt-i-smoroyet",
+      "word": "midt i smørøyet",
+      "partOfSpeech": "phrase",
+      "explanation": "På det aller beste stedet.",
+      "example": "Hotellet ligger midt i smørøyet, bare noen minutter fra både stranden og sentrum.",
+      "translation": { "ru": "в самом лучшем месте" }
+    },
+    {
+      "id": "ga-over-bekken-etter-vann",
+      "word": "å gå over bekken etter vann",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre noe unødvendig tungvint.",
+      "example": "Å bestille det fra utlandet er å gå over bekken etter vann, når butikken rundt hjørnet har det.",
+      "translation": { "ru": "искать далеко то, что рядом" }
+    },
+    {
+      "id": "bite-i-gresset",
+      "word": "å bite i gresset",
+      "partOfSpeech": "phrase",
+      "explanation": "Å tape.",
+      "example": "Etter en jevn kamp måtte laget bite i gresset og reise hjem uten poeng.",
+      "translation": { "ru": "потерпеть поражение" }
+    },
+    {
+      "id": "fa-kalde-fotter",
+      "word": "å få kalde føtter",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bli redd og ombestemme seg.",
+      "example": "Han fikk kalde føtter rett før bryllupet, men giftet seg likevel.",
+      "translation": { "ru": "струсить в последний момент" }
+    },
+    {
+      "id": "alle-gode-ting-er-tre",
+      "word": "alle gode ting er tre",
+      "partOfSpeech": "phrase",
+      "explanation": "Tredje gang går det bra.",
+      "example": "Jeg strøk to ganger på førerprøven, men alle gode ting er tre!",
+      "translation": { "ru": "Бог любит троицу" }
+    },
+    {
+      "id": "borte-bra-men-hjemme-best",
+      "word": "borte bra, men hjemme best",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er fint å reise, men best å være hjemme.",
+      "example": "Ferien var fantastisk, men som man sier: borte bra, men hjemme best.",
+      "translation": { "ru": "в гостях хорошо, а дома лучше" }
+    },
+    {
+      "id": "det-er-ingen-sak",
+      "word": "det er ingen sak",
+      "partOfSpeech": "phrase",
+      "explanation": "Det er lett, ikke noe problem.",
+      "example": "Takk for at du hjalp meg med flyttingen! – Det er ingen sak, det var hyggelig.",
+      "translation": { "ru": "это пустяк" }
+    },
+    {
+      "id": "ha-bein-i-nesa",
+      "word": "å ha bein i nesa",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være bestemt og tøff.",
+      "example": "Hun har bein i nesa og lar seg ikke presse av noen i forhandlingene.",
+      "translation": { "ru": "иметь твёрдый характер" }
+    },
+    {
+      "id": "hard-nott",
+      "word": "en hard nøtt",
+      "partOfSpeech": "phrase",
+      "explanation": "Et vanskelig problem.",
+      "example": "Den siste oppgaven på eksamen var en hard nøtt å knekke.",
+      "translation": { "ru": "крепкий орешек" }
+    }
+  ]
+}

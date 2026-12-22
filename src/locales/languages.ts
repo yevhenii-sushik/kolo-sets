@@ -6,17 +6,20 @@ import { languageForTimeZone } from './regionLanguages';
 // вставляйте на его место по алфавиту, а не в конец.
 // app: true — переведено всё приложение (язык есть в настройках); false — пока только сайт
 // (остальные разделы берутся из английского, см. locales/index.ts).
+//
+// С 2026-12-22 включены четыре языка (решение пользователя): немецкий, испанский, французский, португальский
+// и украинский на паузе — их файлы лежат в src/locales, но не грузятся и больше не переводятся. Кто выбрал
+// такой язык, видит язык страны или английский (startLanguage). Вернуть язык — строка здесь, pack и загрузчик
+// в locales/index.ts, догнать переводы; список — PAUSED_LANGUAGES
 export const LANGUAGES = [
-  { code: 'de', label: 'Deutsch', flag: '🇩🇪', htmlLang: 'de', app: true },
   { code: 'en', label: 'English', flag: '🇬🇧', htmlLang: 'en', app: true },
-  { code: 'es', label: 'Español', flag: '🇪🇸', htmlLang: 'es', app: true },
-  { code: 'fr', label: 'Français', flag: '🇫🇷', htmlLang: 'fr', app: true },
   { code: 'lt', label: 'Lietuvių', flag: '🇱🇹', htmlLang: 'lt', app: true },
   { code: 'no', label: 'Norsk', flag: '🇳🇴', htmlLang: 'nb', app: true },
-  { code: 'pt-BR', label: 'Português', flag: '🇧🇷', htmlLang: 'pt-BR', app: true },
   { code: 'ru', label: 'Русский', flag: '🇷🇺', htmlLang: 'ru', app: true },
-  { code: 'uk', label: 'Українська', flag: '🇺🇦', htmlLang: 'uk', app: true },
 ] as const;
+
+// Языки на паузе: старые переводы в готовых наборах для них остаются (тест наборов их допускает, но не требует)
+export const PAUSED_LANGUAGES = ['de', 'es', 'fr', 'pt-BR', 'uk'] as const;
 
 export type Language = (typeof LANGUAGES)[number]['code'];
 export type LanguageInfo = (typeof LANGUAGES)[number];
@@ -30,8 +33,8 @@ export const getLanguageInfo = (code: Language): LanguageInfo =>
   LANGUAGES.find((l) => l.code === code) ?? LANGUAGES.find((l) => l.code === DEFAULT_LANGUAGE)!;
 
 // Браузерный тег → язык интерфейса: сначала точное совпадение (pt-BR),
-// потом по основному коду (pt-PT → pt-BR, nb/nn → no)
-const BROWSER_ALIASES: Record<string, Language> = { pt: 'pt-BR', nb: 'no', nn: 'no' };
+// потом по основному коду (nb/nn → no)
+const BROWSER_ALIASES: Record<string, Language> = { nb: 'no', nn: 'no' };
 
 const matchBrowserLanguage = (tags: readonly string[]): Language | undefined => {
   for (const tag of tags) {

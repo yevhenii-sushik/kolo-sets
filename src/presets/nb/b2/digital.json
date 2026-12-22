@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "personvern",
+      "word": "personvern",
+      "partOfSpeech": "noun",
+      "explanation": "Beskyttelse av personlige opplysninger.",
+      "example": "Mange er bekymret for personvernet når apper samler inn så mye informasjon.",
+      "translation": { "ru": "защита персональных данных" }
+    },
+    {
+      "id": "personopplysning",
+      "word": "en personopplysning",
+      "partOfSpeech": "noun",
+      "explanation": "Informasjon om en person.",
+      "example": "Selskapet lover at de aldri deler personopplysninger med andre uten samtykke.",
+      "translation": { "ru": "персональные данные" }
+    },
+    {
+      "id": "algoritme",
+      "word": "en algoritme",
+      "partOfSpeech": "noun",
+      "explanation": "Regler en datamaskin følger for å løse en oppgave.",
+      "example": "Det er algoritmen som bestemmer hvilke innlegg du ser i sosiale medier.",
+      "translation": { "ru": "алгоритм" }
+    },
+    {
+      "id": "datasikkerhet",
+      "word": "datasikkerhet",
+      "partOfSpeech": "noun",
+      "explanation": "Beskyttelse av data mot angrep.",
+      "example": "Banken investerer store summer i datasikkerhet for å beskytte kundene.",
+      "translation": { "ru": "информационная безопасность" }
+    },
+    {
+      "id": "dataangrep",
+      "word": "et dataangrep",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen prøver å bryte seg inn i et datasystem.",
+      "example": "Sykehuset ble utsatt for et dataangrep, og systemene var nede i flere dager.",
+      "translation": { "ru": "кибератака" }
+    },
+    {
+      "id": "hacker",
+      "word": "en hacker",
+      "partOfSpeech": "noun",
+      "explanation": "En som bryter seg inn i datasystemer.",
+      "example": "Hackerne klarte å stjele tusenvis av passord fra nettbutikken.",
+      "translation": { "ru": "хакер" }
+    },
+    {
+      "id": "kryptere",
+      "word": "å kryptere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre data uleselige for andre. (krypterer – krypterte – har kryptert)",
+      "example": "Meldingene i appen er kryptert, slik at ingen andre kan lese dem.",
+      "translation": { "ru": "шифровать" }
+    },
+    {
+      "id": "nettverk",
+      "word": "et nettverk",
+      "partOfSpeech": "noun",
+      "explanation": "Datamaskiner koblet sammen. Også: mennesker man kjenner.",
+      "example": "Gjennom studiene bygde hun opp et stort nettverk som hun fikk nytte av senere.",
+      "translation": { "ru": "сеть (связей)" }
+    },
+    {
+      "id": "skjermtid",
+      "word": "skjermtid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden man bruker foran en skjerm.",
+      "example": "Mange foreldre prøver å begrense barnas skjermtid, særlig om kvelden.",
+      "translation": { "ru": "время у экрана" }
+    },
+    {
+      "id": "innstilling",
+      "word": "en innstilling",
+      "partOfSpeech": "noun",
+      "explanation": "Et valg man gjør i en app. Også: en holdning.",
+      "example": "Du kan endre innstillingene for varsler hvis telefonen piper for ofte.",
+      "translation": { "ru": "настройка; установка" }
+    },
+    {
+      "id": "varsel",
+      "word": "et varsel",
+      "partOfSpeech": "noun",
+      "explanation": "En melding som sier fra om noe.",
+      "example": "Jeg har slått av alle varsler på mobilen for å kunne konsentrere meg bedre.",
+      "translation": { "ru": "уведомление; предупреждение" }
+    },
+    {
+      "id": "stromme",
+      "word": "å strømme",
+      "partOfSpeech": "verb",
+      "explanation": "Å se eller høre på noe direkte fra nettet. (strømmer – strømmet – har strømmet)",
+      "example": "Nå for tiden strømmer de fleste filmer og serier i stedet for å se på TV.",
+      "translation": { "ru": "смотреть онлайн, стримить" }
+    },
+    {
+      "id": "influenser",
+      "word": "en influenser",
+      "partOfSpeech": "noun",
+      "explanation": "En person som påvirker mange på sosiale medier.",
+      "example": "Influenseren har over en million følgere og tjener godt på reklame.",
+      "translation": { "ru": "инфлюенсер" }
+    },
+    {
+      "id": "folger",
+      "word": "en følger",
+      "partOfSpeech": "noun",
+      "explanation": "En som følger noen på sosiale medier.",
+      "example": "Etter at videoen gikk viralt, fikk hun tusen nye følgere på ett døgn.",
+      "translation": { "ru": "подписчик" }
+    },
+    {
+      "id": "nettmobbing",
+      "word": "nettmobbing",
+      "partOfSpeech": "noun",
+      "explanation": "Mobbing på internett.",
+      "example": "Nettmobbing er et alvorlig problem fordi det ofte foregår uten at voksne ser det.",
+      "translation": { "ru": "кибербуллинг" }
+    },
+    {
+      "id": "digitalisering",
+      "word": "digitalisering",
+      "partOfSpeech": "noun",
+      "explanation": "Overgangen til digitale løsninger.",
+      "example": "Digitaliseringen av offentlig sektor går raskt, men ikke alle henger med.",
+      "translation": { "ru": "цифровизация" }
+    },
+    {
+      "id": "database",
+      "word": "en database",
+      "partOfSpeech": "noun",
+      "explanation": "En organisert samling av data.",
+      "example": "Alle opplysningene om kundene lagres i en sikker database.",
+      "translation": { "ru": "база данных" }
+    },
+    {
+      "id": "logge-ut",
+      "word": "å logge ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å avslutte en økt i en tjeneste.",
+      "example": "Husk å logge ut når du har brukt en offentlig PC, for eksempel på biblioteket.",
+      "translation": { "ru": "выйти (из системы)" }
+    },
+    {
+      "id": "informasjonskapsel",
+      "word": "en informasjonskapsel",
+      "partOfSpeech": "noun",
+      "explanation": "En liten fil som nettsteder lagrer i nettleseren; cookie.",
+      "example": "Nesten alle nettsteder spør om du godtar informasjonskapsler før du kan fortsette.",
+      "translation": { "ru": "файл cookie" }
+    },
+    {
+      "id": "nettleser",
+      "word": "en nettleser",
+      "partOfSpeech": "noun",
+      "explanation": "Programmet man bruker for å surfe på nettet.",
+      "example": "Hvis siden ikke fungerer, kan du prøve å åpne den i en annen nettleser.",
+      "translation": { "ru": "браузер" }
+    },
+    {
+      "id": "samtykke",
+      "word": "et samtykke",
+      "partOfSpeech": "noun",
+      "explanation": "En tillatelse man gir.",
+      "example": "Appen ber om samtykke før den bruker dataene dine til reklame.",
+      "translation": { "ru": "согласие" }
+    },
+    {
+      "id": "totrinnsbekreftelse",
+      "word": "en totrinnsbekreftelse",
+      "partOfSpeech": "noun",
+      "explanation": "Innlogging i to trinn, for eksempel med en kode på SMS.",
+      "example": "Det er lurt å slå på totrinnsbekreftelse for å beskytte kontoen din mot hackere.",
+      "translation": { "ru": "двухфакторная аутентификация" }
+    },
+    {
+      "id": "phishing",
+      "word": "phishing",
+      "partOfSpeech": "noun",
+      "explanation": "Falske e-poster som prøver å stjele opplysninger.",
+      "example": "Ikke klikk på lenker i e-poster som ser ut som phishing, selv om de virker ekte.",
+      "translation": { "ru": "фишинг" }
+    },
+    {
+      "id": "blokkere",
+      "word": "å blokkere",
+      "partOfSpeech": "verb",
+      "explanation": "Å stenge noen ute eller hindre tilgang. (blokkerer – blokkerte – har blokkert)",
+      "example": "Hun blokkerte ham på alle sosiale medier etter at han sendte ubehagelige meldinger.",
+      "translation": { "ru": "блокировать" }
+    }
+  ]
+}

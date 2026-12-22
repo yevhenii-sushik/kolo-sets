@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "boligmarkedet",
+      "word": "boligmarkedet",
+      "partOfSpeech": "noun",
+      "explanation": "Kjøp og salg av boliger.",
+      "example": "Boligmarkedet i Oslo er så stramt at det er vanskelig for unge å komme inn.",
+      "translation": { "ru": "рынок жилья" }
+    },
+    {
+      "id": "boligpris",
+      "word": "en boligpris",
+      "partOfSpeech": "noun",
+      "explanation": "Prisen på en bolig.",
+      "example": "Boligprisene har steget så mye at mange unge ikke har råd til å kjøpe.",
+      "translation": { "ru": "цена на жильё" }
+    },
+    {
+      "id": "eiendomsmegler",
+      "word": "en eiendomsmegler",
+      "partOfSpeech": "noun",
+      "explanation": "En som selger boliger for andre.",
+      "example": "Eiendomsmegleren viste oss leiligheten og svarte på alle spørsmålene våre.",
+      "translation": { "ru": "риелтор" }
+    },
+    {
+      "id": "boliglan",
+      "word": "et boliglån",
+      "partOfSpeech": "noun",
+      "explanation": "Lån for å kjøpe bolig.",
+      "example": "Vi tok opp boliglån i banken og betaler nå ned på det hver måned.",
+      "translation": { "ru": "ипотека" }
+    },
+    {
+      "id": "egenkapital",
+      "word": "egenkapital",
+      "partOfSpeech": "noun",
+      "explanation": "Pengene man har selv når man kjøper bolig.",
+      "example": "For å få boliglån må du ha minst ti prosent egenkapital.",
+      "translation": { "ru": "собственные средства (первый взнос)" }
+    },
+    {
+      "id": "prisantydning",
+      "word": "en prisantydning",
+      "partOfSpeech": "noun",
+      "explanation": "Prisen selgeren foreslår før budrunden.",
+      "example": "Prisantydningen var fire millioner, men leiligheten ble solgt for mye mer.",
+      "translation": { "ru": "ориентировочная цена" }
+    },
+    {
+      "id": "budrunde",
+      "word": "en budrunde",
+      "partOfSpeech": "noun",
+      "explanation": "Når flere byr på samme bolig.",
+      "example": "Det ble en lang budrunde med seks budgivere, og vi måtte til slutt gi oss.",
+      "translation": { "ru": "торги (за жильё)" }
+    },
+    {
+      "id": "by",
+      "word": "å by",
+      "partOfSpeech": "verb",
+      "explanation": "Å tilby en pris. (byr – bød – har budt)",
+      "example": "Vi bød 100 000 kroner over prisantydning, men en annen budgiver bød enda mer.",
+      "translation": { "ru": "предлагать цену" }
+    },
+    {
+      "id": "bud",
+      "word": "et bud",
+      "partOfSpeech": "noun",
+      "explanation": "Et tilbud om å kjøpe til en bestemt pris.",
+      "example": "Budet vårt ble akseptert, og nå venter vi spent på overtakelsen.",
+      "translation": { "ru": "предложение цены" }
+    },
+    {
+      "id": "takst",
+      "word": "en takst",
+      "partOfSpeech": "noun",
+      "explanation": "En vurdering av hva en bolig er verdt.",
+      "example": "Taksten var lavere enn vi hadde regnet med, så banken ville ikke låne oss nok.",
+      "translation": { "ru": "оценочная стоимость" }
+    },
+    {
+      "id": "tilstandsrapport",
+      "word": "en tilstandsrapport",
+      "partOfSpeech": "noun",
+      "explanation": "En rapport om boligens tilstand.",
+      "example": "Les tilstandsrapporten nøye før du byr, så du vet om det er fukt eller andre skader.",
+      "translation": { "ru": "отчёт о состоянии жилья" }
+    },
+    {
+      "id": "felleskostnader",
+      "word": "felleskostnader",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man betaler hver måned til borettslaget eller sameiet.",
+      "example": "Felleskostnadene er 4000 kroner i måneden og dekker blant annet strøm i fellesarealer.",
+      "translation": { "ru": "общие расходы (в кооперативе)" }
+    },
+    {
+      "id": "selveierleilighet",
+      "word": "en selveierleilighet",
+      "partOfSpeech": "noun",
+      "explanation": "En leilighet man eier selv, ikke gjennom et borettslag.",
+      "example": "Vi kjøpte en selveierleilighet i stedet for en andel i et borettslag.",
+      "translation": { "ru": "квартира в собственности" }
+    },
+    {
+      "id": "tomt",
+      "word": "en tomt",
+      "partOfSpeech": "noun",
+      "explanation": "Et stykke jord der man kan bygge.",
+      "example": "De kjøpte en tomt ved sjøen og skal bygge et hus der neste år.",
+      "translation": { "ru": "участок земли" }
+    },
+    {
+      "id": "oppfore",
+      "word": "å oppføre",
+      "partOfSpeech": "verb",
+      "explanation": "Å bygge (formelt). (oppfører – oppførte – har oppført)",
+      "example": "Boligene skal oppføres i løpet av to år, og de første kan flytte inn i 2027.",
+      "translation": { "ru": "возводить, строить" }
+    },
+    {
+      "id": "forstegangskjoper",
+      "word": "en førstegangskjøper",
+      "partOfSpeech": "noun",
+      "explanation": "En som kjøper bolig for første gang.",
+      "example": "Det har blitt svært vanskelig for førstegangskjøpere å komme inn på boligmarkedet.",
+      "translation": { "ru": "покупатель первого жилья" }
+    },
+    {
+      "id": "nedbetalingstid",
+      "word": "en nedbetalingstid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden man bruker på å betale ned et lån.",
+      "example": "Hvis du velger lengre nedbetalingstid, blir de månedlige kostnadene lavere.",
+      "translation": { "ru": "срок погашения" }
+    },
+    {
+      "id": "betale-ned",
+      "word": "å betale ned",
+      "partOfSpeech": "phrase",
+      "explanation": "Å betale tilbake et lån litt etter litt.",
+      "example": "Vi betaler ned lånet hver måned og håper å bli gjeldfrie før vi blir pensjonister.",
+      "translation": { "ru": "погашать" }
+    },
+    {
+      "id": "eiendom",
+      "word": "en eiendom",
+      "partOfSpeech": "noun",
+      "explanation": "Hus eller jord som noen eier.",
+      "example": "Eiendommen ligger ved sjøen og har en egen brygge.",
+      "translation": { "ru": "недвижимость, собственность" }
+    },
+    {
+      "id": "boligmangel",
+      "word": "boligmangel",
+      "partOfSpeech": "noun",
+      "explanation": "Når det finnes for få boliger i forhold til hvor mange som trenger en.",
+      "example": "Det er boligmangel i de store byene, særlig for studenter og unge.",
+      "translation": { "ru": "нехватка жилья" }
+    },
+    {
+      "id": "sokkelleilighet",
+      "word": "en sokkelleilighet",
+      "partOfSpeech": "noun",
+      "explanation": "En liten leilighet i underetasjen av et hus.",
+      "example": "De leier ut sokkelleiligheten for å få hjelp til å betale boliglånet.",
+      "translation": { "ru": "квартира в цокольном этаже" }
+    },
+    {
+      "id": "renovere",
+      "word": "å renovere",
+      "partOfSpeech": "verb",
+      "explanation": "Å sette i stand og fornye. (renoverer – renoverte – har renovert)",
+      "example": "Huset må renoveres før vi kan flytte inn, for både badet og kjøkkenet er gamle.",
+      "translation": { "ru": "ремонтировать, реконструировать" }
+    },
+    {
+      "id": "sameie",
+      "word": "et sameie",
+      "partOfSpeech": "noun",
+      "explanation": "Når flere eier en bygning sammen.",
+      "example": "Leiligheten ligger i et sameie, så alle eierne må være enige om store endringer.",
+      "translation": { "ru": "совместное владение (кондоминиум)" }
+    },
+    {
+      "id": "kommunale-avgifter",
+      "word": "kommunale avgifter",
+      "partOfSpeech": "phrase",
+      "explanation": "Avgifter til kommunen for vann, avløp og søppel.",
+      "example": "De kommunale avgiftene har økt kraftig, særlig for vann og avløp.",
+      "translation": { "ru": "коммунальные сборы" }
+    }
+  ]
+}

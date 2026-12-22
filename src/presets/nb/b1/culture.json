@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "kultur",
+      "word": "en kultur",
+      "partOfSpeech": "noun",
+      "explanation": "Kunst, musikk, tradisjoner og måten folk lever på.",
+      "example": "Jeg er interessert i norsk kultur.",
+      "translation": { "ru": "культура" }
+    },
+    {
+      "id": "museum",
+      "word": "et museum",
+      "partOfSpeech": "noun",
+      "explanation": "Et hus der man viser kunst eller gamle ting. Flertall: museer.",
+      "example": "På søndag besøkte vi Munchmuseet og så «Skrik».",
+      "translation": { "ru": "музей" }
+    },
+    {
+      "id": "utstilling",
+      "word": "en utstilling",
+      "partOfSpeech": "noun",
+      "explanation": "Når kunst eller ting blir vist fram.",
+      "example": "Den nye utstillingen åpner på fredag og varer til jul.",
+      "translation": { "ru": "выставка" }
+    },
+    {
+      "id": "maleri",
+      "word": "et maleri",
+      "partOfSpeech": "noun",
+      "explanation": "Et bilde som er malt.",
+      "example": "«Skrik» er et av de mest kjente maleriene i verden.",
+      "translation": { "ru": "картина" }
+    },
+    {
+      "id": "male",
+      "word": "å male",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage bilder med farger og pensel. Også: å gi noe farge. (maler – malte – har malt)",
+      "example": "Til sommeren skal vi male huset hvitt.",
+      "translation": { "ru": "рисовать красками; красить" }
+    },
+    {
+      "id": "skulptur",
+      "word": "en skulptur",
+      "partOfSpeech": "noun",
+      "explanation": "Kunst laget av stein, metall eller tre.",
+      "example": "I Vigelandsparken kan du se over to hundre skulpturer.",
+      "translation": { "ru": "скульптура" }
+    },
+    {
+      "id": "teater",
+      "word": "et teater",
+      "partOfSpeech": "noun",
+      "explanation": "Der skuespillere spiller for et publikum.",
+      "example": "Vi skal i teateret i kveld.",
+      "translation": { "ru": "театр" }
+    },
+    {
+      "id": "forestilling",
+      "word": "en forestilling",
+      "partOfSpeech": "noun",
+      "explanation": "Et skuespill eller show man ser.",
+      "example": "Forestillingen varte i tre timer, men det føltes ikke lenge.",
+      "translation": { "ru": "спектакль, представление" }
+    },
+    {
+      "id": "skuespiller",
+      "word": "en skuespiller",
+      "partOfSpeech": "noun",
+      "explanation": "En som spiller roller i teater eller film.",
+      "example": "Hun er en kjent skuespiller som har spilt i mange norske filmer.",
+      "translation": { "ru": "актёр, актриса" }
+    },
+    {
+      "id": "publikum",
+      "word": "et publikum",
+      "partOfSpeech": "noun",
+      "explanation": "Folk som ser på eller hører på.",
+      "example": "Publikum klappet lenge etter at forestillingen var ferdig.",
+      "translation": { "ru": "публика, зрители" }
+    },
+    {
+      "id": "klappe",
+      "word": "å klappe",
+      "partOfSpeech": "verb",
+      "explanation": "Å slå hendene mot hverandre for å vise at man liker noe. (klapper – klappet – har klappet)",
+      "example": "Alle klappet og ropte da bandet kom tilbake på scenen.",
+      "translation": { "ru": "хлопать, аплодировать" }
+    },
+    {
+      "id": "scene",
+      "word": "en scene",
+      "partOfSpeech": "noun",
+      "explanation": "Der man står og spiller.",
+      "example": "Bandet kom på scenen en halv time for sent.",
+      "translation": { "ru": "сцена" }
+    },
+    {
+      "id": "opera",
+      "word": "en opera",
+      "partOfSpeech": "noun",
+      "explanation": "Et skuespill der man synger. Også: bygget.",
+      "example": "Operaen i Oslo ligger ved sjøen.",
+      "translation": { "ru": "опера" }
+    },
+    {
+      "id": "orkester",
+      "word": "et orkester",
+      "partOfSpeech": "noun",
+      "explanation": "Mange musikere som spiller sammen.",
+      "example": "Orkesteret spilte Grieg på konserten i går kveld.",
+      "translation": { "ru": "оркестр" }
+    },
+    {
+      "id": "klassisk",
+      "word": "klassisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Om musikk: som Mozart og Grieg. Også: gammel og kjent.",
+      "example": "Jeg liker klassisk musikk, særlig når jeg skal lese.",
+      "translation": { "ru": "классический" }
+    },
+    {
+      "id": "festival",
+      "word": "en festival",
+      "partOfSpeech": "noun",
+      "explanation": "Mange dager med musikk, film eller kunst.",
+      "example": "Vi drar på festival i juli.",
+      "translation": { "ru": "фестиваль" }
+    },
+    {
+      "id": "kunst",
+      "word": "kunst",
+      "partOfSpeech": "noun",
+      "explanation": "Malerier, musikk, litteratur og annet som er skapt.",
+      "example": "Hun studerer kunst og drømmer om å bli maler.",
+      "translation": { "ru": "искусство" }
+    },
+    {
+      "id": "galleri",
+      "word": "et galleri",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der man viser og selger kunst.",
+      "example": "Galleriet i sentrum viser ny norsk kunst hele året.",
+      "translation": { "ru": "галерея" }
+    },
+    {
+      "id": "band",
+      "word": "et band",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe som spiller musikk sammen.",
+      "example": "Hun synger i et band som spiller på kafeer i helgene.",
+      "translation": { "ru": "группа (музыкальная)" }
+    },
+    {
+      "id": "sanger",
+      "word": "en sanger",
+      "partOfSpeech": "noun",
+      "explanation": "En som synger.",
+      "example": "Sangeren har en vakker stemme og mange fans.",
+      "translation": { "ru": "певец, певица" }
+    },
+    {
+      "id": "stemme",
+      "word": "en stemme",
+      "partOfSpeech": "noun",
+      "explanation": "Lyden når man snakker eller synger. Også: en stemme i et valg.",
+      "example": "Hun har en lys og klar stemme som passer godt til jazz.",
+      "translation": { "ru": "голос" }
+    },
+    {
+      "id": "instrument",
+      "word": "et instrument",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man spiller musikk på.",
+      "example": "Spiller du et instrument, eller synger du bare?",
+      "translation": { "ru": "инструмент" }
+    }
+  ]
+}

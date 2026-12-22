@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "bank",
+      "word": "en bank",
+      "partOfSpeech": "noun",
+      "explanation": "Der man har pengene sine.",
+      "example": "Jeg må ringe banken.",
+      "translation": { "ru": "банк" }
+    },
+    {
+      "id": "konto",
+      "word": "en konto",
+      "partOfSpeech": "noun",
+      "explanation": "Der banken har pengene dine.",
+      "example": "Lønnen kommer inn på kontoen.",
+      "translation": { "ru": "счёт (в банке)" }
+    },
+    {
+      "id": "overfore",
+      "word": "å overføre",
+      "partOfSpeech": "verb",
+      "explanation": "Å flytte penger fra en konto til en annen. (overfører – overførte – har overført)",
+      "example": "Jeg overfører pengene i kveld.",
+      "translation": { "ru": "переводить (деньги)" }
+    },
+    {
+      "id": "spare",
+      "word": "å spare",
+      "partOfSpeech": "verb",
+      "explanation": "Å ikke bruke penger, men legge dem til side. (sparer – sparte – har spart)",
+      "example": "Vi sparer til en ny bil.",
+      "translation": { "ru": "копить, экономить" }
+    },
+    {
+      "id": "lan",
+      "word": "et lån",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får og må betale tilbake.",
+      "example": "De tok opp lån for å kjøpe hus.",
+      "translation": { "ru": "кредит, заём" }
+    },
+    {
+      "id": "lane",
+      "word": "å låne",
+      "partOfSpeech": "verb",
+      "explanation": "Å få noe en stund og gi det tilbake. (låner – lånte – har lånt)",
+      "example": "Kan jeg låne pennen din?",
+      "translation": { "ru": "брать взаймы, одалживать" }
+    },
+    {
+      "id": "post",
+      "word": "en post",
+      "partOfSpeech": "noun",
+      "explanation": "Der man sender og henter pakker og brev.",
+      "example": "Jeg henter pakken på posten.",
+      "translation": { "ru": "почта" }
+    },
+    {
+      "id": "pakke",
+      "word": "en pakke",
+      "partOfSpeech": "noun",
+      "explanation": "Noe pakket inn som man sender.",
+      "example": "Det har kommet en pakke til deg.",
+      "translation": { "ru": "посылка" }
+    },
+    {
+      "id": "frimerke",
+      "word": "et frimerke",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite merke man setter på et brev.",
+      "example": "Et frimerke til Russland, takk.",
+      "translation": { "ru": "марка" }
+    },
+    {
+      "id": "klippe",
+      "word": "å klippe",
+      "partOfSpeech": "verb",
+      "explanation": "Å skjære med saks. (klipper – klippet – har klippet)",
+      "example": "Jeg skal klippe håret.",
+      "translation": { "ru": "стричь" }
+    },
+    {
+      "id": "verksted",
+      "word": "et verksted",
+      "partOfSpeech": "noun",
+      "explanation": "Der man reparerer biler og andre ting.",
+      "example": "Bilen står på verkstedet.",
+      "translation": { "ru": "мастерская, автосервис" }
+    },
+    {
+      "id": "kunde",
+      "word": "en kunde",
+      "partOfSpeech": "noun",
+      "explanation": "En som kjøper noe.",
+      "example": "Kunden har alltid rett.",
+      "translation": { "ru": "клиент, покупатель" }
+    },
+    {
+      "id": "skjema",
+      "word": "et skjema",
+      "partOfSpeech": "noun",
+      "explanation": "Et papir eller en side man fyller ut.",
+      "example": "Fyll ut skjemaet, er du snill.",
+      "translation": { "ru": "бланк, анкета" }
+    },
+    {
+      "id": "fylle-ut",
+      "word": "å fylle ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å skrive det som trengs i et skjema.",
+      "example": "Du må fylle ut skjemaet på nettet.",
+      "translation": { "ru": "заполнять" }
+    },
+    {
+      "id": "underskrive",
+      "word": "å underskrive",
+      "partOfSpeech": "verb",
+      "explanation": "Å skrive navnet sitt under noe. (underskriver – underskrev – har underskrevet)",
+      "example": "Underskriv her, takk.",
+      "translation": { "ru": "подписывать" }
+    },
+    {
+      "id": "minibank",
+      "word": "en minibank",
+      "partOfSpeech": "noun",
+      "explanation": "En maskin der man tar ut penger.",
+      "example": "Er det en minibank i nærheten?",
+      "translation": { "ru": "банкомат" }
+    },
+    {
+      "id": "kontanter",
+      "word": "kontanter",
+      "partOfSpeech": "noun",
+      "explanation": "Penger i sedler og mynter.",
+      "example": "Kan jeg betale med kontanter?",
+      "translation": { "ru": "наличные" }
+    },
+    {
+      "id": "mynt",
+      "word": "en mynt",
+      "partOfSpeech": "noun",
+      "explanation": "Penger av metall.",
+      "example": "Jeg har bare mynter.",
+      "translation": { "ru": "монета" }
+    },
+    {
+      "id": "apningstid",
+      "word": "en åpningstid",
+      "partOfSpeech": "noun",
+      "explanation": "Når et sted er åpent.",
+      "example": "Hva er åpningstidene i helgen?",
+      "translation": { "ru": "часы работы" }
+    },
+    {
+      "id": "renseri",
+      "word": "et renseri",
+      "partOfSpeech": "noun",
+      "explanation": "Der man får rengjort klær som ikke tåler vask.",
+      "example": "Dressen er på renseriet.",
+      "translation": { "ru": "химчистка" }
+    },
+    {
+      "id": "levere",
+      "word": "å levere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi fra seg noe et sted. (leverer – leverte – har levert)",
+      "example": "Jeg leverer bilen på verkstedet.",
+      "translation": { "ru": "сдавать, доставлять" }
+    },
+    {
+      "id": "kolapp",
+      "word": "en kølapp",
+      "partOfSpeech": "noun",
+      "explanation": "En lapp med nummer når man venter på tur.",
+      "example": "Trekk en kølapp ved døren.",
+      "translation": { "ru": "талон (электронной очереди)" }
+    }
+  ]
+}

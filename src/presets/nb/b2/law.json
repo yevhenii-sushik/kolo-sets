@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "domstol",
+      "word": "en domstol",
+      "partOfSpeech": "noun",
+      "explanation": "En institusjon som avgjør saker etter loven.",
+      "example": "Saken skal opp for domstolen neste måned, og begge parter forbereder seg.",
+      "translation": { "ru": "суд" }
+    },
+    {
+      "id": "rettssak",
+      "word": "en rettssak",
+      "partOfSpeech": "noun",
+      "explanation": "En sak som behandles i retten.",
+      "example": "Rettssaken varte i tre uker og fikk stor oppmerksomhet i mediene.",
+      "translation": { "ru": "судебный процесс" }
+    },
+    {
+      "id": "dommer",
+      "word": "en dommer",
+      "partOfSpeech": "noun",
+      "explanation": "Den som leder en rettssak og avgjør den.",
+      "example": "Dommeren leste opp dommen mens den tiltalte satt helt stille.",
+      "translation": { "ru": "судья" }
+    },
+    {
+      "id": "dom",
+      "word": "en dom",
+      "partOfSpeech": "noun",
+      "explanation": "Avgjørelsen i en rettssak.",
+      "example": "Han fikk en dom på to års fengsel for grov svindel.",
+      "translation": { "ru": "приговор, решение суда" }
+    },
+    {
+      "id": "domme",
+      "word": "å dømme",
+      "partOfSpeech": "verb",
+      "explanation": "Å avgjøre at noen er skyldig og gi straff. (dømmer – dømte – har dømt)",
+      "example": "Hun ble dømt til fengsel for å ha stjålet penger fra arbeidsgiveren.",
+      "translation": { "ru": "осуждать, приговаривать" }
+    },
+    {
+      "id": "skyldig",
+      "word": "skyldig",
+      "partOfSpeech": "adjective",
+      "explanation": "Har gjort noe ulovlig.",
+      "example": "Retten fant ham skyldig i alle punkter i tiltalen.",
+      "translation": { "ru": "виновный" }
+    },
+    {
+      "id": "uskyldig",
+      "word": "uskyldig",
+      "partOfSpeech": "adjective",
+      "explanation": "Har ikke gjort noe galt.",
+      "example": "Hun hevder at hun er uskyldig og vil anke dommen.",
+      "translation": { "ru": "невиновный" }
+    },
+    {
+      "id": "tiltalt",
+      "word": "en tiltalt",
+      "partOfSpeech": "noun",
+      "explanation": "Den som er anklaget i en rettssak.",
+      "example": "Den tiltalte nektet straffskyld og sa at han hadde vært hjemme den kvelden.",
+      "translation": { "ru": "подсудимый" }
+    },
+    {
+      "id": "anklage",
+      "word": "å anklage",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at noen har gjort noe galt. (anklager – anklaget – har anklaget)",
+      "example": "Han ble anklaget for svindel, men ble senere frifunnet.",
+      "translation": { "ru": "обвинять" }
+    },
+    {
+      "id": "aktor",
+      "word": "en aktor",
+      "partOfSpeech": "noun",
+      "explanation": "Den som fører saken mot den tiltalte på vegne av staten.",
+      "example": "Aktor ba om fire års fengsel, mens forsvareren mente han burde frifinnes.",
+      "translation": { "ru": "обвинитель, прокурор" }
+    },
+    {
+      "id": "forsvarer",
+      "word": "en forsvarer",
+      "partOfSpeech": "noun",
+      "explanation": "Advokaten til den tiltalte.",
+      "example": "Forsvareren mente at dommen var for streng, og anbefalte å anke.",
+      "translation": { "ru": "защитник" }
+    },
+    {
+      "id": "anke",
+      "word": "å anke",
+      "partOfSpeech": "verb",
+      "explanation": "Å be en høyere domstol vurdere saken på nytt. (anker – anket – har anket)",
+      "example": "Han anket dommen til lagmannsretten fordi han mente han var uskyldig.",
+      "translation": { "ru": "обжаловать" }
+    },
+    {
+      "id": "lovlig",
+      "word": "lovlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Tillatt etter loven.",
+      "example": "Er det lovlig å fiske her, eller trenger man fiskekort?",
+      "translation": { "ru": "законный" }
+    },
+    {
+      "id": "ulovlig",
+      "word": "ulovlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Mot loven.",
+      "example": "Det er ulovlig å kjøre bil i ruspåvirket tilstand, og straffene er strenge.",
+      "translation": { "ru": "незаконный" }
+    },
+    {
+      "id": "straff",
+      "word": "en straff",
+      "partOfSpeech": "noun",
+      "explanation": "Det man får når man har brutt loven.",
+      "example": "Straffen var en bot på 5000 kroner og tap av førerkortet i tre måneder.",
+      "translation": { "ru": "наказание" }
+    },
+    {
+      "id": "bot",
+      "word": "en bot",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man må betale som straff.",
+      "example": "Han fikk en bot på flere tusen kroner for å ha kjørt for fort.",
+      "translation": { "ru": "штраф" }
+    },
+    {
+      "id": "fengsel",
+      "word": "et fengsel",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der dømte personer må sitte.",
+      "example": "Han satt to år i fengsel og fikk hjelp til å finne jobb etter løslatelsen.",
+      "translation": { "ru": "тюрьма" }
+    },
+    {
+      "id": "bryte-loven",
+      "word": "å bryte loven",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre noe ulovlig.",
+      "example": "Hun brøt loven uten å vite det, men det fritar henne ikke fra straff.",
+      "translation": { "ru": "нарушить закон" }
+    },
+    {
+      "id": "klausul",
+      "word": "en klausul",
+      "partOfSpeech": "noun",
+      "explanation": "Et bestemt punkt eller vilkår i en avtale eller lov.",
+      "example": "Kontrakten inneholder en klausul om at du ikke kan jobbe for en konkurrent i ett år.",
+      "translation": { "ru": "пункт, оговорка (в договоре)" }
+    },
+    {
+      "id": "part",
+      "word": "en part",
+      "partOfSpeech": "noun",
+      "explanation": "En av sidene i en sak eller avtale.",
+      "example": "Begge parter var fornøyde med avtalen som ble inngått.",
+      "translation": { "ru": "сторона (в деле, договоре)" }
+    },
+    {
+      "id": "rettferdighet",
+      "word": "rettferdighet",
+      "partOfSpeech": "noun",
+      "explanation": "Det at alle blir behandlet rettferdig.",
+      "example": "Familien til offeret krever rettferdighet og vil at saken skal etterforskes på nytt.",
+      "translation": { "ru": "справедливость" }
+    },
+    {
+      "id": "rettsstat",
+      "word": "en rettsstat",
+      "partOfSpeech": "noun",
+      "explanation": "En stat der loven gjelder likt for alle.",
+      "example": "I en rettsstat gjelder loven likt for alle, også for politikere og rike.",
+      "translation": { "ru": "правовое государство" }
+    },
+    {
+      "id": "saksoke",
+      "word": "å saksøke",
+      "partOfSpeech": "verb",
+      "explanation": "Å gå til sak mot noen i retten. (saksøker – saksøkte – har saksøkt)",
+      "example": "Hun saksøkte arbeidsgiveren for usaklig oppsigelse og vant saken.",
+      "translation": { "ru": "подать в суд на" }
+    }
+  ]
+}

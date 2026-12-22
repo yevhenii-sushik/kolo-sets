@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "karriere",
+      "word": "en karriere",
+      "partOfSpeech": "noun",
+      "explanation": "Utviklingen i arbeidslivet over mange år.",
+      "example": "Hun har gjort karriere i banken.",
+      "translation": { "ru": "карьера" }
+    },
+    {
+      "id": "stilling",
+      "word": "en stilling",
+      "partOfSpeech": "noun",
+      "explanation": "En jobb i et firma eller en organisasjon.",
+      "example": "Han har en fast stilling i kommunen.",
+      "translation": { "ru": "должность, место" }
+    },
+    {
+      "id": "fast",
+      "word": "fast",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke midlertidig; varer lenge.",
+      "example": "Jeg har endelig fått fast jobb.",
+      "translation": { "ru": "постоянный" }
+    },
+    {
+      "id": "midlertidig",
+      "word": "midlertidig",
+      "partOfSpeech": "adjective",
+      "explanation": "Bare for en kort tid.",
+      "example": "Det er en midlertidig stilling på seks måneder.",
+      "translation": { "ru": "временный" }
+    },
+    {
+      "id": "heltid",
+      "word": "heltid",
+      "partOfSpeech": "noun",
+      "explanation": "Full arbeidstid, ofte 37,5 timer i uken.",
+      "example": "Hun jobber heltid, men vil gjerne gå ned til deltid.",
+      "translation": { "ru": "полный рабочий день" }
+    },
+    {
+      "id": "deltid",
+      "word": "deltid",
+      "partOfSpeech": "noun",
+      "explanation": "Mindre enn full arbeidstid.",
+      "example": "Jeg jobber deltid mens jeg studerer.",
+      "translation": { "ru": "неполный рабочий день" }
+    },
+    {
+      "id": "arbeidsgiver",
+      "word": "en arbeidsgiver",
+      "partOfSpeech": "noun",
+      "explanation": "Firmaet eller personen man jobber for.",
+      "example": "Arbeidsgiveren betaler for norskkurset mitt.",
+      "translation": { "ru": "работодатель" }
+    },
+    {
+      "id": "arbeidstaker",
+      "word": "en arbeidstaker",
+      "partOfSpeech": "noun",
+      "explanation": "En som jobber for en arbeidsgiver.",
+      "example": "Alle arbeidstakere i Norge har rett til fem ukers ferie.",
+      "translation": { "ru": "работник" }
+    },
+    {
+      "id": "ansatt",
+      "word": "en ansatt",
+      "partOfSpeech": "noun",
+      "explanation": "En som jobber i et firma.",
+      "example": "Firmaet har 200 ansatte og ligger i sentrum av Bergen.",
+      "translation": { "ru": "сотрудник" }
+    },
+    {
+      "id": "ansette",
+      "word": "å ansette",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi noen jobb. (ansetter – ansatte – har ansatt)",
+      "example": "Vi skal ansette to nye selgere.",
+      "translation": { "ru": "нанимать" }
+    },
+    {
+      "id": "si-opp",
+      "word": "å si opp",
+      "partOfSpeech": "phrase",
+      "explanation": "Å avslutte et arbeidsforhold.",
+      "example": "Hun sa opp jobben for å studere.",
+      "translation": { "ru": "уволиться; уволить" }
+    },
+    {
+      "id": "leder",
+      "word": "en leder",
+      "partOfSpeech": "noun",
+      "explanation": "En som bestemmer og har ansvar for andre.",
+      "example": "Lederen vår er flink til å lytte.",
+      "translation": { "ru": "руководитель" }
+    },
+    {
+      "id": "ansvar",
+      "word": "et ansvar",
+      "partOfSpeech": "noun",
+      "explanation": "Plikt til å passe på noe.",
+      "example": "Jeg har ansvar for økonomien i den lille bedriften.",
+      "translation": { "ru": "ответственность" }
+    },
+    {
+      "id": "erfaring",
+      "word": "en erfaring",
+      "partOfSpeech": "noun",
+      "explanation": "Kunnskap man får gjennom det man har gjort.",
+      "example": "Har du erfaring fra salg, eller er dette nytt for deg?",
+      "translation": { "ru": "опыт" }
+    },
+    {
+      "id": "kompetanse",
+      "word": "en kompetanse",
+      "partOfSpeech": "noun",
+      "explanation": "Det man kan og vet.",
+      "example": "Firmaet trenger flere ansatte med digital kompetanse.",
+      "translation": { "ru": "компетенция, квалификация" }
+    },
+    {
+      "id": "forfremme",
+      "word": "å forfremme",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi noen en høyere stilling. (forfremmer – forfremmet – har forfremmet)",
+      "example": "Hun ble forfremmet til sjef etter bare to år i firmaet.",
+      "translation": { "ru": "повышать (в должности)" }
+    },
+    {
+      "id": "lonnsokning",
+      "word": "en lønnsøkning",
+      "partOfSpeech": "noun",
+      "explanation": "Når lønnen blir høyere.",
+      "example": "Alle fikk en lønnsøkning på tre prosent.",
+      "translation": { "ru": "повышение зарплаты" }
+    },
+    {
+      "id": "arbeidstid",
+      "word": "en arbeidstid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden man er på jobb.",
+      "example": "Arbeidstiden er fra åtte til fire.",
+      "translation": { "ru": "рабочее время" }
+    },
+    {
+      "id": "ta-etterutdanning",
+      "word": "å ta etterutdanning",
+      "partOfSpeech": "phrase",
+      "explanation": "Å lære mer etter at man er ferdig utdannet.",
+      "example": "Mange lærere tar etterutdanning ved siden av jobben.",
+      "translation": { "ru": "повышать квалификацию" }
+    },
+    {
+      "id": "firma",
+      "word": "et firma",
+      "partOfSpeech": "noun",
+      "explanation": "En bedrift som selger varer eller tjenester.",
+      "example": "Han startet sitt eget firma da han var tjuefem år.",
+      "translation": { "ru": "фирма" }
+    },
+    {
+      "id": "bedrift",
+      "word": "en bedrift",
+      "partOfSpeech": "noun",
+      "explanation": "Et firma som produserer eller selger noe.",
+      "example": "Bedriften har kontorer i tre land.",
+      "translation": { "ru": "предприятие, компания" }
+    },
+    {
+      "id": "selvstendig-naeringsdrivende",
+      "word": "selvstendig næringsdrivende",
+      "partOfSpeech": "phrase",
+      "explanation": "En som har sin egen bedrift og jobber for seg selv.",
+      "example": "Som selvstendig næringsdrivende betaler hun skatten selv.",
+      "translation": { "ru": "индивидуальный предприниматель" }
+    },
+    {
+      "id": "pensjonist",
+      "word": "en pensjonist",
+      "partOfSpeech": "noun",
+      "explanation": "En som har sluttet å jobbe på grunn av alder.",
+      "example": "Bestefar ble pensjonist i fjor og reiser nå mye.",
+      "translation": { "ru": "пенсионер" }
+    }
+  ]
+}

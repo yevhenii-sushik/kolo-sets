@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "meny",
+      "word": "en meny",
+      "partOfSpeech": "noun",
+      "explanation": "En liste over maten man kan bestille.",
+      "example": "Kan vi få menyen?",
+      "translation": { "ru": "меню" }
+    },
+    {
+      "id": "bestille",
+      "word": "å bestille",
+      "partOfSpeech": "verb",
+      "explanation": "Å si hva man vil ha. (bestiller – bestilte – har bestilt)",
+      "example": "Jeg vil gjerne bestille en pizza.",
+      "translation": { "ru": "заказывать" }
+    },
+    {
+      "id": "servitor",
+      "word": "en servitør",
+      "partOfSpeech": "noun",
+      "explanation": "En person som serverer mat på en restaurant.",
+      "example": "Servitøren kommer med vannet.",
+      "translation": { "ru": "официант" }
+    },
+    {
+      "id": "bord-for-to",
+      "word": "et bord for to",
+      "partOfSpeech": "phrase",
+      "explanation": "Et bord til to personer.",
+      "example": "Har dere et bord for to?",
+      "translation": { "ru": "столик на двоих" }
+    },
+    {
+      "id": "reservere",
+      "word": "å reservere",
+      "partOfSpeech": "verb",
+      "explanation": "Å bestille noe på forhånd, for eksempel et bord. (reserverer – reserverte – har reservert)",
+      "example": "Vi har reservert bord klokka åtte.",
+      "translation": { "ru": "бронировать" }
+    },
+    {
+      "id": "forrett",
+      "word": "en forrett",
+      "partOfSpeech": "noun",
+      "explanation": "En liten rett før hovedretten.",
+      "example": "Til forrett tar jeg suppe.",
+      "translation": { "ru": "закуска" }
+    },
+    {
+      "id": "hovedrett",
+      "word": "en hovedrett",
+      "partOfSpeech": "noun",
+      "explanation": "Den største retten i et måltid.",
+      "example": "Hovedretten var laks med poteter.",
+      "translation": { "ru": "основное блюдо" }
+    },
+    {
+      "id": "dessert",
+      "word": "en dessert",
+      "partOfSpeech": "noun",
+      "explanation": "Noe søtt etter maten.",
+      "example": "Vil dere ha dessert?",
+      "translation": { "ru": "десерт" }
+    },
+    {
+      "id": "maltid",
+      "word": "et måltid",
+      "partOfSpeech": "noun",
+      "explanation": "Når vi spiser, for eksempel frokost eller middag.",
+      "example": "Middag er dagens viktigste måltid.",
+      "translation": { "ru": "приём пищи" }
+    },
+    {
+      "id": "anbefale",
+      "word": "å anbefale",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at noe er bra. (anbefaler – anbefalte – har anbefalt)",
+      "example": "Hva kan du anbefale?",
+      "translation": { "ru": "рекомендовать, советовать" }
+    },
+    {
+      "id": "vegetarisk",
+      "word": "vegetarisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten kjøtt og fisk.",
+      "example": "Har dere noe vegetarisk?",
+      "translation": { "ru": "вегетарианский" }
+    },
+    {
+      "id": "allergisk",
+      "word": "allergisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Blir syk av noe man spiser eller tar på.",
+      "example": "Jeg er allergisk mot nøtter.",
+      "translation": { "ru": "с аллергией; аллергический" }
+    },
+    {
+      "id": "drink",
+      "word": "en drink",
+      "partOfSpeech": "noun",
+      "explanation": "Et glass med noe å drikke, ofte med alkohol.",
+      "example": "Skal vi ta en drink før maten?",
+      "translation": { "ru": "напиток, коктейль" }
+    },
+    {
+      "id": "ol",
+      "word": "en øl",
+      "partOfSpeech": "noun",
+      "explanation": "En drikk med alkohol. Mange drikker det til pizza.",
+      "example": "To øl, takk.",
+      "translation": { "ru": "пиво" }
+    },
+    {
+      "id": "glass-vin",
+      "word": "et glass vin",
+      "partOfSpeech": "phrase",
+      "explanation": "Litt vin i et glass.",
+      "example": "Jeg tar et glass rødvin.",
+      "translation": { "ru": "бокал вина" }
+    },
+    {
+      "id": "kopp",
+      "word": "en kopp",
+      "partOfSpeech": "noun",
+      "explanation": "Man drikker kaffe eller te av den.",
+      "example": "En kopp kaffe, takk.",
+      "translation": { "ru": "чашка" }
+    },
+    {
+      "id": "regningen-takk",
+      "word": "Regningen, takk.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det vi sier når vi vil betale.",
+      "example": "Vi er ferdige. Regningen, takk!",
+      "translation": { "ru": "Счёт, пожалуйста." }
+    },
+    {
+      "id": "tips",
+      "word": "tips",
+      "partOfSpeech": "noun",
+      "explanation": "Ekstra penger til servitøren.",
+      "example": "I Norge gir man ikke alltid tips.",
+      "translation": { "ru": "чаевые" }
+    },
+    {
+      "id": "dele",
+      "word": "å dele",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi en del til hver. (deler – delte – har delt)",
+      "example": "Skal vi dele en pizza?",
+      "translation": { "ru": "делить, делиться" }
+    },
+    {
+      "id": "deilig",
+      "word": "deilig",
+      "partOfSpeech": "adjective",
+      "explanation": "Veldig god, om mat.",
+      "example": "Kaken var deilig!",
+      "translation": { "ru": "вкусный, восхитительный" }
+    },
+    {
+      "id": "smore",
+      "word": "å smøre",
+      "partOfSpeech": "verb",
+      "explanation": "Å legge et tynt lag, for eksempel smør på brød. (smører – smurte – har smurt)",
+      "example": "Hun smører en brødskive.",
+      "translation": { "ru": "намазывать" }
+    },
+    {
+      "id": "bestikk",
+      "word": "et bestikk",
+      "partOfSpeech": "noun",
+      "explanation": "Kniv, gaffel og skje.",
+      "example": "Bestikket ligger på bordet.",
+      "translation": { "ru": "столовые приборы" }
+    },
+    {
+      "id": "servere",
+      "word": "å servere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi folk mat og drikke. (serverer – serverte – har servert)",
+      "example": "Middagen serveres klokka sju.",
+      "translation": { "ru": "подавать" }
+    }
+  ]
+}

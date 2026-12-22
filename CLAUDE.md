@@ -32,10 +32,10 @@ No working lint step (ESLint is not installed); `npm run build` is the full gate
 - **Server-authoritative progress.** The browser owns cards, SRS, sets, folders and courses; every reward or score is computed on the server. A new server-computed field goes into `firestore.rules` (`serverOwnedFields` / `progressionFields`) and `firestore.rules.emu.test.ts`.
 - `/api/*` routing lives in `public/_redirects` (above `/*`), not `netlify.toml`.
 - Files shared with the server (`src/types.ts`, `src/utils/srs.ts`, `src/prefs/learning.ts` and the rest listed in `docs/Устройство/Сервер и прогресс.md`) stay free of browser and Firebase-client imports at module level.
-- **Every new or changed UI string ships in all 9 languages at once**, What's new and the About guide included. English is the schema (`Translations = typeof en`). Product copy uses informal «ты», legal texts «вы». Never write «start free».
+- **Every new or changed UI string ships in all 4 languages at once** (en, ru, no, lt; de, es, fr, pt-BR, uk are paused since 2026-12-22), the About guide included. What's new and legal documents are English only. English is the schema (`Translations = typeof en`). Product copy uses informal «ты», legal texts «вы». Never write «start free».
 - **Design system «Orbita»** is enforced at build: read `src/design/README.md` before UI work; tokens only, no hex or Tailwind palette, no arbitrary sizes; use the `src/ui` kit. After a UI change run the `live-check` skill before committing.
 - Rewards come only from practice; nothing random is ever sold. Social features are parked (branch `feature/social`).
-- Legal text changes: all 9 languages and a new `LEGAL.version` (`src/pages/legal/legalInfo.ts`).
+- Legal text changes: English only (`src/locales/en/legal-docs.json`) and a new `LEGAL.version` (`src/pages/legal/legalInfo.ts`).
 - A new release number needs the user's word unless it is in the «Версии» table of `docs/specs/06-audit-fixes.md`. Internal-only work (admin panel) gets no version.
 - Write a spec in `docs/specs/` before starting a new stage.
 

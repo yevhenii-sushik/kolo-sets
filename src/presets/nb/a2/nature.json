@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "skog",
+      "word": "en skog",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort område med mange trær.",
+      "example": "Vi plukker bær i skogen.",
+      "translation": { "ru": "лес" }
+    },
+    {
+      "id": "tre",
+      "word": "et tre",
+      "partOfSpeech": "noun",
+      "explanation": "En stor plante med blader. Flertall: trær.",
+      "example": "Det står et stort tre i hagen.",
+      "translation": { "ru": "дерево" }
+    },
+    {
+      "id": "blomst",
+      "word": "en blomst",
+      "partOfSpeech": "noun",
+      "explanation": "En plante med fine farger.",
+      "example": "Hun fikk blomster på bursdagen.",
+      "translation": { "ru": "цветок" }
+    },
+    {
+      "id": "gress",
+      "word": "gress",
+      "partOfSpeech": "noun",
+      "explanation": "Grønne, tynne planter på bakken.",
+      "example": "Barna leker i gresset.",
+      "translation": { "ru": "трава" }
+    },
+    {
+      "id": "elv",
+      "word": "en elv",
+      "partOfSpeech": "noun",
+      "explanation": "Vann som renner gjennom landet.",
+      "example": "Vi fisket i elven.",
+      "translation": { "ru": "река" }
+    },
+    {
+      "id": "innsjo",
+      "word": "en innsjø",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort vann inne i landet.",
+      "example": "Det er mange innsjøer i Norge.",
+      "translation": { "ru": "озеро" }
+    },
+    {
+      "id": "oy",
+      "word": "en øy",
+      "partOfSpeech": "noun",
+      "explanation": "Land med vann rundt.",
+      "example": "Vi bor på en liten øy.",
+      "translation": { "ru": "остров" }
+    },
+    {
+      "id": "dyr",
+      "word": "et dyr",
+      "partOfSpeech": "noun",
+      "explanation": "For eksempel en hund, en katt eller en ku.",
+      "example": "Hvilke dyr lever i skogen?",
+      "translation": { "ru": "животное" }
+    },
+    {
+      "id": "hund",
+      "word": "en hund",
+      "partOfSpeech": "noun",
+      "explanation": "Et dyr som mange har hjemme. Den sier «voff».",
+      "example": "Hunden vår heter Bamse.",
+      "translation": { "ru": "собака" }
+    },
+    {
+      "id": "katt",
+      "word": "en katt",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite dyr som sier «mjau».",
+      "example": "Katten sover på sofaen.",
+      "translation": { "ru": "кошка" }
+    },
+    {
+      "id": "fugl",
+      "word": "en fugl",
+      "partOfSpeech": "noun",
+      "explanation": "Et dyr som kan fly.",
+      "example": "Fuglene synger om morgenen.",
+      "translation": { "ru": "птица" }
+    },
+    {
+      "id": "hest",
+      "word": "en hest",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort dyr man kan ri på.",
+      "example": "Hun rir på hesten sin hver dag.",
+      "translation": { "ru": "лошадь" }
+    },
+    {
+      "id": "ku",
+      "word": "en ku",
+      "partOfSpeech": "noun",
+      "explanation": "Et dyr som gir oss melk. Flertall: kuer.",
+      "example": "Kuene står ute om sommeren.",
+      "translation": { "ru": "корова" }
+    },
+    {
+      "id": "sau",
+      "word": "en sau",
+      "partOfSpeech": "noun",
+      "explanation": "Et dyr som gir oss ull.",
+      "example": "Det er mange sauer på fjellet.",
+      "translation": { "ru": "овца" }
+    },
+    {
+      "id": "elg",
+      "word": "en elg",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort dyr med horn som lever i skogen.",
+      "example": "Vi så en elg ved veien.",
+      "translation": { "ru": "лось" }
+    },
+    {
+      "id": "bjorn",
+      "word": "en bjørn",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort, sterkt dyr med pels.",
+      "example": "Det er få bjørner i Norge.",
+      "translation": { "ru": "медведь" }
+    },
+    {
+      "id": "ulv",
+      "word": "en ulv",
+      "partOfSpeech": "noun",
+      "explanation": "Et vilt dyr som ligner en hund.",
+      "example": "Ulven lever i skogen.",
+      "translation": { "ru": "волк" }
+    },
+    {
+      "id": "mygg",
+      "word": "en mygg",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite insekt som stikker.",
+      "example": "Det er mye mygg om sommeren.",
+      "translation": { "ru": "комар" }
+    },
+    {
+      "id": "baer",
+      "word": "et bær",
+      "partOfSpeech": "noun",
+      "explanation": "Liten, søt frukt i skogen.",
+      "example": "Blåbær er godt med melk.",
+      "translation": { "ru": "ягода" }
+    },
+    {
+      "id": "plukke",
+      "word": "å plukke",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta noe av en plante med hånden. (plukker – plukket – har plukket)",
+      "example": "Vi plukker blåbær i august.",
+      "translation": { "ru": "собирать, рвать" }
+    },
+    {
+      "id": "stein",
+      "word": "en stein",
+      "partOfSpeech": "noun",
+      "explanation": "Noe hardt og grått i naturen.",
+      "example": "Barnet kastet en stein i vannet.",
+      "translation": { "ru": "камень" }
+    },
+    {
+      "id": "kjaeledyr",
+      "word": "et kjæledyr",
+      "partOfSpeech": "noun",
+      "explanation": "Et dyr man har hjemme.",
+      "example": "Har du kjæledyr?",
+      "translation": { "ru": "домашнее животное" }
+    },
+    {
+      "id": "vill",
+      "word": "vill",
+      "partOfSpeech": "adjective",
+      "explanation": "Lever fritt i naturen.",
+      "example": "Det finnes ville dyr i skogen.",
+      "translation": { "ru": "дикий" }
+    },
+    {
+      "id": "ute",
+      "word": "ute",
+      "partOfSpeech": "adverb",
+      "explanation": "Ikke inne.",
+      "example": "Barna leker ute hele dagen.",
+      "translation": { "ru": "на улице, снаружи" }
+    }
+  ]
+}

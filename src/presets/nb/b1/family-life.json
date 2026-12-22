@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "baby",
+      "word": "en baby",
+      "partOfSpeech": "noun",
+      "explanation": "Et helt lite barn.",
+      "example": "Babyen sover hele natten nå, så vi har mer energi.",
+      "translation": { "ru": "младенец" }
+    },
+    {
+      "id": "gravid",
+      "word": "gravid",
+      "partOfSpeech": "adjective",
+      "explanation": "Venter barn; har et barn i magen.",
+      "example": "Hun er gravid i femte måned.",
+      "translation": { "ru": "беременная" }
+    },
+    {
+      "id": "fode",
+      "word": "å føde",
+      "partOfSpeech": "verb",
+      "explanation": "Å få et barn. (føder – fødte – har født)",
+      "example": "Hun fødte en sønn i går.",
+      "translation": { "ru": "рожать" }
+    },
+    {
+      "id": "fodt",
+      "word": "født",
+      "partOfSpeech": "adjective",
+      "explanation": "Kommet til verden.",
+      "example": "Jeg er født i 1990 og vokste opp i Murmansk.",
+      "translation": { "ru": "рождённый" }
+    },
+    {
+      "id": "foreldrepermisjon",
+      "word": "en foreldrepermisjon",
+      "partOfSpeech": "noun",
+      "explanation": "Betalt fri fra jobben når man får barn.",
+      "example": "Han tar ut ti uker foreldrepermisjon.",
+      "translation": { "ru": "отпуск по уходу за ребёнком" }
+    },
+    {
+      "id": "oppdra",
+      "word": "å oppdra",
+      "partOfSpeech": "verb",
+      "explanation": "Å lære barn hvordan de skal oppføre seg. (oppdrar – oppdro – har oppdratt)",
+      "example": "Det er ikke lett å oppdra tenåringer.",
+      "translation": { "ru": "воспитывать" }
+    },
+    {
+      "id": "oppdragelse",
+      "word": "en oppdragelse",
+      "partOfSpeech": "noun",
+      "explanation": "Måten barn blir oppdratt på.",
+      "example": "Mange mener at oppdragelse først og fremst er foreldrenes ansvar.",
+      "translation": { "ru": "воспитание" }
+    },
+    {
+      "id": "tenaring",
+      "word": "en tenåring",
+      "partOfSpeech": "noun",
+      "explanation": "En person mellom 13 og 19 år.",
+      "example": "Vi har to tenåringer hjemme, så det er aldri stille.",
+      "translation": { "ru": "подросток" }
+    },
+    {
+      "id": "sosken",
+      "word": "et søsken",
+      "partOfSpeech": "noun",
+      "explanation": "Bror eller søster. Flertall: søsken.",
+      "example": "Har du søsken, eller er du enebarn?",
+      "translation": { "ru": "брат или сестра" }
+    },
+    {
+      "id": "barnebarn",
+      "word": "et barnebarn",
+      "partOfSpeech": "noun",
+      "explanation": "Barnet til sønnen eller datteren din.",
+      "example": "Bestemor har sju barnebarn og husker alle bursdagene.",
+      "translation": { "ru": "внук, внучка" }
+    },
+    {
+      "id": "slektning",
+      "word": "en slektning",
+      "partOfSpeech": "noun",
+      "explanation": "En i familien, som en onkel eller tante.",
+      "example": "Vi har mange slektninger i Polen.",
+      "translation": { "ru": "родственник" }
+    },
+    {
+      "id": "onkel",
+      "word": "en onkel",
+      "partOfSpeech": "noun",
+      "explanation": "Broren til mor eller far.",
+      "example": "Onkelen min bor i Tromsø og jobber som fisker.",
+      "translation": { "ru": "дядя" }
+    },
+    {
+      "id": "tante",
+      "word": "en tante",
+      "partOfSpeech": "noun",
+      "explanation": "Søsteren til mor eller far.",
+      "example": "Tante Kari kommer i bursdagen min med en stor kake.",
+      "translation": { "ru": "тётя" }
+    },
+    {
+      "id": "fetter",
+      "word": "en fetter",
+      "partOfSpeech": "noun",
+      "explanation": "Sønnen til onkelen eller tanten din.",
+      "example": "Fetteren min er like gammel som meg.",
+      "translation": { "ru": "двоюродный брат" }
+    },
+    {
+      "id": "kusine",
+      "word": "en kusine",
+      "partOfSpeech": "noun",
+      "explanation": "Datteren til onkelen eller tanten din.",
+      "example": "Kusinen min studerer i Bergen og besøker oss i ferien.",
+      "translation": { "ru": "двоюродная сестра" }
+    },
+    {
+      "id": "passe-barn",
+      "word": "å passe barn",
+      "partOfSpeech": "phrase",
+      "explanation": "Å se etter barn.",
+      "example": "Kan du passe barna i kveld?",
+      "translation": { "ru": "присматривать за детьми" }
+    },
+    {
+      "id": "barnevakt",
+      "word": "en barnevakt",
+      "partOfSpeech": "noun",
+      "explanation": "En som passer barn mens foreldrene er borte.",
+      "example": "Vi trenger barnevakt på lørdag fordi vi skal i bryllup.",
+      "translation": { "ru": "няня (на время)" }
+    },
+    {
+      "id": "bleie",
+      "word": "en bleie",
+      "partOfSpeech": "noun",
+      "explanation": "Noe babyer har på seg.",
+      "example": "Kan du skifte bleie på babyen mens jeg lager mat?",
+      "translation": { "ru": "подгузник" }
+    },
+    {
+      "id": "barnevogn",
+      "word": "en barnevogn",
+      "partOfSpeech": "noun",
+      "explanation": "En vogn til babyer.",
+      "example": "Han går tur med barnevognen hver morgen før jobb.",
+      "translation": { "ru": "детская коляска" }
+    },
+    {
+      "id": "vokse-opp",
+      "word": "å vokse opp",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bli voksen.",
+      "example": "Jeg vokste opp i Murmansk, men har bodd i Norge i ti år.",
+      "translation": { "ru": "вырасти" }
+    },
+    {
+      "id": "barndom",
+      "word": "en barndom",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden da man var barn.",
+      "example": "Jeg hadde en lykkelig barndom med mange venner og mye frihet.",
+      "translation": { "ru": "детство" }
+    },
+    {
+      "id": "voksen",
+      "word": "voksen",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke barn lenger.",
+      "example": "Barna er voksne nå og har flyttet hjemmefra.",
+      "translation": { "ru": "взрослый" }
+    },
+    {
+      "id": "oppvekst",
+      "word": "en oppvekst",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden man vokser opp.",
+      "example": "Hun hadde en trygg oppvekst på en liten gård på Vestlandet.",
+      "translation": { "ru": "детство и юность, взросление" }
+    }
+  ]
+}

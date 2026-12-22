@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "sa",
+      "word": "så",
+      "partOfSpeech": "conjunction",
+      "explanation": "Derfor.",
+      "example": "Det regnet, så vi ble hjemme.",
+      "translation": { "ru": "поэтому, так что" }
+    },
+    {
+      "id": "da",
+      "word": "da",
+      "partOfSpeech": "conjunction",
+      "explanation": "Den gangen noe skjedde.",
+      "example": "Da jeg var liten, bodde vi i Bodø.",
+      "translation": { "ru": "когда (в прошлом); тогда" }
+    },
+    {
+      "id": "hvis",
+      "word": "hvis",
+      "partOfSpeech": "conjunction",
+      "explanation": "Om noe skjer.",
+      "example": "Hvis det regner, tar vi bussen.",
+      "translation": { "ru": "если" }
+    },
+    {
+      "id": "at",
+      "word": "at",
+      "partOfSpeech": "conjunction",
+      "explanation": "Står før en ny setning: «Jeg vet at …»",
+      "example": "Jeg vet at du er trøtt.",
+      "translation": { "ru": "что (союз)" }
+    },
+    {
+      "id": "som",
+      "word": "som",
+      "partOfSpeech": "pronoun",
+      "explanation": "Viser tilbake til noe man har sagt.",
+      "example": "Mannen som bor her, er lege.",
+      "translation": { "ru": "который" }
+    },
+    {
+      "id": "for",
+      "word": "før",
+      "partOfSpeech": "conjunction",
+      "explanation": "Tidligere enn.",
+      "example": "Vask hendene før du spiser.",
+      "translation": { "ru": "до того как, перед" }
+    },
+    {
+      "id": "etter",
+      "word": "etter",
+      "partOfSpeech": "preposition",
+      "explanation": "Senere enn.",
+      "example": "Etter jobben går jeg på trening.",
+      "translation": { "ru": "после" }
+    },
+    {
+      "id": "mens",
+      "word": "mens",
+      "partOfSpeech": "conjunction",
+      "explanation": "På samme tid som: Jeg leser mens jeg spiser.",
+      "example": "Jeg hører på musikk mens jeg lager mat.",
+      "translation": { "ru": "пока, в то время как" }
+    },
+    {
+      "id": "selv-om",
+      "word": "selv om",
+      "partOfSpeech": "conjunction",
+      "explanation": "Brukes når to ting ikke passer helt sammen.",
+      "example": "Hun gikk ut selv om det regnet.",
+      "translation": { "ru": "хотя, несмотря на то что" }
+    },
+    {
+      "id": "derfor",
+      "word": "derfor",
+      "partOfSpeech": "adverb",
+      "explanation": "Sier hva vi gjør fordi noe er slik: Det regner, derfor tar jeg bussen.",
+      "example": "Jeg var syk. Derfor kom jeg ikke.",
+      "translation": { "ru": "поэтому" }
+    },
+    {
+      "id": "likevel",
+      "word": "likevel",
+      "partOfSpeech": "adverb",
+      "explanation": "Selv om det er slik.",
+      "example": "Det var kaldt, men vi badet likevel.",
+      "translation": { "ru": "всё равно, всё же" }
+    },
+    {
+      "id": "dessuten",
+      "word": "dessuten",
+      "partOfSpeech": "adverb",
+      "explanation": "Og så, også.",
+      "example": "Leiligheten er stor, og dessuten billig.",
+      "translation": { "ru": "кроме того" }
+    },
+    {
+      "id": "for-eksempel",
+      "word": "for eksempel",
+      "partOfSpeech": "phrase",
+      "explanation": "Brukes når man nevner et eksempel.",
+      "example": "Jeg liker frukt, for eksempel epler.",
+      "translation": { "ru": "например" }
+    },
+    {
+      "id": "forst",
+      "word": "først",
+      "partOfSpeech": "adverb",
+      "explanation": "Før alt annet.",
+      "example": "Først spiser vi, så går vi.",
+      "translation": { "ru": "сначала" }
+    },
+    {
+      "id": "deretter",
+      "word": "deretter",
+      "partOfSpeech": "adverb",
+      "explanation": "Etter det.",
+      "example": "Deretter tok vi bussen hjem.",
+      "translation": { "ru": "затем, после этого" }
+    },
+    {
+      "id": "til-slutt",
+      "word": "til slutt",
+      "partOfSpeech": "phrase",
+      "explanation": "Helt på slutten.",
+      "example": "Til slutt fant vi hotellet.",
+      "translation": { "ru": "в конце концов, наконец" }
+    },
+    {
+      "id": "nesten",
+      "word": "nesten",
+      "partOfSpeech": "adverb",
+      "explanation": "Ikke helt.",
+      "example": "Jeg er nesten ferdig.",
+      "translation": { "ru": "почти" }
+    },
+    {
+      "id": "bare",
+      "word": "bare",
+      "partOfSpeech": "adverb",
+      "explanation": "Ikke mer enn.",
+      "example": "Det tar bare fem minutter.",
+      "translation": { "ru": "только" }
+    },
+    {
+      "id": "ganske",
+      "word": "ganske",
+      "partOfSpeech": "adverb",
+      "explanation": "Mer enn litt, men ikke veldig.",
+      "example": "Det er ganske kaldt i dag.",
+      "translation": { "ru": "довольно" }
+    },
+    {
+      "id": "altfor",
+      "word": "altfor",
+      "partOfSpeech": "adverb",
+      "explanation": "Mye mer enn bra.",
+      "example": "Musikken er altfor høy.",
+      "translation": { "ru": "слишком" }
+    },
+    {
+      "id": "kanskje",
+      "word": "kanskje",
+      "partOfSpeech": "adverb",
+      "explanation": "Det er mulig.",
+      "example": "Kanskje kommer han i morgen.",
+      "translation": { "ru": "может быть" }
+    },
+    {
+      "id": "egentlig",
+      "word": "egentlig",
+      "partOfSpeech": "adverb",
+      "explanation": "Slik det virkelig er.",
+      "example": "Egentlig liker jeg ikke kaffe.",
+      "translation": { "ru": "на самом деле, вообще-то" }
+    },
+    {
+      "id": "heller",
+      "word": "heller",
+      "partOfSpeech": "adverb",
+      "explanation": "I setninger med «ikke»: også ikke.",
+      "example": "Jeg liker ikke fisk. – Ikke jeg heller.",
+      "translation": { "ru": "тоже (не)" }
+    }
+  ]
+}

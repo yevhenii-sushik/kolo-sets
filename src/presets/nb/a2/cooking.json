@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "koke",
+      "word": "å koke",
+      "partOfSpeech": "verb",
+      "explanation": "Å varme vann til det bobler, eller lage mat i vann. (koker – kokte – har kokt)",
+      "example": "Jeg koker poteter til middag.",
+      "translation": { "ru": "варить, кипятить" }
+    },
+    {
+      "id": "steke",
+      "word": "å steke",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage mat i panne eller ovn. (steker – stekte – har stekt)",
+      "example": "Han steker fisk i smør.",
+      "translation": { "ru": "жарить, запекать" }
+    },
+    {
+      "id": "bake",
+      "word": "å bake",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage brød eller kake i ovnen. (baker – bakte – har bakt)",
+      "example": "Vi baker boller i helgen.",
+      "translation": { "ru": "печь" }
+    },
+    {
+      "id": "skjaere",
+      "word": "å skjære",
+      "partOfSpeech": "verb",
+      "explanation": "Å dele noe med kniv. (skjærer – skar – har skåret)",
+      "example": "Skjær løken i små biter.",
+      "translation": { "ru": "резать" }
+    },
+    {
+      "id": "blande",
+      "word": "å blande",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha ting sammen og røre. (blander – blandet – har blandet)",
+      "example": "Bland mel og melk.",
+      "translation": { "ru": "смешивать" }
+    },
+    {
+      "id": "rore",
+      "word": "å røre",
+      "partOfSpeech": "verb",
+      "explanation": "Å bevege en skje rundt i en gryte eller bolle. (rører – rørte – har rørt)",
+      "example": "Rør i sausen så den ikke brenner seg.",
+      "translation": { "ru": "мешать, помешивать" }
+    },
+    {
+      "id": "smake",
+      "word": "å smake",
+      "partOfSpeech": "verb",
+      "explanation": "Å kjenne hvordan maten er i munnen. (smaker – smakte – har smakt)",
+      "example": "Vil du smake på suppen?",
+      "translation": { "ru": "пробовать на вкус; иметь вкус" }
+    },
+    {
+      "id": "oppskrift",
+      "word": "en oppskrift",
+      "partOfSpeech": "noun",
+      "explanation": "En tekst som forklarer hvordan man lager en rett.",
+      "example": "Har du oppskriften på kaken?",
+      "translation": { "ru": "рецепт" }
+    },
+    {
+      "id": "gryte",
+      "word": "en gryte",
+      "partOfSpeech": "noun",
+      "explanation": "En stor kjele man lager mat i.",
+      "example": "Suppen står i gryten på komfyren.",
+      "translation": { "ru": "кастрюля" }
+    },
+    {
+      "id": "kjele",
+      "word": "en kjele",
+      "partOfSpeech": "noun",
+      "explanation": "En liten gryte med håndtak, ofte til vann.",
+      "example": "Sett på en kjele med vann.",
+      "translation": { "ru": "кастрюлька, ковш" }
+    },
+    {
+      "id": "stekepanne",
+      "word": "en stekepanne",
+      "partOfSpeech": "noun",
+      "explanation": "Flat og rund, til å steke i.",
+      "example": "Varm opp stekepannen.",
+      "translation": { "ru": "сковорода" }
+    },
+    {
+      "id": "kniv",
+      "word": "en kniv",
+      "partOfSpeech": "noun",
+      "explanation": "Man skjærer med den.",
+      "example": "Kniven er skarp.",
+      "translation": { "ru": "нож" }
+    },
+    {
+      "id": "gaffel",
+      "word": "en gaffel",
+      "partOfSpeech": "noun",
+      "explanation": "Man spiser med den, ofte sammen med kniv.",
+      "example": "Kan jeg få en gaffel?",
+      "translation": { "ru": "вилка" }
+    },
+    {
+      "id": "skje",
+      "word": "en skje",
+      "partOfSpeech": "noun",
+      "explanation": "Man spiser suppe med den.",
+      "example": "Barnet spiser med skje.",
+      "translation": { "ru": "ложка" }
+    },
+    {
+      "id": "tallerken",
+      "word": "en tallerken",
+      "partOfSpeech": "noun",
+      "explanation": "Man har maten på den.",
+      "example": "Sett tallerkenene på bordet.",
+      "translation": { "ru": "тарелка" }
+    },
+    {
+      "id": "bolle",
+      "word": "en bolle",
+      "partOfSpeech": "noun",
+      "explanation": "En dyp skål. Også: et lite, søtt brød.",
+      "example": "Ha melet i en bolle.",
+      "translation": { "ru": "миска; булочка" }
+    },
+    {
+      "id": "mel",
+      "word": "mel",
+      "partOfSpeech": "noun",
+      "explanation": "Noe hvitt vi bruker når vi baker brød og kaker.",
+      "example": "Vi trenger to kopper mel.",
+      "translation": { "ru": "мука" }
+    },
+    {
+      "id": "sukker",
+      "word": "sukker",
+      "partOfSpeech": "noun",
+      "explanation": "Det som gjør maten søt.",
+      "example": "Tar du sukker i kaffen?",
+      "translation": { "ru": "сахар" }
+    },
+    {
+      "id": "salt",
+      "word": "salt",
+      "partOfSpeech": "noun",
+      "explanation": "Hvitt pulver som gjør maten salt.",
+      "example": "Det mangler litt salt.",
+      "translation": { "ru": "соль" }
+    },
+    {
+      "id": "pepper",
+      "word": "pepper",
+      "partOfSpeech": "noun",
+      "explanation": "Et krydder som smaker sterkt.",
+      "example": "Salt og pepper, takk.",
+      "translation": { "ru": "перец" }
+    },
+    {
+      "id": "lok",
+      "word": "en løk",
+      "partOfSpeech": "noun",
+      "explanation": "En grønnsak som får deg til å gråte når du skjærer den.",
+      "example": "Stek løken i to minutter.",
+      "translation": { "ru": "лук" }
+    },
+    {
+      "id": "ferdig",
+      "word": "ferdig",
+      "partOfSpeech": "adjective",
+      "explanation": "Helt laget, klar.",
+      "example": "Middagen er ferdig!",
+      "translation": { "ru": "готовый" }
+    },
+    {
+      "id": "rett",
+      "word": "en rett",
+      "partOfSpeech": "noun",
+      "explanation": "Mat man lager etter en oppskrift.",
+      "example": "Fårikål er en norsk rett.",
+      "translation": { "ru": "блюдо" }
+    }
+  ]
+}

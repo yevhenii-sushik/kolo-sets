@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "nyhet",
+      "word": "en nyhet",
+      "partOfSpeech": "noun",
+      "explanation": "Informasjon om noe som nettopp har skjedd.",
+      "example": "Har du hørt nyheten om at skolen skal legges ned?",
+      "translation": { "ru": "новость" }
+    },
+    {
+      "id": "avis",
+      "word": "en avis",
+      "partOfSpeech": "noun",
+      "explanation": "Tekst om nyheter, på papir eller på nett.",
+      "example": "Jeg leser avisen på mobilen når jeg sitter på bussen.",
+      "translation": { "ru": "газета" }
+    },
+    {
+      "id": "blad",
+      "word": "et blad",
+      "partOfSpeech": "noun",
+      "explanation": "Et tynt hefte med artikler og bilder. Også: en del av en plante.",
+      "example": "Hun leser et blad om hager.",
+      "translation": { "ru": "журнал; лист" }
+    },
+    {
+      "id": "artikkel",
+      "word": "en artikkel",
+      "partOfSpeech": "noun",
+      "explanation": "En tekst i en avis eller på nett.",
+      "example": "Jeg leste en interessant artikkel om helse.",
+      "translation": { "ru": "статья" }
+    },
+    {
+      "id": "overskrift",
+      "word": "en overskrift",
+      "partOfSpeech": "noun",
+      "explanation": "Tittelen over en artikkel.",
+      "example": "Overskriften i dagens avis var «Rekordvarme i Oslo».",
+      "translation": { "ru": "заголовок" }
+    },
+    {
+      "id": "publisere",
+      "word": "å publisere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe kjent, for eksempel i en avis eller på nett. (publiserer – publiserte – har publisert)",
+      "example": "Artikkelen ble publisert i går og har allerede fått mange kommentarer.",
+      "translation": { "ru": "публиковать" }
+    },
+    {
+      "id": "kanal",
+      "word": "en kanal",
+      "partOfSpeech": "noun",
+      "explanation": "En TV- eller radiostasjon.",
+      "example": "Hvilken kanal går filmen på i kveld?",
+      "translation": { "ru": "канал" }
+    },
+    {
+      "id": "program",
+      "word": "et program",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man ser på TV eller hører på radio. Også: programvare.",
+      "example": "Det er et godt program på NRK i kveld.",
+      "translation": { "ru": "передача; программа" }
+    },
+    {
+      "id": "reklame",
+      "word": "en reklame",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som skal få deg til å kjøpe en vare.",
+      "example": "Det er altfor mye reklame på TV.",
+      "translation": { "ru": "реклама" }
+    },
+    {
+      "id": "sosiale-medier",
+      "word": "sosiale medier",
+      "partOfSpeech": "phrase",
+      "explanation": "Nettsteder og apper der folk deler innhold.",
+      "example": "Hun bruker mye tid på sosiale medier.",
+      "translation": { "ru": "соцсети" }
+    },
+    {
+      "id": "legge-ut",
+      "word": "å legge ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å publisere noe på nett.",
+      "example": "Han la ut et bilde fra ferien.",
+      "translation": { "ru": "выложить (в сеть)" }
+    },
+    {
+      "id": "kilde",
+      "word": "en kilde",
+      "partOfSpeech": "noun",
+      "explanation": "Der informasjonen kommer fra.",
+      "example": "Når du leser noe på nettet, bør du alltid sjekke kilden.",
+      "translation": { "ru": "источник" }
+    },
+    {
+      "id": "redaktor",
+      "word": "en redaktør",
+      "partOfSpeech": "noun",
+      "explanation": "Den som bestemmer hva en avis publiserer.",
+      "example": "Redaktøren har ansvar for alt som står i avisen.",
+      "translation": { "ru": "редактор" }
+    },
+    {
+      "id": "falske-nyheter",
+      "word": "falske nyheter",
+      "partOfSpeech": "phrase",
+      "explanation": "Nyheter som ikke er sanne.",
+      "example": "Det sprer seg mange falske nyheter på nettet.",
+      "translation": { "ru": "фейковые новости" }
+    },
+    {
+      "id": "sending",
+      "word": "en sending",
+      "partOfSpeech": "noun",
+      "explanation": "Et program på radio eller TV. Direkte sending: mens det skjer.",
+      "example": "Kampen vises på direkte sending fra klokka åtte.",
+      "translation": { "ru": "эфир, трансляция" }
+    },
+    {
+      "id": "podkast",
+      "word": "en podkast",
+      "partOfSpeech": "noun",
+      "explanation": "Et lydprogram man kan høre på når man vil.",
+      "example": "Jeg hører på podkast på vei til jobben.",
+      "translation": { "ru": "подкаст" }
+    },
+    {
+      "id": "abonnere",
+      "word": "å abonnere",
+      "partOfSpeech": "verb",
+      "explanation": "Å betale fast for å få noe, for eksempel en avis. (abonnerer – abonnerte – har abonnert)",
+      "example": "Vi abonnerer på lokalavisen for å følge med på hva som skjer.",
+      "translation": { "ru": "подписываться" }
+    },
+    {
+      "id": "informere",
+      "word": "å informere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi noen informasjon. (informerer – informerte – har informert)",
+      "example": "Vi informerer om endringer på nettsiden.",
+      "translation": { "ru": "информировать" }
+    },
+    {
+      "id": "informasjon",
+      "word": "informasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Kunnskap om noe.",
+      "example": "Hvor finner jeg mer informasjon om norskkursene?",
+      "translation": { "ru": "информация" }
+    },
+    {
+      "id": "aktuell",
+      "word": "aktuell",
+      "partOfSpeech": "adjective",
+      "explanation": "Viktig akkurat nå.",
+      "example": "Det er en veldig aktuell sak.",
+      "translation": { "ru": "актуальный" }
+    },
+    {
+      "id": "sak",
+      "word": "en sak",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som skjer, eller som man snakker om.",
+      "example": "Avisen skrev om saken i dag.",
+      "translation": { "ru": "дело, вопрос, случай" }
+    },
+    {
+      "id": "rapportere",
+      "word": "å rapportere",
+      "partOfSpeech": "verb",
+      "explanation": "Å fortelle om noe som har skjedd. (rapporterer – rapporterte – har rapportert)",
+      "example": "NRK rapporterer direkte fra stedet der ulykken skjedde.",
+      "translation": { "ru": "сообщать, делать репортаж" }
+    }
+  ]
+}

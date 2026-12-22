@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "landskap",
+      "word": "et landskap",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan naturen ser ut i et område.",
+      "example": "Landskapet i Lofoten er så dramatisk at mange turister kommer bare for å ta bilder.",
+      "translation": { "ru": "ландшафт, пейзаж" }
+    },
+    {
+      "id": "isbre",
+      "word": "en isbre",
+      "partOfSpeech": "noun",
+      "explanation": "En stor masse av is på land.",
+      "example": "Jostedalsbreen er den største isbreen på det europeiske fastlandet, men den krymper.",
+      "translation": { "ru": "ледник" }
+    },
+    {
+      "id": "dal",
+      "word": "en dal",
+      "partOfSpeech": "noun",
+      "explanation": "Et lavt område mellom fjell.",
+      "example": "Gården ligger nede i dalen, omgitt av høye fjell på alle kanter.",
+      "translation": { "ru": "долина" }
+    },
+    {
+      "id": "foss",
+      "word": "en foss",
+      "partOfSpeech": "noun",
+      "explanation": "Vann som faller ned fra et høyt sted.",
+      "example": "Vøringsfossen er en av de mest kjente fossene i Norge.",
+      "translation": { "ru": "водопад" }
+    },
+    {
+      "id": "vidde",
+      "word": "en vidde",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort, flatt område på fjellet.",
+      "example": "Hardangervidda er en stor og åpen vidde der det lever villrein.",
+      "translation": { "ru": "плато, нагорье" }
+    },
+    {
+      "id": "as",
+      "word": "en ås",
+      "partOfSpeech": "noun",
+      "explanation": "En lav, lang høyde, ofte med skog.",
+      "example": "Huset ligger på toppen av åsen, med utsikt over hele byen.",
+      "translation": { "ru": "холм, гряда" }
+    },
+    {
+      "id": "juv",
+      "word": "et juv",
+      "partOfSpeech": "noun",
+      "explanation": "En dyp og smal dal med bratte sider, ofte med en elv i bunnen.",
+      "example": "Elva har gravd et dypt juv gjennom fjellet i løpet av tusenvis av år.",
+      "translation": { "ru": "ущелье" }
+    },
+    {
+      "id": "myr",
+      "word": "en myr",
+      "partOfSpeech": "noun",
+      "explanation": "Våt, myk jord med mye vann.",
+      "example": "Hvis du går over myra uten gode støvler, blir du våt på beina.",
+      "translation": { "ru": "болото" }
+    },
+    {
+      "id": "kyst",
+      "word": "en kyst",
+      "partOfSpeech": "noun",
+      "explanation": "Der land møter hav.",
+      "example": "Norge har en av verdens lengste kyster hvis man regner med alle fjordene og øyene.",
+      "translation": { "ru": "побережье" }
+    },
+    {
+      "id": "tidevann",
+      "word": "et tidevann",
+      "partOfSpeech": "noun",
+      "explanation": "At havet stiger og synker to ganger i døgnet (flo og fjære).",
+      "example": "I Saltstraumen skaper tidevannet en av verdens sterkeste strømmer.",
+      "translation": { "ru": "прилив и отлив" }
+    },
+    {
+      "id": "fjellkjede",
+      "word": "en fjellkjede",
+      "partOfSpeech": "noun",
+      "explanation": "Mange fjell som henger sammen i en lang rekke.",
+      "example": "Den skandinaviske fjellkjeden strekker seg gjennom nesten hele Norge.",
+      "translation": { "ru": "горная цепь" }
+    },
+    {
+      "id": "holme",
+      "word": "en holme",
+      "partOfSpeech": "noun",
+      "explanation": "En veldig liten øy.",
+      "example": "Om sommeren padler vi ut til en liten holme og bader derfra.",
+      "translation": { "ru": "островок" }
+    },
+    {
+      "id": "skjaergard",
+      "word": "en skjærgård",
+      "partOfSpeech": "noun",
+      "explanation": "Mange små øyer langs kysten.",
+      "example": "Vi tilbringer sommerferien i skjærgården, der vi fisker og bader hver dag.",
+      "translation": { "ru": "шхеры" }
+    },
+    {
+      "id": "nes",
+      "word": "et nes",
+      "partOfSpeech": "noun",
+      "explanation": "Et stykke land som stikker ut i vannet.",
+      "example": "Fyret står ytterst på neset og har vist sjøfolk veien i over hundre år.",
+      "translation": { "ru": "мыс" }
+    },
+    {
+      "id": "slette",
+      "word": "en slette",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort, flatt landområde.",
+      "example": "Danmark består mest av store, flate sletter, i motsetning til Norge.",
+      "translation": { "ru": "равнина" }
+    },
+    {
+      "id": "tregrense",
+      "word": "en tregrense",
+      "partOfSpeech": "noun",
+      "explanation": "Grensen der trærne slutter å vokse i fjellet.",
+      "example": "Over tregrensen vokser det bare lyng, mose og noen små busker.",
+      "translation": { "ru": "граница леса" }
+    },
+    {
+      "id": "vegetasjon",
+      "word": "vegetasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Plantene i et område.",
+      "example": "Vegetasjonen blir stadig mer sparsom jo lenger nord man kommer.",
+      "translation": { "ru": "растительность" }
+    },
+    {
+      "id": "grus",
+      "word": "grus",
+      "partOfSpeech": "noun",
+      "explanation": "Små steiner.",
+      "example": "Veien inn til hytta er dekket av grus, så det tar tid å kjøre.",
+      "translation": { "ru": "гравий" }
+    },
+    {
+      "id": "frodig",
+      "word": "frodig",
+      "partOfSpeech": "adjective",
+      "explanation": "Med mange grønne planter.",
+      "example": "Vestlandet er frodig og grønt fordi det regner så mye der.",
+      "translation": { "ru": "пышный (о растительности)" }
+    },
+    {
+      "id": "karrig",
+      "word": "karrig",
+      "partOfSpeech": "adjective",
+      "explanation": "Med lite som vokser.",
+      "example": "Landskapet i nord er karrig, men det har en egen skjønnhet.",
+      "translation": { "ru": "скудный, бесплодный" }
+    },
+    {
+      "id": "midnattssol",
+      "word": "midnattssol",
+      "partOfSpeech": "noun",
+      "explanation": "Når solen ikke går ned om sommeren i nord.",
+      "example": "I Tromsø kan du se midnattssol fra slutten av mai til slutten av juli.",
+      "translation": { "ru": "полуночное солнце" }
+    },
+    {
+      "id": "morketid",
+      "word": "mørketid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden om vinteren i nord da solen ikke kommer opp.",
+      "example": "Mørketiden i Tromsø varer i nesten to måneder, og mange savner sollyset.",
+      "translation": { "ru": "полярная ночь" }
+    },
+    {
+      "id": "skraning",
+      "word": "en skråning",
+      "partOfSpeech": "noun",
+      "explanation": "En skrå flate, som siden av en bakke.",
+      "example": "Huset står i en så bratt skråning at man må gå mange trapper for å komme opp.",
+      "translation": { "ru": "склон" }
+    },
+    {
+      "id": "lyng",
+      "word": "lyng",
+      "partOfSpeech": "noun",
+      "explanation": "Lave busker med små blomster på fjellet.",
+      "example": "Lyngen blomstrer i august og farger fjellsidene lilla.",
+      "translation": { "ru": "вереск" }
+    }
+  ]
+}

@@ -1,9 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { LANGUAGES } from "../locales/languages";
+import { LANGUAGES, PAUSED_LANGUAGES } from "../locales/languages";
 import { getCourseLanguage } from "../courses/languages";
 import en from "../locales/en/words/words.json";
 import { withoutStress } from "../utils/stress";
-import { PRESET_LEVELS, PRESET_TOPICS, type PresetFile, type PresetLevel, translationLanguages, defaultTranslationLanguage } from "./levels";
+import {
+  PRESET_LEVELS,
+  PRESET_TOPICS,
+  type PresetFile,
+  type PresetLevel,
+  translationLanguages,
+  defaultTranslationLanguage,
+  levelTranslationLanguages,
+} from "./levels";
+import { firstMissingPreset } from "./index";
 
 // Проверка содержимого готовых наборов: формат, переводы, повторы (docs/specs/05-ready-sets.md).
 // Вычитки нет — тест ловит то, что можно поймать машиной
@@ -39,8 +48,9 @@ describe("готовые наборы: файлы", () => {
     expect(file.cards.length).toBeLessThanOrEqual(25);
   });
 
-  it.each(sets)("$path: карточки заполнены", ({ course, file }) => {
-    const langs = translationLanguages(course);
+  it.each(sets)("$path: карточки заполнены", ({ course, level, file }) => {
+    const langs = levelTranslationLanguages(course, level);
+    const paused: readonly string[] = PAUSED_LANGUAGES;
     const ids = new Set<string>();
     for (const card of file.cards) {
       const where = `${card.id} (${card.word})`;
@@ -52,8 +62,10 @@ describe("готовые наборы: файлы", () => {
       expect(typeof card.explanation === "string" && card.explanation === card.explanation.trim(), `explanation ${where}`).toBe(true);
       expect(POS, `partOfSpeech ${where}`).toContain(card.partOfSpeech);
       for (const lang of langs) expect(clean(card.translation[lang]), `перевод ${lang}: ${where}`).toBe(true);
-      // Перевод на язык самого курса не нужен — его быть не должно, чтобы не путать
-      expect(Object.keys(card.translation).sort(), `языки перевода: ${where}`).toEqual([...langs].sort());
+      // Перевод на язык самого курса не нужен — его быть не должно, чтобы не путать. Старые переводы на языки
+      // на паузе (2026-12-22) остаются в наборах A1, но не требуются
+      const keys = Object.keys(card.translation).filter((k) => !paused.includes(k));
+      expect(keys.sort(), `языки перевода: ${where}`).toEqual([...langs].sort());
     }
   });
 
@@ -138,7 +150,22 @@ describe("язык перевода", () => {
   it("по умолчанию — язык интерфейса, а если он совпадает с курсом — английский", () => {
     expect(defaultTranslationLanguage("nb", "ru")).toBe("ru");
     expect(defaultTranslationLanguage("nb", "no")).toBe("en");
-    expect(defaultTranslationLanguage("en", "uk")).toBe("uk");
+    expect(defaultTranslationLanguage("en", "lt")).toBe("lt");
     expect(translationLanguages("en")).toContain(defaultTranslationLanguage("en", "en"));
+  });
+});
+
+// Норвежский A2–B2 — только с русским переводом (docs/specs/13-norwegian-b2.md)
+describe("языки перевода по уровням", () => {
+  it("норвежский A1 — на все языки, A2–B2 — только на русский", () => {
+    expect(levelTranslationLanguages("nb", "A1")).toEqual(translationLanguages("nb"));
+    for (const level of ["A2", "B1", "B2"] as const) expect(levelTranslationLanguages("nb", level)).toEqual(["ru"]);
+    expect(levelTranslationLanguages("en", "A2")).toEqual(translationLanguages("en"));
+  });
+
+  it("«Первые шаги» не предлагают тему без перевода на язык ученика", () => {
+    const a1 = new Set(PRESET_TOPICS.A1.map((topic) => `nb-a1-${topic}`));
+    expect(firstMissingPreset("nb", a1, "en")).toBeNull();
+    expect(firstMissingPreset("nb", a1, "ru")?.level).toBe("A2");
   });
 });

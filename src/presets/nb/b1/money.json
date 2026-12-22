@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "okonomi",
+      "word": "økonomi",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye penger man har og bruker. Også: landets penger og handel.",
+      "example": "Vi har dårlig økonomi denne måneden.",
+      "translation": { "ru": "финансы; экономика" }
+    },
+    {
+      "id": "budsjett",
+      "word": "et budsjett",
+      "partOfSpeech": "noun",
+      "explanation": "En plan for inntekter og utgifter.",
+      "example": "Vi lager budsjett for neste år.",
+      "translation": { "ru": "бюджет" }
+    },
+    {
+      "id": "inntekt",
+      "word": "en inntekt",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får, for eksempel lønn.",
+      "example": "Inntekten min er ganske lav, så jeg må spare der jeg kan.",
+      "translation": { "ru": "доход" }
+    },
+    {
+      "id": "utgift",
+      "word": "en utgift",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man bruker.",
+      "example": "Husleien er den største utgiften vår hver måned.",
+      "translation": { "ru": "расход" }
+    },
+    {
+      "id": "tjene",
+      "word": "å tjene",
+      "partOfSpeech": "verb",
+      "explanation": "Å få penger for arbeid. (tjener – tjente – har tjent)",
+      "example": "Hun tjener godt, men jobber også mye overtid.",
+      "translation": { "ru": "зарабатывать" }
+    },
+    {
+      "id": "gjeld",
+      "word": "en gjeld",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man skylder.",
+      "example": "De har mye gjeld etter at de kjøpte hus og bil.",
+      "translation": { "ru": "долг" }
+    },
+    {
+      "id": "skylde",
+      "word": "å skylde",
+      "partOfSpeech": "verb",
+      "explanation": "Å måtte betale tilbake. (skylder – skyldte – har skyldt)",
+      "example": "Jeg skylder deg hundre kroner for kinobilletten.",
+      "translation": { "ru": "быть должным" }
+    },
+    {
+      "id": "rente",
+      "word": "en rente",
+      "partOfSpeech": "noun",
+      "explanation": "Det man betaler for å låne penger, i prosent.",
+      "example": "Renten har gått opp, så boliglånet har blitt dyrere.",
+      "translation": { "ru": "процентная ставка" }
+    },
+    {
+      "id": "investere",
+      "word": "å investere",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke penger på noe for å tjene mer. (investerer – investerte – har investert)",
+      "example": "Han investerer en del av lønnen i aksjer hver måned.",
+      "translation": { "ru": "инвестировать" }
+    },
+    {
+      "id": "aksje",
+      "word": "en aksje",
+      "partOfSpeech": "noun",
+      "explanation": "En del av et selskap man kan eie.",
+      "example": "Hun kjøpte aksjer i et norsk selskap.",
+      "translation": { "ru": "акция" }
+    },
+    {
+      "id": "sparekonto",
+      "word": "en sparekonto",
+      "partOfSpeech": "noun",
+      "explanation": "En konto der man sparer penger.",
+      "example": "Jeg setter 1000 kroner på sparekontoen hver måned.",
+      "translation": { "ru": "сберегательный счёт" }
+    },
+    {
+      "id": "forsikring",
+      "word": "en forsikring",
+      "partOfSpeech": "noun",
+      "explanation": "En avtale som betaler hvis noe skjer.",
+      "example": "Har du forsikring på huset hvis det skulle brenne?",
+      "translation": { "ru": "страховка" }
+    },
+    {
+      "id": "faktura",
+      "word": "en faktura",
+      "partOfSpeech": "noun",
+      "explanation": "En regning fra et firma.",
+      "example": "Fakturaen må betales innen 14 dager.",
+      "translation": { "ru": "счёт-фактура" }
+    },
+    {
+      "id": "forfalle",
+      "word": "å forfalle",
+      "partOfSpeech": "verb",
+      "explanation": "Når en regning må betales. (forfaller – forfalt – har forfalt)",
+      "example": "Regningen forfaller i dag, så jeg må betale den nå.",
+      "translation": { "ru": "подлежать оплате (о сроке)" }
+    },
+    {
+      "id": "avgift",
+      "word": "en avgift",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man må betale for en tjeneste eller til staten.",
+      "example": "Det er avgift på sukker, så brus er dyrt i Norge.",
+      "translation": { "ru": "сбор, пошлина" }
+    },
+    {
+      "id": "pensjon",
+      "word": "en pensjon",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får når man har sluttet å jobbe på grunn av alder.",
+      "example": "Hun får god pensjon fordi hun har jobbet i over førti år.",
+      "translation": { "ru": "пенсия" }
+    },
+    {
+      "id": "ha-rad-til",
+      "word": "å ha råd til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha nok penger til noe.",
+      "example": "Vi har ikke råd til ny bil.",
+      "translation": { "ru": "мочь себе позволить" }
+    },
+    {
+      "id": "slose",
+      "word": "å sløse",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke penger på en dum måte. (sløser – sløste – har sløst)",
+      "example": "Ikke sløs bort pengene på ting du ikke trenger!",
+      "translation": { "ru": "транжирить" }
+    },
+    {
+      "id": "valuta",
+      "word": "en valuta",
+      "partOfSpeech": "noun",
+      "explanation": "Pengene i et land, for eksempel kroner eller euro.",
+      "example": "Hvilken valuta bruker de i Polen?",
+      "translation": { "ru": "валюта" }
+    },
+    {
+      "id": "veksle",
+      "word": "å veksle",
+      "partOfSpeech": "verb",
+      "explanation": "Å bytte penger til en annen valuta. (veksler – vekslet – har vekslet)",
+      "example": "Før ferien vekslet jeg kroner til euro i banken.",
+      "translation": { "ru": "обменивать (деньги)" }
+    },
+    {
+      "id": "kostnad",
+      "word": "en kostnad",
+      "partOfSpeech": "noun",
+      "explanation": "Det noe koster.",
+      "example": "Kostnadene har økt så mye at mange bedrifter sliter.",
+      "translation": { "ru": "стоимость, затраты" }
+    },
+    {
+      "id": "belop",
+      "word": "et beløp",
+      "partOfSpeech": "noun",
+      "explanation": "En sum penger.",
+      "example": "Beløpet ble trukket fra kontoen min i går.",
+      "translation": { "ru": "сумма" }
+    },
+    {
+      "id": "trekke",
+      "word": "å trekke",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta bort, for eksempel penger fra en konto. Også: å dra. (trekker – trakk – har trukket)",
+      "example": "Skatten trekkes automatisk fra lønnen hver måned.",
+      "translation": { "ru": "вычитать; тянуть" }
+    }
+  ]
+}

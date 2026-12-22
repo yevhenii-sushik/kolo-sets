@@ -15,6 +15,7 @@ import { addCollection, getCollectionOrder, saveCollectionOrder } from "../../ut
 import {
   PRESET_LEVELS,
   defaultTranslationLanguage,
+  levelTranslationLanguages,
   loadCoursePresets,
   translationLanguages,
   type PresetLevel,
@@ -68,11 +69,17 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
     () => new Map(collections.flatMap((c) => (c.preset ? [[c.preset.id, c.id] as const] : []))),
     [collections],
   );
-  const levels = useMemo(
+  const allLevels = useMemo(
     () =>
       PRESET_LEVELS.map((level) => ({ level, sets: (sets ?? []).filter((s) => s.level === level) })).filter((l) => l.sets.length > 0),
     [sets],
   );
+  // Уровень без перевода на выбранный язык не показываем (норвежский A2–B2 — только на русский,
+  // presets/levels.ts), а под списком предлагаем переключить перевод
+  const levels = course ? allLevels.filter((l) => levelTranslationLanguages(course, l.level).includes(lang)) : [];
+  const hidden = course ? allLevels.filter((l) => !levelTranslationLanguages(course, l.level).includes(lang)) : [];
+  const hiddenLang = course && hidden.length > 0 ? levelTranslationLanguages(course, hidden[0].level)[0] : undefined;
+  const languageName = (code: Language) => new Intl.DisplayNames([locale], { type: "language" }).of(code) ?? getLanguageInfo(code).label;
   // Одна главная кнопка на экран — у первого уровня, где ещё есть что добавить
   const primaryLevel = levels.find((l) => l.sets.some((s) => !added.has(s.id)))?.level;
 
@@ -269,6 +276,19 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
             </section>
           );
         })
+      )}
+
+      {!loading && !failed && hiddenLang && (
+        <Card tone="inset" padding="lg" className="flex flex-wrap items-center justify-between gap-4">
+          <Text size="sm" tone="muted" className="max-w-xl">
+            {r.onlyIn
+              .replace("{levels}", new Intl.ListFormat(locale, { type: "conjunction" }).format(hidden.map((l) => l.level)))
+              .replace("{language}", languageName(hiddenLang))}
+          </Text>
+          <Button variant="secondary" size="sm" onClick={() => setChosenLang(hiddenLang)}>
+            {r.showIn.replace("{language}", languageName(hiddenLang))}
+          </Button>
+        </Card>
       )}
 
       <Modal

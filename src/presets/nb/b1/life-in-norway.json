@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "dugnad",
+      "word": "en dugnad",
+      "partOfSpeech": "noun",
+      "explanation": "Når naboer eller foreldre jobber sammen uten lønn.",
+      "example": "Det er dugnad i borettslaget på lørdag.",
+      "translation": { "ru": "субботник, совместная работа" }
+    },
+    {
+      "id": "fridag",
+      "word": "en fridag",
+      "partOfSpeech": "noun",
+      "explanation": "En dag man ikke jobber.",
+      "example": "17. mai er en fridag, og hele landet feirer med tog og is.",
+      "translation": { "ru": "выходной" }
+    },
+    {
+      "id": "koselig",
+      "word": "koselig",
+      "partOfSpeech": "adjective",
+      "explanation": "Varm, hyggelig og trivelig.",
+      "example": "Det var en koselig kveld med god mat og hyggelige folk.",
+      "translation": { "ru": "уютный, приятный" }
+    },
+    {
+      "id": "kos",
+      "word": "kos",
+      "partOfSpeech": "noun",
+      "explanation": "Noe hyggelig og trivelig.",
+      "example": "Fredagskos med familien er en tradisjon.",
+      "translation": { "ru": "уют, приятное времяпровождение" }
+    },
+    {
+      "id": "brunost",
+      "word": "brunost",
+      "partOfSpeech": "noun",
+      "explanation": "En søt, brun ost.",
+      "example": "Mange nordmenn spiser brunost på brødskiva til frokost.",
+      "translation": { "ru": "бурый сыр" }
+    },
+    {
+      "id": "vaffel",
+      "word": "en vaffel",
+      "partOfSpeech": "noun",
+      "explanation": "En tynn kake laget i et vaffeljern.",
+      "example": "Vafler med syltetøy og rømme er godt på søndager.",
+      "translation": { "ru": "вафля" }
+    },
+    {
+      "id": "russ",
+      "word": "russ",
+      "partOfSpeech": "noun",
+      "explanation": "Elever som fullfører videregående og feirer i mai.",
+      "example": "Russen kjører rundt i russebuss i mai og feirer at skolen er ferdig.",
+      "translation": { "ru": "выпускники школы (празднующие в мае)" }
+    },
+    {
+      "id": "barnehage",
+      "word": "en barnehage",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der små barn er mens foreldrene jobber.",
+      "example": "Datteren vår går i barnehage fra klokka åtte til fire.",
+      "translation": { "ru": "детский сад" }
+    },
+    {
+      "id": "hyttetur",
+      "word": "en hyttetur",
+      "partOfSpeech": "noun",
+      "explanation": "En tur til hytten.",
+      "example": "Vi drar på hyttetur i påsken.",
+      "translation": { "ru": "поездка в загородный домик" }
+    },
+    {
+      "id": "julebord",
+      "word": "et julebord",
+      "partOfSpeech": "noun",
+      "explanation": "En fest med mat før jul, ofte med kollegaer.",
+      "example": "Vi har julebord med jobben i desember.",
+      "translation": { "ru": "рождественский корпоратив" }
+    },
+    {
+      "id": "fellesferie",
+      "word": "en fellesferie",
+      "partOfSpeech": "noun",
+      "explanation": "Tre uker i juli da mange i Norge har ferie.",
+      "example": "Kontoret er stengt i fellesferien, de tre første ukene av juli.",
+      "translation": { "ru": "общий летний отпуск" }
+    },
+    {
+      "id": "samisk",
+      "word": "samisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med samene å gjøre, et folk i Nord-Norge og Norden.",
+      "example": "Hun snakker samisk med besteforeldrene og norsk på skolen.",
+      "translation": { "ru": "саамский" }
+    },
+    {
+      "id": "dialekt",
+      "word": "en dialekt",
+      "partOfSpeech": "noun",
+      "explanation": "En måte å snakke et språk på i et område.",
+      "example": "Han snakker bergensdialekt, så jeg forstår ham ikke alltid.",
+      "translation": { "ru": "диалект" }
+    },
+    {
+      "id": "bokmal",
+      "word": "bokmål",
+      "partOfSpeech": "noun",
+      "explanation": "Den vanligste skriftlige formen av norsk.",
+      "example": "De fleste nordmenn skriver bokmål, men alle lærer nynorsk på skolen.",
+      "translation": { "ru": "букмол" }
+    },
+    {
+      "id": "nynorsk",
+      "word": "nynorsk",
+      "partOfSpeech": "noun",
+      "explanation": "Den andre skriftlige formen av norsk.",
+      "example": "Mange på Vestlandet skriver nynorsk i stedet for bokmål.",
+      "translation": { "ru": "нюнорск" }
+    },
+    {
+      "id": "konge",
+      "word": "en konge",
+      "partOfSpeech": "noun",
+      "explanation": "Landets kongelige leder.",
+      "example": "Kongen holder en tale til folket på nyttårsaften hvert år.",
+      "translation": { "ru": "король" }
+    },
+    {
+      "id": "borettslag",
+      "word": "et borettslag",
+      "partOfSpeech": "noun",
+      "explanation": "Mange boliger som beboerne eier sammen.",
+      "example": "Vi bor i et borettslag, så vi må betale felleskostnader hver måned.",
+      "translation": { "ru": "жилищный кооператив" }
+    },
+    {
+      "id": "skattekort",
+      "word": "et skattekort",
+      "partOfSpeech": "noun",
+      "explanation": "Et dokument som viser hvor mye skatt arbeidsgiveren skal trekke.",
+      "example": "Husk å bestille skattekort før du begynner i ny jobb.",
+      "translation": { "ru": "налоговая карточка" }
+    },
+    {
+      "id": "fodselsnummer",
+      "word": "et fødselsnummer",
+      "partOfSpeech": "noun",
+      "explanation": "Et nummer på elleve siffer som alle i Norge har.",
+      "example": "Skriv fødselsnummeret ditt her, det har elleve siffer.",
+      "translation": { "ru": "персональный идентификационный номер" }
+    },
+    {
+      "id": "bankid",
+      "word": "BankID",
+      "partOfSpeech": "noun",
+      "explanation": "En digital ID man logger inn og signerer med i Norge.",
+      "example": "Du trenger BankID for å signere kontrakten.",
+      "translation": { "ru": "BankID (электронная подпись)" }
+    },
+    {
+      "id": "folkeregisteret",
+      "word": "Folkeregisteret",
+      "partOfSpeech": "noun",
+      "explanation": "Listen over alle som bor i Norge.",
+      "example": "Du må melde flytting til Folkeregisteret.",
+      "translation": { "ru": "Национальный реестр населения" }
+    },
+    {
+      "id": "melde-flytting",
+      "word": "å melde flytting",
+      "partOfSpeech": "phrase",
+      "explanation": "Å si fra til staten at man har ny adresse.",
+      "example": "Husk å melde flytting innen åtte dager.",
+      "translation": { "ru": "сообщить о переезде" }
+    },
+    {
+      "id": "skikk",
+      "word": "en skikk",
+      "partOfSpeech": "noun",
+      "explanation": "En vanlig måte å gjøre ting på i en kultur.",
+      "example": "Det er skikk å ta av seg skoene inne.",
+      "translation": { "ru": "обычай" }
+    },
+    {
+      "id": "punktlig",
+      "word": "punktlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Kommer til riktig tid.",
+      "example": "Nordmenn er ofte punktlige, så kom ikke for sent til møtet.",
+      "translation": { "ru": "пунктуальный" }
+    }
+  ]
+}

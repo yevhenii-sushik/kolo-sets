@@ -5,9 +5,8 @@ import { languageForTimeZone } from "./regionLanguages";
 describe("pickLanguage: язык при первом заходе", () => {
   it("английский браузер — решает страна", () => {
     expect(pickLanguage(["en-US", "en"], "Europe/Oslo")).toBe("no");
-    expect(pickLanguage(["en-GB"], "Europe/Kyiv")).toBe("uk");
-    expect(pickLanguage(["en"], "America/Sao_Paulo")).toBe("pt-BR");
-    expect(pickLanguage(["en"], "Europe/Zurich")).toBe("de");
+    expect(pickLanguage(["en-GB"], "Europe/Vilnius")).toBe("lt");
+    expect(pickLanguage(["en"], "Europe/Moscow")).toBe("ru");
   });
 
   it("страны, языка которой нет, — английский", () => {
@@ -16,22 +15,31 @@ describe("pickLanguage: язык при первом заходе", () => {
     expect(pickLanguage(["pl-PL", "pl"], "Europe/Warsaw")).toBe("en");
   });
 
+  // С 2026-12-22 немецкий, испанский, французский, португальский и украинский на паузе
+  it("языки на паузе — как языки, которых нет", () => {
+    expect(pickLanguage(["en"], "Europe/Kyiv")).toBe("en");
+    expect(pickLanguage(["en"], "Europe/Zurich")).toBe("en");
+    expect(pickLanguage(["de-DE", "de"], "Europe/Berlin")).toBe("en");
+    expect(pickLanguage(["uk-UA", "en"], "Europe/Oslo")).toBe("no");
+    expect(pickLanguage(["pt-PT"], "Europe/Paris")).toBe("en");
+  });
+
   it("браузер на одном из наших языков, кроме английского, важнее страны", () => {
-    expect(pickLanguage(["uk-UA", "en"], "Europe/Oslo")).toBe("uk");
+    expect(pickLanguage(["ru-RU", "en"], "Europe/Oslo")).toBe("ru");
     expect(pickLanguage(["ru"], "Europe/Berlin")).toBe("ru");
     expect(pickLanguage(["nb-NO"], "America/New_York")).toBe("no");
-    expect(pickLanguage(["pt-PT"], "Europe/Paris")).toBe("pt-BR");
+    expect(pickLanguage(["lt"], "Europe/Paris")).toBe("lt");
   });
 
   it("неизвестный язык браузера пропускаем и смотрим следующий", () => {
-    expect(pickLanguage(["pl-PL", "de"], "Europe/Oslo")).toBe("de");
+    expect(pickLanguage(["pl-PL", "lt"], "Europe/Oslo")).toBe("lt");
     expect(pickLanguage(["pl-PL", "en"], "Europe/Oslo")).toBe("no");
   });
 
   it("без пояса и без языков браузера — английский", () => {
     expect(pickLanguage([], undefined)).toBe("en");
     expect(pickLanguage(["en"], undefined)).toBe("en");
-    expect(pickLanguage([], "Europe/Madrid")).toBe("es");
+    expect(pickLanguage([], "Europe/Vilnius")).toBe("lt");
   });
 });
 
@@ -39,7 +47,12 @@ describe("startLanguage: язык при запуске", () => {
   const device = { browserTags: ["en-US", "en"], timeZone: "Europe/Oslo" };
 
   it("выбранный язык важнее всего", () => {
-    expect(startLanguage({ ...device, saved: "uk", returning: false })).toBe("uk");
+    expect(startLanguage({ ...device, saved: "ru", returning: false })).toBe("ru");
+  });
+
+  it("сохранённый язык на паузе не считается выбором", () => {
+    expect(startLanguage({ ...device, saved: "uk", returning: false })).toBe("no");
+    expect(startLanguage({ browserTags: ["de-DE"], timeZone: "Europe/Berlin", saved: "de", returning: false })).toBe("en");
   });
 
   it("новичок без выбора — по стране", () => {
@@ -59,10 +72,10 @@ describe("startLanguage: язык при запуске", () => {
 
 describe("languageForTimeZone", () => {
   it("знает и старые, и новые имена поясов", () => {
-    expect(languageForTimeZone("Europe/Kiev")).toBe("uk");
-    expect(languageForTimeZone("Europe/Kyiv")).toBe("uk");
-    expect(languageForTimeZone("America/Buenos_Aires")).toBe("es");
-    expect(languageForTimeZone("America/Argentina/Buenos_Aires")).toBe("es");
+    expect(languageForTimeZone("Europe/Oslo")).toBe("no");
+    expect(languageForTimeZone("Arctic/Longyearbyen")).toBe("no");
+    expect(languageForTimeZone("Europe/Kiev")).toBeUndefined(); // украинский на паузе
+    expect(languageForTimeZone("Europe/Madrid")).toBeUndefined(); // испанский на паузе
   });
 
   it("русский — там, где он официальный", () => {

@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "avdeling",
+      "word": "en avdeling",
+      "partOfSpeech": "noun",
+      "explanation": "En del av en bedrift.",
+      "example": "Hun jobber i økonomiavdelingen i et stort firma.",
+      "translation": { "ru": "отдел" }
+    },
+    {
+      "id": "oppgave",
+      "word": "en oppgave",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man skal gjøre.",
+      "example": "Jeg har mange oppgaver i dag.",
+      "translation": { "ru": "задача, задание" }
+    },
+    {
+      "id": "frist",
+      "word": "en frist",
+      "partOfSpeech": "noun",
+      "explanation": "Den siste dagen noe må være ferdig.",
+      "example": "Fristen for rapporten er på fredag, så vi har dårlig tid.",
+      "translation": { "ru": "срок, дедлайн" }
+    },
+    {
+      "id": "prosjekt",
+      "word": "et prosjekt",
+      "partOfSpeech": "noun",
+      "explanation": "Arbeid med et mål, som varer en viss tid.",
+      "example": "Vi starter et nytt prosjekt i januar.",
+      "translation": { "ru": "проект" }
+    },
+    {
+      "id": "samarbeide",
+      "word": "å samarbeide",
+      "partOfSpeech": "verb",
+      "explanation": "Å jobbe sammen. (samarbeider – samarbeidet – har samarbeidet)",
+      "example": "Vi samarbeider godt i teamet og hjelper hverandre.",
+      "translation": { "ru": "сотрудничать" }
+    },
+    {
+      "id": "samarbeid",
+      "word": "et samarbeid",
+      "partOfSpeech": "noun",
+      "explanation": "Når man jobber sammen.",
+      "example": "Takk for et godt samarbeid; det har vært hyggelig å jobbe med deg!",
+      "translation": { "ru": "сотрудничество" }
+    },
+    {
+      "id": "kantine",
+      "word": "en kantine",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted på jobben der man kan kjøpe mat.",
+      "example": "Vi spiser lunsj i kantinen sammen med kollegaene klokka halv tolv.",
+      "translation": { "ru": "столовая" }
+    },
+    {
+      "id": "presentasjon",
+      "word": "en presentasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Når man forteller om noe foran andre, ofte med bilder.",
+      "example": "Jeg skal holde en presentasjon i morgen.",
+      "translation": { "ru": "презентация" }
+    },
+    {
+      "id": "agenda",
+      "word": "en agenda",
+      "partOfSpeech": "noun",
+      "explanation": "En liste over det man skal snakke om på et møte.",
+      "example": "Hva står på agendaen for møtet i morgen?",
+      "translation": { "ru": "повестка дня" }
+    },
+    {
+      "id": "referat",
+      "word": "et referat",
+      "partOfSpeech": "noun",
+      "explanation": "En skriftlig oppsummering av et møte.",
+      "example": "Kan du skrive referat fra møtet?",
+      "translation": { "ru": "протокол" }
+    },
+    {
+      "id": "delta",
+      "word": "å delta",
+      "partOfSpeech": "verb",
+      "explanation": "Å være med på noe. (deltar – deltok – har deltatt)",
+      "example": "Alle ansatte må delta på møtet om de nye reglene.",
+      "translation": { "ru": "участвовать" }
+    },
+    {
+      "id": "overtid",
+      "word": "overtid",
+      "partOfSpeech": "noun",
+      "explanation": "Arbeid utover vanlig arbeidstid.",
+      "example": "Jeg jobbet overtid hele uken fordi vi hadde en viktig frist.",
+      "translation": { "ru": "сверхурочная работа" }
+    },
+    {
+      "id": "turnus",
+      "word": "en turnus",
+      "partOfSpeech": "noun",
+      "explanation": "Arbeid til forskjellige tider: dag, kveld og natt.",
+      "example": "Sykepleiere jobber ofte turnus, også i helgene.",
+      "translation": { "ru": "сменный график" }
+    },
+    {
+      "id": "skift",
+      "word": "et skift",
+      "partOfSpeech": "noun",
+      "explanation": "En del av døgnet man jobber.",
+      "example": "Jeg har nattskift denne uken, så jeg sover om dagen.",
+      "translation": { "ru": "смена" }
+    },
+    {
+      "id": "ha-fri",
+      "word": "å ha fri",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ikke jobbe.",
+      "example": "Jeg har fri på fredag, så vi kan dra på hytta torsdag kveld.",
+      "translation": { "ru": "быть свободным, иметь выходной" }
+    },
+    {
+      "id": "permisjon",
+      "word": "en permisjon",
+      "partOfSpeech": "noun",
+      "explanation": "Fri fra jobben en tid, for eksempel når man får barn.",
+      "example": "Han har pappapermisjon i ti uker og er hjemme med datteren.",
+      "translation": { "ru": "отпуск (по уходу и т. п.)" }
+    },
+    {
+      "id": "rutine",
+      "word": "en rutine",
+      "partOfSpeech": "noun",
+      "explanation": "En fast måte å gjøre noe på.",
+      "example": "Vi har gode rutiner for sikkerhet.",
+      "translation": { "ru": "порядок, процедура" }
+    },
+    {
+      "id": "ha-hjemmekontor",
+      "word": "å ha hjemmekontor",
+      "partOfSpeech": "phrase",
+      "explanation": "Å jobbe hjemmefra.",
+      "example": "Jeg har hjemmekontor på mandager for å slippe trafikken.",
+      "translation": { "ru": "работать из дома" }
+    },
+    {
+      "id": "arbeidsmiljo",
+      "word": "et arbeidsmiljø",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan det er å være på jobben, med folk og forhold.",
+      "example": "Vi har et godt arbeidsmiljø, og alle trives på jobben.",
+      "translation": { "ru": "рабочая атмосфера" }
+    },
+    {
+      "id": "tillitsvalgt",
+      "word": "en tillitsvalgt",
+      "partOfSpeech": "noun",
+      "explanation": "En som er valgt til å snakke for de ansatte.",
+      "example": "Snakk med den tillitsvalgte hvis du har problemer.",
+      "translation": { "ru": "представитель работников (профсоюза)" }
+    },
+    {
+      "id": "stressende",
+      "word": "stressende",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gir stress fordi det er mye å gjøre.",
+      "example": "Det var en stressende uke med mange møter og frister.",
+      "translation": { "ru": "напряжённый" }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "nodsituasjon",
+      "word": "en nødsituasjon",
+      "partOfSpeech": "noun",
+      "explanation": "En farlig situasjon der man trenger hjelp med en gang.",
+      "example": "I en nødsituasjon skal du ringe 113 for å få ambulanse.",
+      "translation": { "ru": "чрезвычайная ситуация" }
+    },
+    {
+      "id": "ambulanse",
+      "word": "en ambulanse",
+      "partOfSpeech": "noun",
+      "explanation": "En bil som kjører syke og skadde til sykehuset.",
+      "example": "Ambulansen kom etter ti minutter og kjørte ham til sykehuset.",
+      "translation": { "ru": "скорая помощь" }
+    },
+    {
+      "id": "brann",
+      "word": "en brann",
+      "partOfSpeech": "noun",
+      "explanation": "Når noe brenner og det er farlig.",
+      "example": "Det var brann i et hus i natt.",
+      "translation": { "ru": "пожар" }
+    },
+    {
+      "id": "brenne",
+      "word": "å brenne",
+      "partOfSpeech": "verb",
+      "explanation": "Når det er flammer. (brenner – brant – har brent)",
+      "example": "Det brenner i nabohuset! Ring 110 med en gang!",
+      "translation": { "ru": "гореть" }
+    },
+    {
+      "id": "politiet",
+      "word": "politiet",
+      "partOfSpeech": "noun",
+      "explanation": "De som passer på lov og orden. Nødnummer: 112.",
+      "example": "Vi ringte politiet da vi så at noen hadde brutt seg inn.",
+      "translation": { "ru": "полиция" }
+    },
+    {
+      "id": "skade-seg",
+      "word": "å skade seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å få en skade. (skader – skadet – har skadet)",
+      "example": "Han skadet seg i ryggen da han bar sofaen opp trappen.",
+      "translation": { "ru": "пораниться, травмироваться" }
+    },
+    {
+      "id": "skadet",
+      "word": "skadet",
+      "partOfSpeech": "adjective",
+      "explanation": "Har fått en skade.",
+      "example": "Tre personer ble skadet i ulykken.",
+      "translation": { "ru": "раненый, пострадавший" }
+    },
+    {
+      "id": "bevisstlos",
+      "word": "bevisstløs",
+      "partOfSpeech": "adjective",
+      "explanation": "Er ikke våken og reagerer ikke.",
+      "example": "Mannen lå bevisstløs på bakken da vi kom fram.",
+      "translation": { "ru": "без сознания" }
+    },
+    {
+      "id": "blo",
+      "word": "å blø",
+      "partOfSpeech": "verb",
+      "explanation": "Når blod kommer ut. (blør – blødde – har blødd)",
+      "example": "Fingeren blør fordi jeg skar meg på kniven.",
+      "translation": { "ru": "кровоточить" }
+    },
+    {
+      "id": "blod",
+      "word": "blod",
+      "partOfSpeech": "noun",
+      "explanation": "Den røde væsken i kroppen.",
+      "example": "Han mistet mye blod i ulykken og trengte hjelp raskt.",
+      "translation": { "ru": "кровь" }
+    },
+    {
+      "id": "forstehjelp",
+      "word": "førstehjelp",
+      "partOfSpeech": "noun",
+      "explanation": "Hjelp man gir før legen kommer.",
+      "example": "Alle bør lære førstehjelp, for det kan redde liv.",
+      "translation": { "ru": "первая помощь" }
+    },
+    {
+      "id": "redde",
+      "word": "å redde",
+      "partOfSpeech": "verb",
+      "explanation": "Å hjelpe noen ut av fare. (redder – reddet – har reddet)",
+      "example": "Han reddet en gutt fra å drukne.",
+      "translation": { "ru": "спасать" }
+    },
+    {
+      "id": "drukne",
+      "word": "å drukne",
+      "partOfSpeech": "verb",
+      "explanation": "Å dø i vann. (drukner – druknet – har druknet)",
+      "example": "Bad ikke alene, du kan drukne.",
+      "translation": { "ru": "тонуть" }
+    },
+    {
+      "id": "roykvarsler",
+      "word": "en røykvarsler",
+      "partOfSpeech": "noun",
+      "explanation": "En ting i taket som piper når det er røyk.",
+      "example": "Husk å sjekke batteriet i røykvarsleren minst én gang i året.",
+      "translation": { "ru": "пожарный датчик дыма" }
+    },
+    {
+      "id": "brannslukningsapparat",
+      "word": "et brannslukningsapparat",
+      "partOfSpeech": "noun",
+      "explanation": "Et apparat som slukker brann.",
+      "example": "Brannslukningsapparatet står på kjøkkenet ved siden av døren.",
+      "translation": { "ru": "огнетушитель" }
+    },
+    {
+      "id": "slukke",
+      "word": "å slukke",
+      "partOfSpeech": "verb",
+      "explanation": "Å få en brann eller et lys til å slutte å brenne. (slukker – slukket – har slukket)",
+      "example": "Brannvesenet slukket brannen før den spredte seg til andre hus.",
+      "translation": { "ru": "тушить" }
+    },
+    {
+      "id": "evakuere",
+      "word": "å evakuere",
+      "partOfSpeech": "verb",
+      "explanation": "Å få folk ut fra et farlig sted. (evakuerer – evakuerte – har evakuert)",
+      "example": "Skolen ble evakuert fordi noen hadde meldt om brann.",
+      "translation": { "ru": "эвакуировать" }
+    },
+    {
+      "id": "vitne",
+      "word": "et vitne",
+      "partOfSpeech": "noun",
+      "explanation": "En som har sett noe skje.",
+      "example": "Politiet leter etter vitner som så hva som skjedde.",
+      "translation": { "ru": "свидетель" }
+    },
+    {
+      "id": "innbrudd",
+      "word": "et innbrudd",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen bryter seg inn og stjeler.",
+      "example": "Det var innbrudd i leiligheten vår.",
+      "translation": { "ru": "кража со взломом" }
+    },
+    {
+      "id": "stjele",
+      "word": "å stjele",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta noe som ikke er ditt. (stjeler – stjal – har stjålet)",
+      "example": "Noen stjal sykkelen min mens jeg var inne i butikken.",
+      "translation": { "ru": "красть" }
+    },
+    {
+      "id": "anmelde",
+      "word": "å anmelde",
+      "partOfSpeech": "verb",
+      "explanation": "Å fortelle politiet om noe kriminelt, for eksempel et tyveri. (anmelder – anmeldte – har anmeldt)",
+      "example": "Vi anmeldte tyveriet til politiet dagen etter.",
+      "translation": { "ru": "заявить в полицию" }
+    },
+    {
+      "id": "tyveri",
+      "word": "et tyveri",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen stjeler.",
+      "example": "Tyveriet skjedde i natt mens familien sov.",
+      "translation": { "ru": "кража" }
+    },
+    {
+      "id": "nodutgang",
+      "word": "en nødutgang",
+      "partOfSpeech": "noun",
+      "explanation": "En dør man bruker hvis det brenner.",
+      "example": "Nødutgangen er bak scenen, til venstre for toalettene.",
+      "translation": { "ru": "запасной выход" }
+    }
+  ]
+}

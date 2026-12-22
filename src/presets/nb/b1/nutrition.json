@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "kosthold",
+      "word": "et kosthold",
+      "partOfSpeech": "noun",
+      "explanation": "Det man vanligvis spiser.",
+      "example": "Et sunt kosthold gir mer energi.",
+      "translation": { "ru": "рацион, питание" }
+    },
+    {
+      "id": "naeringsstoff",
+      "word": "et næringsstoff",
+      "partOfSpeech": "noun",
+      "explanation": "Noe i maten som kroppen trenger, som vitaminer.",
+      "example": "Grønnsaker inneholder mange viktige næringsstoffer.",
+      "translation": { "ru": "питательное вещество" }
+    },
+    {
+      "id": "vitamin",
+      "word": "et vitamin",
+      "partOfSpeech": "noun",
+      "explanation": "Et stoff i maten som kroppen trenger.",
+      "example": "Appelsiner har mye C-vitamin, som er bra for immunforsvaret.",
+      "translation": { "ru": "витамин" }
+    },
+    {
+      "id": "protein",
+      "word": "et protein",
+      "partOfSpeech": "noun",
+      "explanation": "Et næringsstoff i kjøtt, fisk, egg og bønner.",
+      "example": "Etter trening trenger kroppen protein for å bygge muskler.",
+      "translation": { "ru": "белок" }
+    },
+    {
+      "id": "fett",
+      "word": "fett",
+      "partOfSpeech": "noun",
+      "explanation": "Et næringsstoff, for eksempel i smør og olje.",
+      "example": "Maten på restauranten var god, men den hadde for mye fett.",
+      "translation": { "ru": "жир" }
+    },
+    {
+      "id": "karbohydrater",
+      "word": "karbohydrater",
+      "partOfSpeech": "noun",
+      "explanation": "Næringsstoffer i brød, ris og pasta.",
+      "example": "Pasta er rik på karbohydrater og gir mye energi.",
+      "translation": { "ru": "углеводы" }
+    },
+    {
+      "id": "kalori",
+      "word": "en kalori",
+      "partOfSpeech": "noun",
+      "explanation": "Et mål på energien i mat.",
+      "example": "En flaske brus har like mange kalorier som et lite måltid.",
+      "translation": { "ru": "калория" }
+    },
+    {
+      "id": "fullkorn",
+      "word": "fullkorn",
+      "partOfSpeech": "noun",
+      "explanation": "Korn der hele kornet er med.",
+      "example": "Velg brød med mye fullkorn, for det holder deg mett lenger.",
+      "translation": { "ru": "цельное зерно" }
+    },
+    {
+      "id": "palegg",
+      "word": "et pålegg",
+      "partOfSpeech": "noun",
+      "explanation": "Det man har på brødskiven: ost, skinke, syltetøy.",
+      "example": "Hva vil du ha som pålegg?",
+      "translation": { "ru": "то, что кладут на хлеб" }
+    },
+    {
+      "id": "brodskive",
+      "word": "en brødskive",
+      "partOfSpeech": "noun",
+      "explanation": "Et stykke brød.",
+      "example": "Jeg spiser to brødskiver til frokost.",
+      "translation": { "ru": "ломтик хлеба, бутерброд" }
+    },
+    {
+      "id": "syltetoy",
+      "word": "syltetøy",
+      "partOfSpeech": "noun",
+      "explanation": "Søt mat laget av bær eller frukt og sukker.",
+      "example": "Jordbærsyltetøy er godt på vafler og pannekaker.",
+      "translation": { "ru": "варенье, джем" }
+    },
+    {
+      "id": "sotsaker",
+      "word": "søtsaker",
+      "partOfSpeech": "noun",
+      "explanation": "Godteri, kaker og annen søt mat.",
+      "example": "Barn bør ikke spise for mye søtsaker.",
+      "translation": { "ru": "сладости" }
+    },
+    {
+      "id": "godteri",
+      "word": "godteri",
+      "partOfSpeech": "noun",
+      "explanation": "Søtsaker man kjøper, som sjokolade.",
+      "example": "Mange norske barn får godteri bare på lørdager.",
+      "translation": { "ru": "конфеты" }
+    },
+    {
+      "id": "brus",
+      "word": "en brus",
+      "partOfSpeech": "noun",
+      "explanation": "En søt drikk med bobler.",
+      "example": "En brus og en pølse, takk.",
+      "translation": { "ru": "газировка" }
+    },
+    {
+      "id": "rodt-kjott",
+      "word": "rødt kjøtt",
+      "partOfSpeech": "phrase",
+      "explanation": "Kjøtt fra storfe, svin og sau.",
+      "example": "Legen rådet meg til å spise mindre rødt kjøtt og mer fisk.",
+      "translation": { "ru": "красное мясо" }
+    },
+    {
+      "id": "bonne",
+      "word": "en bønne",
+      "partOfSpeech": "noun",
+      "explanation": "En liten grønnsak som vokser i en belg.",
+      "example": "Bønner er både sunne og billige, så vi spiser dem ofte.",
+      "translation": { "ru": "фасоль, боб" }
+    },
+    {
+      "id": "sopp",
+      "word": "en sopp",
+      "partOfSpeech": "noun",
+      "explanation": "Vokser i skogen; noen kan spises.",
+      "example": "I september plukket vi sopp i skogen og lagde suppe.",
+      "translation": { "ru": "гриб" }
+    },
+    {
+      "id": "laks",
+      "word": "laks",
+      "partOfSpeech": "noun",
+      "explanation": "En rosa fisk, mye av den kommer fra Norge.",
+      "example": "Norsk laks er kjent over hele verden og eksporteres til mange land.",
+      "translation": { "ru": "лосось" }
+    },
+    {
+      "id": "matvare",
+      "word": "en matvare",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man kan spise, som man kjøper i butikken.",
+      "example": "Prisene på matvarer har steget mye det siste året.",
+      "translation": { "ru": "продукт питания" }
+    },
+    {
+      "id": "porsjon",
+      "word": "en porsjon",
+      "partOfSpeech": "noun",
+      "explanation": "Mengden mat til én person.",
+      "example": "Porsjonene på denne restauranten er så store at vi deler.",
+      "translation": { "ru": "порция" }
+    },
+    {
+      "id": "fordoye",
+      "word": "å fordøye",
+      "partOfSpeech": "verb",
+      "explanation": "Når kroppen bryter ned maten. (fordøyer – fordøyde – har fordøyd)",
+      "example": "Det tar tid å fordøye fet mat.",
+      "translation": { "ru": "переваривать" }
+    },
+    {
+      "id": "glutenfri",
+      "word": "glutenfri",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten gluten, et protein i hvete.",
+      "example": "Har dere glutenfritt brød? Datteren min tåler ikke gluten.",
+      "translation": { "ru": "без глютена" }
+    },
+    {
+      "id": "holdbarhetsdato",
+      "word": "en holdbarhetsdato",
+      "partOfSpeech": "noun",
+      "explanation": "Dagen maten er best før.",
+      "example": "Sjekk holdbarhetsdatoen på melken før du drikker den.",
+      "translation": { "ru": "срок годности" }
+    },
+    {
+      "id": "ga-ut-pa-dato",
+      "word": "å gå ut på dato",
+      "partOfSpeech": "phrase",
+      "explanation": "Når holdbarhetsdatoen har gått ut.",
+      "example": "Melken har gått ut på dato.",
+      "translation": { "ru": "просрочиться" }
+    }
+  ]
+}

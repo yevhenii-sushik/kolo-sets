@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "inflasjon",
+      "word": "inflasjon",
+      "partOfSpeech": "noun",
+      "explanation": "At prisene stiger over tid.",
+      "example": "Når inflasjonen er høy, får man mindre for pengene enn før.",
+      "translation": { "ru": "инфляция" }
+    },
+    {
+      "id": "arbeidsledighet",
+      "word": "arbeidsledighet",
+      "partOfSpeech": "noun",
+      "explanation": "Andelen av befolkningen som ikke har jobb.",
+      "example": "Arbeidsledigheten har økt etter at flere store bedrifter måtte si opp folk.",
+      "translation": { "ru": "безработица" }
+    },
+    {
+      "id": "bruttonasjonalprodukt",
+      "word": "et bruttonasjonalprodukt",
+      "partOfSpeech": "noun",
+      "explanation": "Verdien av alt et land produserer på et år; BNP.",
+      "example": "Norges bruttonasjonalprodukt per innbygger er blant de høyeste i verden.",
+      "translation": { "ru": "валовой внутренний продукт" }
+    },
+    {
+      "id": "sentralbank",
+      "word": "en sentralbank",
+      "partOfSpeech": "noun",
+      "explanation": "Landets bank, som blant annet styrer renten.",
+      "example": "Sentralbanken satte opp renten for å få ned prisveksten.",
+      "translation": { "ru": "центральный банк" }
+    },
+    {
+      "id": "arbeidsmarked",
+      "word": "et arbeidsmarked",
+      "partOfSpeech": "noun",
+      "explanation": "Tilbud og etterspørsel etter arbeidskraft.",
+      "example": "Arbeidsmarkedet er så stramt at mange bedrifter sliter med å finne folk.",
+      "translation": { "ru": "рынок труда" }
+    },
+    {
+      "id": "tilbud-og-ettersporsel",
+      "word": "tilbud og etterspørsel",
+      "partOfSpeech": "phrase",
+      "explanation": "Hvor mye som tilbys, og hvor mye folk vil kjøpe.",
+      "example": "I et fritt marked bestemmes prisen av tilbud og etterspørsel.",
+      "translation": { "ru": "спрос и предложение" }
+    },
+    {
+      "id": "konjunktur",
+      "word": "en konjunktur",
+      "partOfSpeech": "noun",
+      "explanation": "Svingninger i økonomien, opp og ned.",
+      "example": "Når vi er inne i en lavkonjunktur, blir det vanskeligere å få jobb.",
+      "translation": { "ru": "(экономическая) конъюнктура" }
+    },
+    {
+      "id": "resesjon",
+      "word": "en resesjon",
+      "partOfSpeech": "noun",
+      "explanation": "En periode da økonomien krymper.",
+      "example": "Mange økonomer frykter at høye renter kan føre til en resesjon.",
+      "translation": { "ru": "рецессия, спад" }
+    },
+    {
+      "id": "eksport",
+      "word": "eksport",
+      "partOfSpeech": "noun",
+      "explanation": "Salg av varer til andre land.",
+      "example": "Fisk og sjømat er en viktig del av Norges eksport, ved siden av olje og gass.",
+      "translation": { "ru": "экспорт" }
+    },
+    {
+      "id": "import",
+      "word": "import",
+      "partOfSpeech": "noun",
+      "explanation": "Kjøp av varer fra andre land.",
+      "example": "Importen av matvarer har økt fordi Norge produserer for lite selv.",
+      "translation": { "ru": "импорт" }
+    },
+    {
+      "id": "handel",
+      "word": "handel",
+      "partOfSpeech": "noun",
+      "explanation": "Kjøp og salg av varer.",
+      "example": "Handelen med EU er avgjørende for norsk næringsliv.",
+      "translation": { "ru": "торговля" }
+    },
+    {
+      "id": "kronekurs",
+      "word": "en kronekurs",
+      "partOfSpeech": "noun",
+      "explanation": "Verdien av kronen mot andre valutaer.",
+      "example": "En svak kronekurs gjør ferien i utlandet dyrere for nordmenn.",
+      "translation": { "ru": "курс кроны" }
+    },
+    {
+      "id": "overskudd",
+      "word": "et overskudd",
+      "partOfSpeech": "noun",
+      "explanation": "Når inntektene er større enn utgiftene.",
+      "example": "Bedriften hadde et overskudd på flere millioner i fjor, til tross for krisen.",
+      "translation": { "ru": "прибыль, профицит" }
+    },
+    {
+      "id": "underskudd",
+      "word": "et underskudd",
+      "partOfSpeech": "noun",
+      "explanation": "Når utgiftene er større enn inntektene.",
+      "example": "Kommunen har underskudd og må derfor kutte i tjenestene.",
+      "translation": { "ru": "дефицит, убыток" }
+    },
+    {
+      "id": "oljefondet",
+      "word": "oljefondet",
+      "partOfSpeech": "noun",
+      "explanation": "Norges store fond med penger fra oljen.",
+      "example": "Oljefondet er et av verdens største fond og eier aksjer i tusenvis av selskaper.",
+      "translation": { "ru": "нефтяной фонд (Норвегии)" }
+    },
+    {
+      "id": "formue",
+      "word": "en formue",
+      "partOfSpeech": "noun",
+      "explanation": "Alt en person eier av verdi.",
+      "example": "Han har bygd opp en stor formue gjennom investeringer i eiendom.",
+      "translation": { "ru": "состояние, капитал" }
+    },
+    {
+      "id": "velstand",
+      "word": "velstand",
+      "partOfSpeech": "noun",
+      "explanation": "Når folk har det godt økonomisk.",
+      "example": "Oljen har gitt Norge en velstand som få kunne drømme om for hundre år siden.",
+      "translation": { "ru": "благосостояние" }
+    },
+    {
+      "id": "fattigdom",
+      "word": "fattigdom",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være fattig.",
+      "example": "Fattigdom er et problem også i rike land, og barna rammes hardest.",
+      "translation": { "ru": "бедность" }
+    },
+    {
+      "id": "levestandard",
+      "word": "en levestandard",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor godt folk lever økonomisk, hva de har råd til.",
+      "example": "Levestandarden i Norge økte kraftig etter at man fant olje.",
+      "translation": { "ru": "уровень жизни" }
+    },
+    {
+      "id": "velstaende",
+      "word": "velstående",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har god økonomi og mye penger.",
+      "example": "De bor i en velstående bydel med store villaer og dyre biler.",
+      "translation": { "ru": "состоятельный, зажиточный" }
+    },
+    {
+      "id": "lonnsom",
+      "word": "lønnsom",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gir overskudd.",
+      "example": "Prosjektet er ikke lønnsomt nå, men det kan bli det om noen år.",
+      "translation": { "ru": "прибыльный, выгодный" }
+    },
+    {
+      "id": "finanskrise",
+      "word": "en finanskrise",
+      "partOfSpeech": "noun",
+      "explanation": "En krise i banker og finansmarkeder.",
+      "example": "Finanskrisen i 2008 rammet mange land og førte til høy arbeidsledighet.",
+      "translation": { "ru": "финансовый кризис" }
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "betydelig",
+      "word": "betydelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Så stor at det betyr noe; ganske mye.",
+      "example": "Det er en betydelig forskjell på lønnsnivået i privat og offentlig sektor.",
+      "translation": { "ru": "значительный" }
+    },
+    {
+      "id": "vesentlig",
+      "word": "vesentlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Så viktig at saken avhenger av det; grunnleggende.",
+      "example": "Prisen er ikke det eneste som teller, men den er en vesentlig del av saken.",
+      "translation": { "ru": "существенный" }
+    },
+    {
+      "id": "omfattende",
+      "word": "omfattende",
+      "partOfSpeech": "adjective",
+      "explanation": "Stor, og som tar med mye.",
+      "example": "Det ble gjennomført en omfattende undersøkelse blant over ti tusen elever.",
+      "translation": { "ru": "обширный, всесторонний" }
+    },
+    {
+      "id": "grundig",
+      "word": "grundig",
+      "partOfSpeech": "adjective",
+      "explanation": "Nøye, uten å hoppe over noe.",
+      "example": "Hun gjorde et så grundig arbeid at sjefen ikke fant en eneste feil.",
+      "translation": { "ru": "основательный, тщательный" }
+    },
+    {
+      "id": "tilfeldig",
+      "word": "tilfeldig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som skjer uten plan eller hensikt.",
+      "example": "Vi møttes helt tilfeldig på et tog i Italia, og siden har vi vært venner.",
+      "translation": { "ru": "случайный" }
+    },
+    {
+      "id": "apenbar",
+      "word": "åpenbar",
+      "partOfSpeech": "adjective",
+      "explanation": "Helt klar, lett å se.",
+      "example": "Det er en åpenbar feil i regnestykket, så tallene kan ikke stemme.",
+      "translation": { "ru": "очевидный" }
+    },
+    {
+      "id": "tvetydig",
+      "word": "tvetydig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som kan forstås på to måter.",
+      "example": "Svaret fra ministeren var så tvetydig at ingen visste hva hun egentlig mente.",
+      "translation": { "ru": "двусмысленный" }
+    },
+    {
+      "id": "utbredt",
+      "word": "utbredt",
+      "partOfSpeech": "adjective",
+      "explanation": "Vanlig mange steder.",
+      "example": "Ensomhet er mer utbredt blant unge enn mange tror.",
+      "translation": { "ru": "распространённый" }
+    },
+    {
+      "id": "saeregen",
+      "word": "særegen",
+      "partOfSpeech": "adjective",
+      "explanation": "Spesiell, ulik andre.",
+      "example": "Hun har en særegen stil som gjør at man kjenner igjen bildene hennes med en gang.",
+      "translation": { "ru": "своеобразный" }
+    },
+    {
+      "id": "langsiktig",
+      "word": "langsiktig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gjelder lang tid framover.",
+      "example": "I stedet for raske løsninger trenger vi en langsiktig plan for helsevesenet.",
+      "translation": { "ru": "долгосрочный" }
+    },
+    {
+      "id": "kortsiktig",
+      "word": "kortsiktig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gjelder kort tid.",
+      "example": "Å låne mer penger er bare en kortsiktig løsning på problemet.",
+      "translation": { "ru": "краткосрочный" }
+    },
+    {
+      "id": "realistisk",
+      "word": "realistisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som stemmer med virkeligheten og kan gjennomføres.",
+      "example": "Er det realistisk å bli ferdig med hele prosjektet før sommeren?",
+      "translation": { "ru": "реалистичный" }
+    },
+    {
+      "id": "urealistisk",
+      "word": "urealistisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som ikke stemmer med virkeligheten og neppe kan gjennomføres.",
+      "example": "Mange mener at målet om å halvere køene på ett år er urealistisk.",
+      "translation": { "ru": "нереалистичный" }
+    },
+    {
+      "id": "relevant",
+      "word": "relevant",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med saken å gjøre.",
+      "example": "Arbeidsgiveren ser etter søkere som har relevant erfaring fra bransjen.",
+      "translation": { "ru": "соответствующий, релевантный" }
+    },
+    {
+      "id": "tilsynelatende",
+      "word": "tilsynelatende",
+      "partOfSpeech": "adjective",
+      "explanation": "Slik det ser ut.",
+      "example": "Han var tilsynelatende rolig, men innerst inne var han svært nervøs.",
+      "translation": { "ru": "кажущийся, на первый взгляд" }
+    },
+    {
+      "id": "uunngaelig",
+      "word": "uunngåelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som ikke kan unngås.",
+      "example": "Når teknologien utvikler seg så raskt, er endringer i arbeidslivet uunngåelige.",
+      "translation": { "ru": "неизбежный" }
+    },
+    {
+      "id": "uansvarlig",
+      "word": "uansvarlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Tar ikke ansvar.",
+      "example": "Det var uansvarlig av ham å kjøre så fort på glatt vei.",
+      "translation": { "ru": "безответственный" }
+    },
+    {
+      "id": "robust",
+      "word": "robust",
+      "partOfSpeech": "adjective",
+      "explanation": "Sterk, tåler mye.",
+      "example": "Strømnettet må være robust nok til å tåle kraftige stormer.",
+      "translation": { "ru": "устойчивый, надёжный" }
+    },
+    {
+      "id": "krevende",
+      "word": "krevende",
+      "partOfSpeech": "adjective",
+      "explanation": "Som krever mye.",
+      "example": "Det er en krevende jobb, men hun trives fordi hun lærer noe nytt hver dag.",
+      "translation": { "ru": "трудный, требующий сил" }
+    },
+    {
+      "id": "givende",
+      "word": "givende",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gir mye tilbake.",
+      "example": "Selv om jobben som sykepleier er krevende, synes hun den er svært givende.",
+      "translation": { "ru": "приносящий удовлетворение" }
+    },
+    {
+      "id": "unik",
+      "word": "unik",
+      "partOfSpeech": "adjective",
+      "explanation": "Den eneste i sitt slag.",
+      "example": "Dette er en unik mulighet til å bo og jobbe i utlandet i et helt år.",
+      "translation": { "ru": "уникальный" }
+    },
+    {
+      "id": "presis",
+      "word": "presis",
+      "partOfSpeech": "adjective",
+      "explanation": "Nøyaktig. Også: kommer på riktig tid.",
+      "example": "Vær presis i morgen, for møtet starter nøyaktig klokka ni.",
+      "translation": { "ru": "точный, пунктуальный" }
+    },
+    {
+      "id": "varsom",
+      "word": "varsom",
+      "partOfSpeech": "adjective",
+      "explanation": "Forsiktig, nøye med å ikke skade noe eller noen.",
+      "example": "Vær varsom når du tar opp et så følsomt tema med pårørende.",
+      "translation": { "ru": "осторожный, бережный" }
+    },
+    {
+      "id": "bevisst",
+      "word": "bevisst",
+      "partOfSpeech": "adjective",
+      "explanation": "Som vet hva man gjør.",
+      "example": "Det var et bevisst valg å bo uten bil, selv om det tidvis er upraktisk.",
+      "translation": { "ru": "сознательный" }
+    },
+    {
+      "id": "ubevisst",
+      "word": "ubevisst",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten å tenke over det.",
+      "example": "Mange gjør ubevisst de samme feilene som foreldrene sine.",
+      "translation": { "ru": "бессознательный" }
+    }
+  ]
+}

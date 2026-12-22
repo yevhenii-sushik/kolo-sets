@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "global-oppvarming",
+      "word": "global oppvarming",
+      "partOfSpeech": "phrase",
+      "explanation": "At temperaturen på jorden øker.",
+      "example": "Global oppvarming fører til at isen i Arktis smelter raskere enn før.",
+      "translation": { "ru": "глобальное потепление" }
+    },
+    {
+      "id": "drivhuseffekten",
+      "word": "drivhuseffekten",
+      "partOfSpeech": "noun",
+      "explanation": "At gasser i atmosfæren holder på varmen.",
+      "example": "Uten drivhuseffekten ville det vært for kaldt til at det kunne finnes liv på jorden.",
+      "translation": { "ru": "парниковый эффект" }
+    },
+    {
+      "id": "klimagass",
+      "word": "en klimagass",
+      "partOfSpeech": "noun",
+      "explanation": "En gass som øker drivhuseffekten, som CO₂.",
+      "example": "Biler og fly slipper ut store mengder klimagasser hvert år.",
+      "translation": { "ru": "парниковый газ" }
+    },
+    {
+      "id": "atmosfaere",
+      "word": "en atmosfære",
+      "partOfSpeech": "noun",
+      "explanation": "Luftlaget rundt jorden. Også: stemning.",
+      "example": "CO₂ samles i atmosfæren og holder på varmen fra solen.",
+      "translation": { "ru": "атмосфера" }
+    },
+    {
+      "id": "smelte",
+      "word": "å smelte",
+      "partOfSpeech": "verb",
+      "explanation": "Å bli til vann. (smelter – smeltet – har smeltet)",
+      "example": "Isbreene smelter så raskt at noen av dem kan forsvinne innen hundre år.",
+      "translation": { "ru": "таять" }
+    },
+    {
+      "id": "havniva",
+      "word": "et havnivå",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor høyt havet står.",
+      "example": "Hvis havnivået fortsetter å stige, vil mange kystbyer få store problemer.",
+      "translation": { "ru": "уровень моря" }
+    },
+    {
+      "id": "ekstremvaer",
+      "word": "ekstremvær",
+      "partOfSpeech": "noun",
+      "explanation": "Veldig kraftig vær, som storm og flom.",
+      "example": "Forskerne mener at ekstremvær vil bli vanligere i årene som kommer.",
+      "translation": { "ru": "экстремальная погода" }
+    },
+    {
+      "id": "storm",
+      "word": "en storm",
+      "partOfSpeech": "noun",
+      "explanation": "Veldig sterk vind.",
+      "example": "Stormen veltet mange trær og førte til at tusenvis av hjem mistet strømmen.",
+      "translation": { "ru": "шторм, буря" }
+    },
+    {
+      "id": "redusere",
+      "word": "å redusere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre mindre. (reduserer – reduserte – har redusert)",
+      "example": "Hvis vi skal nå klimamålene, må vi redusere utslippene betydelig.",
+      "translation": { "ru": "сокращать" }
+    },
+    {
+      "id": "klimamal",
+      "word": "et klimamål",
+      "partOfSpeech": "noun",
+      "explanation": "Et mål for hvor mye utslippene skal ned.",
+      "example": "Norge har ambisiøse klimamål, men kritikerne mener at tiltakene ikke er nok.",
+      "translation": { "ru": "климатическая цель" }
+    },
+    {
+      "id": "klimaavtale",
+      "word": "en klimaavtale",
+      "partOfSpeech": "noun",
+      "explanation": "En avtale mellom land om klimaet.",
+      "example": "Parisavtalen er en internasjonal klimaavtale som nesten alle land har signert.",
+      "translation": { "ru": "климатическое соглашение" }
+    },
+    {
+      "id": "klimafotavtrykk",
+      "word": "et klimafotavtrykk",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye en person eller et produkt påvirker klimaet.",
+      "example": "Flyreiser gir et stort klimafotavtrykk, så hun velger heller toget.",
+      "translation": { "ru": "углеродный след" }
+    },
+    {
+      "id": "karbonnoytral",
+      "word": "karbonnøytral",
+      "partOfSpeech": "adjective",
+      "explanation": "Slipper ikke ut mer CO₂ enn man fjerner.",
+      "example": "Byen har som mål å bli karbonnøytral innen 2030.",
+      "translation": { "ru": "углеродно-нейтральный" }
+    },
+    {
+      "id": "fossil",
+      "word": "fossil",
+      "partOfSpeech": "adjective",
+      "explanation": "Om brensel: kull, olje og gass.",
+      "example": "Vi må bort fra fossil energi og over til fornybare kilder.",
+      "translation": { "ru": "ископаемый" }
+    },
+    {
+      "id": "konsekvens",
+      "word": "en konsekvens",
+      "partOfSpeech": "noun",
+      "explanation": "En følge av noe.",
+      "example": "Klimaendringene vil få store konsekvenser for både natur og samfunn.",
+      "translation": { "ru": "последствие" }
+    },
+    {
+      "id": "hetebolge",
+      "word": "en hetebølge",
+      "partOfSpeech": "noun",
+      "explanation": "Flere dager med svært høy temperatur.",
+      "example": "Sør-Europa ble rammet av en hetebølge med temperaturer over 45 grader.",
+      "translation": { "ru": "волна жары" }
+    },
+    {
+      "id": "skred",
+      "word": "et skred",
+      "partOfSpeech": "noun",
+      "explanation": "Når snø, jord eller stein raser ned.",
+      "example": "Et skred stengte veien i flere dager, og bygda ble isolert.",
+      "translation": { "ru": "лавина, оползень" }
+    },
+    {
+      "id": "avskoging",
+      "word": "avskoging",
+      "partOfSpeech": "noun",
+      "explanation": "Når store skoger blir hogd ned.",
+      "example": "Avskoging i Amazonas fører til økte utslipp og tap av arter.",
+      "translation": { "ru": "вырубка лесов" }
+    },
+    {
+      "id": "klimatiltak",
+      "word": "et klimatiltak",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man gjør for å redusere utslipp.",
+      "example": "Kommunen innførte nye klimatiltak, blant annet gratis buss i helgene.",
+      "translation": { "ru": "климатическая мера" }
+    },
+    {
+      "id": "klimaflyktning",
+      "word": "en klimaflyktning",
+      "partOfSpeech": "noun",
+      "explanation": "En som må flykte på grunn av klimaendringer.",
+      "example": "Antallet klimaflyktninger kan øke kraftig dersom havnivået fortsetter å stige.",
+      "translation": { "ru": "климатический беженец" }
+    },
+    {
+      "id": "ramme",
+      "word": "å ramme",
+      "partOfSpeech": "verb",
+      "explanation": "Å treffe og skade. (rammer – rammet – har rammet)",
+      "example": "Flommen rammet mange hjem langs elva, og flere familier måtte evakueres.",
+      "translation": { "ru": "поражать, затрагивать" }
+    },
+    {
+      "id": "kvote",
+      "word": "en kvote",
+      "partOfSpeech": "noun",
+      "explanation": "En bestemt mengde man har lov til.",
+      "example": "Hvert land får en kvote for hvor mye det har lov til å slippe ut.",
+      "translation": { "ru": "квота" }
+    },
+    {
+      "id": "miljobevisst",
+      "word": "miljøbevisst",
+      "partOfSpeech": "adjective",
+      "explanation": "Som tenker på miljøet.",
+      "example": "Hun er svært miljøbevisst og kjøper nesten aldri nye klær.",
+      "translation": { "ru": "экологически сознательный" }
+    }
+  ]
+}

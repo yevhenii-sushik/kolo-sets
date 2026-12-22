@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "lope",
+      "word": "å løpe",
+      "partOfSpeech": "verb",
+      "explanation": "Å bevege seg veldig fort på beina. (løper – løp – har løpt)",
+      "example": "Jeg løper fem kilometer hver morgen.",
+      "translation": { "ru": "бегать" }
+    },
+    {
+      "id": "svomme",
+      "word": "å svømme",
+      "partOfSpeech": "verb",
+      "explanation": "Å bevege seg i vannet. (svømmer – svømte – har svømt)",
+      "example": "Kan du svømme?",
+      "translation": { "ru": "плавать" }
+    },
+    {
+      "id": "svommehall",
+      "word": "en svømmehall",
+      "partOfSpeech": "noun",
+      "explanation": "Et hus med basseng.",
+      "example": "Vi går i svømmehallen på lørdag.",
+      "translation": { "ru": "бассейн" }
+    },
+    {
+      "id": "treningssenter",
+      "word": "et treningssenter",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted med maskiner der man trener.",
+      "example": "Jeg trener på treningssenteret tre ganger i uken.",
+      "translation": { "ru": "фитнес-центр" }
+    },
+    {
+      "id": "kamp",
+      "word": "en kamp",
+      "partOfSpeech": "noun",
+      "explanation": "Når to lag spiller mot hverandre.",
+      "example": "Så du kampen i går?",
+      "translation": { "ru": "матч; борьба" }
+    },
+    {
+      "id": "lag",
+      "word": "et lag",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe som spiller sammen.",
+      "example": "Hvilket lag holder du med?",
+      "translation": { "ru": "команда" }
+    },
+    {
+      "id": "vinne",
+      "word": "å vinne",
+      "partOfSpeech": "verb",
+      "explanation": "Å være best i en kamp. (vinner – vant – har vunnet)",
+      "example": "Norge vant 2–1.",
+      "translation": { "ru": "выигрывать" }
+    },
+    {
+      "id": "tape",
+      "word": "å tape",
+      "partOfSpeech": "verb",
+      "explanation": "Motsatt av å vinne. (taper – tapte – har tapt)",
+      "example": "Vi tapte kampen.",
+      "translation": { "ru": "проигрывать" }
+    },
+    {
+      "id": "uavgjort",
+      "word": "uavgjort",
+      "partOfSpeech": "adjective",
+      "explanation": "Når begge lag har like mange mål.",
+      "example": "Kampen endte uavgjort.",
+      "translation": { "ru": "вничью, ничья" }
+    },
+    {
+      "id": "mal",
+      "word": "et mål",
+      "partOfSpeech": "noun",
+      "explanation": "Når ballen går i nettet. Også: noe man vil nå.",
+      "example": "Hun scoret to mål.",
+      "translation": { "ru": "гол; цель" }
+    },
+    {
+      "id": "ball",
+      "word": "en ball",
+      "partOfSpeech": "noun",
+      "explanation": "En rund ting man spiller med.",
+      "example": "Kast ballen til meg!",
+      "translation": { "ru": "мяч" }
+    },
+    {
+      "id": "trener",
+      "word": "en trener",
+      "partOfSpeech": "noun",
+      "explanation": "En person som leder treningen.",
+      "example": "Treneren er streng, men flink.",
+      "translation": { "ru": "тренер" }
+    },
+    {
+      "id": "konkurrere",
+      "word": "å konkurrere",
+      "partOfSpeech": "verb",
+      "explanation": "Å prøve å være bedre enn andre. (konkurrerer – konkurrerte – har konkurrert)",
+      "example": "Vi konkurrerer i langrenn.",
+      "translation": { "ru": "соревноваться" }
+    },
+    {
+      "id": "konkurranse",
+      "word": "en konkurranse",
+      "partOfSpeech": "noun",
+      "explanation": "Når man prøver å vinne mot andre.",
+      "example": "Hun vant konkurransen.",
+      "translation": { "ru": "соревнование, конкурс" }
+    },
+    {
+      "id": "langrenn",
+      "word": "langrenn",
+      "partOfSpeech": "noun",
+      "explanation": "Å gå langt på ski i et spor.",
+      "example": "Langrenn er populært i Norge.",
+      "translation": { "ru": "лыжные гонки" }
+    },
+    {
+      "id": "ga-pa-skoyter",
+      "word": "å gå på skøyter",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gli på isen med spesielle sko.",
+      "example": "Barna går på skøyter på vannet.",
+      "translation": { "ru": "кататься на коньках" }
+    },
+    {
+      "id": "sykle",
+      "word": "å sykle",
+      "partOfSpeech": "verb",
+      "explanation": "Å kjøre sykkel. (sykler – syklet – har syklet)",
+      "example": "Jeg sykler til jobben.",
+      "translation": { "ru": "ездить на велосипеде" }
+    },
+    {
+      "id": "klatre",
+      "word": "å klatre",
+      "partOfSpeech": "verb",
+      "explanation": "Å gå opp noe bratt med hender og føtter. (klatrer – klatret – har klatret)",
+      "example": "Vi klatret i fjellet.",
+      "translation": { "ru": "лазать, карабкаться" }
+    },
+    {
+      "id": "ga-pa-tur",
+      "word": "å gå på tur",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gå en lang tur i naturen.",
+      "example": "Nordmenn elsker å gå på tur.",
+      "translation": { "ru": "ходить в поход, гулять на природе" }
+    },
+    {
+      "id": "sterk",
+      "word": "sterk",
+      "partOfSpeech": "adjective",
+      "explanation": "Har mye kraft.",
+      "example": "Hun er sterk og rask.",
+      "translation": { "ru": "сильный" }
+    },
+    {
+      "id": "svak",
+      "word": "svak",
+      "partOfSpeech": "adjective",
+      "explanation": "Motsatt av sterk.",
+      "example": "Jeg føler meg svak etter sykdommen.",
+      "translation": { "ru": "слабый" }
+    },
+    {
+      "id": "i-form",
+      "word": "i form",
+      "partOfSpeech": "phrase",
+      "explanation": "Sterk og sunn etter trening.",
+      "example": "Jeg vil komme i form før sommeren.",
+      "translation": { "ru": "в форме" }
+    },
+    {
+      "id": "tilskuer",
+      "word": "en tilskuer",
+      "partOfSpeech": "noun",
+      "explanation": "En person som ser på en kamp.",
+      "example": "Det var tusen tilskuere på kampen.",
+      "translation": { "ru": "зритель" }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "hei",
@@ -69,7 +69,7 @@
       "id": "vaer-sa-snill",
       "word": "vær så snill",
       "partOfSpeech": "phrase",
-      "explanation": "Vi sier det når vi ber om noe.",
+      "explanation": "Vi sier det når vi vil at noen skal gjøre noe for oss.",
       "example": "Kan du hjelpe meg, vær så snill?",
       "translation": { "en": "please", "ru": "пожалуйста (просьба)", "uk": "будь ласка (прохання)", "de": "bitte", "es": "por favor", "fr": "s'il te plaît, s'il vous plaît", "pt-BR": "por favor", "lt": "prašau (prašant)" }
     },

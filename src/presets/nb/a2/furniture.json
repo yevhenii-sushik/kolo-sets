@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "mobel",
+      "word": "et møbel",
+      "partOfSpeech": "noun",
+      "explanation": "En stol, et bord, en seng … Flertall: møbler.",
+      "example": "Vi har kjøpt nye møbler.",
+      "translation": { "ru": "предмет мебели; мебель" }
+    },
+    {
+      "id": "skap",
+      "word": "et skap",
+      "partOfSpeech": "noun",
+      "explanation": "Et møbel med dører der vi har ting.",
+      "example": "Glassene står i skapet.",
+      "translation": { "ru": "шкаф" }
+    },
+    {
+      "id": "garderobe",
+      "word": "en garderobe",
+      "partOfSpeech": "noun",
+      "explanation": "Et skap eller rom til klær.",
+      "example": "Jakken henger i garderoben.",
+      "translation": { "ru": "гардероб, шкаф для одежды" }
+    },
+    {
+      "id": "hylle",
+      "word": "en hylle",
+      "partOfSpeech": "noun",
+      "explanation": "Noe på veggen der vi setter bøker og andre ting.",
+      "example": "Bøkene står på hyllen.",
+      "translation": { "ru": "полка" }
+    },
+    {
+      "id": "kommode",
+      "word": "en kommode",
+      "partOfSpeech": "noun",
+      "explanation": "Et lavt møbel med skuffer.",
+      "example": "Sokkene ligger i kommoden.",
+      "translation": { "ru": "комод" }
+    },
+    {
+      "id": "skuff",
+      "word": "en skuff",
+      "partOfSpeech": "noun",
+      "explanation": "En del av et møbel som man kan trekke ut.",
+      "example": "Saksen er i den øverste skuffen.",
+      "translation": { "ru": "ящик" }
+    },
+    {
+      "id": "teppe",
+      "word": "et teppe",
+      "partOfSpeech": "noun",
+      "explanation": "Noe mykt på gulvet, eller noe varmt å ha over seg.",
+      "example": "Det ligger et rødt teppe i stuen.",
+      "translation": { "ru": "ковёр; плед" }
+    },
+    {
+      "id": "pute",
+      "word": "en pute",
+      "partOfSpeech": "noun",
+      "explanation": "Noe mykt å ha hodet på.",
+      "example": "Jeg sover med to puter.",
+      "translation": { "ru": "подушка" }
+    },
+    {
+      "id": "dyne",
+      "word": "en dyne",
+      "partOfSpeech": "noun",
+      "explanation": "Noe varmt og mykt man har over seg i sengen.",
+      "example": "Vinterdynen er god og varm.",
+      "translation": { "ru": "одеяло" }
+    },
+    {
+      "id": "laken",
+      "word": "et laken",
+      "partOfSpeech": "noun",
+      "explanation": "Et stykke stoff man ligger på i sengen.",
+      "example": "Jeg skifter laken hver uke.",
+      "translation": { "ru": "простыня" }
+    },
+    {
+      "id": "speil",
+      "word": "et speil",
+      "partOfSpeech": "noun",
+      "explanation": "Et glass der man ser seg selv.",
+      "example": "Hun ser seg i speilet.",
+      "translation": { "ru": "зеркало" }
+    },
+    {
+      "id": "gardin",
+      "word": "en gardin",
+      "partOfSpeech": "noun",
+      "explanation": "Stoff foran vinduet.",
+      "example": "Kan du trekke for gardinene?",
+      "translation": { "ru": "штора, занавеска" }
+    },
+    {
+      "id": "vask",
+      "word": "en vask",
+      "partOfSpeech": "noun",
+      "explanation": "Der vi vasker hendene eller oppvasken.",
+      "example": "Koppene står i vasken.",
+      "translation": { "ru": "раковина" }
+    },
+    {
+      "id": "komfyr",
+      "word": "en komfyr",
+      "partOfSpeech": "noun",
+      "explanation": "Der vi lager varm mat, med plater og ovn.",
+      "example": "Komfyren er helt ny.",
+      "translation": { "ru": "плита" }
+    },
+    {
+      "id": "ovn",
+      "word": "en ovn",
+      "partOfSpeech": "noun",
+      "explanation": "Et varmt skap der vi baker og steker. Også: noe som varmer rommet.",
+      "example": "Pizzaen er i ovnen.",
+      "translation": { "ru": "духовка; печка, обогреватель" }
+    },
+    {
+      "id": "mikrobolgeovn",
+      "word": "en mikrobølgeovn",
+      "partOfSpeech": "noun",
+      "explanation": "En liten ovn som varmer mat fort.",
+      "example": "Varm suppen i mikrobølgeovnen.",
+      "translation": { "ru": "микроволновка" }
+    },
+    {
+      "id": "fryser",
+      "word": "en fryser",
+      "partOfSpeech": "noun",
+      "explanation": "Et kaldt skap der maten fryser.",
+      "example": "Isen ligger i fryseren.",
+      "translation": { "ru": "морозилка" }
+    },
+    {
+      "id": "vegg",
+      "word": "en vegg",
+      "partOfSpeech": "noun",
+      "explanation": "Siden i et rom.",
+      "example": "Vi henger bildet på veggen.",
+      "translation": { "ru": "стена" }
+    },
+    {
+      "id": "gulv",
+      "word": "et gulv",
+      "partOfSpeech": "noun",
+      "explanation": "Det vi går på inne.",
+      "example": "Ikke sett vesken på gulvet.",
+      "translation": { "ru": "пол" }
+    },
+    {
+      "id": "tak",
+      "word": "et tak",
+      "partOfSpeech": "noun",
+      "explanation": "Toppen av et rom eller et hus.",
+      "example": "Lampen henger i taket.",
+      "translation": { "ru": "потолок; крыша" }
+    },
+    {
+      "id": "trapp",
+      "word": "en trapp",
+      "partOfSpeech": "noun",
+      "explanation": "Det vi går opp og ned på mellom etasjene.",
+      "example": "Han løper opp trappen.",
+      "translation": { "ru": "лестница" }
+    },
+    {
+      "id": "bod",
+      "word": "en bod",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite rom til ting man ikke bruker hver dag.",
+      "example": "Sykkelen står i boden.",
+      "translation": { "ru": "кладовка" }
+    },
+    {
+      "id": "balkong",
+      "word": "en balkong",
+      "partOfSpeech": "noun",
+      "explanation": "En liten plass utenfor leiligheten, høyt oppe.",
+      "example": "Vi drikker kaffe på balkongen.",
+      "translation": { "ru": "балкон" }
+    }
+  ]
+}

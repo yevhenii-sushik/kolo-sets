@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "venninne",
+      "word": "en venninne",
+      "partOfSpeech": "noun",
+      "explanation": "En venn som er jente eller kvinne.",
+      "example": "Hun gikk på kino med en venninne.",
+      "translation": { "ru": "подруга" }
+    },
+    {
+      "id": "kjaereste",
+      "word": "en kjæreste",
+      "partOfSpeech": "noun",
+      "explanation": "Den man er sammen med og forelsket i.",
+      "example": "Har du kjæreste?",
+      "translation": { "ru": "парень, девушка (в паре)" }
+    },
+    {
+      "id": "treffe",
+      "word": "å treffe",
+      "partOfSpeech": "verb",
+      "explanation": "Å møte noen. (treffer – traff – har truffet)",
+      "example": "Jeg traff Ola på butikken.",
+      "translation": { "ru": "встречать" }
+    },
+    {
+      "id": "motes",
+      "word": "å møtes",
+      "partOfSpeech": "verb",
+      "explanation": "Å komme sammen. (møtes – møttes – har møttes)",
+      "example": "Skal vi møtes klokka fem?",
+      "translation": { "ru": "встречаться" }
+    },
+    {
+      "id": "avtale",
+      "word": "å avtale",
+      "partOfSpeech": "verb",
+      "explanation": "Å bestemme noe sammen. (avtaler – avtalte – har avtalt)",
+      "example": "Vi avtalte å møtes på kafé.",
+      "translation": { "ru": "договариваться" }
+    },
+    {
+      "id": "foresla",
+      "word": "å foreslå",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man kan gjøre noe. (foreslår – foreslo – har foreslått)",
+      "example": "Jeg foreslår at vi går på kino.",
+      "translation": { "ru": "предлагать" }
+    },
+    {
+      "id": "bli-med",
+      "word": "å bli med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre noe sammen med andre.",
+      "example": "Vil du bli med på tur?",
+      "translation": { "ru": "присоединиться, пойти вместе" }
+    },
+    {
+      "id": "ha-lyst-til",
+      "word": "å ha lyst til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ville gjøre noe.",
+      "example": "Har du lyst til å gå på kino?",
+      "translation": { "ru": "хотеть" }
+    },
+    {
+      "id": "ha-tid",
+      "word": "å ha tid",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ikke være opptatt.",
+      "example": "Har du tid i morgen?",
+      "translation": { "ru": "иметь время" }
+    },
+    {
+      "id": "opptatt",
+      "word": "opptatt",
+      "partOfSpeech": "adjective",
+      "explanation": "Har mye å gjøre, har ikke tid.",
+      "example": "Beklager, jeg er opptatt i kveld.",
+      "translation": { "ru": "занятой, занят" }
+    },
+    {
+      "id": "pa-besok",
+      "word": "på besøk",
+      "partOfSpeech": "phrase",
+      "explanation": "Hos noen som gjest.",
+      "example": "Vi var på besøk hos naboen.",
+      "translation": { "ru": "в гостях" }
+    },
+    {
+      "id": "avlyse",
+      "word": "å avlyse",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at noe ikke blir noe av. (avlyser – avlyste – har avlyst)",
+      "example": "Vi må avlyse festen.",
+      "translation": { "ru": "отменять" }
+    },
+    {
+      "id": "beklager",
+      "word": "Beklager!",
+      "partOfSpeech": "interjection",
+      "explanation": "Det man sier når man har gjort noe galt.",
+      "example": "Beklager, jeg glemte det.",
+      "translation": { "ru": "Извини!" }
+    },
+    {
+      "id": "kanskje-en-annen-gang",
+      "word": "Kanskje en annen gang.",
+      "partOfSpeech": "phrase",
+      "explanation": "Det man sier når man ikke kan nå.",
+      "example": "Jeg kan ikke i dag. Kanskje en annen gang?",
+      "translation": { "ru": "Может, в другой раз." }
+    },
+    {
+      "id": "hilse-pa",
+      "word": "å hilse på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å si hei til noen og bli kjent.",
+      "example": "Kom og hils på kona mi.",
+      "translation": { "ru": "поздороваться, познакомиться" }
+    },
+    {
+      "id": "bli-kjent-med",
+      "word": "å bli kjent med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å lære noen å kjenne.",
+      "example": "Jeg ble kjent med henne på kurset.",
+      "translation": { "ru": "познакомиться" }
+    },
+    {
+      "id": "kjenne",
+      "word": "å kjenne",
+      "partOfSpeech": "verb",
+      "explanation": "Å vite hvem noen er. (kjenner – kjente – har kjent)",
+      "example": "Kjenner du Anna?",
+      "translation": { "ru": "знать (кого-то)" }
+    },
+    {
+      "id": "sammen",
+      "word": "sammen",
+      "partOfSpeech": "adverb",
+      "explanation": "Med hverandre.",
+      "example": "Vi lager middag sammen.",
+      "translation": { "ru": "вместе" }
+    },
+    {
+      "id": "alene",
+      "word": "alene",
+      "partOfSpeech": "adverb",
+      "explanation": "Uten andre.",
+      "example": "Bor du alene?",
+      "translation": { "ru": "один, в одиночку" }
+    },
+    {
+      "id": "prate",
+      "word": "å prate",
+      "partOfSpeech": "verb",
+      "explanation": "Å snakke om små ting med venner. (prater – pratet – har pratet)",
+      "example": "Vi pratet i flere timer.",
+      "translation": { "ru": "болтать" }
+    },
+    {
+      "id": "stole-pa",
+      "word": "å stole på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å tro at noen er ærlig.",
+      "example": "Du kan stole på meg.",
+      "translation": { "ru": "доверять" }
+    },
+    {
+      "id": "ta-kontakt",
+      "word": "å ta kontakt",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ringe eller skrive til noen.",
+      "example": "Ta kontakt hvis du trenger hjelp.",
+      "translation": { "ru": "связаться" }
+    }
+  ]
+}

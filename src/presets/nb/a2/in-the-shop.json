@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "prove",
+      "word": "å prøve",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta på seg klær for å se om de passer. Også: å forsøke. (prøver – prøvde – har prøvd)",
+      "example": "Kan jeg prøve denne jakken?",
+      "translation": { "ru": "примерять; пробовать" }
+    },
+    {
+      "id": "proverom",
+      "word": "et prøverom",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite rom i butikken der man prøver klær.",
+      "example": "Prøverommet er der borte.",
+      "translation": { "ru": "примерочная" }
+    },
+    {
+      "id": "passe",
+      "word": "å passe",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha riktig størrelse. (passer – passet – har passet)",
+      "example": "Buksen passer ikke.",
+      "translation": { "ru": "подходить (по размеру)" }
+    },
+    {
+      "id": "selge",
+      "word": "å selge",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi noe mot penger. (selger – solgte – har solgt)",
+      "example": "De selger brukte bøker.",
+      "translation": { "ru": "продавать" }
+    },
+    {
+      "id": "salg",
+      "word": "et salg",
+      "partOfSpeech": "noun",
+      "explanation": "Når varer er billigere enn vanlig.",
+      "example": "Skoene var på salg.",
+      "translation": { "ru": "распродажа; продажа" }
+    },
+    {
+      "id": "rabatt",
+      "word": "en rabatt",
+      "partOfSpeech": "noun",
+      "explanation": "Når man betaler mindre enn vanlig pris.",
+      "example": "Studenter får ti prosent rabatt.",
+      "translation": { "ru": "скидка" }
+    },
+    {
+      "id": "returnere",
+      "word": "å returnere",
+      "partOfSpeech": "verb",
+      "explanation": "Å levere tilbake en vare. (returnerer – returnerte – har returnert)",
+      "example": "Kan jeg returnere genseren?",
+      "translation": { "ru": "возвращать (товар)" }
+    },
+    {
+      "id": "vare",
+      "word": "en vare",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man kan kjøpe i en butikk.",
+      "example": "Varene kommer på mandag.",
+      "translation": { "ru": "товар" }
+    },
+    {
+      "id": "kjopesenter",
+      "word": "et kjøpesenter",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort hus med mange butikker.",
+      "example": "Vi møtes på kjøpesenteret.",
+      "translation": { "ru": "торговый центр" }
+    },
+    {
+      "id": "handlekurv",
+      "word": "en handlekurv",
+      "partOfSpeech": "noun",
+      "explanation": "En kurv man har varene i mens man handler.",
+      "example": "Ta en handlekurv ved døren.",
+      "translation": { "ru": "корзина для покупок" }
+    },
+    {
+      "id": "handleliste",
+      "word": "en handleliste",
+      "partOfSpeech": "noun",
+      "explanation": "En liste over det man skal kjøpe.",
+      "example": "Glemte du handlelisten?",
+      "translation": { "ru": "список покупок" }
+    },
+    {
+      "id": "veie",
+      "word": "å veie",
+      "partOfSpeech": "verb",
+      "explanation": "Å finne ut hvor tung noe er. (veier – veide – har veid)",
+      "example": "Du må veie frukten selv.",
+      "translation": { "ru": "взвешивать; весить" }
+    },
+    {
+      "id": "kilo",
+      "word": "et kilo",
+      "partOfSpeech": "noun",
+      "explanation": "Tusen gram.",
+      "example": "Et kilo poteter, takk.",
+      "translation": { "ru": "килограмм" }
+    },
+    {
+      "id": "liter",
+      "word": "en liter",
+      "partOfSpeech": "noun",
+      "explanation": "En flaske melk er ofte en liter.",
+      "example": "En liter melk koster 25 kroner.",
+      "translation": { "ru": "литр" }
+    },
+    {
+      "id": "flaske",
+      "word": "en flaske",
+      "partOfSpeech": "noun",
+      "explanation": "Glass eller plast med noe å drikke i.",
+      "example": "Kjøp to flasker vann.",
+      "translation": { "ru": "бутылка" }
+    },
+    {
+      "id": "boks",
+      "word": "en boks",
+      "partOfSpeech": "noun",
+      "explanation": "En liten ting man har mat eller andre ting i.",
+      "example": "En boks tomater, takk.",
+      "translation": { "ru": "банка, коробка" }
+    },
+    {
+      "id": "sta-i-ko",
+      "word": "å stå i kø",
+      "partOfSpeech": "phrase",
+      "explanation": "Å vente etter hverandre.",
+      "example": "Vi sto i kø ved kassen.",
+      "translation": { "ru": "стоять в очереди" }
+    },
+    {
+      "id": "garanti",
+      "word": "en garanti",
+      "partOfSpeech": "noun",
+      "explanation": "Et løfte om at varen blir reparert hvis den blir ødelagt.",
+      "example": "Telefonen har to års garanti.",
+      "translation": { "ru": "гарантия" }
+    },
+    {
+      "id": "gratis",
+      "word": "gratis",
+      "partOfSpeech": "adjective",
+      "explanation": "Koster ingenting.",
+      "example": "Posen er gratis.",
+      "translation": { "ru": "бесплатный" }
+    },
+    {
+      "id": "merke",
+      "word": "et merke",
+      "partOfSpeech": "noun",
+      "explanation": "Navnet på firmaet som lager noe.",
+      "example": "Hvilket merke er joggeskoene?",
+      "translation": { "ru": "марка, бренд" }
+    },
+    {
+      "id": "bruke-penger",
+      "word": "å bruke penger",
+      "partOfSpeech": "phrase",
+      "explanation": "Å betale for ting.",
+      "example": "Jeg bruker for mye penger på klær.",
+      "translation": { "ru": "тратить деньги" }
+    },
+    {
+      "id": "handle-pa-nett",
+      "word": "å handle på nett",
+      "partOfSpeech": "phrase",
+      "explanation": "Å kjøpe ting på internett.",
+      "example": "Jeg handler mye på nett.",
+      "translation": { "ru": "покупать в интернете" }
+    },
+    {
+      "id": "brukt",
+      "word": "brukt",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke ny, noen andre har hatt den før.",
+      "example": "Han kjøpte en brukt sykkel.",
+      "translation": { "ru": "подержанный, б/у" }
+    }
+  ]
+}

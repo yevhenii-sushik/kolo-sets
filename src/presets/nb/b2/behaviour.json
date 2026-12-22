@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "oppforsel",
+      "word": "en oppførsel",
+      "partOfSpeech": "noun",
+      "explanation": "Måten man oppfører seg på.",
+      "example": "Oppførselen hans på festen var så uakseptabel at han ble bedt om å gå.",
+      "translation": { "ru": "поведение" }
+    },
+    {
+      "id": "reaksjon",
+      "word": "en reaksjon",
+      "partOfSpeech": "noun",
+      "explanation": "Det man gjør eller føler som svar på noe.",
+      "example": "Reaksjonen hennes overrasket meg, for jeg trodde hun ville bli glad.",
+      "translation": { "ru": "реакция" }
+    },
+    {
+      "id": "reagere",
+      "word": "å reagere",
+      "partOfSpeech": "verb",
+      "explanation": "Å svare på noe med en handling eller følelse. (reagerer – reagerte – har reagert)",
+      "example": "Hvordan reagerte han da du fortalte at du skulle flytte?",
+      "translation": { "ru": "реагировать" }
+    },
+    {
+      "id": "inntrykk",
+      "word": "et inntrykk",
+      "partOfSpeech": "noun",
+      "explanation": "Det man tenker om noen etter å ha møtt dem.",
+      "example": "Hun gjorde et godt inntrykk på intervjuet og fikk jobben samme uke.",
+      "translation": { "ru": "впечатление" }
+    },
+    {
+      "id": "fordomsfri",
+      "word": "fordomsfri",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten fordommer.",
+      "example": "Han er åpen og fordomsfri og blir fort kjent med folk fra alle kulturer.",
+      "translation": { "ru": "непредвзятый" }
+    },
+    {
+      "id": "respektlos",
+      "word": "respektløs",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten respekt.",
+      "example": "Det var respektløst av henne å se på telefonen mens han snakket.",
+      "translation": { "ru": "неуважительный" }
+    },
+    {
+      "id": "arrogant",
+      "word": "arrogant",
+      "partOfSpeech": "adjective",
+      "explanation": "Tror at man er bedre enn andre.",
+      "example": "Han virket arrogant, men egentlig var han bare sjenert.",
+      "translation": { "ru": "высокомерный" }
+    },
+    {
+      "id": "beskjeden",
+      "word": "beskjeden",
+      "partOfSpeech": "adjective",
+      "explanation": "Snakker ikke stort om seg selv.",
+      "example": "Hun er beskjeden og snakker sjelden om alt det hun har oppnådd.",
+      "translation": { "ru": "скромный" }
+    },
+    {
+      "id": "hensynsfull",
+      "word": "hensynsfull",
+      "partOfSpeech": "adjective",
+      "explanation": "Tenker på andre.",
+      "example": "Vær hensynsfull mot naboene og ikke spill høy musikk etter klokka elleve.",
+      "translation": { "ru": "внимательный к другим, тактичный" }
+    },
+    {
+      "id": "hensyn",
+      "word": "et hensyn",
+      "partOfSpeech": "noun",
+      "explanation": "Det å tenke på andre eller på noe viktig.",
+      "example": "Av hensyn til barna flyttet de nærmere besteforeldrene.",
+      "translation": { "ru": "внимание, соображение" }
+    },
+    {
+      "id": "frekk",
+      "word": "frekk",
+      "partOfSpeech": "adjective",
+      "explanation": "Uhøflig på en freidig måte.",
+      "example": "Det var frekt av ham å be om mer penger etter at han kom for sent.",
+      "translation": { "ru": "наглый, дерзкий" }
+    },
+    {
+      "id": "skryte",
+      "word": "å skryte",
+      "partOfSpeech": "verb",
+      "explanation": "Å snakke stort om seg selv. (skryter – skrøt – har skrytt)",
+      "example": "Han skryter alltid av den nye bilen sin, selv om ingen spør.",
+      "translation": { "ru": "хвастаться" }
+    },
+    {
+      "id": "sutre",
+      "word": "å sutre",
+      "partOfSpeech": "verb",
+      "explanation": "Å klage hele tiden. (sutrer – sutret – har sutret)",
+      "example": "Slutt å sutre over været og ta heller på deg regntøy!",
+      "translation": { "ru": "ныть" }
+    },
+    {
+      "id": "late-som",
+      "word": "å late som",
+      "partOfSpeech": "phrase",
+      "explanation": "Å oppføre seg som om noe er sant når det ikke er det.",
+      "example": "Han lot som om han sov da moren kom inn på rommet.",
+      "translation": { "ru": "притворяться" }
+    },
+    {
+      "id": "utsette",
+      "word": "å utsette",
+      "partOfSpeech": "verb",
+      "explanation": "Å flytte noe til senere. (utsetter – utsatte – har utsatt)",
+      "example": "Jeg har en tendens til å utsette viktige oppgaver til siste liten.",
+      "translation": { "ru": "откладывать" }
+    },
+    {
+      "id": "lojal",
+      "word": "lojal",
+      "partOfSpeech": "adjective",
+      "explanation": "Trofast mot noen.",
+      "example": "Hun er lojal mot vennene sine, selv når de gjør feil.",
+      "translation": { "ru": "верный, лояльный" }
+    },
+    {
+      "id": "trofast",
+      "word": "trofast",
+      "partOfSpeech": "adjective",
+      "explanation": "Står ved noen over tid.",
+      "example": "Hunden ventet trofast ved døren hver dag til eieren kom hjem.",
+      "translation": { "ru": "преданный" }
+    },
+    {
+      "id": "svike",
+      "word": "å svike",
+      "partOfSpeech": "verb",
+      "explanation": "Å skade noen som stolte på deg. (sviker – svek – har sveket)",
+      "example": "Han følte seg sveket da vennen fortalte hemmeligheten hans videre.",
+      "translation": { "ru": "предавать" }
+    },
+    {
+      "id": "manipulere",
+      "word": "å manipulere",
+      "partOfSpeech": "verb",
+      "explanation": "Å påvirke noen på en uærlig måte. (manipulerer – manipulerte – har manipulert)",
+      "example": "Det viste seg at hun hadde manipulert kollegaene sine for å få forfremmelse.",
+      "translation": { "ru": "манипулировать" }
+    },
+    {
+      "id": "overdrive",
+      "word": "å overdrive",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe større enn det er. (overdriver – overdrev – har overdrevet)",
+      "example": "Nå overdriver du; det var ikke så farlig som du sier.",
+      "translation": { "ru": "преувеличивать" }
+    },
+    {
+      "id": "vennlighet",
+      "word": "vennlighet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være vennlig.",
+      "example": "Tusen takk for vennligheten dere viste oss da vi var nye i byen.",
+      "translation": { "ru": "доброта, любезность" }
+    },
+    {
+      "id": "aerlighet",
+      "word": "ærlighet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være ærlig.",
+      "example": "Ærlighet varer lengst, sier et gammelt norsk ordtak.",
+      "translation": { "ru": "честность" }
+    },
+    {
+      "id": "spontan",
+      "word": "spontan",
+      "partOfSpeech": "adjective",
+      "explanation": "Gjør ting uten å planlegge.",
+      "example": "Vi bestemte oss i går kveld og tok en spontan tur til Paris.",
+      "translation": { "ru": "спонтанный" }
+    },
+    {
+      "id": "forutsigbar",
+      "word": "forutsigbar",
+      "partOfSpeech": "adjective",
+      "explanation": "Lett å vite hva som vil skje.",
+      "example": "Han er så forutsigbar at jeg vet hva han kommer til å bestille på restauranten.",
+      "translation": { "ru": "предсказуемый" }
+    },
+    {
+      "id": "selvdisiplin",
+      "word": "selvdisiplin",
+      "partOfSpeech": "noun",
+      "explanation": "Evnen til å styre seg selv.",
+      "example": "Det krever mye selvdisiplin å trene hver dag uten at noen presser deg.",
+      "translation": { "ru": "самодисциплина" }
+    }
+  ]
+}

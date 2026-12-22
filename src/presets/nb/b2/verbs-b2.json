@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "innebaere",
+      "word": "å innebære",
+      "partOfSpeech": "verb",
+      "explanation": "Å bety, ha som følge. (innebærer – innebar – har innebåret)",
+      "example": "Jobben innebærer mye reising, så den passer ikke for alle.",
+      "translation": { "ru": "подразумевать, означать" }
+    },
+    {
+      "id": "medfore",
+      "word": "å medføre",
+      "partOfSpeech": "verb",
+      "explanation": "Å føre med seg. (medfører – medførte – har medført)",
+      "example": "Endringen vil medføre økte kostnader for både bedrifter og forbrukere.",
+      "translation": { "ru": "влечь за собой" }
+    },
+    {
+      "id": "bidra",
+      "word": "å bidra",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi sin del. (bidrar – bidro – har bidratt)",
+      "example": "Alle i familien må bidra med husarbeidet, også barna.",
+      "translation": { "ru": "вносить вклад" }
+    },
+    {
+      "id": "oppfordre",
+      "word": "å oppfordre",
+      "partOfSpeech": "verb",
+      "explanation": "Å be noen sterkt om å gjøre noe. (oppfordrer – oppfordret – har oppfordret)",
+      "example": "Politiet oppfordrer folk til å holde seg hjemme mens stormen pågår.",
+      "translation": { "ru": "призывать" }
+    },
+    {
+      "id": "oppmuntre",
+      "word": "å oppmuntre",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi noen mot og lyst. (oppmuntrer – oppmuntret – har oppmuntret)",
+      "example": "Læreren oppmuntret meg til å fortsette, selv om jeg hadde lyst til å gi opp.",
+      "translation": { "ru": "ободрять, поощрять" }
+    },
+    {
+      "id": "fremme",
+      "word": "å fremme",
+      "partOfSpeech": "verb",
+      "explanation": "Å hjelpe noe fram. (fremmer – fremmet – har fremmet)",
+      "example": "Organisasjonen arbeider for å fremme likestilling i arbeidslivet.",
+      "translation": { "ru": "содействовать, продвигать" }
+    },
+    {
+      "id": "svekke",
+      "word": "å svekke",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre svakere. (svekker – svekket – har svekket)",
+      "example": "Skandalen har svekket tilliten til politiet betydelig.",
+      "translation": { "ru": "ослаблять" }
+    },
+    {
+      "id": "styrke",
+      "word": "å styrke",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre sterkere. (styrker – styrket – har styrket)",
+      "example": "Vi må styrke samarbeidet mellom skole og hjem.",
+      "translation": { "ru": "укреплять" }
+    },
+    {
+      "id": "opprettholde",
+      "word": "å opprettholde",
+      "partOfSpeech": "verb",
+      "explanation": "Å holde ved like. (opprettholder – opprettholdt – har opprettholdt)",
+      "example": "Det er viktig å opprettholde kvaliteten selv når vi har mindre penger.",
+      "translation": { "ru": "поддерживать, сохранять" }
+    },
+    {
+      "id": "avskaffe",
+      "word": "å avskaffe",
+      "partOfSpeech": "verb",
+      "explanation": "Å fjerne en ordning. (avskaffer – avskaffet – har avskaffet)",
+      "example": "Dødsstraffen ble avskaffet i Norge i fredstid i 1902.",
+      "translation": { "ru": "отменять, упразднять" }
+    },
+    {
+      "id": "innfore",
+      "word": "å innføre",
+      "partOfSpeech": "verb",
+      "explanation": "Å sette i gang en ny ordning. (innfører – innførte – har innført)",
+      "example": "Regjeringen innførte en ny skatt på sukkerholdige drikker.",
+      "translation": { "ru": "вводить" }
+    },
+    {
+      "id": "gjennomfore",
+      "word": "å gjennomføre",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre det man har planlagt. (gjennomfører – gjennomførte – har gjennomført)",
+      "example": "Prosjektet ble gjennomført i tide og innenfor budsjettet.",
+      "translation": { "ru": "осуществлять, проводить" }
+    },
+    {
+      "id": "omfatte",
+      "word": "å omfatte",
+      "partOfSpeech": "verb",
+      "explanation": "Å inkludere. (omfatter – omfattet – har omfattet)",
+      "example": "Kurset omfatter ti timer undervisning og en avsluttende prøve.",
+      "translation": { "ru": "охватывать, включать" }
+    },
+    {
+      "id": "forarsake",
+      "word": "å forårsake",
+      "partOfSpeech": "verb",
+      "explanation": "Å være årsak til. (forårsaker – forårsaket – har forårsaket)",
+      "example": "Stormen forårsaket store skader på hus og veier langs kysten.",
+      "translation": { "ru": "вызывать, причинять" }
+    },
+    {
+      "id": "utgjore",
+      "word": "å utgjøre",
+      "partOfSpeech": "verb",
+      "explanation": "Å være, til sammen. (utgjør – utgjorde – har utgjort)",
+      "example": "Kvinner utgjør over halvparten av de ansatte, men bare en fjerdedel av lederne.",
+      "translation": { "ru": "составлять" }
+    },
+    {
+      "id": "erkjenne",
+      "word": "å erkjenne",
+      "partOfSpeech": "verb",
+      "explanation": "Å innse og innrømme. (erkjenner – erkjente – har erkjent)",
+      "example": "Han erkjente omsider at han hadde gjort feil, og ba om unnskyldning.",
+      "translation": { "ru": "признавать, осознавать" }
+    },
+    {
+      "id": "innse",
+      "word": "å innse",
+      "partOfSpeech": "verb",
+      "explanation": "Å forstå noe man ikke ville se før. (innser – innså – har innsett)",
+      "example": "Jeg innså for sent at jeg hadde tatt feil buss.",
+      "translation": { "ru": "осознавать" }
+    },
+    {
+      "id": "fastsla",
+      "word": "å fastslå",
+      "partOfSpeech": "verb",
+      "explanation": "Å konstatere sikkert. (fastslår – fastslo – har fastslått)",
+      "example": "Legen fastslo at armen var brukket, og at han måtte gå med gips i seks uker.",
+      "translation": { "ru": "устанавливать, констатировать" }
+    },
+    {
+      "id": "antyde",
+      "word": "å antyde",
+      "partOfSpeech": "verb",
+      "explanation": "Å si noe indirekte. (antyder – antydet – har antydet)",
+      "example": "Han antydet at han kanskje ville slutte, men sa ikke noe konkret.",
+      "translation": { "ru": "намекать" }
+    },
+    {
+      "id": "papeke",
+      "word": "å påpeke",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre oppmerksom på. (påpeker – påpekte – har påpekt)",
+      "example": "Hun påpekte flere feil i rapporten før den ble sendt ut.",
+      "translation": { "ru": "указывать (на)" }
+    },
+    {
+      "id": "etterlyse",
+      "word": "å etterlyse",
+      "partOfSpeech": "verb",
+      "explanation": "Å be om noe som mangler. Om politiet: å lete etter. (etterlyser – etterlyste – har etterlyst)",
+      "example": "Opposisjonen etterlyser en konkret plan for å få ned ventetiden i helsevesenet.",
+      "translation": { "ru": "требовать (недостающего); объявлять в розыск" }
+    },
+    {
+      "id": "forhindre",
+      "word": "å forhindre",
+      "partOfSpeech": "verb",
+      "explanation": "Å hindre helt. (forhindrer – forhindret – har forhindret)",
+      "example": "Vi må gjøre alt vi kan for å forhindre nye ulykker på denne veien.",
+      "translation": { "ru": "предотвращать" }
+    },
+    {
+      "id": "gjenspeile",
+      "word": "å gjenspeile",
+      "partOfSpeech": "verb",
+      "explanation": "Å vise eller speile. (gjenspeiler – gjenspeilet – har gjenspeilet)",
+      "example": "Resultatet gjenspeiler den store innsatsen alle har lagt ned.",
+      "translation": { "ru": "отражать" }
+    },
+    {
+      "id": "overvinne",
+      "word": "å overvinne",
+      "partOfSpeech": "verb",
+      "explanation": "Å klare å komme over et problem. (overvinner – overvant – har overvunnet)",
+      "example": "Hun overvant frykten for å snakke foran mange mennesker.",
+      "translation": { "ru": "преодолевать" }
+    }
+  ]
+}

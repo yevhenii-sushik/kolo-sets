@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "utseende",
+      "word": "et utseende",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan noen ser ut.",
+      "example": "Utseendet er ikke det viktigste.",
+      "translation": { "ru": "внешность" }
+    },
+    {
+      "id": "se-ut",
+      "word": "å se ut",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha et visst utseende. (ser – så – har sett)",
+      "example": "Du ser trøtt ut i dag.",
+      "translation": { "ru": "выглядеть" }
+    },
+    {
+      "id": "kort",
+      "word": "kort",
+      "partOfSpeech": "adjective",
+      "explanation": "Motsatt av lang.",
+      "example": "Hun har kort, mørkt hår.",
+      "translation": { "ru": "короткий" }
+    },
+    {
+      "id": "lav",
+      "word": "lav",
+      "partOfSpeech": "adjective",
+      "explanation": "Motsatt av høy.",
+      "example": "Han er ganske lav, men sterk.",
+      "translation": { "ru": "низкий, невысокий" }
+    },
+    {
+      "id": "tynn",
+      "word": "tynn",
+      "partOfSpeech": "adjective",
+      "explanation": "Har lite fett på kroppen. Motsatt av tykk.",
+      "example": "Hunden er veldig tynn.",
+      "translation": { "ru": "худой, тонкий" }
+    },
+    {
+      "id": "tykk",
+      "word": "tykk",
+      "partOfSpeech": "adjective",
+      "explanation": "Har mye fett på kroppen, eller er bred.",
+      "example": "Boken er tykk og tung.",
+      "translation": { "ru": "толстый" }
+    },
+    {
+      "id": "slank",
+      "word": "slank",
+      "partOfSpeech": "adjective",
+      "explanation": "Tynn på en fin måte.",
+      "example": "Hun er høy og slank.",
+      "translation": { "ru": "стройный" }
+    },
+    {
+      "id": "har",
+      "word": "et hår",
+      "partOfSpeech": "noun",
+      "explanation": "Det som vokser på hodet. Flertall: hår.",
+      "example": "Han har langt hår.",
+      "translation": { "ru": "волосы" }
+    },
+    {
+      "id": "lys",
+      "word": "lys",
+      "partOfSpeech": "adjective",
+      "explanation": "Nesten hvit, ikke mørk.",
+      "example": "Mange nordmenn har lyst hår.",
+      "translation": { "ru": "светлый" }
+    },
+    {
+      "id": "mork",
+      "word": "mørk",
+      "partOfSpeech": "adjective",
+      "explanation": "Motsatt av lys.",
+      "example": "Det er mørkt ute om vinteren.",
+      "translation": { "ru": "тёмный" }
+    },
+    {
+      "id": "krollete",
+      "word": "krøllete",
+      "partOfSpeech": "adjective",
+      "explanation": "Med mange små bølger, om hår.",
+      "example": "Datteren min har krøllete hår.",
+      "translation": { "ru": "кудрявый" }
+    },
+    {
+      "id": "skjegg",
+      "word": "et skjegg",
+      "partOfSpeech": "noun",
+      "explanation": "Hår som vokser i ansiktet på menn.",
+      "example": "Bestefar har langt, hvitt skjegg.",
+      "translation": { "ru": "борода" }
+    },
+    {
+      "id": "briller",
+      "word": "briller",
+      "partOfSpeech": "noun",
+      "explanation": "To glass foran øynene, slik at man ser bedre.",
+      "example": "Jeg trenger briller for å lese.",
+      "translation": { "ru": "очки" }
+    },
+    {
+      "id": "ansikt",
+      "word": "et ansikt",
+      "partOfSpeech": "noun",
+      "explanation": "Fremsiden av hodet.",
+      "example": "Hun har et vennlig ansikt.",
+      "translation": { "ru": "лицо" }
+    },
+    {
+      "id": "vakker",
+      "word": "vakker",
+      "partOfSpeech": "adjective",
+      "explanation": "Veldig pen.",
+      "example": "For en vakker utsikt!",
+      "translation": { "ru": "красивый" }
+    },
+    {
+      "id": "stygg",
+      "word": "stygg",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke pen.",
+      "example": "Huset er gammelt og stygt.",
+      "translation": { "ru": "некрасивый, уродливый" }
+    },
+    {
+      "id": "sjenert",
+      "word": "sjenert",
+      "partOfSpeech": "adjective",
+      "explanation": "Liker ikke å snakke med folk man ikke kjenner.",
+      "example": "Gutten er litt sjenert.",
+      "translation": { "ru": "застенчивый" }
+    },
+    {
+      "id": "hyggelig",
+      "word": "hyggelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Vennlig og fin å være sammen med.",
+      "example": "Naboene våre er veldig hyggelige.",
+      "translation": { "ru": "приятный, милый" }
+    },
+    {
+      "id": "flink",
+      "word": "flink",
+      "partOfSpeech": "adjective",
+      "explanation": "God til noe.",
+      "example": "Hun er flink til å tegne.",
+      "translation": { "ru": "способный, умелый" }
+    },
+    {
+      "id": "lat",
+      "word": "lat",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil ikke jobbe eller gjøre noe.",
+      "example": "Katten er lat og sover hele dagen.",
+      "translation": { "ru": "ленивый" }
+    },
+    {
+      "id": "aerlig",
+      "word": "ærlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Sier sannheten.",
+      "example": "Vær ærlig: liker du maten?",
+      "translation": { "ru": "честный" }
+    },
+    {
+      "id": "rolig",
+      "word": "rolig",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke stresset eller nervøs.",
+      "example": "Hun er alltid rolig, også når det er travelt.",
+      "translation": { "ru": "спокойный" }
+    },
+    {
+      "id": "sur",
+      "word": "sur",
+      "partOfSpeech": "adjective",
+      "explanation": "I dårlig humør. Også: smaker som sitron.",
+      "example": "Hvorfor er du så sur i dag?",
+      "translation": { "ru": "хмурый, недовольный; кислый" }
+    },
+    {
+      "id": "nysgjerrig",
+      "word": "nysgjerrig",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil vite mye om alt.",
+      "example": "Barn er nysgjerrige på verden.",
+      "translation": { "ru": "любопытный" }
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "fritid",
@@ -53,7 +53,7 @@
       "id": "konsert",
       "word": "en konsert",
       "partOfSpeech": "noun",
-      "explanation": "Når vi hører et band eller et kor spille og synge.",
+      "explanation": "Når vi går ut for å høre musikk sammen med mange andre.",
       "example": "Vi skal på konsert på lørdag.",
       "translation": { "en": "concert", "ru": "концерт", "uk": "концерт", "de": "das Konzert", "es": "el concierto", "fr": "le concert", "pt-BR": "o show, o concerto", "lt": "koncertas" }
     },
@@ -61,8 +61,8 @@
       "id": "synge",
       "word": "å synge",
       "partOfSpeech": "verb",
-      "explanation": "Å lage musikk med stemmen. Nå: synger.",
-      "example": "Hun synger i et kor.",
+      "explanation": "Å lage musikk med ord, som en sang. Nå: synger.",
+      "example": "Hun synger en sang for babyen.",
       "translation": { "en": "to sing", "ru": "петь", "uk": "співати", "de": "singen", "es": "cantar", "fr": "chanter", "pt-BR": "cantar", "lt": "dainuoti" }
     },
     {
@@ -85,7 +85,7 @@
       "id": "spill",
       "word": "et spill",
       "partOfSpeech": "noun",
-      "explanation": "Noe vi spiller, for eksempel kort eller sjakk.",
+      "explanation": "Noe vi spiller, for eksempel kort eller fotball.",
       "example": "Barna spiller et spill.",
       "translation": { "en": "game", "ru": "игра", "uk": "гра", "de": "das Spiel", "es": "el juego", "fr": "le jeu", "pt-BR": "o jogo", "lt": "žaidimas" }
     },

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "mobil",
+      "word": "en mobil",
+      "partOfSpeech": "noun",
+      "explanation": "En telefon man har med seg.",
+      "example": "Mobilen min er tom for strøm.",
+      "translation": { "ru": "мобильный телефон" }
+    },
+    {
+      "id": "ringe",
+      "word": "å ringe",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke telefonen for å snakke med noen. (ringer – ringte – har ringt)",
+      "example": "Jeg ringer deg i kveld.",
+      "translation": { "ru": "звонить" }
+    },
+    {
+      "id": "melding",
+      "word": "en melding",
+      "partOfSpeech": "noun",
+      "explanation": "En kort tekst på telefonen.",
+      "example": "Jeg sendte deg en melding.",
+      "translation": { "ru": "сообщение" }
+    },
+    {
+      "id": "sende",
+      "word": "å sende",
+      "partOfSpeech": "verb",
+      "explanation": "Å få noe til å gå til en annen. (sender – sendte – har sendt)",
+      "example": "Kan du sende meg adressen?",
+      "translation": { "ru": "отправлять" }
+    },
+    {
+      "id": "fa",
+      "word": "å få",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta imot noe. (får – fikk – har fått)",
+      "example": "Fikk du e-posten min?",
+      "translation": { "ru": "получать" }
+    },
+    {
+      "id": "e-post",
+      "word": "en e-post",
+      "partOfSpeech": "noun",
+      "explanation": "Et brev på internett.",
+      "example": "Jeg svarer på e-poster om morgenen.",
+      "translation": { "ru": "электронное письмо, почта" }
+    },
+    {
+      "id": "passord",
+      "word": "et passord",
+      "partOfSpeech": "noun",
+      "explanation": "Et hemmelig ord man logger inn med.",
+      "example": "Jeg har glemt passordet.",
+      "translation": { "ru": "пароль" }
+    },
+    {
+      "id": "logge-inn",
+      "word": "å logge inn",
+      "partOfSpeech": "phrase",
+      "explanation": "Å skrive navn og passord for å komme inn.",
+      "example": "Logg inn med BankID.",
+      "translation": { "ru": "войти (в систему)" }
+    },
+    {
+      "id": "nettsted",
+      "word": "et nettsted",
+      "partOfSpeech": "noun",
+      "explanation": "En side på internett.",
+      "example": "Du finner informasjonen på nettstedet vårt.",
+      "translation": { "ru": "сайт" }
+    },
+    {
+      "id": "laste-ned",
+      "word": "å laste ned",
+      "partOfSpeech": "phrase",
+      "explanation": "Å hente et program eller en fil til telefonen eller PC-en.",
+      "example": "Last ned appen gratis.",
+      "translation": { "ru": "скачивать" }
+    },
+    {
+      "id": "app",
+      "word": "en app",
+      "partOfSpeech": "noun",
+      "explanation": "Et program på mobilen.",
+      "example": "Jeg betaler med en app.",
+      "translation": { "ru": "приложение" }
+    },
+    {
+      "id": "google",
+      "word": "å google",
+      "partOfSpeech": "verb",
+      "explanation": "Å søke etter noe på internett. (googler – googlet – har googlet)",
+      "example": "Jeg googlet adressen.",
+      "translation": { "ru": "гуглить" }
+    },
+    {
+      "id": "skjerm",
+      "word": "en skjerm",
+      "partOfSpeech": "noun",
+      "explanation": "Glasset på telefonen eller PC-en der man ser bilder og tekst.",
+      "example": "Skjermen er knust.",
+      "translation": { "ru": "экран" }
+    },
+    {
+      "id": "lader",
+      "word": "en lader",
+      "partOfSpeech": "noun",
+      "explanation": "Ledningen man lader telefonen med.",
+      "example": "Har du en lader jeg kan låne?",
+      "translation": { "ru": "зарядка, зарядное устройство" }
+    },
+    {
+      "id": "batteri",
+      "word": "et batteri",
+      "partOfSpeech": "noun",
+      "explanation": "Det som gir strøm til telefonen.",
+      "example": "Batteriet er nesten tomt.",
+      "translation": { "ru": "батарея, аккумулятор" }
+    },
+    {
+      "id": "nett",
+      "word": "et nett",
+      "partOfSpeech": "noun",
+      "explanation": "Internett. Også: et nett til å fiske med.",
+      "example": "Jeg har ikke nett her.",
+      "translation": { "ru": "сеть, интернет" }
+    },
+    {
+      "id": "legge-pa",
+      "word": "å legge på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å avslutte en telefonsamtale.",
+      "example": "Hun la på før jeg fikk svart.",
+      "translation": { "ru": "положить трубку" }
+    },
+    {
+      "id": "samtale",
+      "word": "en samtale",
+      "partOfSpeech": "noun",
+      "explanation": "Når to eller flere snakker sammen.",
+      "example": "Vi hadde en lang samtale.",
+      "translation": { "ru": "разговор" }
+    },
+    {
+      "id": "chatte",
+      "word": "å chatte",
+      "partOfSpeech": "verb",
+      "explanation": "Å skrive korte meldinger fram og tilbake. (chatter – chattet – har chattet)",
+      "example": "Vi chatter hver kveld.",
+      "translation": { "ru": "переписываться, чатиться" }
+    },
+    {
+      "id": "ta-et-bilde",
+      "word": "å ta et bilde",
+      "partOfSpeech": "phrase",
+      "explanation": "Å lage et bilde med kamera eller mobil.",
+      "example": "Kan du ta et bilde av oss?",
+      "translation": { "ru": "сфотографировать" }
+    },
+    {
+      "id": "nummer",
+      "word": "et nummer",
+      "partOfSpeech": "noun",
+      "explanation": "Tallene man ringer.",
+      "example": "Hva er nummeret ditt?",
+      "translation": { "ru": "номер" }
+    },
+    {
+      "id": "brev",
+      "word": "et brev",
+      "partOfSpeech": "noun",
+      "explanation": "En tekst på papir man sender i posten.",
+      "example": "Jeg fikk et brev fra banken.",
+      "translation": { "ru": "письмо" }
+    },
+    {
+      "id": "skru-pa",
+      "word": "å skru på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å få en maskin eller lampe til å starte. Motsatt: å skru av.",
+      "example": "Skru på lyset, er du snill.",
+      "translation": { "ru": "включать" }
+    },
+    {
+      "id": "lenke",
+      "word": "en lenke",
+      "partOfSpeech": "noun",
+      "explanation": "Tekst man kan trykke på for å komme til en side.",
+      "example": "Jeg sender deg lenken.",
+      "translation": { "ru": "ссылка" }
+    }
+  ]
+}

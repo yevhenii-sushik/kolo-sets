@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "ide",
+      "word": "en idé",
+      "partOfSpeech": "noun",
+      "explanation": "En tanke om noe nytt.",
+      "example": "Det er en god idé å bestille bord før vi går.",
+      "translation": { "ru": "идея" }
+    },
+    {
+      "id": "tanke",
+      "word": "en tanke",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man tenker.",
+      "example": "Det var en fin tanke å sende blomster til henne.",
+      "translation": { "ru": "мысль" }
+    },
+    {
+      "id": "arsak",
+      "word": "en årsak",
+      "partOfSpeech": "noun",
+      "explanation": "Grunnen til at noe skjer.",
+      "example": "Politiet vet ennå ikke hva som var årsaken til ulykken.",
+      "translation": { "ru": "причина" }
+    },
+    {
+      "id": "grunn",
+      "word": "en grunn",
+      "partOfSpeech": "noun",
+      "explanation": "Det som forklarer hvorfor.",
+      "example": "Det er ingen grunn til å bekymre seg.",
+      "translation": { "ru": "причина, основание" }
+    },
+    {
+      "id": "folge",
+      "word": "en følge",
+      "partOfSpeech": "noun",
+      "explanation": "Det som skjer på grunn av noe.",
+      "example": "Flommen var en følge av mye regn.",
+      "translation": { "ru": "последствие" }
+    },
+    {
+      "id": "mulighet",
+      "word": "en mulighet",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som kan skje, eller som man kan gjøre.",
+      "example": "Når du kan norsk, har du mange flere muligheter på jobbmarkedet.",
+      "translation": { "ru": "возможность" }
+    },
+    {
+      "id": "utfordring",
+      "word": "en utfordring",
+      "partOfSpeech": "noun",
+      "explanation": "Noe vanskelig man må klare.",
+      "example": "Å lære norsk er en utfordring.",
+      "translation": { "ru": "вызов, сложная задача" }
+    },
+    {
+      "id": "losning",
+      "word": "en løsning",
+      "partOfSpeech": "noun",
+      "explanation": "Svaret på et problem.",
+      "example": "Vi snakket lenge og fant til slutt en løsning.",
+      "translation": { "ru": "решение" }
+    },
+    {
+      "id": "sannhet",
+      "word": "en sannhet",
+      "partOfSpeech": "noun",
+      "explanation": "Det som er sant.",
+      "example": "Han fortalte ikke hele sannheten om hva som skjedde.",
+      "translation": { "ru": "правда" }
+    },
+    {
+      "id": "frihet",
+      "word": "en frihet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å kunne gjøre det man vil.",
+      "example": "Vi har frihet til å velge.",
+      "translation": { "ru": "свобода" }
+    },
+    {
+      "id": "fremtid",
+      "word": "en fremtid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden som kommer.",
+      "example": "Hva vil du gjøre i fremtiden?",
+      "translation": { "ru": "будущее" }
+    },
+    {
+      "id": "fortid",
+      "word": "en fortid",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden som har vært.",
+      "example": "Vi kan ikke forandre fortiden, men vi kan lære av den.",
+      "translation": { "ru": "прошлое" }
+    },
+    {
+      "id": "mengde",
+      "word": "en mengde",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye det er av noe.",
+      "example": "En stor mengde snø falt i natt.",
+      "translation": { "ru": "количество" }
+    },
+    {
+      "id": "betydning",
+      "word": "en betydning",
+      "partOfSpeech": "noun",
+      "explanation": "Hva noe betyr; hvor viktig noe er.",
+      "example": "Ordet «tak» har to betydninger på norsk.",
+      "translation": { "ru": "значение" }
+    },
+    {
+      "id": "hensikt",
+      "word": "en hensikt",
+      "partOfSpeech": "noun",
+      "explanation": "Det man vil oppnå.",
+      "example": "Hva er egentlig hensikten med dette møtet?",
+      "translation": { "ru": "цель, намерение" }
+    },
+    {
+      "id": "verdi",
+      "word": "en verdi",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye noe er verdt. Også: det man mener er viktig.",
+      "example": "Familie er en viktig verdi for meg.",
+      "translation": { "ru": "ценность; стоимость" }
+    },
+    {
+      "id": "kunnskap",
+      "word": "kunnskap",
+      "partOfSpeech": "noun",
+      "explanation": "Det man vet.",
+      "example": "Kunnskap om språket gjør det lettere å finne jobb.",
+      "translation": { "ru": "знание" }
+    },
+    {
+      "id": "fantasi",
+      "word": "en fantasi",
+      "partOfSpeech": "noun",
+      "explanation": "Evnen til å finne på ting.",
+      "example": "Barn har god fantasi og kan leke i mange timer.",
+      "translation": { "ru": "фантазия, воображение" }
+    },
+    {
+      "id": "onske",
+      "word": "et ønske",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man vil ha eller håper på.",
+      "example": "Har du noen ønsker til jul?",
+      "translation": { "ru": "желание" }
+    },
+    {
+      "id": "hap",
+      "word": "et håp",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av at noe godt kan skje.",
+      "example": "Legene sier at vi fortsatt har håp om at han blir frisk.",
+      "translation": { "ru": "надежда" }
+    },
+    {
+      "id": "tvil",
+      "word": "en tvil",
+      "partOfSpeech": "noun",
+      "explanation": "Når man ikke er sikker.",
+      "example": "Det er ingen tvil om det.",
+      "translation": { "ru": "сомнение" }
+    },
+    {
+      "id": "endring",
+      "word": "en endring",
+      "partOfSpeech": "noun",
+      "explanation": "Når noe blir annerledes.",
+      "example": "Det har skjedd mange endringer på jobben det siste året.",
+      "translation": { "ru": "изменение" }
+    },
+    {
+      "id": "forskjell",
+      "word": "en forskjell",
+      "partOfSpeech": "noun",
+      "explanation": "Det som gjør ting ulike.",
+      "example": "Hva er forskjellen på «å se» og «å se på»?",
+      "translation": { "ru": "разница" }
+    },
+    {
+      "id": "situasjon",
+      "word": "en situasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan ting er på et tidspunkt.",
+      "example": "Situasjonen er vanskelig, men vi skal finne en løsning.",
+      "translation": { "ru": "ситуация" }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "interesse",
+      "word": "en interesse",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man liker å holde på med.",
+      "example": "Hva er interessene dine når du ikke jobber?",
+      "translation": { "ru": "интерес, увлечение" }
+    },
+    {
+      "id": "interessere-seg-for",
+      "word": "å interessere seg for",
+      "partOfSpeech": "phrase",
+      "explanation": "Å like og ville vite mer om noe.",
+      "example": "Han interesserer seg for historie og leser mye om vikingtiden.",
+      "translation": { "ru": "интересоваться" }
+    },
+    {
+      "id": "strikke",
+      "word": "å strikke",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage klær av garn med pinner. (strikker – strikket – har strikket)",
+      "example": "Bestemor strikker gensere til alle barnebarna hver jul.",
+      "translation": { "ru": "вязать" }
+    },
+    {
+      "id": "sy",
+      "word": "å sy",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage eller reparere klær med nål og tråd. (syr – sydde – har sydd)",
+      "example": "Hun syr sine egne klær fordi hun ikke finner noe hun liker i butikkene.",
+      "translation": { "ru": "шить" }
+    },
+    {
+      "id": "tegne",
+      "word": "å tegne",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage bilder med blyant. (tegner – tegnet – har tegnet)",
+      "example": "Han tegner hver kveld før han legger seg.",
+      "translation": { "ru": "рисовать" }
+    },
+    {
+      "id": "fotografere",
+      "word": "å fotografere",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta bilder. (fotograferer – fotograferte – har fotografert)",
+      "example": "Hun liker å fotografere natur, særlig fjell og fjorder.",
+      "translation": { "ru": "фотографировать" }
+    },
+    {
+      "id": "samle-pa",
+      "word": "å samle på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å skaffe mange ting av samme slag.",
+      "example": "Han har samlet på frimerker siden han var barn.",
+      "translation": { "ru": "коллекционировать" }
+    },
+    {
+      "id": "spille-gitar",
+      "word": "å spille gitar",
+      "partOfSpeech": "phrase",
+      "explanation": "Å lage musikk på gitar.",
+      "example": "Jeg lærer å spille gitar ved å se videoer på nettet.",
+      "translation": { "ru": "играть на гитаре" }
+    },
+    {
+      "id": "kor",
+      "word": "et kor",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe som synger sammen.",
+      "example": "Hun synger i kor og har konsert i kirken til jul.",
+      "translation": { "ru": "хор" }
+    },
+    {
+      "id": "jakte",
+      "word": "å jakte",
+      "partOfSpeech": "verb",
+      "explanation": "Å fange eller skyte vilt. (jakter – jaktet – har jaktet)",
+      "example": "Mange nordmenn jakter elg om høsten.",
+      "translation": { "ru": "охотиться" }
+    },
+    {
+      "id": "brettspill",
+      "word": "et brettspill",
+      "partOfSpeech": "noun",
+      "explanation": "Et spill på et brett.",
+      "example": "Når vi er på hytta, spiller vi brettspill om kvelden.",
+      "translation": { "ru": "настольная игра" }
+    },
+    {
+      "id": "sjakk",
+      "word": "sjakk",
+      "partOfSpeech": "noun",
+      "explanation": "Et brettspill med konge og dronning.",
+      "example": "Kan du spille sjakk, eller skal jeg lære deg?",
+      "translation": { "ru": "шахматы" }
+    },
+    {
+      "id": "puslespill",
+      "word": "et puslespill",
+      "partOfSpeech": "noun",
+      "explanation": "Et bilde i mange biter man legger sammen.",
+      "example": "Vi la et puslespill med tusen biter.",
+      "translation": { "ru": "пазл" }
+    },
+    {
+      "id": "hagearbeid",
+      "word": "hagearbeid",
+      "partOfSpeech": "noun",
+      "explanation": "Arbeid i hagen.",
+      "example": "Han elsker hagearbeid og bruker hver helg i hagen om sommeren.",
+      "translation": { "ru": "работа в саду" }
+    },
+    {
+      "id": "dataspill",
+      "word": "et dataspill",
+      "partOfSpeech": "noun",
+      "explanation": "Et spill på PC eller konsoll.",
+      "example": "Sønnen min spiller så mye dataspill at han glemmer å gjøre lekser.",
+      "translation": { "ru": "компьютерная игра" }
+    },
+    {
+      "id": "klubb",
+      "word": "en klubb",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe som møtes for en felles interesse.",
+      "example": "Hun er med i en bokklubb.",
+      "translation": { "ru": "клуб" }
+    },
+    {
+      "id": "vaere-medlem",
+      "word": "å være medlem",
+      "partOfSpeech": "phrase",
+      "explanation": "Å høre til en klubb eller organisasjon.",
+      "example": "Jeg er medlem i en sjakklubb.",
+      "translation": { "ru": "быть членом" }
+    },
+    {
+      "id": "forening",
+      "word": "en forening",
+      "partOfSpeech": "noun",
+      "explanation": "En organisasjon for folk med samme interesse.",
+      "example": "Velforeningen har dugnad i mai, og alle naboene hjelper til.",
+      "translation": { "ru": "общество, объединение" }
+    },
+    {
+      "id": "holde-pa-med",
+      "word": "å holde på med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre noe for tiden.",
+      "example": "Hva holder du på med for tiden?",
+      "translation": { "ru": "заниматься (чем-то)" }
+    },
+    {
+      "id": "drive-med",
+      "word": "å drive med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gjøre noe regelmessig.",
+      "example": "Hun driver med yoga to ganger i uken for å slappe av.",
+      "translation": { "ru": "заниматься (регулярно)" }
+    },
+    {
+      "id": "amator",
+      "word": "en amatør",
+      "partOfSpeech": "noun",
+      "explanation": "En som gjør noe for moro skyld, ikke som jobb.",
+      "example": "Han spiller fotball som amatør, men trener nesten like mye som en profesjonell.",
+      "translation": { "ru": "любитель" }
+    },
+    {
+      "id": "kose-seg",
+      "word": "å kose seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha det hyggelig. (koser – koste – har kost)",
+      "example": "Vi koser oss med en film.",
+      "translation": { "ru": "хорошо проводить время" }
+    },
+    {
+      "id": "tidsfordriv",
+      "word": "et tidsfordriv",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man gjør for å få tiden til å gå.",
+      "example": "Kryssord er et fint tidsfordriv når man sitter på toget.",
+      "translation": { "ru": "времяпрепровождение" }
+    },
+    {
+      "id": "lidenskap",
+      "word": "en lidenskap",
+      "partOfSpeech": "noun",
+      "explanation": "En veldig sterk interesse.",
+      "example": "Musikk har vært hans store lidenskap siden han var liten.",
+      "translation": { "ru": "страсть" }
+    }
+  ]
+}

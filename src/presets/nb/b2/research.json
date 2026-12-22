@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "forskning",
+      "word": "forskning",
+      "partOfSpeech": "noun",
+      "explanation": "Systematisk arbeid for å finne ny kunnskap.",
+      "example": "Forskning på kreft har ført til bedre behandling og flere overlevende.",
+      "translation": { "ru": "исследования, наука" }
+    },
+    {
+      "id": "studie",
+      "word": "en studie",
+      "partOfSpeech": "noun",
+      "explanation": "En vitenskapelig undersøkelse.",
+      "example": "En ny studie viser at kaffe kan være sunnere enn man tidligere har trodd.",
+      "translation": { "ru": "исследование" }
+    },
+    {
+      "id": "hypotese",
+      "word": "en hypotese",
+      "partOfSpeech": "noun",
+      "explanation": "En antakelse man vil teste.",
+      "example": "Forskerne testet hypotesen om at søvn påvirker læring.",
+      "translation": { "ru": "гипотеза" }
+    },
+    {
+      "id": "funn",
+      "word": "et funn",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man har funnet ut.",
+      "example": "Funnene ble publisert i et internasjonalt tidsskrift og fikk stor oppmerksomhet.",
+      "translation": { "ru": "находка, результат" }
+    },
+    {
+      "id": "metode",
+      "word": "en metode",
+      "partOfSpeech": "noun",
+      "explanation": "En måte å gjøre noe på.",
+      "example": "Hvilken metode brukte dere for å samle inn data til undersøkelsen?",
+      "translation": { "ru": "метод" }
+    },
+    {
+      "id": "data",
+      "word": "data",
+      "partOfSpeech": "noun",
+      "explanation": "Opplysninger og tall man samler inn.",
+      "example": "Vi samlet inn data fra over to tusen personer i alle aldre.",
+      "translation": { "ru": "данные" }
+    },
+    {
+      "id": "utvalg",
+      "word": "et utvalg",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe som blir valgt ut for å bli undersøkt. Også: en komité.",
+      "example": "Utvalget besto av 500 personer fra hele landet.",
+      "translation": { "ru": "выборка; комиссия" }
+    },
+    {
+      "id": "samle-inn",
+      "word": "å samle inn",
+      "partOfSpeech": "phrase",
+      "explanation": "Å hente inn fra mange.",
+      "example": "Forskerne samlet inn svar fra skoler i hele landet.",
+      "translation": { "ru": "собирать" }
+    },
+    {
+      "id": "sporreskjema",
+      "word": "et spørreskjema",
+      "partOfSpeech": "noun",
+      "explanation": "Et skjema med spørsmål.",
+      "example": "Det tar omtrent ti minutter å fylle ut spørreskjemaet.",
+      "translation": { "ru": "анкета" }
+    },
+    {
+      "id": "konkludere",
+      "word": "å konkludere",
+      "partOfSpeech": "verb",
+      "explanation": "Å komme fram til en slutning. (konkluderer – konkluderte – har konkludert)",
+      "example": "Studien konkluderte med at nok søvn er avgjørende for god helse.",
+      "translation": { "ru": "делать вывод" }
+    },
+    {
+      "id": "konklusjon",
+      "word": "en konklusjon",
+      "partOfSpeech": "noun",
+      "explanation": "Det man kommer fram til til slutt.",
+      "example": "Konklusjonen er klar: de som trener regelmessig, lever lenger.",
+      "translation": { "ru": "вывод, заключение" }
+    },
+    {
+      "id": "sammenheng",
+      "word": "en sammenheng",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan ting henger sammen.",
+      "example": "Forskerne har funnet en klar sammenheng mellom søvn og psykisk helse.",
+      "translation": { "ru": "связь" }
+    },
+    {
+      "id": "pavise",
+      "word": "å påvise",
+      "partOfSpeech": "verb",
+      "explanation": "Å vise med bevis. (påviser – påviste – har påvist)",
+      "example": "Forskerne påviste viruset i flere av prøvene som ble tatt.",
+      "translation": { "ru": "выявить, доказать" }
+    },
+    {
+      "id": "tidsskrift",
+      "word": "et tidsskrift",
+      "partOfSpeech": "noun",
+      "explanation": "Et blad med fagartikler.",
+      "example": "Artikkelen ble publisert i et anerkjent medisinsk tidsskrift.",
+      "translation": { "ru": "(научный) журнал" }
+    },
+    {
+      "id": "avhandling",
+      "word": "en avhandling",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort vitenskapelig arbeid, for eksempel til en doktorgrad.",
+      "example": "Hun forsvarte avhandlingen sin i går etter fem års arbeid.",
+      "translation": { "ru": "диссертация" }
+    },
+    {
+      "id": "doktorgrad",
+      "word": "en doktorgrad",
+      "partOfSpeech": "noun",
+      "explanation": "Den høyeste graden ved et universitet.",
+      "example": "Han tok doktorgrad i biologi og jobber nå som forsker.",
+      "translation": { "ru": "докторская степень" }
+    },
+    {
+      "id": "professor",
+      "word": "en professor",
+      "partOfSpeech": "noun",
+      "explanation": "En lærer og forsker på høyeste nivå ved et universitet.",
+      "example": "Professoren holdt en forelesning om klimaendringer for over hundre studenter.",
+      "translation": { "ru": "профессор" }
+    },
+    {
+      "id": "laboratorium",
+      "word": "et laboratorium",
+      "partOfSpeech": "noun",
+      "explanation": "Et rom der man gjør eksperimenter.",
+      "example": "Prøvene ble analysert på laboratoriet, og svaret kom etter tre dager.",
+      "translation": { "ru": "лаборатория" }
+    },
+    {
+      "id": "objektiv",
+      "word": "objektiv",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten personlige følelser eller meninger.",
+      "example": "Forskning skal være objektiv og ikke påvirkes av hvem som betaler for den.",
+      "translation": { "ru": "объективный" }
+    },
+    {
+      "id": "subjektiv",
+      "word": "subjektiv",
+      "partOfSpeech": "adjective",
+      "explanation": "Preget av personlige meninger.",
+      "example": "Hva som er god kunst, er en subjektiv vurdering.",
+      "translation": { "ru": "субъективный" }
+    },
+    {
+      "id": "vurdering",
+      "word": "en vurdering",
+      "partOfSpeech": "noun",
+      "explanation": "Det man mener etter å ha tenkt nøye.",
+      "example": "Etter en grundig vurdering takket vi nei til tilbudet.",
+      "translation": { "ru": "оценка" }
+    },
+    {
+      "id": "vurdere",
+      "word": "å vurdere",
+      "partOfSpeech": "verb",
+      "explanation": "Å tenke nøye gjennom. (vurderer – vurderte – har vurdert)",
+      "example": "Vi vurderer å flytte nærmere byen, men har ikke bestemt oss ennå.",
+      "translation": { "ru": "оценивать, рассматривать" }
+    },
+    {
+      "id": "finansiering",
+      "word": "finansiering",
+      "partOfSpeech": "noun",
+      "explanation": "Penger til et prosjekt.",
+      "example": "Prosjektet mangler finansiering og kan derfor ikke starte før neste år.",
+      "translation": { "ru": "финансирование" }
+    },
+    {
+      "id": "innovasjon",
+      "word": "en innovasjon",
+      "partOfSpeech": "noun",
+      "explanation": "En ny idé eller løsning som tas i bruk.",
+      "example": "Bedriften satser på innovasjon for å være konkurransedyktig i framtiden.",
+      "translation": { "ru": "инновация" }
+    }
+  ]
+}

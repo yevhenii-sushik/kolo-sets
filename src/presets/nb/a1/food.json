@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "mat",
@@ -29,7 +29,7 @@
       "id": "te",
       "word": "te",
       "partOfSpeech": "noun",
-      "explanation": "En varm drikk. Vi lager den med varmt vann og blader.",
+      "explanation": "En varm drikk. Mange drikker te i stedet for kaffe.",
       "example": "Jeg drikker te med melk.",
       "translation": { "en": "tea", "ru": "чай", "uk": "чай", "de": "der Tee", "es": "el té", "fr": "le thé", "pt-BR": "o chá", "lt": "arbata" }
     },

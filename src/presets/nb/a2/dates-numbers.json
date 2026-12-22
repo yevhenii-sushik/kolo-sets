@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "tjueen",
+      "word": "tjueen",
+      "partOfSpeech": "numeral",
+      "explanation": "20 + 1 = 21.",
+      "example": "Hun fyller tjueen år i dag.",
+      "translation": { "ru": "двадцать один" }
+    },
+    {
+      "id": "tretti",
+      "word": "tretti",
+      "partOfSpeech": "numeral",
+      "explanation": "30. Tre ganger ti.",
+      "example": "Det tar tretti minutter.",
+      "translation": { "ru": "тридцать" }
+    },
+    {
+      "id": "forti",
+      "word": "førti",
+      "partOfSpeech": "numeral",
+      "explanation": "40.",
+      "example": "Han er førti år gammel.",
+      "translation": { "ru": "сорок" }
+    },
+    {
+      "id": "femti",
+      "word": "femti",
+      "partOfSpeech": "numeral",
+      "explanation": "50.",
+      "example": "Billetten koster femti kroner.",
+      "translation": { "ru": "пятьдесят" }
+    },
+    {
+      "id": "seksti",
+      "word": "seksti",
+      "partOfSpeech": "numeral",
+      "explanation": "60.",
+      "example": "En time har seksti minutter.",
+      "translation": { "ru": "шестьдесят" }
+    },
+    {
+      "id": "sytti",
+      "word": "sytti",
+      "partOfSpeech": "numeral",
+      "explanation": "70.",
+      "example": "Bestemor er sytti år.",
+      "translation": { "ru": "семьдесят" }
+    },
+    {
+      "id": "atti",
+      "word": "åtti",
+      "partOfSpeech": "numeral",
+      "explanation": "80.",
+      "example": "Vi kjørte i åtti kilometer i timen.",
+      "translation": { "ru": "восемьдесят" }
+    },
+    {
+      "id": "nitti",
+      "word": "nitti",
+      "partOfSpeech": "numeral",
+      "explanation": "90.",
+      "example": "Jeg hadde nitti prosent riktig på prøven.",
+      "translation": { "ru": "девяносто" }
+    },
+    {
+      "id": "hundre",
+      "word": "hundre",
+      "partOfSpeech": "numeral",
+      "explanation": "100. Ti ganger ti.",
+      "example": "Jakken kostet hundre kroner på salg.",
+      "translation": { "ru": "сто" }
+    },
+    {
+      "id": "tusen",
+      "word": "tusen",
+      "partOfSpeech": "numeral",
+      "explanation": "1000. Ti ganger hundre.",
+      "example": "Sykkelen kostet over tusen kroner.",
+      "translation": { "ru": "тысяча" }
+    },
+    {
+      "id": "million",
+      "word": "en million",
+      "partOfSpeech": "noun",
+      "explanation": "1 000 000. Tusen ganger tusen.",
+      "example": "Norge har over fem millioner mennesker.",
+      "translation": { "ru": "миллион" }
+    },
+    {
+      "id": "forste",
+      "word": "første",
+      "partOfSpeech": "numeral",
+      "explanation": "Nummer én i en rekke.",
+      "example": "Det er første gang jeg er i Bergen.",
+      "translation": { "ru": "первый" }
+    },
+    {
+      "id": "andre",
+      "word": "andre",
+      "partOfSpeech": "numeral",
+      "explanation": "Nummer to i en rekke. Betyr også «ikke de samme».",
+      "example": "Vi bor i andre etasje.",
+      "translation": { "ru": "второй; другие" }
+    },
+    {
+      "id": "tredje",
+      "word": "tredje",
+      "partOfSpeech": "numeral",
+      "explanation": "Nummer tre i en rekke.",
+      "example": "Den tredje mai har jeg bursdag.",
+      "translation": { "ru": "третий" }
+    },
+    {
+      "id": "siste",
+      "word": "siste",
+      "partOfSpeech": "adjective",
+      "explanation": "Den som kommer helt til slutt.",
+      "example": "Det er siste buss i kveld.",
+      "translation": { "ru": "последний" }
+    },
+    {
+      "id": "dato",
+      "word": "en dato",
+      "partOfSpeech": "noun",
+      "explanation": "Dagen, måneden og året.",
+      "example": "Hvilken dato er det i dag?",
+      "translation": { "ru": "дата, число" }
+    },
+    {
+      "id": "ar",
+      "word": "et år",
+      "partOfSpeech": "noun",
+      "explanation": "Tolv måneder.",
+      "example": "Jeg har bodd i Norge i tre år.",
+      "translation": { "ru": "год" }
+    },
+    {
+      "id": "maned",
+      "word": "en måned",
+      "partOfSpeech": "noun",
+      "explanation": "Omtrent fire uker. Det er tolv måneder i et år.",
+      "example": "Husleien betales hver måned.",
+      "translation": { "ru": "месяц" }
+    },
+    {
+      "id": "halvdel",
+      "word": "en halvdel",
+      "partOfSpeech": "noun",
+      "explanation": "En av to like deler.",
+      "example": "Den første halvdelen av filmen var best.",
+      "translation": { "ru": "половина" }
+    },
+    {
+      "id": "fjerdedel",
+      "word": "en fjerdedel",
+      "partOfSpeech": "noun",
+      "explanation": "En av fire like deler.",
+      "example": "En fjerdedel av klassen er syk.",
+      "translation": { "ru": "четверть" }
+    },
+    {
+      "id": "tall",
+      "word": "et tall",
+      "partOfSpeech": "noun",
+      "explanation": "Noe vi teller med: 1, 2, 3 …",
+      "example": "Skriv tallet med bokstaver.",
+      "translation": { "ru": "число, цифра" }
+    },
+    {
+      "id": "telle",
+      "word": "å telle",
+      "partOfSpeech": "verb",
+      "explanation": "Å si tallene etter hverandre. (teller – telte – har telt)",
+      "example": "Barnet kan telle til hundre.",
+      "translation": { "ru": "считать" }
+    },
+    {
+      "id": "prosent",
+      "word": "en prosent",
+      "partOfSpeech": "noun",
+      "explanation": "En del av hundre. Tegnet er %.",
+      "example": "Prisen gikk opp med ti prosent.",
+      "translation": { "ru": "процент" }
+    },
+    {
+      "id": "omtrent",
+      "word": "omtrent",
+      "partOfSpeech": "adverb",
+      "explanation": "Ikke helt riktig tall, men nesten. Cirka.",
+      "example": "Det tar omtrent en time.",
+      "translation": { "ru": "примерно, около" }
+    }
+  ]
+}

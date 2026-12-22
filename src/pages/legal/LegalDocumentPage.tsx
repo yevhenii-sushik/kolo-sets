@@ -4,12 +4,12 @@ import { motion } from "framer-motion";
 import { ArrowUp, ArrowUpRight, ChevronDown, Hash, Info, Languages, Mail } from "lucide-react";
 import { Badge, Button, Card, Heading, Loading, Skeleton, Text, buttonStyles, cx } from "../../ui";
 import { useI18n } from "../../contexts/I18nContext";
-import { getLanguageInfo, type Language } from "../../locales/languages";
+import { getLanguageInfo } from "../../locales/languages";
 import { openCookieSettings } from "../../utils/consent";
 import { APP_TITLE, usePageMeta } from "../../utils/pageMeta";
 import { LEGAL, LEGAL_DOCS, operatorLine, type DocKey } from "./legalInfo";
 
-// ── Формат текстов: locales/{lang}/legal-docs.json ──────────────────────────
+// ── Формат текстов: locales/en/legal-docs.json ──────────────────────────────
 // Блок — абзац (строка), список, таблица или выделенная заметка. В строках:
 // **жирный**, `код`, [текст](/путь | https://… | #cookie-settings),
 // {site}, {operator}, {email.privacy|legal|support}.
@@ -35,10 +35,9 @@ interface LegalDoc {
 
 type LegalDocs = Record<DocKey, LegalDoc>;
 
-// Каждый язык — отдельный чанк, грузится только при открытии юридической страницы
-const loaders = import.meta.glob<LegalDocs>("../../locales/*/legal-docs.json", { import: "default" });
-const loadDocs = (lang: Language) =>
-  (loaders[`../../locales/${lang}/legal-docs.json`] ?? loaders["../../locales/en/legal-docs.json"])();
+// Документы только на английском (решение пользователя 2026-12-22): переводы не поспевали бы за правками,
+// а действует всё равно английский текст. Отдельный чанк — грузится только при открытии юридической страницы
+const loadDocs = () => import("../../locales/en/legal-docs.json").then((m) => m.default as LegalDocs);
 
 const TOKEN = /(\*\*.+?\*\*|`[^`]+`|\[[^\]]+\]\([^)]+\)|\{[\w.]+\})/;
 const LINK = "font-semibold text-accent-ink underline decoration-accent/30 underline-offset-2 transition-colors hover:decoration-accent";
@@ -216,19 +215,14 @@ export default function LegalDocumentPage({ doc }: { doc: DocKey }) {
   const meta = LEGAL_DOCS.find((d) => d.key === doc)!;
   const { hash } = useLocation();
 
-  // Перевод можно на время заменить английским оригиналом (он юридически приоритетен)
-  const [showOriginal, setShowOriginal] = useState(false);
-  useEffect(() => setShowOriginal(false), [language]);
-  const docLang: Language = showOriginal ? "en" : language;
-
   const [docs, setDocs] = useState<LegalDocs | null>(null);
   useEffect(() => {
     let alive = true;
-    loadDocs(docLang).then((data) => alive && setDocs(data));
+    loadDocs().then((data) => alive && setDocs(data));
     return () => {
       alive = false;
     };
-  }, [docLang]);
+  }, []);
 
   const content = docs?.[doc];
   const sections = content?.sections ?? [];
@@ -252,7 +246,7 @@ export default function LegalDocumentPage({ doc }: { doc: DocKey }) {
     new Date(`${LEGAL.version}T12:00:00`),
   );
   const Icon = meta.icon;
-  const docHtmlLang = getLanguageInfo(docLang).htmlLang;
+  const docHtmlLang = "en";
 
   if (!content) {
     return (
@@ -322,14 +316,11 @@ export default function LegalDocumentPage({ doc }: { doc: DocKey }) {
         </Card>
       </motion.header>
 
-      {/* ── Перевод / оригинал ── */}
+      {/* ── Документ на английском ── */}
       {language !== "en" && (
-        <div className="mt-4 flex flex-col gap-3 rounded-3xl bg-inset px-5 py-4 sm:flex-row sm:items-center">
+        <div className="mt-4 flex items-center gap-3 rounded-3xl bg-inset px-5 py-4">
           <Languages size={18} className="shrink-0 text-info" />
-          <p className="flex-1 text-sm leading-snug text-muted">{showOriginal ? page.originalNote : page.translationNote}</p>
-          <Button variant="secondary" size="sm" onClick={() => setShowOriginal((v) => !v)} className="self-start sm:self-auto">
-            {showOriginal ? page.showTranslation : page.showOriginal}
-          </Button>
+          <p className="flex-1 text-sm leading-snug text-muted">{page.englishOnly}</p>
         </div>
       )}
 

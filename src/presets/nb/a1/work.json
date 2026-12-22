@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "jobb",
@@ -101,7 +101,7 @@
       "id": "laerer",
       "word": "en lærer",
       "partOfSpeech": "noun",
-      "explanation": "Den som underviser på skolen.",
+      "explanation": "En person som jobber på en skole og hjelper elevene å lære.",
       "example": "Læreren hjelper elevene.",
       "translation": { "en": "teacher", "ru": "учитель", "uk": "учитель", "de": "der Lehrer", "es": "el profesor, el maestro", "fr": "le professeur", "pt-BR": "o professor", "lt": "mokytojas" }
     },

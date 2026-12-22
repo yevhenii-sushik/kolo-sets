@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "tilegne-seg",
+      "word": "å tilegne seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å lære eller skaffe seg. (tilegner – tilegnet – har tilegnet)",
+      "example": "Hun tilegnet seg språket raskt ved å snakke norsk med kollegaene hver dag.",
+      "translation": { "ru": "усваивать, овладевать" }
+    },
+    {
+      "id": "handtere",
+      "word": "å håndtere",
+      "partOfSpeech": "verb",
+      "explanation": "Å takle, ta seg av. (håndterer – håndterte – har håndtert)",
+      "example": "Hvordan håndterer du kritikk fra sjefen din?",
+      "translation": { "ru": "справляться, обращаться с" }
+    },
+    {
+      "id": "prioritere",
+      "word": "å prioritere",
+      "partOfSpeech": "verb",
+      "explanation": "Å bestemme hva som er viktigst. (prioriterer – prioriterte – har prioritert)",
+      "example": "Når pengene ikke strekker til, må vi prioritere helse og utdanning.",
+      "translation": { "ru": "ставить в приоритет" }
+    },
+    {
+      "id": "utnytte",
+      "word": "å utnytte",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke godt. Også: å bruke noen urettferdig. (utnytter – utnyttet – har utnyttet)",
+      "example": "Vi må utnytte ressursene bedre hvis vi skal klare oss med mindre penger.",
+      "translation": { "ru": "использовать; эксплуатировать" }
+    },
+    {
+      "id": "etterleve",
+      "word": "å etterleve",
+      "partOfSpeech": "verb",
+      "explanation": "Å følge regler. (etterlever – etterlevde – har etterlevd)",
+      "example": "Alle ansatte må etterleve reglene for personvern.",
+      "translation": { "ru": "соблюдать" }
+    },
+    {
+      "id": "overholde",
+      "word": "å overholde",
+      "partOfSpeech": "verb",
+      "explanation": "Å holde seg til en avtale eller regel. (overholder – overholdt – har overholdt)",
+      "example": "Fristen må overholdes, ellers vil søknaden ikke bli behandlet.",
+      "translation": { "ru": "соблюдать (срок, правило)" }
+    },
+    {
+      "id": "skille",
+      "word": "å skille",
+      "partOfSpeech": "verb",
+      "explanation": "Å holde fra hverandre. Også: å se forskjell på. (skiller – skilte – har skilt)",
+      "example": "Det er nesten umulig å skille tvillingene fra hverandre.",
+      "translation": { "ru": "различать, разделять" }
+    },
+    {
+      "id": "sammenfatte",
+      "word": "å sammenfatte",
+      "partOfSpeech": "verb",
+      "explanation": "Å oppsummere. (sammenfatter – sammenfattet – har sammenfattet)",
+      "example": "Kan du sammenfatte artikkelen med noen få setninger?",
+      "translation": { "ru": "обобщать, резюмировать" }
+    },
+    {
+      "id": "fremstille",
+      "word": "å fremstille",
+      "partOfSpeech": "verb",
+      "explanation": "Å beskrive eller vise på en viss måte. Også: å produsere. (fremstiller – fremstilte – har fremstilt)",
+      "example": "Filmen fremstiller ham som en helt, men virkeligheten var mer komplisert.",
+      "translation": { "ru": "изображать; производить" }
+    },
+    {
+      "id": "belyse",
+      "word": "å belyse",
+      "partOfSpeech": "verb",
+      "explanation": "Å forklare og vise fra flere sider. (belyser – belyste – har belyst)",
+      "example": "Artikkelen belyser problemet fra flere sider og gir et nyansert bilde.",
+      "translation": { "ru": "освещать (вопрос)" }
+    },
+    {
+      "id": "kartlegge",
+      "word": "å kartlegge",
+      "partOfSpeech": "verb",
+      "explanation": "Å undersøke og få oversikt over. (kartlegger – kartla – har kartlagt)",
+      "example": "Kommunen kartlegger behovet for boliger for eldre i årene framover.",
+      "translation": { "ru": "изучать, составлять картину" }
+    },
+    {
+      "id": "tiltrekke",
+      "word": "å tiltrekke",
+      "partOfSpeech": "verb",
+      "explanation": "Å trekke til seg. (tiltrekker – tiltrakk – har tiltrukket)",
+      "example": "Byen tiltrekker seg mange turister med sine festivaler og museer.",
+      "translation": { "ru": "привлекать" }
+    },
+    {
+      "id": "avvise",
+      "word": "å avvise",
+      "partOfSpeech": "verb",
+      "explanation": "Å si nei til. (avviser – avviste – har avvist)",
+      "example": "Hun avviste tilbudet fordi lønnen var for lav.",
+      "translation": { "ru": "отклонять" }
+    },
+    {
+      "id": "akseptere",
+      "word": "å akseptere",
+      "partOfSpeech": "verb",
+      "explanation": "Å godta. (aksepterer – aksepterte – har akseptert)",
+      "example": "Han aksepterte jobbtilbudet og begynner allerede neste måned.",
+      "translation": { "ru": "принимать" }
+    },
+    {
+      "id": "tilstrebe",
+      "word": "å tilstrebe",
+      "partOfSpeech": "verb",
+      "explanation": "Å prøve å oppnå. (tilstreber – tilstrebet – har tilstrebet)",
+      "example": "Vi tilstreber høy kvalitet i alt vi gjør, men vi gjør av og til feil.",
+      "translation": { "ru": "стремиться к" }
+    },
+    {
+      "id": "ivareta",
+      "word": "å ivareta",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta vare på. (ivaretar – ivaretok – har ivaretatt)",
+      "example": "Loven skal ivareta barns interesser når foreldrene skiller seg.",
+      "translation": { "ru": "обеспечивать, защищать (интересы)" }
+    },
+    {
+      "id": "nedprioritere",
+      "word": "å nedprioritere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe mindre viktig. (nedprioriterer – nedprioriterte – har nedprioritert)",
+      "example": "Vedlikeholdet av skolene har blitt nedprioritert i mange år.",
+      "translation": { "ru": "отодвигать на второй план" }
+    },
+    {
+      "id": "reflektere",
+      "word": "å reflektere",
+      "partOfSpeech": "verb",
+      "explanation": "Å tenke grundig. (reflekterer – reflekterte – har reflektert)",
+      "example": "Etter prosjektet reflekterte vi over hva som gikk galt, og hva vi kunne gjort bedre.",
+      "translation": { "ru": "размышлять" }
+    },
+    {
+      "id": "utfordre",
+      "word": "å utfordre",
+      "partOfSpeech": "verb",
+      "explanation": "Å sette noen på prøve. (utfordrer – utfordret – har utfordret)",
+      "example": "Jobben utfordrer meg hver dag, og det er derfor jeg liker den.",
+      "translation": { "ru": "бросать вызов" }
+    },
+    {
+      "id": "tilrettelegge",
+      "word": "å tilrettelegge",
+      "partOfSpeech": "verb",
+      "explanation": "Å legge forholdene til rette. (tilrettelegger – tilrettela – har tilrettelagt)",
+      "example": "Arbeidsgiveren tilrettela arbeidsplassen hennes etter ryggoperasjonen.",
+      "translation": { "ru": "создавать условия" }
+    },
+    {
+      "id": "avgjore",
+      "word": "å avgjøre",
+      "partOfSpeech": "verb",
+      "explanation": "Å bestemme endelig. (avgjør – avgjorde – har avgjort)",
+      "example": "Retten avgjorde saken til fordel for arbeidstakeren.",
+      "translation": { "ru": "решать окончательно" }
+    },
+    {
+      "id": "underholde",
+      "word": "å underholde",
+      "partOfSpeech": "verb",
+      "explanation": "Å få folk til å kose seg. (underholder – underholdt – har underholdt)",
+      "example": "Klovnen underholdt barna i over en time.",
+      "translation": { "ru": "развлекать" }
+    },
+    {
+      "id": "fordele",
+      "word": "å fordele",
+      "partOfSpeech": "verb",
+      "explanation": "Å dele ut. (fordeler – fordelte – har fordelt)",
+      "example": "Vi fordelte oppgavene slik at alle fikk noe å gjøre.",
+      "translation": { "ru": "распределять" }
+    },
+    {
+      "id": "formidle",
+      "word": "å formidle",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi videre kunnskap eller informasjon. (formidler – formidlet – har formidlet)",
+      "example": "Hun er flink til å formidle vanskelig stoff på en enkel måte.",
+      "translation": { "ru": "передавать, доносить" }
+    },
+    {
+      "id": "samordne",
+      "word": "å samordne",
+      "partOfSpeech": "verb",
+      "explanation": "Å få ting til å passe sammen. (samordner – samordnet – har samordnet)",
+      "example": "De ulike etatene må samordne innsatsen bedre for å hjelpe dem som trenger det.",
+      "translation": { "ru": "координировать" }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "arkeolog",
+      "word": "en arkeolog",
+      "partOfSpeech": "noun",
+      "explanation": "En som forsker på fortiden ved å grave fram gamle ting.",
+      "example": "Arkeologene fant restene av et vikingskip under en gård i Vestfold.",
+      "translation": { "ru": "археолог" }
+    },
+    {
+      "id": "historiker",
+      "word": "en historiker",
+      "partOfSpeech": "noun",
+      "explanation": "En som forsker på historie.",
+      "example": "Historikeren har skrevet en bok om hvordan folk levde i vikingtiden.",
+      "translation": { "ru": "историк" }
+    },
+    {
+      "id": "vikingtiden",
+      "word": "vikingtiden",
+      "partOfSpeech": "noun",
+      "explanation": "Perioden ca. 800–1050 i Norden.",
+      "example": "I vikingtiden reiste nordmenn helt til Amerika og Konstantinopel.",
+      "translation": { "ru": "эпоха викингов" }
+    },
+    {
+      "id": "middelalderen",
+      "word": "middelalderen",
+      "partOfSpeech": "noun",
+      "explanation": "Perioden ca. 500–1500.",
+      "example": "Kirken ble bygd i middelalderen og er en av de eldste i landet.",
+      "translation": { "ru": "средневековье" }
+    },
+    {
+      "id": "arhundre",
+      "word": "et århundre",
+      "partOfSpeech": "noun",
+      "explanation": "Hundre år.",
+      "example": "Huset er fra forrige århundre og har blitt pusset opp flere ganger.",
+      "translation": { "ru": "век, столетие" }
+    },
+    {
+      "id": "tiar",
+      "word": "et tiår",
+      "partOfSpeech": "noun",
+      "explanation": "Ti år.",
+      "example": "Det siste tiåret har teknologien forandret måten vi jobber på.",
+      "translation": { "ru": "десятилетие" }
+    },
+    {
+      "id": "krig",
+      "word": "en krig",
+      "partOfSpeech": "noun",
+      "explanation": "Væpnet konflikt mellom land eller grupper.",
+      "example": "Andre verdenskrig endte i 1945, men mange familier merket følgene i flere tiår.",
+      "translation": { "ru": "война" }
+    },
+    {
+      "id": "okkupasjon",
+      "word": "en okkupasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Når et land blir tatt over av et annet.",
+      "example": "Okkupasjonen av Norge varte i fem år, fra 1940 til 1945.",
+      "translation": { "ru": "оккупация" }
+    },
+    {
+      "id": "okkupere",
+      "word": "å okkupere",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta over et område med makt. (okkuperer – okkuperte – har okkupert)",
+      "example": "Tyskland okkuperte Norge 9. april 1940.",
+      "translation": { "ru": "оккупировать" }
+    },
+    {
+      "id": "motstandsbevegelse",
+      "word": "en motstandsbevegelse",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe som kjemper mot okkupanter.",
+      "example": "Bestefar var med i motstandsbevegelsen under krigen, men snakket sjelden om det.",
+      "translation": { "ru": "движение сопротивления" }
+    },
+    {
+      "id": "union",
+      "word": "en union",
+      "partOfSpeech": "noun",
+      "explanation": "En forbindelse mellom land.",
+      "example": "Unionen med Sverige ble oppløst i 1905, og Norge fikk sin egen konge.",
+      "translation": { "ru": "уния, союз" }
+    },
+    {
+      "id": "selvstendighet",
+      "word": "selvstendighet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være et fritt land.",
+      "example": "Norge fikk full selvstendighet i 1905, etter nesten 500 år i union med andre land.",
+      "translation": { "ru": "независимость" }
+    },
+    {
+      "id": "kongerike",
+      "word": "et kongerike",
+      "partOfSpeech": "noun",
+      "explanation": "Et land med konge.",
+      "example": "Norge er et kongerike, men det er Stortinget og regjeringen som har den politiske makten.",
+      "translation": { "ru": "королевство" }
+    },
+    {
+      "id": "epoke",
+      "word": "en epoke",
+      "partOfSpeech": "noun",
+      "explanation": "En periode i historien.",
+      "example": "Oljefunnet i 1969 markerte starten på en ny epoke i norsk historie.",
+      "translation": { "ru": "эпоха" }
+    },
+    {
+      "id": "hendelse",
+      "word": "en hendelse",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som skjer.",
+      "example": "Terrorangrepet 22. juli er en av de mest dramatiske hendelsene i nyere norsk historie.",
+      "translation": { "ru": "событие" }
+    },
+    {
+      "id": "monument",
+      "word": "et monument",
+      "partOfSpeech": "noun",
+      "explanation": "Et byggverk til minne om noe.",
+      "example": "Det står et monument på torget til minne om dem som døde i krigen.",
+      "translation": { "ru": "памятник" }
+    },
+    {
+      "id": "arv",
+      "word": "en arv",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man får fra tidligere generasjoner.",
+      "example": "Kunnskapen om de gamle håndverkene er en arv som må tas vare på.",
+      "translation": { "ru": "наследие; наследство" }
+    },
+    {
+      "id": "generasjon",
+      "word": "en generasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Mennesker som er født omtrent samtidig.",
+      "example": "I huset bor tre generasjoner sammen: besteforeldrene, foreldrene og barna.",
+      "translation": { "ru": "поколение" }
+    },
+    {
+      "id": "revolusjon",
+      "word": "en revolusjon",
+      "partOfSpeech": "noun",
+      "explanation": "En plutselig og stor forandring, ofte i politikk.",
+      "example": "Den industrielle revolusjonen forandret både arbeidslivet og familielivet.",
+      "translation": { "ru": "революция" }
+    },
+    {
+      "id": "fred",
+      "word": "fred",
+      "partOfSpeech": "noun",
+      "explanation": "Når det ikke er krig.",
+      "example": "Etter fem år med krig kom endelig fred, og folk feiret i gatene.",
+      "translation": { "ru": "мир (не война)" }
+    },
+    {
+      "id": "imperium",
+      "word": "et imperium",
+      "partOfSpeech": "noun",
+      "explanation": "Et stort rike med mange land.",
+      "example": "Romerriket var et mektig imperium som strakte seg over store deler av Europa.",
+      "translation": { "ru": "империя" }
+    },
+    {
+      "id": "erobre",
+      "word": "å erobre",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta et område med makt. (erobrer – erobret – har erobret)",
+      "example": "Vikingene erobret deler av England og Irland og grunnla flere byer.",
+      "translation": { "ru": "завоёвывать" }
+    },
+    {
+      "id": "etterkrigstiden",
+      "word": "etterkrigstiden",
+      "partOfSpeech": "noun",
+      "explanation": "Tiden etter andre verdenskrig.",
+      "example": "I etterkrigstiden ble velferdsstaten bygd opp, og levestandarden økte raskt.",
+      "translation": { "ru": "послевоенный период" }
+    }
+  ]
+}

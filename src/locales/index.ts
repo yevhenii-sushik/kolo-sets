@@ -10,14 +10,9 @@ export type { Translations } from './base';
 // Каждый язык, кроме английского, — свой файл сборки: человек скачивает только тот язык, который читает
 // (шаг 18, docs/specs/09-lithuanian.md). Все файлы при этом лежат в офлайн-кэше, как и остальной код
 const loaders: Record<Exclude<Language, 'en'>, () => Promise<{ default: Translations }>> = {
-  de: () => import('./packs/de'),
-  es: () => import('./packs/es'),
-  fr: () => import('./packs/fr'),
   lt: () => import('./packs/lt'),
   no: () => import('./packs/no'),
-  'pt-BR': () => import('./packs/pt-BR'),
   ru: () => import('./packs/ru'),
-  uk: () => import('./packs/uk'),
 };
 
 const loaded: Partial<Record<Language, Translations>> = { en };

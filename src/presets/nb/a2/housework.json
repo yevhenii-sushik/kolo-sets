@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "vaske",
+      "word": "å vaske",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe rent med vann. (vasker – vasket – har vasket)",
+      "example": "Jeg vasker gulvet hver lørdag.",
+      "translation": { "ru": "мыть, стирать" }
+    },
+    {
+      "id": "stovsuge",
+      "word": "å støvsuge",
+      "partOfSpeech": "verb",
+      "explanation": "Å fjerne støv med en støvsuger. (støvsuger – støvsugde – har støvsugd)",
+      "example": "Kan du støvsuge stuen?",
+      "translation": { "ru": "пылесосить" }
+    },
+    {
+      "id": "stovsuger",
+      "word": "en støvsuger",
+      "partOfSpeech": "noun",
+      "explanation": "En maskin som suger opp støv.",
+      "example": "Støvsugeren står i boden.",
+      "translation": { "ru": "пылесос" }
+    },
+    {
+      "id": "torke-stov",
+      "word": "å tørke støv",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ta bort støv med en klut.",
+      "example": "Jeg tørker støv i bokhyllen.",
+      "translation": { "ru": "вытирать пыль" }
+    },
+    {
+      "id": "lufte",
+      "word": "å lufte",
+      "partOfSpeech": "verb",
+      "explanation": "Å åpne vinduet for å slippe inn frisk luft. (lufter – luftet – har luftet)",
+      "example": "Vi lufter soverommet hver morgen.",
+      "translation": { "ru": "проветривать" }
+    },
+    {
+      "id": "skitten",
+      "word": "skitten",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke ren.",
+      "example": "Skoene dine er skitne.",
+      "translation": { "ru": "грязный" }
+    },
+    {
+      "id": "ren",
+      "word": "ren",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten skitt.",
+      "example": "Er håndklærne rene?",
+      "translation": { "ru": "чистый" }
+    },
+    {
+      "id": "vaskemaskin",
+      "word": "en vaskemaskin",
+      "partOfSpeech": "noun",
+      "explanation": "En maskin som vasker klær.",
+      "example": "Vaskemaskinen er full.",
+      "translation": { "ru": "стиральная машина" }
+    },
+    {
+      "id": "oppvaskmaskin",
+      "word": "en oppvaskmaskin",
+      "partOfSpeech": "noun",
+      "explanation": "En maskin som vasker tallerkener og glass.",
+      "example": "Sett koppene i oppvaskmaskinen.",
+      "translation": { "ru": "посудомоечная машина" }
+    },
+    {
+      "id": "ta-oppvasken",
+      "word": "å ta oppvasken",
+      "partOfSpeech": "phrase",
+      "explanation": "Å vaske tallerkener, glass og bestikk.",
+      "example": "Jeg lagde mat, så du tar oppvasken.",
+      "translation": { "ru": "мыть посуду" }
+    },
+    {
+      "id": "soppel",
+      "word": "søppel",
+      "partOfSpeech": "noun",
+      "explanation": "Ting vi kaster.",
+      "example": "Kan du ta ut søppelet?",
+      "translation": { "ru": "мусор" }
+    },
+    {
+      "id": "kaste",
+      "word": "å kaste",
+      "partOfSpeech": "verb",
+      "explanation": "Å legge noe i søppelet, eller å sende noe gjennom luften. (kaster – kastet – har kastet)",
+      "example": "Ikke kast brødet, det er fortsatt godt.",
+      "translation": { "ru": "выбрасывать; бросать" }
+    },
+    {
+      "id": "sortere",
+      "word": "å sortere",
+      "partOfSpeech": "verb",
+      "explanation": "Å dele ting i grupper, for eksempel plast og papir. (sorterer – sorterte – har sortert)",
+      "example": "I Norge sorterer vi søppel.",
+      "translation": { "ru": "сортировать" }
+    },
+    {
+      "id": "reparere",
+      "word": "å reparere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe som er ødelagt, helt igjen. (reparerer – reparerte – har reparert)",
+      "example": "Han reparerer sykkelen selv.",
+      "translation": { "ru": "чинить, ремонтировать" }
+    },
+    {
+      "id": "odelagt",
+      "word": "ødelagt",
+      "partOfSpeech": "adjective",
+      "explanation": "Virker ikke lenger.",
+      "example": "Kjøleskapet er ødelagt.",
+      "translation": { "ru": "сломанный" }
+    },
+    {
+      "id": "leie",
+      "word": "å leie",
+      "partOfSpeech": "verb",
+      "explanation": "Å betale for å bruke noe som er en annens. (leier – leide – har leid)",
+      "example": "Vi leier en leilighet i sentrum.",
+      "translation": { "ru": "снимать, арендовать" }
+    },
+    {
+      "id": "husleie",
+      "word": "en husleie",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man betaler hver måned for å bo et sted.",
+      "example": "Husleien er 12 000 kroner.",
+      "translation": { "ru": "квартплата" }
+    },
+    {
+      "id": "utleier",
+      "word": "en utleier",
+      "partOfSpeech": "noun",
+      "explanation": "Den som eier boligen og leier den ut.",
+      "example": "Utleieren skal fikse vasken.",
+      "translation": { "ru": "арендодатель" }
+    },
+    {
+      "id": "depositum",
+      "word": "et depositum",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man betaler før man flytter inn og får tilbake senere.",
+      "example": "Depositumet er tre måneders husleie.",
+      "translation": { "ru": "залог, депозит" }
+    },
+    {
+      "id": "flytte",
+      "word": "å flytte",
+      "partOfSpeech": "verb",
+      "explanation": "Å begynne å bo et annet sted. (flytter – flyttet – har flyttet)",
+      "example": "Vi flyttet til Trondheim i fjor.",
+      "translation": { "ru": "переезжать" }
+    },
+    {
+      "id": "strom",
+      "word": "strøm",
+      "partOfSpeech": "noun",
+      "explanation": "Det lampen, PC-en og kjøleskapet trenger for å gå.",
+      "example": "Strømmen er dyr om vinteren.",
+      "translation": { "ru": "электричество" }
+    },
+    {
+      "id": "regning",
+      "word": "en regning",
+      "partOfSpeech": "noun",
+      "explanation": "Et papir som sier hva man må betale.",
+      "example": "Har du betalt strømregningen?",
+      "translation": { "ru": "счёт" }
+    },
+    {
+      "id": "fikse",
+      "word": "å fikse",
+      "partOfSpeech": "verb",
+      "explanation": "Å reparere eller ordne noe. (fikser – fikset – har fikset)",
+      "example": "Kan du fikse lampen?",
+      "translation": { "ru": "чинить, налаживать" }
+    }
+  ]
+}

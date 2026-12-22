@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "samfunn",
+      "word": "et samfunn",
+      "partOfSpeech": "noun",
+      "explanation": "Alle menneskene i et land og hvordan de lever sammen.",
+      "example": "Vi lever i et moderne samfunn.",
+      "translation": { "ru": "общество" }
+    },
+    {
+      "id": "innbygger",
+      "word": "en innbygger",
+      "partOfSpeech": "noun",
+      "explanation": "En som bor i et land eller en by.",
+      "example": "Oslo har over 700 000 innbyggere.",
+      "translation": { "ru": "житель" }
+    },
+    {
+      "id": "kommune",
+      "word": "en kommune",
+      "partOfSpeech": "noun",
+      "explanation": "Et lokalt område med eget styre.",
+      "example": "Kommunen har ansvar for skolene og barnehagene.",
+      "translation": { "ru": "коммуна, муниципалитет" }
+    },
+    {
+      "id": "fylke",
+      "word": "et fylke",
+      "partOfSpeech": "noun",
+      "explanation": "Et større område med flere kommuner.",
+      "example": "Vestland er et fylke som består av mange kommuner.",
+      "translation": { "ru": "губерния, область" }
+    },
+    {
+      "id": "stat",
+      "word": "en stat",
+      "partOfSpeech": "noun",
+      "explanation": "Et land med eget styre. Også: landets myndigheter.",
+      "example": "Det er staten som betaler for sykehusene i Norge.",
+      "translation": { "ru": "государство" }
+    },
+    {
+      "id": "regjering",
+      "word": "en regjering",
+      "partOfSpeech": "noun",
+      "explanation": "De som leder landet, med statsministeren på toppen.",
+      "example": "Regjeringen la fram et nytt forslag.",
+      "translation": { "ru": "правительство" }
+    },
+    {
+      "id": "lov",
+      "word": "en lov",
+      "partOfSpeech": "noun",
+      "explanation": "En regel som alle i landet må følge.",
+      "example": "Det er mot loven å kjøre for fort.",
+      "translation": { "ru": "закон" }
+    },
+    {
+      "id": "valg",
+      "word": "et valg",
+      "partOfSpeech": "noun",
+      "explanation": "Når folk stemmer. Også: når man velger.",
+      "example": "Det er valg i september, og alle over 18 år kan stemme.",
+      "translation": { "ru": "выборы; выбор" }
+    },
+    {
+      "id": "stemme",
+      "word": "å stemme",
+      "partOfSpeech": "verb",
+      "explanation": "Å velge et parti eller en person i et valg. (stemmer – stemte – har stemt)",
+      "example": "Har du stemt, eller skal du gjøre det i morgen?",
+      "translation": { "ru": "голосовать" }
+    },
+    {
+      "id": "parti",
+      "word": "et parti",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe med felles politiske meninger.",
+      "example": "Hvilket parti tenker du å stemme på ved valget?",
+      "translation": { "ru": "партия" }
+    },
+    {
+      "id": "skatt",
+      "word": "en skatt",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man betaler til staten.",
+      "example": "Vi betaler skatt av lønnen, og pengene går til skoler og sykehus.",
+      "translation": { "ru": "налог" }
+    },
+    {
+      "id": "rettighet",
+      "word": "en rettighet",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man har lov til, eller krav på.",
+      "example": "Barn har mange rettigheter, blant annet retten til skole.",
+      "translation": { "ru": "право" }
+    },
+    {
+      "id": "plikt",
+      "word": "en plikt",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man må gjøre.",
+      "example": "Det er din plikt å betale skatt.",
+      "translation": { "ru": "обязанность" }
+    },
+    {
+      "id": "borger",
+      "word": "en borger",
+      "partOfSpeech": "noun",
+      "explanation": "En som tilhører et land.",
+      "example": "Alle norske borgere over 18 år har stemmerett.",
+      "translation": { "ru": "гражданин" }
+    },
+    {
+      "id": "statsborgerskap",
+      "word": "et statsborgerskap",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være borger i et land.",
+      "example": "Hun søkte om norsk statsborgerskap etter sju år i landet.",
+      "translation": { "ru": "гражданство" }
+    },
+    {
+      "id": "minoritet",
+      "word": "en minoritet",
+      "partOfSpeech": "noun",
+      "explanation": "En liten gruppe i et samfunn.",
+      "example": "Det bor mange språklige minoriteter i Oslo.",
+      "translation": { "ru": "меньшинство" }
+    },
+    {
+      "id": "problem",
+      "word": "et problem",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er vanskelig og må løses.",
+      "example": "De høye boligprisene er et stort problem for unge.",
+      "translation": { "ru": "проблема" }
+    },
+    {
+      "id": "lose",
+      "word": "å løse",
+      "partOfSpeech": "verb",
+      "explanation": "Å finne svar på et problem. (løser – løste – har løst)",
+      "example": "Hvordan kan vi løse problemet uten å bruke mer penger?",
+      "translation": { "ru": "решать" }
+    },
+    {
+      "id": "offentlig",
+      "word": "offentlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gjelder alle, eller som staten eller kommunen eier.",
+      "example": "Offentlig transport er bra i Oslo.",
+      "translation": { "ru": "общественный, государственный" }
+    },
+    {
+      "id": "privat",
+      "word": "privat",
+      "partOfSpeech": "adjective",
+      "explanation": "Som tilhører en person eller et firma, ikke staten.",
+      "example": "Hun går til en privat lege.",
+      "translation": { "ru": "частный" }
+    },
+    {
+      "id": "frivillig",
+      "word": "frivillig",
+      "partOfSpeech": "adjective",
+      "explanation": "Noe man gjør fordi man vil, ofte uten lønn.",
+      "example": "Han jobber frivillig i Røde Kors.",
+      "translation": { "ru": "добровольный" }
+    },
+    {
+      "id": "organisasjon",
+      "word": "en organisasjon",
+      "partOfSpeech": "noun",
+      "explanation": "En gruppe med felles mål.",
+      "example": "Hun er med i en miljøorganisasjon.",
+      "translation": { "ru": "организация" }
+    }
+  ]
+}

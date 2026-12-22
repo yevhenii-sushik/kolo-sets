@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "forhold",
+      "word": "et forhold",
+      "partOfSpeech": "noun",
+      "explanation": "Når to mennesker er sammen. Også: forbindelsen mellom ting.",
+      "example": "De har et godt forhold selv om de bor i hver sin by.",
+      "translation": { "ru": "отношения" }
+    },
+    {
+      "id": "vaere-sammen-med",
+      "word": "å være sammen med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være kjærester.",
+      "example": "Hun er sammen med en fra jobben.",
+      "translation": { "ru": "встречаться с кем-то" }
+    },
+    {
+      "id": "samboer",
+      "word": "en samboer",
+      "partOfSpeech": "noun",
+      "explanation": "En man bor sammen med uten å være gift.",
+      "example": "Samboeren min heter Lars, og vi har bodd sammen i tre år.",
+      "translation": { "ru": "сожитель, гражданский партнёр" }
+    },
+    {
+      "id": "ektefelle",
+      "word": "en ektefelle",
+      "partOfSpeech": "noun",
+      "explanation": "Mann eller kone.",
+      "example": "Ektefellen min er fra Polen, så vi snakker engelsk hjemme.",
+      "translation": { "ru": "супруг, супруга" }
+    },
+    {
+      "id": "skille-seg",
+      "word": "å skille seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å avslutte et ekteskap. (skiller – skilte – har skilt)",
+      "example": "Foreldrene hans skilte seg da han var liten.",
+      "translation": { "ru": "разводиться" }
+    },
+    {
+      "id": "skilt",
+      "word": "skilt",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke gift lenger.",
+      "example": "Hun er skilt og har to barn.",
+      "translation": { "ru": "разведённый" }
+    },
+    {
+      "id": "ekteskap",
+      "word": "et ekteskap",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være gift.",
+      "example": "De har et lykkelig ekteskap som har vart i over førti år.",
+      "translation": { "ru": "брак" }
+    },
+    {
+      "id": "sla-opp",
+      "word": "å slå opp",
+      "partOfSpeech": "phrase",
+      "explanation": "Å avslutte et forhold.",
+      "example": "Hun slo opp med kjæresten fordi han aldri hadde tid.",
+      "translation": { "ru": "расстаться" }
+    },
+    {
+      "id": "krangle",
+      "word": "å krangle",
+      "partOfSpeech": "verb",
+      "explanation": "Å være uenige og snakke sint. (krangler – kranglet – har kranglet)",
+      "example": "Søsknene krangler hele tiden om hvem som skal sitte foran.",
+      "translation": { "ru": "ссориться" }
+    },
+    {
+      "id": "krangel",
+      "word": "en krangel",
+      "partOfSpeech": "noun",
+      "explanation": "Når man krangler.",
+      "example": "Vi hadde en stor krangel, men nå er vi venner igjen.",
+      "translation": { "ru": "ссора" }
+    },
+    {
+      "id": "bli-enige",
+      "word": "å bli enige",
+      "partOfSpeech": "phrase",
+      "explanation": "Å komme fram til samme mening.",
+      "example": "Etter en lang diskusjon ble vi enige om å reise til Spania.",
+      "translation": { "ru": "договориться, прийти к согласию" }
+    },
+    {
+      "id": "uenig",
+      "word": "uenig",
+      "partOfSpeech": "adjective",
+      "explanation": "Har en annen mening.",
+      "example": "Jeg er uenig med deg, men jeg respekterer meningen din.",
+      "translation": { "ru": "не согласный" }
+    },
+    {
+      "id": "enig",
+      "word": "enig",
+      "partOfSpeech": "adjective",
+      "explanation": "Har samme mening.",
+      "example": "Jeg er helt enig i at vi bør spise mer sammen som familie.",
+      "translation": { "ru": "согласный" }
+    },
+    {
+      "id": "tilgi",
+      "word": "å tilgi",
+      "partOfSpeech": "verb",
+      "explanation": "Å ikke være sint lenger på noen som har gjort noe galt. (tilgir – tilga – har tilgitt)",
+      "example": "Kan du tilgi meg for det jeg sa i går?",
+      "translation": { "ru": "прощать" }
+    },
+    {
+      "id": "unnskylde-seg",
+      "word": "å unnskylde seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å si unnskyld. (unnskylder – unnskyldte – har unnskyldt)",
+      "example": "Han unnskyldte seg for det han sa.",
+      "translation": { "ru": "извиняться" }
+    },
+    {
+      "id": "respektere",
+      "word": "å respektere",
+      "partOfSpeech": "verb",
+      "explanation": "Å vise at man tar noen eller noe på alvor. (respekterer – respekterte – har respektert)",
+      "example": "Vi må respektere hverandre, selv om vi er uenige.",
+      "translation": { "ru": "уважать" }
+    },
+    {
+      "id": "tillit",
+      "word": "tillit",
+      "partOfSpeech": "noun",
+      "explanation": "Når man stoler på noen.",
+      "example": "Tillit er viktig i et forhold.",
+      "translation": { "ru": "доверие" }
+    },
+    {
+      "id": "stotte",
+      "word": "å støtte",
+      "partOfSpeech": "verb",
+      "explanation": "Å hjelpe og være der for noen. (støtter – støttet – har støttet)",
+      "example": "Familien støtter meg i valget om å studere i utlandet.",
+      "translation": { "ru": "поддерживать" }
+    },
+    {
+      "id": "bry-seg-om",
+      "word": "å bry seg om",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være glad i og tenke på noen.",
+      "example": "Hun bryr seg om andre og hjelper alltid naboene.",
+      "translation": { "ru": "заботиться, переживать за" }
+    },
+    {
+      "id": "vaere-glad-i",
+      "word": "å være glad i",
+      "partOfSpeech": "phrase",
+      "explanation": "Å like noen veldig godt.",
+      "example": "Jeg er glad i deg, selv om vi krangler av og til.",
+      "translation": { "ru": "любить, быть привязанным" }
+    },
+    {
+      "id": "svigermor",
+      "word": "en svigermor",
+      "partOfSpeech": "noun",
+      "explanation": "Moren til mannen eller kona di.",
+      "example": "Svigermoren min er veldig snill og hjelper oss med barna.",
+      "translation": { "ru": "свекровь, тёща" }
+    },
+    {
+      "id": "date",
+      "word": "å date",
+      "partOfSpeech": "verb",
+      "explanation": "Å gå ut med noen man kanskje vil bli kjæreste med. (dater – datet – har datet)",
+      "example": "Hun dater en lege som hun møtte på en app.",
+      "translation": { "ru": "ходить на свидания" }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "folgelig",
+      "word": "følgelig",
+      "partOfSpeech": "adverb",
+      "explanation": "Som en følge av det (formelt).",
+      "example": "Det hadde regnet i flere dager; følgelig ble kampen utsatt.",
+      "translation": { "ru": "следовательно" }
+    },
+    {
+      "id": "derav",
+      "word": "derav",
+      "partOfSpeech": "adverb",
+      "explanation": "Av det; som forklarer det som nettopp er nevnt.",
+      "example": "Han hadde vært syk i to uker, derav det lange fraværet.",
+      "translation": { "ru": "отсюда" }
+    },
+    {
+      "id": "videre",
+      "word": "videre",
+      "partOfSpeech": "adverb",
+      "explanation": "I tillegg; deretter (brukes for å legge til et nytt punkt).",
+      "example": "Rapporten viser at elevene trives. Videre ser vi at karakterene har blitt bedre.",
+      "translation": { "ru": "далее, кроме того" }
+    },
+    {
+      "id": "ikke-minst",
+      "word": "ikke minst",
+      "partOfSpeech": "phrase",
+      "explanation": "Særlig også; dette er spesielt viktig.",
+      "example": "Turen var fin, ikke minst på grunn av det strålende været.",
+      "translation": { "ru": "не в последнюю очередь" }
+    },
+    {
+      "id": "for-ovrig",
+      "word": "for øvrig",
+      "partOfSpeech": "phrase",
+      "explanation": "Ellers; i tillegg til det som er sagt.",
+      "example": "Møtet ble flyttet til torsdag. For øvrig er alt som planlagt.",
+      "translation": { "ru": "впрочем, кстати" }
+    },
+    {
+      "id": "riktignok",
+      "word": "riktignok",
+      "partOfSpeech": "adverb",
+      "explanation": "Det må innrømmes at.",
+      "example": "Huset er riktignok lite, men det ligger fint til og er billig.",
+      "translation": { "ru": "правда, хотя и" }
+    },
+    {
+      "id": "likeledes",
+      "word": "likeledes",
+      "partOfSpeech": "adverb",
+      "explanation": "På samme måte; også.",
+      "example": "Hun var fornøyd med resultatet, og likeledes var resten av laget.",
+      "translation": { "ru": "также, равным образом" }
+    },
+    {
+      "id": "tvert-imot",
+      "word": "tvert imot",
+      "partOfSpeech": "phrase",
+      "explanation": "Det motsatte er sant.",
+      "example": "Filmen var ikke kjedelig i det hele tatt, tvert imot var den svært spennende.",
+      "translation": { "ru": "напротив" }
+    },
+    {
+      "id": "i-motsetning-til",
+      "word": "i motsetning til",
+      "partOfSpeech": "preposition",
+      "explanation": "Ulikt; til forskjell fra.",
+      "example": "I motsetning til broren sin liker hun både sport og friluftsliv.",
+      "translation": { "ru": "в отличие от" }
+    },
+    {
+      "id": "sammenlignet-med",
+      "word": "sammenlignet med",
+      "partOfSpeech": "preposition",
+      "explanation": "Når man ser det ved siden av noe annet.",
+      "example": "Sammenlignet med i fjor er prisene på strøm fortsatt høye.",
+      "translation": { "ru": "по сравнению с" }
+    },
+    {
+      "id": "nar-det-gjelder",
+      "word": "når det gjelder",
+      "partOfSpeech": "phrase",
+      "explanation": "Om, angående; når temaet er.",
+      "example": "Når det gjelder lønn, er de ansatte fornøyde, men arbeidstiden er et problem.",
+      "translation": { "ru": "что касается" }
+    },
+    {
+      "id": "med-tanke-pa",
+      "word": "med tanke på",
+      "partOfSpeech": "preposition",
+      "explanation": "Når man tenker på; ut fra.",
+      "example": "Med tanke på værmeldingen bør vi kanskje utsette fjellturen.",
+      "translation": { "ru": "учитывая" }
+    },
+    {
+      "id": "forutsatt-at",
+      "word": "forutsatt at",
+      "partOfSpeech": "conjunction",
+      "explanation": "Under forutsetning av at.",
+      "example": "Vi drar på hytta i helgen, forutsatt at det ikke kommer mer snø.",
+      "translation": { "ru": "при условии, что" }
+    },
+    {
+      "id": "sa-fremt",
+      "word": "så fremt",
+      "partOfSpeech": "conjunction",
+      "explanation": "Hvis; forutsatt at.",
+      "example": "Så fremt alt går etter planen, er huset ferdig i mai.",
+      "translation": { "ru": "если только, при условии что" }
+    },
+    {
+      "id": "med-mindre",
+      "word": "med mindre",
+      "partOfSpeech": "conjunction",
+      "explanation": "Hvis ikke; unntatt hvis.",
+      "example": "Vi går tur i morgen, med mindre det regner veldig mye.",
+      "translation": { "ru": "если только не" }
+    },
+    {
+      "id": "i-den-grad",
+      "word": "i den grad",
+      "partOfSpeech": "phrase",
+      "explanation": "Så mye som; i den utstrekning.",
+      "example": "Hjelp til i den grad du kan, men ikke glem å ta vare på deg selv.",
+      "translation": { "ru": "в той мере, в какой" }
+    },
+    {
+      "id": "til-syvende-og-sist",
+      "word": "til syvende og sist",
+      "partOfSpeech": "phrase",
+      "explanation": "Når alt kommer til alt.",
+      "example": "Foreldrene dine kan gi deg råd, men til syvende og sist er det ditt valg.",
+      "translation": { "ru": "в конечном счёте" }
+    },
+    {
+      "id": "avslutningsvis",
+      "word": "avslutningsvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Til slutt i en tekst eller tale.",
+      "example": "Avslutningsvis vil jeg takke alle som har bidratt til prosjektet.",
+      "translation": { "ru": "в заключение" }
+    },
+    {
+      "id": "innledningsvis",
+      "word": "innledningsvis",
+      "partOfSpeech": "adverb",
+      "explanation": "I begynnelsen av en tekst eller tale.",
+      "example": "Innledningsvis vil jeg kort forklare hvorfor dette problemet er så viktig.",
+      "translation": { "ru": "вначале, во введении" }
+    },
+    {
+      "id": "oppsummert",
+      "word": "oppsummert",
+      "partOfSpeech": "adverb",
+      "explanation": "Kort fortalt, til slutt.",
+      "example": "Oppsummert var året en suksess, selv om vi møtte noen utfordringer.",
+      "translation": { "ru": "подводя итог" }
+    },
+    {
+      "id": "det-vil-si",
+      "word": "det vil si",
+      "partOfSpeech": "phrase",
+      "explanation": "Det betyr. Forkortet: dvs.",
+      "example": "Han er pensjonist, det vil si at han ikke lenger jobber fast.",
+      "translation": { "ru": "то есть" }
+    },
+    {
+      "id": "hvorvidt",
+      "word": "hvorvidt",
+      "partOfSpeech": "conjunction",
+      "explanation": "Om (formelt).",
+      "example": "Det er fortsatt uklart hvorvidt regjeringen vil støtte forslaget.",
+      "translation": { "ru": "ли (союз)" }
+    },
+    {
+      "id": "samtidig",
+      "word": "samtidig",
+      "partOfSpeech": "adverb",
+      "explanation": "På samme tid. Også: likevel.",
+      "example": "Jobben er krevende, men samtidig svært spennende.",
+      "translation": { "ru": "одновременно; в то же время" }
+    },
+    {
+      "id": "i-likhet-med",
+      "word": "i likhet med",
+      "partOfSpeech": "preposition",
+      "explanation": "På samme måte som.",
+      "example": "I likhet med mange andre unge flyttet han fra bygda til byen.",
+      "translation": { "ru": "подобно, как и" }
+    }
+  ]
+}

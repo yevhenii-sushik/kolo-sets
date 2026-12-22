@@ -16,7 +16,7 @@ memory (`live-check-playwright`) or stay with the user.
    it is installed. Orbita wins over any general guideline that contradicts it.
 3. **Look.** Run the sweep below on every changed page, then open the screenshots and look at them: both themes,
    360 and 1280 px, plus the states you touched (empty, loading, error, long text).
-4. **Texts.** A new or changed string is in all 8 languages. German, French and Portuguese are the longest: check them
+4. **Texts.** A new or changed string is in all 4 active languages (en, ru, no, lt; the rest are paused since 2026-12-22). Lithuanian and Norwegian are the longest: check them
    at 360 px.
 5. **Report** what was checked and what was not. Fix what you broke; only mention what was broken before.
 

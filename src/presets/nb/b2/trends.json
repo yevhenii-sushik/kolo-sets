@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "skyte-i-vaeret",
+      "word": "å skyte i været",
+      "partOfSpeech": "phrase",
+      "explanation": "Å øke veldig raskt og mye.",
+      "example": "Etter krigsutbruddet skjøt prisene på strøm og drivstoff i været.",
+      "translation": { "ru": "взлететь (о ценах)" }
+    },
+    {
+      "id": "stupe",
+      "word": "å stupe",
+      "partOfSpeech": "verb",
+      "explanation": "Å falle veldig raskt. (stuper – stupte – har stupt)",
+      "example": "Aksjekursen stupte da selskapet la fram dårlige tall.",
+      "translation": { "ru": "резко упасть, обвалиться" }
+    },
+    {
+      "id": "vekst",
+      "word": "en vekst",
+      "partOfSpeech": "noun",
+      "explanation": "Det å vokse eller øke.",
+      "example": "Økonomien hadde en vekst på to prosent i fjor, noe som var bedre enn ventet.",
+      "translation": { "ru": "рост" }
+    },
+    {
+      "id": "nedgang",
+      "word": "en nedgang",
+      "partOfSpeech": "noun",
+      "explanation": "Det å gå ned.",
+      "example": "Det var en markant nedgang i salget etter at prisene ble satt opp.",
+      "translation": { "ru": "спад, снижение" }
+    },
+    {
+      "id": "okning",
+      "word": "en økning",
+      "partOfSpeech": "noun",
+      "explanation": "Når noe blir mer.",
+      "example": "Vi ser en tydelig økning i antall turister som besøker Nord-Norge om vinteren.",
+      "translation": { "ru": "увеличение, рост" }
+    },
+    {
+      "id": "flate-ut",
+      "word": "å flate ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å slutte å øke eller synke og holde seg på samme nivå.",
+      "example": "Etter flere år med vekst har boligprisene begynt å flate ut.",
+      "translation": { "ru": "выровняться, стабилизироваться" }
+    },
+    {
+      "id": "doble",
+      "word": "å doble",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre dobbelt så stor. (dobler – doblet – har doblet)",
+      "example": "Prisen på strøm har doblet seg på bare ti år.",
+      "translation": { "ru": "удваивать" }
+    },
+    {
+      "id": "halvere",
+      "word": "å halvere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre halvparten så stor. (halverer – halverte – har halvert)",
+      "example": "Regjeringen har som mål å halvere utslippene innen 2030.",
+      "translation": { "ru": "сокращать вдвое" }
+    },
+    {
+      "id": "andel",
+      "word": "en andel",
+      "partOfSpeech": "noun",
+      "explanation": "En del av helheten.",
+      "example": "Andelen eldre i befolkningen øker, noe som gir store utfordringer for helsevesenet.",
+      "translation": { "ru": "доля" }
+    },
+    {
+      "id": "gjennomsnitt",
+      "word": "et gjennomsnitt",
+      "partOfSpeech": "noun",
+      "explanation": "Summen delt på antallet.",
+      "example": "I gjennomsnitt sover nordmenn sju timer per natt, ifølge en ny undersøkelse.",
+      "translation": { "ru": "среднее (значение)" }
+    },
+    {
+      "id": "antall",
+      "word": "et antall",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mange.",
+      "example": "Antallet studenter har økt med over tjue prosent på ti år.",
+      "translation": { "ru": "количество, число" }
+    },
+    {
+      "id": "statistikk",
+      "word": "statistikk",
+      "partOfSpeech": "noun",
+      "explanation": "Tall som viser utviklingen i noe.",
+      "example": "Statistikken viser at de fleste nordmenn nå bor i byer og tettsteder.",
+      "translation": { "ru": "статистика" }
+    },
+    {
+      "id": "ifolge",
+      "word": "ifølge",
+      "partOfSpeech": "preposition",
+      "explanation": "Slik noen sier.",
+      "example": "Ifølge værmeldingen kommer det mer snø i løpet av helgen.",
+      "translation": { "ru": "согласно, по словам" }
+    },
+    {
+      "id": "tendens",
+      "word": "en tendens",
+      "partOfSpeech": "noun",
+      "explanation": "En retning noe utvikler seg i.",
+      "example": "Det er en tydelig tendens til at unge flytter fra bygdene til byene.",
+      "translation": { "ru": "тенденция" }
+    },
+    {
+      "id": "markant",
+      "word": "markant",
+      "partOfSpeech": "adjective",
+      "explanation": "Tydelig og stor.",
+      "example": "Det har vært en markant økning i antall elbiler de siste fem årene.",
+      "translation": { "ru": "заметный, значительный" }
+    },
+    {
+      "id": "gradvis",
+      "word": "gradvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Litt etter litt.",
+      "example": "Temperaturen stiger gradvis, og isen på innsjøen begynner å smelte.",
+      "translation": { "ru": "постепенно" }
+    },
+    {
+      "id": "jevn",
+      "word": "jevn",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten store forandringer.",
+      "example": "Selskapet har hatt en jevn vekst siden det ble etablert.",
+      "translation": { "ru": "равномерный, ровный" }
+    },
+    {
+      "id": "variere",
+      "word": "å variere",
+      "partOfSpeech": "verb",
+      "explanation": "Å være forskjellig. (varierer – varierte – har variert)",
+      "example": "Prisene varierer mye fra butikk til butikk, så det lønner seg å sammenligne.",
+      "translation": { "ru": "меняться, варьироваться" }
+    },
+    {
+      "id": "hoydepunkt",
+      "word": "et høydepunkt",
+      "partOfSpeech": "noun",
+      "explanation": "Det høyeste nivået, eller det beste.",
+      "example": "Konserten var kveldens høydepunkt, og publikum jublet i flere minutter.",
+      "translation": { "ru": "кульминация, пик" }
+    },
+    {
+      "id": "rekordniva",
+      "word": "et rekordnivå",
+      "partOfSpeech": "noun",
+      "explanation": "Høyere eller lavere enn noen gang før.",
+      "example": "Strømprisen nådde et rekordnivå i desember, og mange slet med regningene.",
+      "translation": { "ru": "рекордный уровень" }
+    },
+    {
+      "id": "prognose",
+      "word": "en prognose",
+      "partOfSpeech": "noun",
+      "explanation": "En beregning av hva som vil skje.",
+      "example": "Prognosene viser lav vekst i økonomien de neste to årene.",
+      "translation": { "ru": "прогноз" }
+    },
+    {
+      "id": "ansla",
+      "word": "å anslå",
+      "partOfSpeech": "verb",
+      "explanation": "Å regne ut omtrent. (anslår – anslo – har anslått)",
+      "example": "Politiet anslår at rundt 10 000 mennesker deltok i demonstrasjonen.",
+      "translation": { "ru": "оценивать (примерно)" }
+    },
+    {
+      "id": "tilsvarende",
+      "word": "tilsvarende",
+      "partOfSpeech": "adjective",
+      "explanation": "Som er lik eller passer til.",
+      "example": "Hun sa opp jobben i Oslo og fikk en tilsvarende stilling i Bergen.",
+      "translation": { "ru": "соответствующий, аналогичный" }
+    },
+    {
+      "id": "svingning",
+      "word": "en svingning",
+      "partOfSpeech": "noun",
+      "explanation": "En forandring opp og ned.",
+      "example": "Store svingninger i strømprisen gjør det vanskelig for familier å planlegge.",
+      "translation": { "ru": "колебание" }
+    },
+    {
+      "id": "stagnere",
+      "word": "å stagnere",
+      "partOfSpeech": "verb",
+      "explanation": "Å stoppe opp i utviklingen. (stagnerer – stagnerte – har stagnert)",
+      "example": "Lønningene har stagnert, mens prisene fortsetter å stige.",
+      "translation": { "ru": "застаиваться, стагнировать" }
+    }
+  ]
+}

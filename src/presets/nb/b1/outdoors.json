@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "friluftsliv",
+      "word": "friluftsliv",
+      "partOfSpeech": "noun",
+      "explanation": "Å være ute i naturen på fritiden.",
+      "example": "Friluftsliv er viktig for mange nordmenn.",
+      "translation": { "ru": "активный отдых на природе" }
+    },
+    {
+      "id": "telt",
+      "word": "et telt",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite hus av stoff man sover i ute.",
+      "example": "Vi sov i telt ved vannet.",
+      "translation": { "ru": "палатка" }
+    },
+    {
+      "id": "sovepose",
+      "word": "en sovepose",
+      "partOfSpeech": "noun",
+      "explanation": "En varm pose man sover i.",
+      "example": "Ta med en varm sovepose, for det blir kaldt i teltet om natten.",
+      "translation": { "ru": "спальный мешок" }
+    },
+    {
+      "id": "sekk",
+      "word": "en sekk",
+      "partOfSpeech": "noun",
+      "explanation": "En veske man bærer på ryggen.",
+      "example": "Sekken er tung fordi vi har med mat for tre dager.",
+      "translation": { "ru": "рюкзак" }
+    },
+    {
+      "id": "sti",
+      "word": "en sti",
+      "partOfSpeech": "noun",
+      "explanation": "En smal vei i skogen eller på fjellet.",
+      "example": "Vi fulgte stien opp til toppen.",
+      "translation": { "ru": "тропа" }
+    },
+    {
+      "id": "topp",
+      "word": "en topp",
+      "partOfSpeech": "noun",
+      "explanation": "Det høyeste punktet på et fjell.",
+      "example": "Utsikten fra toppen var fantastisk, så turen var verdt det.",
+      "translation": { "ru": "вершина" }
+    },
+    {
+      "id": "merket",
+      "word": "merket",
+      "partOfSpeech": "adjective",
+      "explanation": "Med tegn som viser veien.",
+      "example": "Stien er merket med rød T.",
+      "translation": { "ru": "маркированный" }
+    },
+    {
+      "id": "turisthytte",
+      "word": "en turisthytte",
+      "partOfSpeech": "noun",
+      "explanation": "En hytte der turgåere kan sove.",
+      "example": "Turistforeningen har mange turisthytter der du kan sove på fjellet.",
+      "translation": { "ru": "туристическая хижина" }
+    },
+    {
+      "id": "bal",
+      "word": "et bål",
+      "partOfSpeech": "noun",
+      "explanation": "En ild ute.",
+      "example": "Vi grillet pølser på bålet og satt ute til det ble mørkt.",
+      "translation": { "ru": "костёр" }
+    },
+    {
+      "id": "fiske",
+      "word": "å fiske",
+      "partOfSpeech": "verb",
+      "explanation": "Å prøve å fange fisk. (fisker – fisket – har fisket)",
+      "example": "Vi fisket ørret i vannet og stekte den til middag.",
+      "translation": { "ru": "рыбачить" }
+    },
+    {
+      "id": "fryse",
+      "word": "å fryse",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha det veldig kaldt. Også: å bli til is. (fryser – frøs – har frosset)",
+      "example": "Jeg fryser på føttene fordi skoene mine er våte.",
+      "translation": { "ru": "мёрзнуть; замерзать" }
+    },
+    {
+      "id": "regntoy",
+      "word": "regntøy",
+      "partOfSpeech": "noun",
+      "explanation": "Klær som holder deg tørr i regn.",
+      "example": "Husk regntøy, det kommer til å regne.",
+      "translation": { "ru": "непромокаемая одежда" }
+    },
+    {
+      "id": "stovel",
+      "word": "en støvel",
+      "partOfSpeech": "noun",
+      "explanation": "En høy sko. Flertall: støvler.",
+      "example": "Ta på deg støvlene, det er vått ute.",
+      "translation": { "ru": "сапог, ботинок" }
+    },
+    {
+      "id": "kompass",
+      "word": "et kompass",
+      "partOfSpeech": "noun",
+      "explanation": "En ting som viser hvor nord er.",
+      "example": "Vi brukte kart og kompass fordi mobilen ikke hadde dekning.",
+      "translation": { "ru": "компас" }
+    },
+    {
+      "id": "bratt",
+      "word": "bratt",
+      "partOfSpeech": "adjective",
+      "explanation": "Går fort opp eller ned.",
+      "example": "Stien er veldig bratt, så gå forsiktig når det er vått.",
+      "translation": { "ru": "крутой" }
+    },
+    {
+      "id": "padle",
+      "word": "å padle",
+      "partOfSpeech": "verb",
+      "explanation": "Å ro en kano eller kajakk. (padler – padlet – har padlet)",
+      "example": "Vi padlet over innsjøen og spiste lunsj på den andre siden.",
+      "translation": { "ru": "грести (на байдарке)" }
+    },
+    {
+      "id": "kano",
+      "word": "en kano",
+      "partOfSpeech": "noun",
+      "explanation": "En smal båt man padler.",
+      "example": "Vi leide en kano og padlet på elva hele dagen.",
+      "translation": { "ru": "каноэ" }
+    },
+    {
+      "id": "skifte",
+      "word": "å skifte",
+      "partOfSpeech": "verb",
+      "explanation": "Å forandre seg; å bytte. (skifter – skiftet – har skiftet)",
+      "example": "Været skifter fort på fjellet, så ta med ekstra klær.",
+      "translation": { "ru": "меняться; менять" }
+    },
+    {
+      "id": "fjelltur",
+      "word": "en fjelltur",
+      "partOfSpeech": "noun",
+      "explanation": "En tur på fjellet.",
+      "example": "Vi skal på fjelltur i helgen.",
+      "translation": { "ru": "поход в горы" }
+    },
+    {
+      "id": "allemannsretten",
+      "word": "allemannsretten",
+      "partOfSpeech": "noun",
+      "explanation": "Retten alle har til å gå og telte i naturen i Norge.",
+      "example": "Allemannsretten gir deg lov til å telte i skogen.",
+      "translation": { "ru": "право свободного доступа к природе" }
+    },
+    {
+      "id": "skiloype",
+      "word": "en skiløype",
+      "partOfSpeech": "noun",
+      "explanation": "Et spor for å gå på ski.",
+      "example": "Skiløypene er fine i dag fordi det kom nysnø i natt.",
+      "translation": { "ru": "лыжня" }
+    },
+    {
+      "id": "hodelykt",
+      "word": "en hodelykt",
+      "partOfSpeech": "noun",
+      "explanation": "En lampe man har på hodet.",
+      "example": "Ta med hodelykt, det blir mørkt tidlig.",
+      "translation": { "ru": "налобный фонарик" }
+    },
+    {
+      "id": "nordlys",
+      "word": "et nordlys",
+      "partOfSpeech": "noun",
+      "explanation": "Grønt lys på himmelen om vinteren i nord.",
+      "example": "Vi så nordlyset i Tromsø, og det var helt utrolig.",
+      "translation": { "ru": "северное сияние" }
+    },
+    {
+      "id": "telte",
+      "word": "å telte",
+      "partOfSpeech": "verb",
+      "explanation": "Å sove i telt. (telter – teltet – har teltet)",
+      "example": "Vi teltet ved en innsjø og badet om morgenen.",
+      "translation": { "ru": "ночевать в палатке" }
+    }
+  ]
+}

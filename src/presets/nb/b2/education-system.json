@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "skolesystem",
+      "word": "et skolesystem",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan skolen er organisert i et land.",
+      "example": "Det norske skolesystemet er delt inn i barneskole, ungdomsskole og videregående.",
+      "translation": { "ru": "школьная система" }
+    },
+    {
+      "id": "grunnskole",
+      "word": "en grunnskole",
+      "partOfSpeech": "noun",
+      "explanation": "Barneskole og ungdomsskole, 1. til 10. klasse.",
+      "example": "Grunnskolen er gratis og obligatorisk for alle barn som bor i Norge.",
+      "translation": { "ru": "общеобразовательная школа (1–10 классы)" }
+    },
+    {
+      "id": "barneskole",
+      "word": "en barneskole",
+      "partOfSpeech": "noun",
+      "explanation": "Skolen for barn fra 6 til 13 år.",
+      "example": "Datteren min går på barneskolen og har bare ti minutter å gå.",
+      "translation": { "ru": "начальная школа" }
+    },
+    {
+      "id": "laereplan",
+      "word": "en læreplan",
+      "partOfSpeech": "noun",
+      "explanation": "En plan for hva elevene skal lære.",
+      "example": "Den nye læreplanen legger mer vekt på kritisk tenkning og samarbeid.",
+      "translation": { "ru": "учебная программа" }
+    },
+    {
+      "id": "studieforberedende",
+      "word": "studieforberedende",
+      "partOfSpeech": "adjective",
+      "explanation": "Som forbereder til høyere utdanning.",
+      "example": "Hun går studieforberedende på videregående fordi hun vil studere medisin.",
+      "translation": { "ru": "общеобразовательный (с подготовкой к вузу)" }
+    },
+    {
+      "id": "yrkesfag",
+      "word": "et yrkesfag",
+      "partOfSpeech": "noun",
+      "explanation": "En praktisk utdanning på videregående.",
+      "example": "Han valgte yrkesfag og ble elektriker, noe han aldri har angret på.",
+      "translation": { "ru": "профессиональное направление" }
+    },
+    {
+      "id": "laerling",
+      "word": "en lærling",
+      "partOfSpeech": "noun",
+      "explanation": "En som lærer et fag ved å jobbe i en bedrift.",
+      "example": "Etter to år på skolen er hun nå lærling hos en frisør i sentrum.",
+      "translation": { "ru": "ученик (на производстве)" }
+    },
+    {
+      "id": "fagbrev",
+      "word": "et fagbrev",
+      "partOfSpeech": "noun",
+      "explanation": "Et bevis på at man har fullført en yrkesutdanning.",
+      "example": "Han tok fagbrev som rørlegger og startet senere sitt eget firma.",
+      "translation": { "ru": "свидетельство о профессии" }
+    },
+    {
+      "id": "frafall",
+      "word": "et frafall",
+      "partOfSpeech": "noun",
+      "explanation": "Når elever slutter på skolen før de er ferdige.",
+      "example": "Frafallet i videregående er en stor utfordring, særlig på yrkesfag.",
+      "translation": { "ru": "отсев (учащихся)" }
+    },
+    {
+      "id": "mobbing",
+      "word": "mobbing",
+      "partOfSpeech": "noun",
+      "explanation": "Når noen blir plaget gjentatte ganger.",
+      "example": "Skolen jobber aktivt mot mobbing og har egne kontaktpersoner for elevene.",
+      "translation": { "ru": "травля, буллинг" }
+    },
+    {
+      "id": "elevrad",
+      "word": "et elevråd",
+      "partOfSpeech": "noun",
+      "explanation": "Elever som er valgt til å representere de andre.",
+      "example": "Hun sitter i elevrådet og kjemper for at skolen skal få bedre mat.",
+      "translation": { "ru": "ученический совет" }
+    },
+    {
+      "id": "rektor",
+      "word": "en rektor",
+      "partOfSpeech": "noun",
+      "explanation": "Lederen for en skole.",
+      "example": "Rektoren holdt en tale for alle elevene på den første skoledagen.",
+      "translation": { "ru": "директор школы" }
+    },
+    {
+      "id": "undervisning",
+      "word": "undervisning",
+      "partOfSpeech": "noun",
+      "explanation": "Det å lære bort.",
+      "example": "Undervisningen foregår på norsk, men noen fag har også engelsk pensum.",
+      "translation": { "ru": "преподавание, обучение" }
+    },
+    {
+      "id": "undervise",
+      "word": "å undervise",
+      "partOfSpeech": "verb",
+      "explanation": "Å lære bort. (underviser – underviste – har undervist)",
+      "example": "Hun har undervist i matematikk på ungdomsskolen i over tjue år.",
+      "translation": { "ru": "преподавать" }
+    },
+    {
+      "id": "skolepenger",
+      "word": "skolepenger",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man betaler for å gå på en skole.",
+      "example": "I motsetning til i mange andre land har offentlige universiteter i Norge ikke skolepenger.",
+      "translation": { "ru": "плата за обучение" }
+    },
+    {
+      "id": "tilrettelegging",
+      "word": "tilrettelegging",
+      "partOfSpeech": "noun",
+      "explanation": "Tilpasning for elever med spesielle behov.",
+      "example": "Fordi hun har dysleksi, får hun tilrettelegging og ekstra tid på eksamen.",
+      "translation": { "ru": "особые условия, адаптация" }
+    },
+    {
+      "id": "spesialundervisning",
+      "word": "spesialundervisning",
+      "partOfSpeech": "noun",
+      "explanation": "Ekstra hjelp til elever som trenger det.",
+      "example": "Han får spesialundervisning i lesing to timer i uken.",
+      "translation": { "ru": "специальное (коррекционное) обучение" }
+    },
+    {
+      "id": "pensum",
+      "word": "et pensum",
+      "partOfSpeech": "noun",
+      "explanation": "Det man skal lese og lære i et fag.",
+      "example": "Pensumet i faget er på over 800 sider, så det er lurt å begynne å lese tidlig.",
+      "translation": { "ru": "обязательная программа" }
+    },
+    {
+      "id": "karaktersnitt",
+      "word": "et karaktersnitt",
+      "partOfSpeech": "noun",
+      "explanation": "Gjennomsnittet av karakterene.",
+      "example": "Du trenger høyt karaktersnitt for å komme inn på medisinstudiet.",
+      "translation": { "ru": "средний балл" }
+    },
+    {
+      "id": "livslang-laering",
+      "word": "livslang læring",
+      "partOfSpeech": "phrase",
+      "explanation": "Å lære hele livet.",
+      "example": "Livslang læring er nødvendig i et arbeidsliv som endrer seg raskt.",
+      "translation": { "ru": "обучение на протяжении всей жизни" }
+    },
+    {
+      "id": "folkehogskole",
+      "word": "en folkehøgskole",
+      "partOfSpeech": "noun",
+      "explanation": "En skole uten eksamen, der man bor et år og lærer om et tema.",
+      "example": "Etter videregående gikk hun et år på folkehøgskole for å lære mer om friluftsliv.",
+      "translation": { "ru": "народная высшая школа" }
+    },
+    {
+      "id": "akademisk",
+      "word": "akademisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med universitet og forskning å gjøre.",
+      "example": "Han har en akademisk bakgrunn, men har jobbet i næringslivet de siste årene.",
+      "translation": { "ru": "академический" }
+    },
+    {
+      "id": "skolear",
+      "word": "et skoleår",
+      "partOfSpeech": "noun",
+      "explanation": "Året fra august til juni.",
+      "example": "Skoleåret starter i august og varer til slutten av juni.",
+      "translation": { "ru": "учебный год" }
+    }
+  ]
+}

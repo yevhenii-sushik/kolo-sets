@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "interessert-i",
+      "word": "interessert i",
+      "partOfSpeech": "phrase",
+      "explanation": "Har lyst til å vite mer om.",
+      "example": "Er du interessert i politikk, eller synes du det er kjedelig?",
+      "translation": { "ru": "интересующийся (чем-то)" }
+    },
+    {
+      "id": "tenke-pa",
+      "word": "å tenke på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha noe i tankene.",
+      "example": "Jeg tenker ofte på deg og lurer på hvordan du har det.",
+      "translation": { "ru": "думать о" }
+    },
+    {
+      "id": "vente-pa",
+      "word": "å vente på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være et sted til noe skjer.",
+      "example": "Vi har ventet på bussen i over tjue minutter nå.",
+      "translation": { "ru": "ждать (кого, что)" }
+    },
+    {
+      "id": "hape-pa",
+      "word": "å håpe på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ønske at noe skjer.",
+      "example": "Vi håper på godt vær, for vi har planlagt å gå på tur hele helgen.",
+      "translation": { "ru": "надеяться на" }
+    },
+    {
+      "id": "tro-pa",
+      "word": "å tro på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å stole på at noe er sant eller finnes.",
+      "example": "Jeg tror på deg, og jeg vet at du kommer til å klare eksamen.",
+      "translation": { "ru": "верить в" }
+    },
+    {
+      "id": "lure-pa",
+      "word": "å lure på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å spørre seg selv om noe.",
+      "example": "Jeg lurer på om hun kommer i kveld, for hun har ikke svart på meldingen min.",
+      "translation": { "ru": "задаваться вопросом, интересоваться" }
+    },
+    {
+      "id": "passe-pa",
+      "word": "å passe på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ta vare på. Også: å være forsiktig.",
+      "example": "Kan du passe på barna mens jeg handler, så er jeg tilbake om en halvtime?",
+      "translation": { "ru": "присматривать; быть осторожным" }
+    },
+    {
+      "id": "se-etter",
+      "word": "å se etter",
+      "partOfSpeech": "phrase",
+      "explanation": "Å lete etter. Også: å passe på.",
+      "example": "Jeg ser etter nøklene mine; har du sett dem noe sted?",
+      "translation": { "ru": "искать; присматривать" }
+    },
+    {
+      "id": "lete-etter",
+      "word": "å lete etter",
+      "partOfSpeech": "phrase",
+      "explanation": "Å prøve å finne.",
+      "example": "Hun har lett etter en ny jobb i flere måneder uten å finne noe som passer.",
+      "translation": { "ru": "искать" }
+    },
+    {
+      "id": "be-om",
+      "word": "å be om",
+      "partOfSpeech": "phrase",
+      "explanation": "Å spørre om å få noe.",
+      "example": "Han ba om hjelp da han innså at han ikke ville rekke fristen.",
+      "translation": { "ru": "просить о" }
+    },
+    {
+      "id": "svare-pa",
+      "word": "å svare på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gi svar til.",
+      "example": "Hun har fortsatt ikke svart på e-posten jeg sendte forrige uke.",
+      "translation": { "ru": "отвечать на" }
+    },
+    {
+      "id": "delta-i",
+      "word": "å delta i",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være med på.",
+      "example": "Over to tusen personer deltok i undersøkelsen om arbeidsmiljø.",
+      "translation": { "ru": "участвовать в" }
+    },
+    {
+      "id": "fokusere-pa",
+      "word": "å fokusere på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å konsentrere seg om.",
+      "example": "Vi har lite tid, så vi må fokusere på det viktigste.",
+      "translation": { "ru": "сосредоточиться на" }
+    },
+    {
+      "id": "bidra-til",
+      "word": "å bidra til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å hjelpe til med å få noe til å skje.",
+      "example": "Alle kan bidra til et bedre miljø, for eksempel ved å kjøpe mindre.",
+      "translation": { "ru": "способствовать" }
+    },
+    {
+      "id": "fore-til",
+      "word": "å føre til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å gi et resultat.",
+      "example": "Det kraftige regnet førte til flom i flere kommuner på Østlandet.",
+      "translation": { "ru": "приводить к" }
+    },
+    {
+      "id": "skyldes",
+      "word": "å skyldes",
+      "partOfSpeech": "verb",
+      "explanation": "Å komme av, ha sin grunn i. (skyldes – skyldtes – har skyldtes)",
+      "example": "Forsinkelsen skyldes snø på sporet, opplyser jernbaneselskapet.",
+      "translation": { "ru": "объясняться, быть вызванным" }
+    },
+    {
+      "id": "vaere-opptatt-av",
+      "word": "å være opptatt av",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være veldig interessert i.",
+      "example": "Hun er svært opptatt av miljøet og spiser derfor ikke kjøtt.",
+      "translation": { "ru": "быть увлечённым, интересоваться" }
+    },
+    {
+      "id": "satse-pa",
+      "word": "å satse på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bruke krefter eller penger på noe man tror på.",
+      "example": "Kommunen satser på turisme for å skape nye arbeidsplasser.",
+      "translation": { "ru": "делать ставку на" }
+    },
+    {
+      "id": "ta-hensyn-til",
+      "word": "å ta hensyn til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å tenke på og ta med i vurderingen.",
+      "example": "Når vi planlegger nye boliger, må vi ta hensyn til både miljøet og naboene.",
+      "translation": { "ru": "учитывать" }
+    },
+    {
+      "id": "vaere-vant-til",
+      "word": "å være vant til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å kjenne noe godt fordi man har gjort det ofte.",
+      "example": "Jeg er vant til kulde etter mange år i Nord-Norge.",
+      "translation": { "ru": "быть привыкшим к" }
+    },
+    {
+      "id": "venne-seg-til",
+      "word": "å venne seg til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bli vant til.",
+      "example": "Det tok tid, men jeg har vent meg til mørket om vinteren.",
+      "translation": { "ru": "привыкать к" }
+    },
+    {
+      "id": "ha-lyst-pa",
+      "word": "å ha lyst på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ville ha noe.",
+      "example": "Jeg har lyst på is, selv om det bare er fem grader ute.",
+      "translation": { "ru": "хотеть (что-то)" }
+    },
+    {
+      "id": "ende-opp-med",
+      "word": "å ende opp med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å få som resultat til slutt.",
+      "example": "Vi skulle egentlig på kino, men endte opp med å bli hjemme og se en film.",
+      "translation": { "ru": "в итоге (сделать что-то)" }
+    }
+  ]
+}

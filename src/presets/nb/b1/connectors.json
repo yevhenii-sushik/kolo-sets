@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "siden",
+      "word": "siden",
+      "partOfSpeech": "conjunction",
+      "explanation": "Fordi (står ofte først i setningen): Siden det regner, blir vi hjemme.",
+      "example": "Siden det regner, blir vi hjemme.",
+      "translation": { "ru": "так как, поскольку" }
+    },
+    {
+      "id": "ettersom",
+      "word": "ettersom",
+      "partOfSpeech": "conjunction",
+      "explanation": "Fordi, siden: Ettersom bussen var sen, tok vi taxi.",
+      "example": "Ettersom bussen var sen, gikk vi.",
+      "translation": { "ru": "поскольку" }
+    },
+    {
+      "id": "slik-at",
+      "word": "slik at",
+      "partOfSpeech": "conjunction",
+      "explanation": "Med det resultatet at.",
+      "example": "Han snakket høyt, slik at alle hørte.",
+      "translation": { "ru": "так что, чтобы" }
+    },
+    {
+      "id": "for-at",
+      "word": "for at",
+      "partOfSpeech": "conjunction",
+      "explanation": "Med det målet at.",
+      "example": "Jeg sparer for at vi skal kunne reise.",
+      "translation": { "ru": "для того чтобы" }
+    },
+    {
+      "id": "imidlertid",
+      "word": "imidlertid",
+      "partOfSpeech": "adverb",
+      "explanation": "Men, likevel (formelt).",
+      "example": "Planen var god. Den var imidlertid dyr.",
+      "translation": { "ru": "однако" }
+    },
+    {
+      "id": "derimot",
+      "word": "derimot",
+      "partOfSpeech": "adverb",
+      "explanation": "Viser en motsetning.",
+      "example": "Jeg liker te. Kaffe, derimot, liker jeg ikke.",
+      "translation": { "ru": "напротив, зато" }
+    },
+    {
+      "id": "i-tillegg",
+      "word": "i tillegg",
+      "partOfSpeech": "phrase",
+      "explanation": "Også, og mer.",
+      "example": "I tillegg fikk vi gratis frokost.",
+      "translation": { "ru": "кроме того, в дополнение" }
+    },
+    {
+      "id": "blant-annet",
+      "word": "blant annet",
+      "partOfSpeech": "phrase",
+      "explanation": "For eksempel, sammen med andre ting.",
+      "example": "Vi besøkte blant annet Bergen og Ålesund.",
+      "translation": { "ru": "в том числе, среди прочего" }
+    },
+    {
+      "id": "altsa",
+      "word": "altså",
+      "partOfSpeech": "adverb",
+      "explanation": "Det betyr at; som sagt.",
+      "example": "Vi møtes altså klokka sju utenfor kinoen.",
+      "translation": { "ru": "значит, итак" }
+    },
+    {
+      "id": "dermed",
+      "word": "dermed",
+      "partOfSpeech": "adverb",
+      "explanation": "Og derfor; som et resultat av det.",
+      "example": "Han glemte passet og kunne dermed ikke reise.",
+      "translation": { "ru": "тем самым, таким образом" }
+    },
+    {
+      "id": "pa-grunn-av",
+      "word": "på grunn av",
+      "partOfSpeech": "preposition",
+      "explanation": "Fordi noe skjedde.",
+      "example": "Toget er sent på grunn av snø.",
+      "translation": { "ru": "из-за" }
+    },
+    {
+      "id": "takket-vaere",
+      "word": "takket være",
+      "partOfSpeech": "preposition",
+      "explanation": "På grunn av noe positivt.",
+      "example": "Takket være deg rakk vi bussen.",
+      "translation": { "ru": "благодаря" }
+    },
+    {
+      "id": "i-stedet-for",
+      "word": "i stedet for",
+      "partOfSpeech": "preposition",
+      "explanation": "Ikke dette, men noe annet.",
+      "example": "Vi tok toget i stedet for bilen.",
+      "translation": { "ru": "вместо" }
+    },
+    {
+      "id": "uansett",
+      "word": "uansett",
+      "partOfSpeech": "adverb",
+      "explanation": "Hva som enn skjer.",
+      "example": "Det kan regne, men jeg kommer uansett.",
+      "translation": { "ru": "в любом случае" }
+    },
+    {
+      "id": "ellers",
+      "word": "ellers",
+      "partOfSpeech": "adverb",
+      "explanation": "Hvis ikke; eller noe annet.",
+      "example": "Skynd deg, ellers kommer du for sent.",
+      "translation": { "ru": "иначе, в противном случае" }
+    },
+    {
+      "id": "bade-og",
+      "word": "både … og",
+      "partOfSpeech": "conjunction",
+      "explanation": "Det ene og det andre.",
+      "example": "Hun snakker både norsk og russisk.",
+      "translation": { "ru": "как … так и" }
+    },
+    {
+      "id": "verken-eller",
+      "word": "verken … eller",
+      "partOfSpeech": "conjunction",
+      "explanation": "Ikke det ene og ikke det andre.",
+      "example": "Jeg liker verken fisk eller kjøtt.",
+      "translation": { "ru": "ни … ни" }
+    },
+    {
+      "id": "enten-eller",
+      "word": "enten … eller",
+      "partOfSpeech": "conjunction",
+      "explanation": "Det ene eller det andre.",
+      "example": "Vi drar enten i dag eller i morgen.",
+      "translation": { "ru": "либо … либо" }
+    },
+    {
+      "id": "jo-desto",
+      "word": "jo … desto",
+      "partOfSpeech": "conjunction",
+      "explanation": "Når én ting øker, øker også en annen.",
+      "example": "Jo mer du øver, desto bedre blir du.",
+      "translation": { "ru": "чем … тем" }
+    },
+    {
+      "id": "for-det-forste",
+      "word": "for det første",
+      "partOfSpeech": "phrase",
+      "explanation": "Den første grunnen.",
+      "example": "For det første er det for dyrt.",
+      "translation": { "ru": "во-первых" }
+    },
+    {
+      "id": "for-det-andre",
+      "word": "for det andre",
+      "partOfSpeech": "phrase",
+      "explanation": "Den andre grunnen.",
+      "example": "For det andre har vi ikke tid.",
+      "translation": { "ru": "во-вторых" }
+    },
+    {
+      "id": "kort-sagt",
+      "word": "kort sagt",
+      "partOfSpeech": "phrase",
+      "explanation": "Med få ord.",
+      "example": "Kort sagt: det var en suksess.",
+      "translation": { "ru": "короче говоря" }
+    },
+    {
+      "id": "med-andre-ord",
+      "word": "med andre ord",
+      "partOfSpeech": "phrase",
+      "explanation": "Sagt på en annen måte.",
+      "example": "Han er sjelden hjemme, med andre ord er han travel.",
+      "translation": { "ru": "другими словами" }
+    },
+    {
+      "id": "til-tross-for",
+      "word": "til tross for",
+      "partOfSpeech": "preposition",
+      "explanation": "Selv om noe var slik.",
+      "example": "Til tross for regnet gikk vi tur.",
+      "translation": { "ru": "несмотря на" }
+    }
+  ]
+}

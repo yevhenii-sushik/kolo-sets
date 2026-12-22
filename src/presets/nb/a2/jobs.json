@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "kokk",
+      "word": "en kokk",
+      "partOfSpeech": "noun",
+      "explanation": "Lager mat på en restaurant.",
+      "example": "Kokken lager fantastisk fisk.",
+      "translation": { "ru": "повар" }
+    },
+    {
+      "id": "snekker",
+      "word": "en snekker",
+      "partOfSpeech": "noun",
+      "explanation": "Lager ting av tre og bygger hus.",
+      "example": "Snekkeren bygger en ny terrasse.",
+      "translation": { "ru": "плотник, столяр" }
+    },
+    {
+      "id": "elektriker",
+      "word": "en elektriker",
+      "partOfSpeech": "noun",
+      "explanation": "Jobber med strøm og ledninger.",
+      "example": "Vi må ringe en elektriker.",
+      "translation": { "ru": "электрик" }
+    },
+    {
+      "id": "rorlegger",
+      "word": "en rørlegger",
+      "partOfSpeech": "noun",
+      "explanation": "Fikser vann og rør i huset.",
+      "example": "Rørleggeren kommer i morgen.",
+      "translation": { "ru": "сантехник" }
+    },
+    {
+      "id": "frisor",
+      "word": "en frisør",
+      "partOfSpeech": "noun",
+      "explanation": "Klipper håret ditt.",
+      "example": "Jeg har time hos frisøren.",
+      "translation": { "ru": "парикмахер" }
+    },
+    {
+      "id": "politibetjent",
+      "word": "en politibetjent",
+      "partOfSpeech": "noun",
+      "explanation": "Jobber i politiet.",
+      "example": "Politibetjenten hjalp oss.",
+      "translation": { "ru": "полицейский" }
+    },
+    {
+      "id": "brannmann",
+      "word": "en brannmann",
+      "partOfSpeech": "noun",
+      "explanation": "Slukker brann. Flertall: brannmenn.",
+      "example": "Brannmennene kom fort.",
+      "translation": { "ru": "пожарный" }
+    },
+    {
+      "id": "ingenior",
+      "word": "en ingeniør",
+      "partOfSpeech": "noun",
+      "explanation": "Planlegger og lager maskiner, veier og bygg.",
+      "example": "Hun jobber som ingeniør.",
+      "translation": { "ru": "инженер" }
+    },
+    {
+      "id": "advokat",
+      "word": "en advokat",
+      "partOfSpeech": "noun",
+      "explanation": "Hjelper folk som har problemer med loven eller trenger råd.",
+      "example": "Han trenger en advokat.",
+      "translation": { "ru": "адвокат, юрист" }
+    },
+    {
+      "id": "bonde",
+      "word": "en bonde",
+      "partOfSpeech": "noun",
+      "explanation": "Jobber på en gård med dyr og jord. Flertall: bønder.",
+      "example": "Bonden har mange kuer.",
+      "translation": { "ru": "фермер, крестьянин" }
+    },
+    {
+      "id": "fisker",
+      "word": "en fisker",
+      "partOfSpeech": "noun",
+      "explanation": "Lever av å fiske.",
+      "example": "Faren min var fisker.",
+      "translation": { "ru": "рыбак" }
+    },
+    {
+      "id": "selger",
+      "word": "en selger",
+      "partOfSpeech": "noun",
+      "explanation": "Selger varer, for eksempel i en butikk.",
+      "example": "Selgeren var veldig hyggelig.",
+      "translation": { "ru": "продавец" }
+    },
+    {
+      "id": "renholder",
+      "word": "en renholder",
+      "partOfSpeech": "noun",
+      "explanation": "Gjør rent på kontorer og andre steder.",
+      "example": "Renholderen kommer om kvelden.",
+      "translation": { "ru": "уборщик" }
+    },
+    {
+      "id": "journalist",
+      "word": "en journalist",
+      "partOfSpeech": "noun",
+      "explanation": "Skriver i aviser eller lager nyheter.",
+      "example": "Journalisten skriver om sport i avisen.",
+      "translation": { "ru": "журналист" }
+    },
+    {
+      "id": "kunstner",
+      "word": "en kunstner",
+      "partOfSpeech": "noun",
+      "explanation": "Lager kunst, for eksempel bilder.",
+      "example": "Kunstneren maler havet.",
+      "translation": { "ru": "художник" }
+    },
+    {
+      "id": "musiker",
+      "word": "en musiker",
+      "partOfSpeech": "noun",
+      "explanation": "Spiller musikk som jobb.",
+      "example": "Han er musiker og spiller gitar.",
+      "translation": { "ru": "музыкант" }
+    },
+    {
+      "id": "programmerer",
+      "word": "en programmerer",
+      "partOfSpeech": "noun",
+      "explanation": "Skriver programmer til datamaskiner.",
+      "example": "Hun er programmerer i et IT-firma.",
+      "translation": { "ru": "программист" }
+    },
+    {
+      "id": "handverker",
+      "word": "en håndverker",
+      "partOfSpeech": "noun",
+      "explanation": "En som jobber med hendene, som en snekker eller rørlegger.",
+      "example": "Vi trenger en håndverker til badet.",
+      "translation": { "ru": "мастер, ремесленник" }
+    },
+    {
+      "id": "barnehagelaerer",
+      "word": "en barnehagelærer",
+      "partOfSpeech": "noun",
+      "explanation": "Jobber med små barn i barnehagen.",
+      "example": "Barnehagelæreren leser for barna.",
+      "translation": { "ru": "воспитатель детского сада" }
+    },
+    {
+      "id": "assistent",
+      "word": "en assistent",
+      "partOfSpeech": "noun",
+      "explanation": "Hjelper en annen med jobben.",
+      "example": "Hun er assistent på et kontor.",
+      "translation": { "ru": "ассистент" }
+    },
+    {
+      "id": "arbeidsplass",
+      "word": "en arbeidsplass",
+      "partOfSpeech": "noun",
+      "explanation": "Stedet der man jobber.",
+      "example": "Arbeidsplassen min ligger i sentrum.",
+      "translation": { "ru": "место работы" }
+    },
+    {
+      "id": "jobbe-som",
+      "word": "å jobbe som",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha en jobb som noe.",
+      "example": "Jeg jobber som kokk.",
+      "translation": { "ru": "работать кем-то" }
+    }
+  ]
+}

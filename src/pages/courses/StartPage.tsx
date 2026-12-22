@@ -11,7 +11,7 @@ import { GoalOptions } from "../../components/progress/OrbitGoalModal";
 import { OrbitRing } from "../../components/progress/OrbitRing";
 import { topicIcon } from "../../components/presets/topicIcons";
 import { courseName } from "../../courses/languages";
-import { getLanguageInfo } from "../../locales/languages";
+import { getLanguageInfo, type Language } from "../../locales/languages";
 import { defaultTranslationLanguage, firstMissingPreset, hasPresets, loadPreset, type PresetSet } from "../../presets";
 import { buildPresetCollection } from "../../presets/build";
 import { finishOnboarding } from "../../utils/firstRun";
@@ -25,8 +25,8 @@ import { DEFAULT_GOAL } from "../../../server/core/orbit";
 type Step = "language" | "goal" | "lesson";
 const STEPS: readonly Step[] = ["language", "goal", "lesson"];
 
-const firstPreset = (code: string) => {
-  const first = firstMissingPreset(code, new Set());
+const firstPreset = (code: string, ui: Language) => {
+  const first = firstMissingPreset(code, new Set(), defaultTranslationLanguage(code, ui));
   return first ? loadPreset(first.id) : Promise.resolve(null);
 };
 
@@ -53,11 +53,11 @@ export default function StartPage() {
   useEffect(() => {
     if (!pick || !hasPresets(pick.code)) return setPreset(null);
     let alive = true;
-    firstPreset(pick.code).then((set) => alive && setPreset(set), () => alive && setPreset(null));
+    firstPreset(pick.code, language).then((set) => alive && setPreset(set), () => alive && setPreset(null));
     return () => {
       alive = false;
     };
-  }, [pick]);
+  }, [pick, language]);
 
   // Запуск: курс, цель недели, первый набор и урок. У пробы — когда аккаунт создан и его данные загрузились
   useEffect(() => {
@@ -69,7 +69,7 @@ export default function StartPage() {
         // Цель — в фоне: урок ждать её не должен
         setWeeklyGoal(goal).catch(() => {});
         finishOnboarding();
-        const set = hasPresets(pick.code) ? (preset ?? (await firstPreset(pick.code))) : null;
+        const set = hasPresets(pick.code) ? (preset ?? (await firstPreset(pick.code, language))) : null;
         if (!set) {
           // Готовых наборов нет — главная со сценарием «Первый набор» из «Первых шагов»
           navigate("/?guide=set", { replace: true });

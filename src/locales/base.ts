@@ -39,11 +39,7 @@ export type Translations = typeof en;
 // Язык переведён не целиком: недостающее по ключу берётся из английского
 export const partial = (parts: DeepPartial<Translations>): Translations => fillFrom(en, parts);
 
-// Массивы fillFrom берёт целиком, а записи «Что нового» переводятся по одной, начиная с новой версии.
-// Поэтому список версий собирается по номеру: переведённая запись заменяет английскую, остальные —
-// английские, пока до них не дойдёт перевод (docs/roadmap.md, 0.4.1)
+// «Что нового» — только на английском (решение пользователя 2026-12-22): переводятся заголовки страницы,
+// а записи о выпусках у всех языков английские
 type Updates = Translations['updates'];
-export const versionsFrom = (part: Omit<Updates, 'versions'> & { versions: Updates['versions'] }): Updates => ({
-  ...part,
-  versions: updates.versions.map((v) => part.versions.find((p) => p.number === v.number) ?? v),
-});
+export const englishVersions = (part: Omit<Updates, 'versions'>): Updates => ({ ...part, versions: updates.versions });

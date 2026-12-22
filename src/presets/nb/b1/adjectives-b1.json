@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "nodvendig",
+      "word": "nødvendig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som man må ha.",
+      "example": "Er det nødvendig å bestille bord, eller kan vi bare komme?",
+      "translation": { "ru": "необходимый" }
+    },
+    {
+      "id": "tilgjengelig",
+      "word": "tilgjengelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som man kan få eller bruke.",
+      "example": "Varen er ikke tilgjengelig nå, men kommer tilbake neste uke.",
+      "translation": { "ru": "доступный" }
+    },
+    {
+      "id": "tilstrekkelig",
+      "word": "tilstrekkelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Nok til det man trenger.",
+      "example": "Lønnen er ikke tilstrekkelig til å betale både husleie og mat.",
+      "translation": { "ru": "достаточный" }
+    },
+    {
+      "id": "passende",
+      "word": "passende",
+      "partOfSpeech": "adjective",
+      "explanation": "Som passer godt til situasjonen.",
+      "example": "Har du passende klær til festen?",
+      "translation": { "ru": "подходящий" }
+    },
+    {
+      "id": "vellykket",
+      "word": "vellykket",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gikk bra.",
+      "example": "Festen var svært vellykket, og alle gjestene ble til sent.",
+      "translation": { "ru": "успешный, удачный" }
+    },
+    {
+      "id": "komplisert",
+      "word": "komplisert",
+      "partOfSpeech": "adjective",
+      "explanation": "Vanskelig, med mange deler.",
+      "example": "Skattesystemet er så komplisert at mange trenger hjelp.",
+      "translation": { "ru": "сложный" }
+    },
+    {
+      "id": "praktisk",
+      "word": "praktisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Nyttig og lett å bruke.",
+      "example": "Sekken er veldig praktisk fordi den har mange lommer.",
+      "translation": { "ru": "практичный" }
+    },
+    {
+      "id": "nyttig",
+      "word": "nyttig",
+      "partOfSpeech": "adjective",
+      "explanation": "Bra å ha, til hjelp.",
+      "example": "Takk for nyttige tips om hvordan man lærer norsk!",
+      "translation": { "ru": "полезный" }
+    },
+    {
+      "id": "moderne",
+      "word": "moderne",
+      "partOfSpeech": "adjective",
+      "explanation": "Ny og typisk for vår tid.",
+      "example": "Leiligheten er moderne og har nytt kjøkken og bad.",
+      "translation": { "ru": "современный" }
+    },
+    {
+      "id": "tradisjonell",
+      "word": "tradisjonell",
+      "partOfSpeech": "adjective",
+      "explanation": "Slik det har vært lenge.",
+      "example": "På julaften spiste vi tradisjonell norsk mat hos besteforeldrene mine.",
+      "translation": { "ru": "традиционный" }
+    },
+    {
+      "id": "spesiell",
+      "word": "spesiell",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke vanlig; annerledes enn andre.",
+      "example": "Det var en spesiell dag fordi hele familien var samlet.",
+      "translation": { "ru": "особый, особенный" }
+    },
+    {
+      "id": "generell",
+      "word": "generell",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gjelder det meste.",
+      "example": "Det er en generell regel at man tar av seg skoene inne.",
+      "translation": { "ru": "общий" }
+    },
+    {
+      "id": "personlig",
+      "word": "personlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Om en selv.",
+      "example": "Kan jeg spørre om noe personlig?",
+      "translation": { "ru": "личный" }
+    },
+    {
+      "id": "alvorlig",
+      "word": "alvorlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Viktig og farlig, eller ikke morsom.",
+      "example": "Legen sa at det ikke var noe alvorlig, bare en forkjølelse.",
+      "translation": { "ru": "серьёзный" }
+    },
+    {
+      "id": "sikker",
+      "word": "sikker",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten tvil. Også: trygg.",
+      "example": "Er du sikker på at butikken er åpen på søndager?",
+      "translation": { "ru": "уверенный; надёжный" }
+    },
+    {
+      "id": "usikker",
+      "word": "usikker",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke sikker.",
+      "example": "Jeg er usikker på svaret, så jeg må sjekke det.",
+      "translation": { "ru": "неуверенный" }
+    },
+    {
+      "id": "fornuftig",
+      "word": "fornuftig",
+      "partOfSpeech": "adjective",
+      "explanation": "Klok og logisk.",
+      "example": "Det er et fornuftig valg å spare litt penger hver måned.",
+      "translation": { "ru": "разумный" }
+    },
+    {
+      "id": "rettferdig",
+      "word": "rettferdig",
+      "partOfSpeech": "adjective",
+      "explanation": "Lik for alle, slik det bør være.",
+      "example": "Er det rettferdig at alle får samme lønn uansett innsats?",
+      "translation": { "ru": "справедливый" }
+    },
+    {
+      "id": "urettferdig",
+      "word": "urettferdig",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke rettferdig.",
+      "example": "Det er urettferdig at hun fikk skylden for noe hun ikke gjorde.",
+      "translation": { "ru": "несправедливый" }
+    },
+    {
+      "id": "ekte",
+      "word": "ekte",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke falsk.",
+      "example": "Er ringen av ekte gull, eller er det bare et billig smykke?",
+      "translation": { "ru": "настоящий, подлинный" }
+    },
+    {
+      "id": "falsk",
+      "word": "falsk",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke ekte.",
+      "example": "Politiet oppdaget at han reiste med falskt pass.",
+      "translation": { "ru": "фальшивый, ложный" }
+    },
+    {
+      "id": "tilfreds",
+      "word": "tilfreds",
+      "partOfSpeech": "adjective",
+      "explanation": "Fornøyd med det man har fått.",
+      "example": "Undersøkelsen viser at de fleste kundene er tilfredse med servicen.",
+      "translation": { "ru": "удовлетворённый" }
+    },
+    {
+      "id": "aktiv",
+      "word": "aktiv",
+      "partOfSpeech": "adjective",
+      "explanation": "Gjør mye, er i bevegelse.",
+      "example": "Hun er veldig aktiv og trener nesten hver dag.",
+      "translation": { "ru": "активный" }
+    },
+    {
+      "id": "avslappet",
+      "word": "avslappet",
+      "partOfSpeech": "adjective",
+      "explanation": "Rolig, uten stress.",
+      "example": "Stemningen på festen var avslappet og hyggelig.",
+      "translation": { "ru": "расслабленный" }
+    }
+  ]
+}

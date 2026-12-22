@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "oppna",
+      "word": "å oppnå",
+      "partOfSpeech": "verb",
+      "explanation": "Å klare å få noe man har jobbet for. (oppnår – oppnådde – har oppnådd)",
+      "example": "Hun oppnådde målet sitt og løp maraton på under fire timer.",
+      "translation": { "ru": "достигать" }
+    },
+    {
+      "id": "unnga",
+      "word": "å unngå",
+      "partOfSpeech": "verb",
+      "explanation": "Å holde seg unna noe. (unngår – unngikk – har unngått)",
+      "example": "Prøv å unngå sukker hvis du vil sove bedre.",
+      "translation": { "ru": "избегать" }
+    },
+    {
+      "id": "forsoke",
+      "word": "å forsøke",
+      "partOfSpeech": "verb",
+      "explanation": "Å prøve. (forsøker – forsøkte – har forsøkt)",
+      "example": "Vi forsøkte å ringe, men ingen svarte.",
+      "translation": { "ru": "пытаться" }
+    },
+    {
+      "id": "klare",
+      "word": "å klare",
+      "partOfSpeech": "verb",
+      "explanation": "Å få til noe. (klarer – klarte – har klart)",
+      "example": "Klarer du å bære esken alene, eller trenger du hjelp?",
+      "translation": { "ru": "справляться" }
+    },
+    {
+      "id": "greie",
+      "word": "å greie",
+      "partOfSpeech": "verb",
+      "explanation": "Å klare. (greier – greide – har greid)",
+      "example": "Takk for tilbudet, men jeg greier meg fint alene.",
+      "translation": { "ru": "справляться, суметь" }
+    },
+    {
+      "id": "orke",
+      "word": "å orke",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha krefter eller lyst til noe. (orker – orket – har orket)",
+      "example": "Jeg orker ikke å lage mat i dag.",
+      "translation": { "ru": "быть в силах" }
+    },
+    {
+      "id": "pleie",
+      "word": "å pleie",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe vanligvis. Også: å ta vare på syke. (pleier – pleide – har pleid)",
+      "example": "Jeg pleier å gå tur etter middag.",
+      "translation": { "ru": "иметь обыкновение; ухаживать" }
+    },
+    {
+      "id": "la",
+      "word": "å la",
+      "partOfSpeech": "verb",
+      "explanation": "Å tillate. (lar – lot – har latt)",
+      "example": "La meg hjelpe deg med de tunge posene.",
+      "translation": { "ru": "позволять, давать" }
+    },
+    {
+      "id": "bety",
+      "word": "å bety",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha en betydning. (betyr – betydde – har betydd)",
+      "example": "Hva betyr dette ordet? Jeg finner det ikke i ordboken.",
+      "translation": { "ru": "значить" }
+    },
+    {
+      "id": "inneholde",
+      "word": "å inneholde",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha noe i seg. (inneholder – inneholdt – har inneholdt)",
+      "example": "Retten inneholder nøtter, så den passer ikke for alle.",
+      "translation": { "ru": "содержать" }
+    },
+    {
+      "id": "oke",
+      "word": "å øke",
+      "partOfSpeech": "verb",
+      "explanation": "Å bli mer, eller gjøre noe større. (øker – økte – har økt)",
+      "example": "Prisene på strøm øker hvert år, og mange er bekymret.",
+      "translation": { "ru": "расти, увеличивать" }
+    },
+    {
+      "id": "minske",
+      "word": "å minske",
+      "partOfSpeech": "verb",
+      "explanation": "Å bli mindre. (minsker – minsket – har minsket)",
+      "example": "Arbeidsledigheten minsker fordi bedriftene trenger flere folk.",
+      "translation": { "ru": "уменьшаться" }
+    },
+    {
+      "id": "forandre",
+      "word": "å forandre",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe annerledes. (forandrer – forandret – har forandret)",
+      "example": "Byen har forandret seg mye siden jeg flyttet hit.",
+      "translation": { "ru": "менять, изменять" }
+    },
+    {
+      "id": "besta-av",
+      "word": "å bestå av",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være laget av flere deler.",
+      "example": "Gruppen består av fem personer fra forskjellige land.",
+      "translation": { "ru": "состоять из" }
+    },
+    {
+      "id": "avhenge-av",
+      "word": "å avhenge av",
+      "partOfSpeech": "phrase",
+      "explanation": "Å komme an på.",
+      "example": "Om vi går på tur, avhenger av været.",
+      "translation": { "ru": "зависеть от" }
+    },
+    {
+      "id": "lykkes",
+      "word": "å lykkes",
+      "partOfSpeech": "verb",
+      "explanation": "Å få til det man vil. (lykkes – lyktes – har lyktes)",
+      "example": "Hun lyktes med planen om å starte sin egen kafé.",
+      "translation": { "ru": "преуспеть, удаваться" }
+    },
+    {
+      "id": "mislykkes",
+      "word": "å mislykkes",
+      "partOfSpeech": "verb",
+      "explanation": "Å ikke få til det man vil. (mislykkes – mislyktes – har mislyktes)",
+      "example": "Det første forsøket mislyktes, men det andre gikk bra.",
+      "translation": { "ru": "терпеть неудачу" }
+    },
+    {
+      "id": "skaffe",
+      "word": "å skaffe",
+      "partOfSpeech": "verb",
+      "explanation": "Å få tak i. (skaffer – skaffet – har skaffet)",
+      "example": "Vi må skaffe billetter til konserten før de blir utsolgt.",
+      "translation": { "ru": "доставать, раздобыть" }
+    },
+    {
+      "id": "nevne",
+      "word": "å nevne",
+      "partOfSpeech": "verb",
+      "explanation": "Å si kort om noe. (nevner – nevnte – har nevnt)",
+      "example": "Han nevnte ikke at han skulle flytte, så vi ble overrasket.",
+      "translation": { "ru": "упоминать" }
+    },
+    {
+      "id": "innromme",
+      "word": "å innrømme",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man har gjort noe galt. (innrømmer – innrømmet – har innrømmet)",
+      "example": "Han innrømmet feilen og ba om unnskyldning.",
+      "translation": { "ru": "признавать" }
+    },
+    {
+      "id": "love",
+      "word": "å love",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man helt sikkert skal gjøre noe. (lover – lovet – har lovet)",
+      "example": "Jeg lover å komme hjem før midnatt.",
+      "translation": { "ru": "обещать" }
+    },
+    {
+      "id": "true",
+      "word": "å true",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man vil gjøre noe farlig eller vondt. (truer – truet – har truet)",
+      "example": "Han truet med å slutte hvis han ikke fikk høyere lønn.",
+      "translation": { "ru": "угрожать" }
+    },
+    {
+      "id": "hindre",
+      "word": "å hindre",
+      "partOfSpeech": "verb",
+      "explanation": "Å stoppe noe fra å skje. (hindrer – hindret – har hindret)",
+      "example": "Snøen hindret oss i å komme fram.",
+      "translation": { "ru": "препятствовать, мешать" }
+    },
+    {
+      "id": "tillate",
+      "word": "å tillate",
+      "partOfSpeech": "verb",
+      "explanation": "Å gi lov til. (tillater – tillot – har tillatt)",
+      "example": "Det er ikke tillatt å røyke her.",
+      "translation": { "ru": "разрешать" }
+    }
+  ]
+}

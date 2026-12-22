@@ -21,18 +21,14 @@ describe("частичный перевод", () => {
   });
 
   it("переведённое — на языке, непереведённое — по-английски", async () => {
-    const [en, de, es, fr] = await Promise.all((["en", "de", "es", "fr"] as const).map(loadTranslations));
-    expect(de.words.flashcards.settings.title).toBe("Karteneinstellungen");
-    expect(de.words.quiz.settings.title).toBe("Quiz-Einstellungen");
-    expect(de.words.editCollection.modals.importTitle).toBe("Wörter importieren");
-    expect(es.words.flashcards.levels.know).toBe("Lo sé");
-    expect(de.close).toBe("Schließen");
-    expect(fr.close).toBe("Fermer");
-    // Совет дня и ежедневную игру не переводим — обе скрыты флагами (docs/roadmap.md, 2026-11-27),
+    const [en, lt] = await Promise.all((["en", "lt"] as const).map(loadTranslations));
+    expect(lt.words.flashcards.settings.title).toBe("Kortelių nustatymai");
+    expect(lt.words.quiz.settings.title).toBe("Testo nustatymai");
+    expect(lt.close).toBe("Uždaryti");
+    // Совет дня и ежедневную игру на литовский не переводим — обе скрыты флагами (docs/roadmap.md, 2026-11-27),
     // так что они надёжно проверяют подстановку английского
-    expect(fr.home.tips).toEqual(en.home.tips);
-    expect(de.home.tips).toEqual(en.home.tips);
-    expect(es.game).toEqual(en.game);
+    expect(lt.home.tips).toEqual(en.home.tips);
+    expect(lt.game).toEqual(en.game);
   });
 });
 

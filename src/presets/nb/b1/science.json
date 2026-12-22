@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "vitenskap",
+      "word": "vitenskap",
+      "partOfSpeech": "noun",
+      "explanation": "Systematisk kunnskap om verden.",
+      "example": "Medisin er en vitenskap som stadig utvikler seg.",
+      "translation": { "ru": "наука" }
+    },
+    {
+      "id": "forsker",
+      "word": "en forsker",
+      "partOfSpeech": "noun",
+      "explanation": "En som forsker.",
+      "example": "Forskerne har funnet en ny art.",
+      "translation": { "ru": "учёный, исследователь" }
+    },
+    {
+      "id": "forske",
+      "word": "å forske",
+      "partOfSpeech": "verb",
+      "explanation": "Å undersøke noe systematisk for å finne ny kunnskap. (forsker – forsket – har forsket)",
+      "example": "Hun forsker på kreft ved Universitetet i Bergen.",
+      "translation": { "ru": "исследовать" }
+    },
+    {
+      "id": "eksperiment",
+      "word": "et eksperiment",
+      "partOfSpeech": "noun",
+      "explanation": "En test for å finne ut noe.",
+      "example": "Vi gjorde et eksperiment i kjemi.",
+      "translation": { "ru": "эксперимент" }
+    },
+    {
+      "id": "resultat",
+      "word": "et resultat",
+      "partOfSpeech": "noun",
+      "explanation": "Det man kommer fram til.",
+      "example": "Resultatene av undersøkelsen var overraskende for alle.",
+      "translation": { "ru": "результат" }
+    },
+    {
+      "id": "teori",
+      "word": "en teori",
+      "partOfSpeech": "noun",
+      "explanation": "En idé som forklarer noe.",
+      "example": "Einstein hadde mange teorier som forandret fysikken.",
+      "translation": { "ru": "теория" }
+    },
+    {
+      "id": "bevise",
+      "word": "å bevise",
+      "partOfSpeech": "verb",
+      "explanation": "Å vise at noe er sant. (beviser – beviste – har bevist)",
+      "example": "Kan du bevise at det du sier, er sant?",
+      "translation": { "ru": "доказывать" }
+    },
+    {
+      "id": "bevis",
+      "word": "et bevis",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som viser at noe er sant.",
+      "example": "Det finnes ingen bevis for det.",
+      "translation": { "ru": "доказательство" }
+    },
+    {
+      "id": "oppdage",
+      "word": "å oppdage",
+      "partOfSpeech": "verb",
+      "explanation": "Å finne noe som ingen visste om. (oppdager – oppdaget – har oppdaget)",
+      "example": "Hvem var det som oppdaget penicillin, og når skjedde det?",
+      "translation": { "ru": "открывать, обнаруживать" }
+    },
+    {
+      "id": "oppdagelse",
+      "word": "en oppdagelse",
+      "partOfSpeech": "noun",
+      "explanation": "Noe nytt man har funnet.",
+      "example": "Det var en stor oppdagelse som reddet millioner av liv.",
+      "translation": { "ru": "открытие" }
+    },
+    {
+      "id": "fysikk",
+      "word": "fysikk",
+      "partOfSpeech": "noun",
+      "explanation": "Vitenskapen om energi, krefter og stoff.",
+      "example": "Fysikk er favorittfaget mitt fordi jeg liker å forstå hvordan ting virker.",
+      "translation": { "ru": "физика" }
+    },
+    {
+      "id": "kjemi",
+      "word": "kjemi",
+      "partOfSpeech": "noun",
+      "explanation": "Vitenskapen om stoffer.",
+      "example": "Hun er lærer i kjemi på en videregående skole.",
+      "translation": { "ru": "химия" }
+    },
+    {
+      "id": "biologi",
+      "word": "biologi",
+      "partOfSpeech": "noun",
+      "explanation": "Vitenskapen om liv.",
+      "example": "I biologi lærer vi om celler.",
+      "translation": { "ru": "биология" }
+    },
+    {
+      "id": "celle",
+      "word": "en celle",
+      "partOfSpeech": "noun",
+      "explanation": "Den minste delen av noe levende.",
+      "example": "Kroppen består av milliarder av celler.",
+      "translation": { "ru": "клетка" }
+    },
+    {
+      "id": "stoff",
+      "word": "et stoff",
+      "partOfSpeech": "noun",
+      "explanation": "Det noe er laget av. Også: tekstil.",
+      "example": "Vann er et stoff som kan være flytende, fast eller gass.",
+      "translation": { "ru": "вещество; ткань" }
+    },
+    {
+      "id": "temperatur",
+      "word": "en temperatur",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor varmt eller kaldt noe er.",
+      "example": "Temperaturen er minus ti grader, så kle deg godt.",
+      "translation": { "ru": "температура" }
+    },
+    {
+      "id": "male",
+      "word": "å måle",
+      "partOfSpeech": "verb",
+      "explanation": "Å finne ut hvor stort, langt eller varmt noe er. (måler – målte – har målt)",
+      "example": "Vi målte temperaturen hver morgen i en uke.",
+      "translation": { "ru": "измерять" }
+    },
+    {
+      "id": "jorden",
+      "word": "jorden",
+      "partOfSpeech": "noun",
+      "explanation": "Planeten vi bor på.",
+      "example": "Jorden går rundt solen på omtrent 365 dager.",
+      "translation": { "ru": "Земля" }
+    },
+    {
+      "id": "verdensrommet",
+      "word": "verdensrommet",
+      "partOfSpeech": "noun",
+      "explanation": "Alt utenfor jorden.",
+      "example": "Hun drømmer om å reise ut i verdensrommet.",
+      "translation": { "ru": "космос" }
+    },
+    {
+      "id": "planet",
+      "word": "en planet",
+      "partOfSpeech": "noun",
+      "explanation": "En stor klode som går rundt en stjerne.",
+      "example": "Mars kalles den røde planeten på grunn av fargen.",
+      "translation": { "ru": "планета" }
+    },
+    {
+      "id": "stjerne",
+      "word": "en stjerne",
+      "partOfSpeech": "noun",
+      "explanation": "Et lys på himmelen om natten.",
+      "example": "På hytta kan vi se stjernene mye bedre enn i byen.",
+      "translation": { "ru": "звезда" }
+    },
+    {
+      "id": "undersokelse",
+      "word": "en undersøkelse",
+      "partOfSpeech": "noun",
+      "explanation": "En studie for å finne ut noe.",
+      "example": "En ny undersøkelse viser at nordmenn sover mindre.",
+      "translation": { "ru": "исследование, опрос" }
+    },
+    {
+      "id": "analysere",
+      "word": "å analysere",
+      "partOfSpeech": "verb",
+      "explanation": "Å se nøye på delene i noe for å forstå det. (analyserer – analyserte – har analysert)",
+      "example": "Forskerne analyserer dataene og kommer med resultater i høst.",
+      "translation": { "ru": "анализировать" }
+    }
+  ]
+}

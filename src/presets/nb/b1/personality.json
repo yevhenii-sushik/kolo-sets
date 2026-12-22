@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "personlighet",
+      "word": "en personlighet",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan en person er.",
+      "example": "Hun har en sterk personlighet og sier alltid hva hun mener.",
+      "translation": { "ru": "личность" }
+    },
+    {
+      "id": "utadvendt",
+      "word": "utadvendt",
+      "partOfSpeech": "adjective",
+      "explanation": "Liker å være med andre og snakke mye.",
+      "example": "Han er veldig utadvendt og blir fort kjent med nye folk.",
+      "translation": { "ru": "общительный, экстраверт" }
+    },
+    {
+      "id": "innadvendt",
+      "word": "innadvendt",
+      "partOfSpeech": "adjective",
+      "explanation": "Liker å være for seg selv.",
+      "example": "Jeg er litt innadvendt og trenger tid alene etter store fester.",
+      "translation": { "ru": "замкнутый, интроверт" }
+    },
+    {
+      "id": "palitelig",
+      "word": "pålitelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Man kan stole på personen.",
+      "example": "Hun er en pålitelig kollega som alltid gjør det hun har lovet.",
+      "translation": { "ru": "надёжный" }
+    },
+    {
+      "id": "talmodig",
+      "word": "tålmodig",
+      "partOfSpeech": "adjective",
+      "explanation": "Kan vente lenge uten å bli irritert.",
+      "example": "Lærere må være tålmodige, særlig med de minste barna.",
+      "translation": { "ru": "терпеливый" }
+    },
+    {
+      "id": "utalmodig",
+      "word": "utålmodig",
+      "partOfSpeech": "adjective",
+      "explanation": "Liker ikke å vente.",
+      "example": "Ikke vær så utålmodig; bussen kommer snart.",
+      "translation": { "ru": "нетерпеливый" }
+    },
+    {
+      "id": "egoistisk",
+      "word": "egoistisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Tenker bare på seg selv.",
+      "example": "Det var egoistisk av ham å ta det siste kakestykket.",
+      "translation": { "ru": "эгоистичный" }
+    },
+    {
+      "id": "sjeneros",
+      "word": "sjenerøs",
+      "partOfSpeech": "adjective",
+      "explanation": "Gir gjerne til andre.",
+      "example": "Bestemor er veldig sjenerøs og gir alltid gaver til alle.",
+      "translation": { "ru": "щедрый" }
+    },
+    {
+      "id": "gjerrig",
+      "word": "gjerrig",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil ikke bruke eller gi penger.",
+      "example": "Han er så gjerrig at han aldri spanderer.",
+      "translation": { "ru": "скупой" }
+    },
+    {
+      "id": "selvsikker",
+      "word": "selvsikker",
+      "partOfSpeech": "adjective",
+      "explanation": "Tror på seg selv.",
+      "example": "Hun er selvsikker når hun snakker.",
+      "translation": { "ru": "уверенный в себе" }
+    },
+    {
+      "id": "ansvarlig",
+      "word": "ansvarlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Tar ansvar og gjør det man har lovet.",
+      "example": "Han er en ansvarlig ungdom som hjelper mye til hjemme.",
+      "translation": { "ru": "ответственный" }
+    },
+    {
+      "id": "ambisios",
+      "word": "ambisiøs",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil oppnå mye.",
+      "example": "Hun er ambisiøs og jobber hardt.",
+      "translation": { "ru": "амбициозный" }
+    },
+    {
+      "id": "humor",
+      "word": "et humør",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan man har det i øyeblikket.",
+      "example": "Han er i godt humør i dag.",
+      "translation": { "ru": "настроение" }
+    },
+    {
+      "id": "humoristisk",
+      "word": "humoristisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Har god humor.",
+      "example": "Han er en humoristisk lærer som får elevene til å le.",
+      "translation": { "ru": "с юмором" }
+    },
+    {
+      "id": "streng",
+      "word": "streng",
+      "partOfSpeech": "adjective",
+      "explanation": "Krever mye og følger reglene.",
+      "example": "Faren min var streng, men han var også veldig rettferdig.",
+      "translation": { "ru": "строгий" }
+    },
+    {
+      "id": "omsorgsfull",
+      "word": "omsorgsfull",
+      "partOfSpeech": "adjective",
+      "explanation": "Tar vare på andre.",
+      "example": "Hun er omsorgsfull med barna og har alltid tid til dem.",
+      "translation": { "ru": "заботливый" }
+    },
+    {
+      "id": "hoflig",
+      "word": "høflig",
+      "partOfSpeech": "adjective",
+      "explanation": "Oppfører seg pent mot andre.",
+      "example": "Han er alltid høflig og sier takk for maten.",
+      "translation": { "ru": "вежливый" }
+    },
+    {
+      "id": "uhoflig",
+      "word": "uhøflig",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke høflig.",
+      "example": "Det er uhøflig å ikke svare.",
+      "translation": { "ru": "невежливый, грубый" }
+    },
+    {
+      "id": "sta",
+      "word": "sta",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil ikke forandre mening.",
+      "example": "Hun er sta som et esel.",
+      "translation": { "ru": "упрямый" }
+    },
+    {
+      "id": "modig",
+      "word": "modig",
+      "partOfSpeech": "adjective",
+      "explanation": "Tør å gjøre noe selv om det er farlig eller vanskelig.",
+      "example": "Det var modig av deg å si det.",
+      "translation": { "ru": "смелый" }
+    },
+    {
+      "id": "feig",
+      "word": "feig",
+      "partOfSpeech": "adjective",
+      "explanation": "For redd til å gjøre noe.",
+      "example": "Han var for feig til å si sannheten.",
+      "translation": { "ru": "трусливый" }
+    },
+    {
+      "id": "egenskap",
+      "word": "en egenskap",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er typisk for en person eller ting.",
+      "example": "Tålmodighet er en god egenskap når man jobber med barn.",
+      "translation": { "ru": "качество, свойство" }
+    },
+    {
+      "id": "oppfore-seg",
+      "word": "å oppføre seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å handle på en bestemt måte. (oppfører – oppførte – har oppført)",
+      "example": "Barna oppførte seg fint hos besteforeldrene i helgen.",
+      "translation": { "ru": "вести себя" }
+    },
+    {
+      "id": "typisk",
+      "word": "typisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Slik noe vanligvis er.",
+      "example": "Det er typisk ham å komme for sent.",
+      "translation": { "ru": "типичный" }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "teknologi",
+      "word": "teknologi",
+      "partOfSpeech": "noun",
+      "explanation": "Kunnskap og verktøy for å lage og bruke maskiner.",
+      "example": "Ny teknologi forandrer arbeidslivet raskere enn mange tror.",
+      "translation": { "ru": "технология" }
+    },
+    {
+      "id": "utvikle",
+      "word": "å utvikle",
+      "partOfSpeech": "verb",
+      "explanation": "Å lage noe nytt eller gjøre noe bedre. (utvikler – utviklet – har utviklet)",
+      "example": "Firmaet utvikler apper for helsevesenet.",
+      "translation": { "ru": "разрабатывать, развивать" }
+    },
+    {
+      "id": "utvikling",
+      "word": "en utvikling",
+      "partOfSpeech": "noun",
+      "explanation": "Forandring over tid.",
+      "example": "Utviklingen innen teknologi går så raskt at det er vanskelig å følge med.",
+      "translation": { "ru": "развитие" }
+    },
+    {
+      "id": "oppfinnelse",
+      "word": "en oppfinnelse",
+      "partOfSpeech": "noun",
+      "explanation": "Noe nytt som noen har funnet på.",
+      "example": "Telefonen er en av de viktigste oppfinnelsene i historien.",
+      "translation": { "ru": "изобретение" }
+    },
+    {
+      "id": "oppfinne",
+      "word": "å oppfinne",
+      "partOfSpeech": "verb",
+      "explanation": "Å finne på noe helt nytt. (oppfinner – oppfant – har oppfunnet)",
+      "example": "Hvem oppfant hjulet, og når skjedde det?",
+      "translation": { "ru": "изобретать" }
+    },
+    {
+      "id": "programvare",
+      "word": "programvare",
+      "partOfSpeech": "noun",
+      "explanation": "Programmer til datamaskiner.",
+      "example": "Vi må oppdatere programvaren på alle datamaskinene.",
+      "translation": { "ru": "программное обеспечение" }
+    },
+    {
+      "id": "oppdatere",
+      "word": "å oppdatere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe nytt og riktig igjen. (oppdaterer – oppdaterte – har oppdatert)",
+      "example": "Telefonen oppdaterer seg selv om natten mens den lades.",
+      "translation": { "ru": "обновлять" }
+    },
+    {
+      "id": "fil",
+      "word": "en fil",
+      "partOfSpeech": "noun",
+      "explanation": "Et dokument eller bilde på datamaskinen.",
+      "example": "Lagre filen før du lukker den.",
+      "translation": { "ru": "файл" }
+    },
+    {
+      "id": "lagre",
+      "word": "å lagre",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta vare på noe, for eksempel en fil. (lagrer – lagret – har lagret)",
+      "example": "Husk å lagre dokumentet før du slår av datamaskinen!",
+      "translation": { "ru": "сохранять" }
+    },
+    {
+      "id": "slette",
+      "word": "å slette",
+      "partOfSpeech": "verb",
+      "explanation": "Å fjerne noe for alltid. (sletter – slettet – har slettet)",
+      "example": "Jeg slettet bildet ved en feil.",
+      "translation": { "ru": "удалять" }
+    },
+    {
+      "id": "tastatur",
+      "word": "et tastatur",
+      "partOfSpeech": "noun",
+      "explanation": "Tastene man skriver på.",
+      "example": "Tastaturet er nytt, så jeg skriver fortsatt litt sakte.",
+      "translation": { "ru": "клавиатура" }
+    },
+    {
+      "id": "mus",
+      "word": "en mus",
+      "partOfSpeech": "noun",
+      "explanation": "En liten ting man styrer pilen på skjermen med. Også et lite dyr.",
+      "example": "Musen virker ikke, så jeg må bruke tastaturet.",
+      "translation": { "ru": "мышь" }
+    },
+    {
+      "id": "skriver",
+      "word": "en skriver",
+      "partOfSpeech": "noun",
+      "explanation": "En maskin som skriver ut på papir.",
+      "example": "Skriveren er tom for papir igjen; kan du hente mer?",
+      "translation": { "ru": "принтер" }
+    },
+    {
+      "id": "skrive-ut",
+      "word": "å skrive ut",
+      "partOfSpeech": "phrase",
+      "explanation": "Å lage en papirkopi med en skriver.",
+      "example": "Kan du skrive ut billetten, eller holder det med mobilen?",
+      "translation": { "ru": "распечатать" }
+    },
+    {
+      "id": "tradlos",
+      "word": "trådløs",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten ledning, for eksempel om nett eller hodetelefoner.",
+      "example": "Har dere trådløst nett her, og hva er passordet?",
+      "translation": { "ru": "беспроводной" }
+    },
+    {
+      "id": "kunstig-intelligens",
+      "word": "kunstig intelligens",
+      "partOfSpeech": "phrase",
+      "explanation": "Datamaskiner som kan lære og løse oppgaver.",
+      "example": "Kunstig intelligens kan allerede skrive tekster og lage bilder.",
+      "translation": { "ru": "искусственный интеллект" }
+    },
+    {
+      "id": "robot",
+      "word": "en robot",
+      "partOfSpeech": "noun",
+      "explanation": "En maskin som kan gjøre arbeid automatisk.",
+      "example": "Roboten støvsuger hele leiligheten mens vi er på jobb.",
+      "translation": { "ru": "робот" }
+    },
+    {
+      "id": "digital",
+      "word": "digital",
+      "partOfSpeech": "adjective",
+      "explanation": "Som bruker datamaskiner og internett.",
+      "example": "Nesten alt er digitalt i dag.",
+      "translation": { "ru": "цифровой" }
+    },
+    {
+      "id": "virke",
+      "word": "å virke",
+      "partOfSpeech": "verb",
+      "explanation": "Å fungere. Også: å se ut som. (virker – virket – har virket)",
+      "example": "Skriveren virker ikke, så jeg har ringt IT-avdelingen.",
+      "translation": { "ru": "работать (о приборе); казаться" }
+    },
+    {
+      "id": "sky",
+      "word": "en sky",
+      "partOfSpeech": "noun",
+      "explanation": "Her: lagring på internett. Også: noe hvitt eller grått på himmelen.",
+      "example": "Alle bildene mine ligger i skyen, så de forsvinner ikke.",
+      "translation": { "ru": "облако" }
+    },
+    {
+      "id": "virus",
+      "word": "et virus",
+      "partOfSpeech": "noun",
+      "explanation": "Her: et program som skader datamaskinen. Også: noe som gjør folk syke.",
+      "example": "PC-en har fått virus fordi jeg åpnet en rar e-post.",
+      "translation": { "ru": "вирус" }
+    },
+    {
+      "id": "dekning",
+      "word": "dekning",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor godt mobilen får signal.",
+      "example": "Det er dårlig dekning på hytten.",
+      "translation": { "ru": "покрытие (сети)" }
+    }
+  ]
+}

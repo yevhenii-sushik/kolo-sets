@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "klage",
+      "word": "en klage",
+      "partOfSpeech": "noun",
+      "explanation": "Når man sier at noe ikke er bra nok.",
+      "example": "Vi har fått mange klager på maten i kantina.",
+      "translation": { "ru": "жалоба" }
+    },
+    {
+      "id": "reklamere",
+      "word": "å reklamere",
+      "partOfSpeech": "verb",
+      "explanation": "Å klage på en vare som har en feil. (reklamerer – reklamerte – har reklamert)",
+      "example": "Jeg reklamerte på telefonen fordi skoene gikk i stykker etter en uke.",
+      "translation": { "ru": "предъявлять претензию (по качеству)" }
+    },
+    {
+      "id": "reklamasjon",
+      "word": "en reklamasjon",
+      "partOfSpeech": "noun",
+      "explanation": "En klage på en vare med feil.",
+      "example": "Butikken godtok reklamasjonen og ga meg nye sko.",
+      "translation": { "ru": "претензия, рекламация" }
+    },
+    {
+      "id": "mangel",
+      "word": "en mangel",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som mangler eller er feil.",
+      "example": "Bilen hadde flere mangler som vi ikke så da vi kjøpte den.",
+      "translation": { "ru": "недостаток, дефект" }
+    },
+    {
+      "id": "defekt",
+      "word": "defekt",
+      "partOfSpeech": "adjective",
+      "explanation": "Ødelagt, med en feil.",
+      "example": "Vaskemaskinen var defekt, så vi fikk en ny.",
+      "translation": { "ru": "неисправный" }
+    },
+    {
+      "id": "fa-pengene-tilbake",
+      "word": "å få pengene tilbake",
+      "partOfSpeech": "phrase",
+      "explanation": "Å få tilbake det man betalte.",
+      "example": "Jakken var for liten; kan jeg få pengene tilbake?",
+      "translation": { "ru": "получить деньги назад" }
+    },
+    {
+      "id": "angrerett",
+      "word": "en angrerett",
+      "partOfSpeech": "noun",
+      "explanation": "Retten til å returnere en vare innen 14 dager.",
+      "example": "Du har angrerett når du handler på nett.",
+      "translation": { "ru": "право на отказ от покупки" }
+    },
+    {
+      "id": "forbruker",
+      "word": "en forbruker",
+      "partOfSpeech": "noun",
+      "explanation": "En som kjøper varer og tjenester.",
+      "example": "Forbrukerne i Norge har mange rettigheter når de handler.",
+      "translation": { "ru": "потребитель" }
+    },
+    {
+      "id": "forbrukerradet",
+      "word": "Forbrukerrådet",
+      "partOfSpeech": "noun",
+      "explanation": "Et offentlig kontor som hjelper forbrukere.",
+      "example": "Jeg kontaktet Forbrukerrådet fordi butikken ikke ville hjelpe meg.",
+      "translation": { "ru": "Совет потребителей" }
+    },
+    {
+      "id": "godta",
+      "word": "å godta",
+      "partOfSpeech": "verb",
+      "explanation": "Å si ja til. (godtar – godtok – har godtatt)",
+      "example": "Butikken godtok ikke klagen fordi jeg hadde mistet kvitteringen.",
+      "translation": { "ru": "принимать, соглашаться" }
+    },
+    {
+      "id": "misfornoyd",
+      "word": "misfornøyd",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke fornøyd.",
+      "example": "Jeg er misfornøyd med servicen og vil snakke med sjefen.",
+      "translation": { "ru": "недовольный" }
+    },
+    {
+      "id": "service",
+      "word": "en service",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan man blir behandlet som kunde.",
+      "example": "Maten var god, men servicen var dessverre dårlig.",
+      "translation": { "ru": "обслуживание, сервис" }
+    },
+    {
+      "id": "kundeservice",
+      "word": "en kundeservice",
+      "partOfSpeech": "noun",
+      "explanation": "Avdelingen som hjelper kunder.",
+      "example": "Hvis du har spørsmål om regningen, kan du ringe kundeservice.",
+      "translation": { "ru": "служба поддержки" }
+    },
+    {
+      "id": "krav",
+      "word": "et krav",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man sier at man har rett til.",
+      "example": "Vi har et krav om å få pengene tilbake.",
+      "translation": { "ru": "требование" }
+    },
+    {
+      "id": "ha-krav-pa",
+      "word": "å ha krav på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha rett til noe.",
+      "example": "Du har krav på ny vare.",
+      "translation": { "ru": "иметь право на" }
+    },
+    {
+      "id": "levering",
+      "word": "en levering",
+      "partOfSpeech": "noun",
+      "explanation": "Når en vare kommer fram.",
+      "example": "Leveringen tok to uker, selv om de lovet tre dager.",
+      "translation": { "ru": "доставка" }
+    },
+    {
+      "id": "bestilling",
+      "word": "en bestilling",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man har bestilt.",
+      "example": "Jeg har ikke fått bestillingen min.",
+      "translation": { "ru": "заказ" }
+    },
+    {
+      "id": "avbestille",
+      "word": "å avbestille",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man ikke vil ha noe man har bestilt. (avbestiller – avbestilte – har avbestilt)",
+      "example": "Jeg avbestilte hotellet fordi vi ikke kunne reise likevel.",
+      "translation": { "ru": "отменять заказ" }
+    },
+    {
+      "id": "abonnement",
+      "word": "et abonnement",
+      "partOfSpeech": "noun",
+      "explanation": "En avtale om å få noe fast, mot betaling.",
+      "example": "Jeg sa opp abonnementet fordi jeg aldri leste avisen.",
+      "translation": { "ru": "подписка" }
+    },
+    {
+      "id": "dessverre",
+      "word": "dessverre",
+      "partOfSpeech": "adverb",
+      "explanation": "Det er synd at …",
+      "example": "Dessverre er varen utsolgt, men den kommer igjen neste uke.",
+      "translation": { "ru": "к сожалению" }
+    },
+    {
+      "id": "utsolgt",
+      "word": "utsolgt",
+      "partOfSpeech": "adjective",
+      "explanation": "Det er ingen flere igjen å kjøpe.",
+      "example": "Billettene til konserten ble utsolgt på bare ti minutter.",
+      "translation": { "ru": "распродан" }
+    },
+    {
+      "id": "kompensasjon",
+      "word": "en kompensasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Penger eller noe annet som gjør opp for en feil.",
+      "example": "Vi fikk et gavekort som kompensasjon.",
+      "translation": { "ru": "компенсация" }
+    },
+    {
+      "id": "gavekort",
+      "word": "et gavekort",
+      "partOfSpeech": "noun",
+      "explanation": "Et kort med penger man kan handle for.",
+      "example": "Jeg fikk et gavekort i bursdagsgave.",
+      "translation": { "ru": "подарочная карта" }
+    }
+  ]
+}

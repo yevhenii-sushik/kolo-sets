@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "likestilling",
+      "word": "likestilling",
+      "partOfSpeech": "noun",
+      "explanation": "At kvinner og menn har like rettigheter og muligheter.",
+      "example": "Selv om Norge er kjent for likestilling, tjener kvinner fortsatt mindre enn menn.",
+      "translation": { "ru": "равноправие полов" }
+    },
+    {
+      "id": "kjonn",
+      "word": "et kjønn",
+      "partOfSpeech": "noun",
+      "explanation": "Om man er mann, kvinne eller noe annet.",
+      "example": "Lønnen skal ikke avhenge av kjønn, men av utdanning og erfaring.",
+      "translation": { "ru": "пол" }
+    },
+    {
+      "id": "mangfold",
+      "word": "mangfold",
+      "partOfSpeech": "noun",
+      "explanation": "At det finnes mange ulike typer.",
+      "example": "På festivalen feirer vi mangfoldet i samfunnet med mat og musikk fra hele verden.",
+      "translation": { "ru": "многообразие" }
+    },
+    {
+      "id": "mangfoldig",
+      "word": "mangfoldig",
+      "partOfSpeech": "adjective",
+      "explanation": "Med mange forskjellige typer.",
+      "example": "Oslo har blitt en mangfoldig by der det snakkes over hundre språk.",
+      "translation": { "ru": "разнообразный" }
+    },
+    {
+      "id": "inkludering",
+      "word": "inkludering",
+      "partOfSpeech": "noun",
+      "explanation": "Det å ta med alle.",
+      "example": "Skolen jobber aktivt for inkludering, slik at ingen elever føler seg utenfor.",
+      "translation": { "ru": "инклюзия, включение" }
+    },
+    {
+      "id": "inkludere",
+      "word": "å inkludere",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta med. (inkluderer – inkluderte – har inkludert)",
+      "example": "Prisen inkluderer frokost og fri tilgang til treningsrommet.",
+      "translation": { "ru": "включать" }
+    },
+    {
+      "id": "ekskludere",
+      "word": "å ekskludere",
+      "partOfSpeech": "verb",
+      "explanation": "Å holde utenfor. (ekskluderer – ekskluderte – har ekskludert)",
+      "example": "Ingen skal ekskluderes fra fellesskapet på grunn av bakgrunnen sin.",
+      "translation": { "ru": "исключать" }
+    },
+    {
+      "id": "funksjonsnedsettelse",
+      "word": "en funksjonsnedsettelse",
+      "partOfSpeech": "noun",
+      "explanation": "Når en del av kroppen eller hodet ikke fungerer fullt ut.",
+      "example": "Hun har en funksjonsnedsettelse og bruker rullestol, men jobber fullt.",
+      "translation": { "ru": "ограничение возможностей" }
+    },
+    {
+      "id": "universell-utforming",
+      "word": "universell utforming",
+      "partOfSpeech": "phrase",
+      "explanation": "At bygg og tjenester kan brukes av alle.",
+      "example": "Alle nye offentlige bygg må ha universell utforming, slik at alle kan bruke dem.",
+      "translation": { "ru": "универсальный дизайн (безбарьерная среда)" }
+    },
+    {
+      "id": "tilgjengelighet",
+      "word": "tilgjengelighet",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor lett noe er å nå eller bruke.",
+      "example": "Tilgjengeligheten for rullestolbrukere på togstasjonene er fortsatt dårlig.",
+      "translation": { "ru": "доступность" }
+    },
+    {
+      "id": "seksuell-legning",
+      "word": "seksuell legning",
+      "partOfSpeech": "phrase",
+      "explanation": "Hvem man forelsker seg i.",
+      "example": "Diskriminering på grunn av seksuell legning er forbudt ved lov.",
+      "translation": { "ru": "сексуальная ориентация" }
+    },
+    {
+      "id": "rasisme",
+      "word": "rasisme",
+      "partOfSpeech": "noun",
+      "explanation": "Diskriminering på grunn av hudfarge eller etnisk bakgrunn.",
+      "example": "Vi må bekjempe rasisme både i skolen, på arbeidsplassen og på nett.",
+      "translation": { "ru": "расизм" }
+    },
+    {
+      "id": "etnisk",
+      "word": "etnisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med et folk og dets kultur å gjøre.",
+      "example": "Landet har mange etniske grupper som snakker ulike språk.",
+      "translation": { "ru": "этнический" }
+    },
+    {
+      "id": "urfolk",
+      "word": "et urfolk",
+      "partOfSpeech": "noun",
+      "explanation": "Det opprinnelige folket i et område.",
+      "example": "Samene er et urfolk med egen kultur, eget språk og eget parlament.",
+      "translation": { "ru": "коренной народ" }
+    },
+    {
+      "id": "kjonnskvotering",
+      "word": "kjønnskvotering",
+      "partOfSpeech": "noun",
+      "explanation": "Regler om at begge kjønn skal være representert.",
+      "example": "Styrer i store selskaper har krav om kjønnskvotering, noe som er omdiskutert.",
+      "translation": { "ru": "гендерные квоты" }
+    },
+    {
+      "id": "representert",
+      "word": "representert",
+      "partOfSpeech": "adjective",
+      "explanation": "Med i en gruppe, for eksempel en folkevalgt forsamling.",
+      "example": "Kvinner er nå godt representert i politikken, men færre er ledere i næringslivet.",
+      "translation": { "ru": "представленный" }
+    },
+    {
+      "id": "stereotypi",
+      "word": "en stereotypi",
+      "partOfSpeech": "noun",
+      "explanation": "Et forenklet bilde av en gruppe.",
+      "example": "Reklamen ble kritisert fordi den spiller på gamle stereotypier om kvinner og menn.",
+      "translation": { "ru": "стереотип" }
+    },
+    {
+      "id": "likeverd",
+      "word": "likeverd",
+      "partOfSpeech": "noun",
+      "explanation": "At alle mennesker har lik verdi.",
+      "example": "Likeverd er en grunnverdi i det norske samfunnet og står i loven.",
+      "translation": { "ru": "равноценность (людей)" }
+    },
+    {
+      "id": "majoritet",
+      "word": "en majoritet",
+      "partOfSpeech": "noun",
+      "explanation": "Den største gruppen.",
+      "example": "Majoriteten har også et ansvar for at minoriteter skal føle seg inkludert.",
+      "translation": { "ru": "большинство" }
+    },
+    {
+      "id": "bekjempe",
+      "word": "å bekjempe",
+      "partOfSpeech": "verb",
+      "explanation": "Å kjempe mot. (bekjemper – bekjempet – har bekjempet)",
+      "example": "Regjeringen har lagt fram en ny plan for å bekjempe fattigdom blant barn.",
+      "translation": { "ru": "бороться с" }
+    },
+    {
+      "id": "trakassering",
+      "word": "trakassering",
+      "partOfSpeech": "noun",
+      "explanation": "Plagsom og krenkende oppførsel.",
+      "example": "All seksuell trakassering på arbeidsplassen skal meldes til lederen.",
+      "translation": { "ru": "домогательство, преследование" }
+    },
+    {
+      "id": "krenke",
+      "word": "å krenke",
+      "partOfSpeech": "verb",
+      "explanation": "Å skade noens følelser eller rettigheter. (krenker – krenket – har krenket)",
+      "example": "Han følte seg krenket av kommentarene, selv om de var ment som en spøk.",
+      "translation": { "ru": "оскорблять, ущемлять" }
+    },
+    {
+      "id": "holdning",
+      "word": "en holdning",
+      "partOfSpeech": "noun",
+      "explanation": "Hva man mener og føler om noe.",
+      "example": "Holdningene til innvandring har endret seg mye de siste tiårene.",
+      "translation": { "ru": "отношение, позиция" }
+    },
+    {
+      "id": "kvinnebevegelsen",
+      "word": "kvinnebevegelsen",
+      "partOfSpeech": "noun",
+      "explanation": "Kampen for kvinners rettigheter.",
+      "example": "Kvinnebevegelsen kjempet i mange år for at kvinner skulle få stemmerett.",
+      "translation": { "ru": "женское движение" }
+    }
+  ]
+}

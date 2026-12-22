@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "skadefryd",
+      "word": "skadefryd",
+      "partOfSpeech": "noun",
+      "explanation": "Glede over at noe går galt for andre.",
+      "example": "Han kjente en snev av skadefryd da den arrogante kollegaen gjorde en tabbe.",
+      "translation": { "ru": "злорадство" }
+    },
+    {
+      "id": "sorg",
+      "word": "sorg",
+      "partOfSpeech": "noun",
+      "explanation": "Dyp tristhet, særlig når noen dør.",
+      "example": "Familien er i dyp sorg etter at faren døde plutselig.",
+      "translation": { "ru": "горе, скорбь" }
+    },
+    {
+      "id": "sorge",
+      "word": "å sørge",
+      "partOfSpeech": "verb",
+      "explanation": "Å være i sorg. Å sørge for: å passe på at noe blir gjort. (sørger – sørget – har sørget)",
+      "example": "Hun sørger fortsatt over moren sin, selv om det er to år siden hun døde.",
+      "translation": { "ru": "скорбеть; (sørge for) позаботиться" }
+    },
+    {
+      "id": "sinne",
+      "word": "et sinne",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av å være sint.",
+      "example": "Han klarte ikke å skjule sinnet da han fikk høre at han ikke fikk jobben.",
+      "translation": { "ru": "гнев" }
+    },
+    {
+      "id": "frykt",
+      "word": "frykt",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av å være redd.",
+      "example": "Frykten for å feile holdt ham tilbake fra å søke drømmejobben.",
+      "translation": { "ru": "страх" }
+    },
+    {
+      "id": "frykte",
+      "word": "å frykte",
+      "partOfSpeech": "verb",
+      "explanation": "Å være redd for. (frykter – fryktet – har fryktet)",
+      "example": "Mange frykter at krigen skal spre seg til flere land.",
+      "translation": { "ru": "бояться, опасаться" }
+    },
+    {
+      "id": "skam",
+      "word": "skam",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av å ha gjort noe galt eller pinlig.",
+      "example": "Han kjente skam over det han hadde sagt til henne i sinne.",
+      "translation": { "ru": "стыд" }
+    },
+    {
+      "id": "skamme-seg",
+      "word": "å skamme seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å føle skam. (skammer – skammet – har skammet)",
+      "example": "Du trenger ikke å skamme deg over at du ikke kan alt med en gang.",
+      "translation": { "ru": "стыдиться" }
+    },
+    {
+      "id": "flau",
+      "word": "flau",
+      "partOfSpeech": "adjective",
+      "explanation": "Litt skamfull, forlegen.",
+      "example": "Jeg ble så flau da jeg falt foran hele klassen.",
+      "translation": { "ru": "смущённый, неловко" }
+    },
+    {
+      "id": "lettelse",
+      "word": "en lettelse",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen når noe vanskelig er over.",
+      "example": "Det var en stor lettelse å få beskjed om at prøvene var normale.",
+      "translation": { "ru": "облегчение" }
+    },
+    {
+      "id": "lettet",
+      "word": "lettet",
+      "partOfSpeech": "adjective",
+      "explanation": "Føler lettelse.",
+      "example": "Jeg er lettet over at alt gikk bra, for jeg var veldig nervøs.",
+      "translation": { "ru": "(испытывающий) облегчение" }
+    },
+    {
+      "id": "misunnelse",
+      "word": "misunnelse",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av å ville ha det andre har.",
+      "example": "Han kjente misunnelse da vennen fikk den jobben han selv hadde søkt på.",
+      "translation": { "ru": "зависть" }
+    },
+    {
+      "id": "misunnelig",
+      "word": "misunnelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Vil ha det andre har.",
+      "example": "Hun har alltid vært litt misunnelig på søsteren, som virker så vellykket.",
+      "translation": { "ru": "завидующий" }
+    },
+    {
+      "id": "takknemlig",
+      "word": "takknemlig",
+      "partOfSpeech": "adjective",
+      "explanation": "Føler takk.",
+      "example": "Jeg er svært takknemlig for all hjelpen jeg fikk da jeg var ny i landet.",
+      "translation": { "ru": "благодарный" }
+    },
+    {
+      "id": "lengsel",
+      "word": "en lengsel",
+      "partOfSpeech": "noun",
+      "explanation": "En sterk følelse av å savne noe.",
+      "example": "Etter mange år i utlandet kjente han en sterk lengsel etter hjemlandet.",
+      "translation": { "ru": "тоска, томление" }
+    },
+    {
+      "id": "lengte",
+      "word": "å lengte",
+      "partOfSpeech": "verb",
+      "explanation": "Å savne noe sterkt. (lengter – lengtet – har lengtet)",
+      "example": "Etter en lang og mørk vinter lengter jeg etter sommeren.",
+      "translation": { "ru": "тосковать, стремиться" }
+    },
+    {
+      "id": "haplos",
+      "word": "håpløs",
+      "partOfSpeech": "adjective",
+      "explanation": "Uten håp.",
+      "example": "Situasjonen føltes håpløs, men vennene hennes ga henne nytt mot.",
+      "translation": { "ru": "безнадёжный" }
+    },
+    {
+      "id": "fortvilet",
+      "word": "fortvilet",
+      "partOfSpeech": "adjective",
+      "explanation": "Veldig lei seg og uten håp.",
+      "example": "Hun var fortvilet etter beskjeden og visste ikke hva hun skulle gjøre.",
+      "translation": { "ru": "в отчаянии" }
+    },
+    {
+      "id": "engstelig",
+      "word": "engstelig",
+      "partOfSpeech": "adjective",
+      "explanation": "Urolig og litt redd.",
+      "example": "Han er alltid engstelig før flyturer, selv om han vet at det er trygt.",
+      "translation": { "ru": "тревожный, беспокойный" }
+    },
+    {
+      "id": "irritert",
+      "word": "irritert",
+      "partOfSpeech": "adjective",
+      "explanation": "Litt sint.",
+      "example": "Jeg blir irritert når folk kommer for sent uten å gi beskjed.",
+      "translation": { "ru": "раздражённый" }
+    },
+    {
+      "id": "rasende",
+      "word": "rasende",
+      "partOfSpeech": "adjective",
+      "explanation": "Veldig sint.",
+      "example": "Hun ble rasende da hun fikk vite at noen hadde lest dagboken hennes.",
+      "translation": { "ru": "взбешённый" }
+    },
+    {
+      "id": "begeistret",
+      "word": "begeistret",
+      "partOfSpeech": "adjective",
+      "explanation": "Veldig glad og entusiastisk.",
+      "example": "Barna var så begeistret for gavene at de glemte å spise middag.",
+      "translation": { "ru": "в восторге" }
+    },
+    {
+      "id": "rort",
+      "word": "rørt",
+      "partOfSpeech": "adjective",
+      "explanation": "Får sterke følelser, ofte med tårer.",
+      "example": "Jeg ble dypt rørt av talen hun holdt i bryllupet.",
+      "translation": { "ru": "растроганный" }
+    },
+    {
+      "id": "nostalgisk",
+      "word": "nostalgisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Lengter tilbake til fortiden.",
+      "example": "Gamle sanger fra ungdomstiden gjør meg alltid litt nostalgisk.",
+      "translation": { "ru": "ностальгический" }
+    },
+    {
+      "id": "likegyldig",
+      "word": "likegyldig",
+      "partOfSpeech": "adjective",
+      "explanation": "Bryr seg ikke.",
+      "example": "Han virket helt likegyldig til resultatet, men egentlig var han skuffet.",
+      "translation": { "ru": "безразличный" }
+    }
+  ]
+}

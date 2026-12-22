@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "vaere",
@@ -13,7 +13,7 @@
       "id": "ha",
       "word": "å ha",
       "partOfSpeech": "verb",
-      "explanation": "Eie noe. Nå: har.",
+      "explanation": "Når noe er ditt: Jeg har en bil. Nå: har.",
       "example": "Jeg har en katt.",
       "translation": { "en": "to have", "ru": "иметь", "uk": "мати", "de": "haben", "es": "tener", "fr": "avoir", "pt-BR": "ter", "lt": "turėti" }
     },
@@ -117,7 +117,7 @@
       "id": "ville",
       "word": "å ville",
       "partOfSpeech": "verb",
-      "explanation": "Ønske noe. Nå: vil.",
+      "explanation": "Ha lyst til noe. Nå: vil.",
       "example": "Jeg vil hjem!",
       "translation": { "en": "to want", "ru": "хотеть", "uk": "хотіти", "de": "wollen", "es": "querer", "fr": "vouloir", "pt-BR": "querer", "lt": "norėti" }
     },

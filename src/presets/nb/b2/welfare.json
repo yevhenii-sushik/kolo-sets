@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "velferdsstaten",
+      "word": "velferdsstaten",
+      "partOfSpeech": "noun",
+      "explanation": "En stat som sørger for innbyggernes trygghet og velferd.",
+      "example": "Velferdsstaten gir gratis skole og helsehjelp til alle som bor i landet.",
+      "translation": { "ru": "государство всеобщего благосостояния" }
+    },
+    {
+      "id": "velferd",
+      "word": "velferd",
+      "partOfSpeech": "noun",
+      "explanation": "At folk har det godt.",
+      "example": "Staten bruker mye penger på velferd, og det finansieres i stor grad med skatt.",
+      "translation": { "ru": "благосостояние, соцобеспечение" }
+    },
+    {
+      "id": "trygd",
+      "word": "trygd",
+      "partOfSpeech": "noun",
+      "explanation": "Penger fra staten når man ikke kan jobbe.",
+      "example": "Han har levd på trygd i flere år etter at han ble syk.",
+      "translation": { "ru": "социальное пособие" }
+    },
+    {
+      "id": "uforetrygd",
+      "word": "uføretrygd",
+      "partOfSpeech": "noun",
+      "explanation": "Trygd for dem som ikke kan jobbe på grunn av sykdom.",
+      "example": "Hun fikk uføretrygd etter ulykken, fordi hun ikke lenger kan jobbe.",
+      "translation": { "ru": "пособие по инвалидности" }
+    },
+    {
+      "id": "sosialhjelp",
+      "word": "sosialhjelp",
+      "partOfSpeech": "noun",
+      "explanation": "Økonomisk hjelp til dem som ikke har penger til det mest nødvendige.",
+      "example": "Familien fikk sosialhjelp i en periode etter at faren mistet jobben.",
+      "translation": { "ru": "социальная помощь" }
+    },
+    {
+      "id": "barnetrygd",
+      "word": "barnetrygd",
+      "partOfSpeech": "noun",
+      "explanation": "Penger fra staten for hvert barn.",
+      "example": "Barnetrygden betales ut hver måned til alle som har barn under 18 år.",
+      "translation": { "ru": "детское пособие" }
+    },
+    {
+      "id": "dagpenger",
+      "word": "dagpenger",
+      "partOfSpeech": "noun",
+      "explanation": "Penger fra NAV når man er arbeidsledig.",
+      "example": "Han får dagpenger fra NAV mens han søker etter ny jobb.",
+      "translation": { "ru": "пособие по безработице" }
+    },
+    {
+      "id": "sykepenger",
+      "word": "sykepenger",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får i stedet for lønn når man er sykmeldt.",
+      "example": "Når du er sykmeldt, får du sykepenger i stedet for vanlig lønn.",
+      "translation": { "ru": "больничные (выплаты)" }
+    },
+    {
+      "id": "sikkerhetsnett",
+      "word": "et sikkerhetsnett",
+      "partOfSpeech": "noun",
+      "explanation": "Ordninger som hjelper folk når noe går galt.",
+      "example": "Velferdsstaten skal være et sikkerhetsnett for dem som blir syke eller mister jobben.",
+      "translation": { "ru": "система социальной защиты" }
+    },
+    {
+      "id": "ordning",
+      "word": "en ordning",
+      "partOfSpeech": "noun",
+      "explanation": "En fast måte å organisere noe på.",
+      "example": "Det finnes en ordning som gir familier med lav inntekt redusert pris i barnehagen.",
+      "translation": { "ru": "система, порядок, программа" }
+    },
+    {
+      "id": "ha-rett-pa",
+      "word": "å ha rett på",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha krav på noe etter loven.",
+      "example": "Når du får barn, har du rett på foreldrepenger i nesten ett år.",
+      "translation": { "ru": "иметь право на" }
+    },
+    {
+      "id": "likhet",
+      "word": "en likhet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å være like.",
+      "example": "Norge har stor økonomisk likhet sammenlignet med mange andre land.",
+      "translation": { "ru": "равенство; сходство" }
+    },
+    {
+      "id": "ulikhet",
+      "word": "en ulikhet",
+      "partOfSpeech": "noun",
+      "explanation": "Forskjeller, særlig i økonomi.",
+      "example": "De økonomiske ulikhetene øker, og flere barn vokser opp i fattigdom.",
+      "translation": { "ru": "неравенство" }
+    },
+    {
+      "id": "skattebetaler",
+      "word": "en skattebetaler",
+      "partOfSpeech": "noun",
+      "explanation": "En som betaler skatt.",
+      "example": "Det er skattebetalerne som til syvende og sist betaler for velferden.",
+      "translation": { "ru": "налогоплательщик" }
+    },
+    {
+      "id": "spleiselag",
+      "word": "et spleiselag",
+      "partOfSpeech": "noun",
+      "explanation": "Når mange betaler sammen for noe.",
+      "example": "Velferdsstaten kan beskrives som et stort spleiselag der alle bidrar.",
+      "translation": { "ru": "складчина" }
+    },
+    {
+      "id": "eldreomsorg",
+      "word": "eldreomsorg",
+      "partOfSpeech": "noun",
+      "explanation": "Hjelp og pleie til eldre.",
+      "example": "Kommunen satser på eldreomsorg og bygger flere omsorgsboliger.",
+      "translation": { "ru": "забота о пожилых" }
+    },
+    {
+      "id": "omsorg",
+      "word": "omsorg",
+      "partOfSpeech": "noun",
+      "explanation": "Det å ta seg av noen.",
+      "example": "Barn trenger omsorg og trygghet for å utvikle seg godt.",
+      "translation": { "ru": "забота" }
+    },
+    {
+      "id": "universell",
+      "word": "universell",
+      "partOfSpeech": "adjective",
+      "explanation": "Som gjelder alle.",
+      "example": "Barnetrygden er en universell ordning som gjelder for alle, uavhengig av inntekt.",
+      "translation": { "ru": "всеобщий" }
+    },
+    {
+      "id": "offentlig-sektor",
+      "word": "offentlig sektor",
+      "partOfSpeech": "phrase",
+      "explanation": "Den delen av økonomien staten og kommunene står for.",
+      "example": "Hun jobber i offentlig sektor, nærmere bestemt i en kommune.",
+      "translation": { "ru": "государственный сектор" }
+    },
+    {
+      "id": "finansiere",
+      "word": "å finansiere",
+      "partOfSpeech": "verb",
+      "explanation": "Å skaffe penger til noe. (finansierer – finansierte – har finansiert)",
+      "example": "Velferden finansieres i hovedsak gjennom skatter og avgifter.",
+      "translation": { "ru": "финансировать" }
+    },
+    {
+      "id": "bevilge",
+      "word": "å bevilge",
+      "partOfSpeech": "verb",
+      "explanation": "Å vedta at penger skal brukes til noe. (bevilger – bevilget – har bevilget)",
+      "example": "Stortinget bevilget 100 millioner kroner til det nye prosjektet.",
+      "translation": { "ru": "выделять (средства)" }
+    },
+    {
+      "id": "tilskudd",
+      "word": "et tilskudd",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får som støtte til noe.",
+      "example": "Vi fikk tilskudd fra kommunen til å bygge om badet slik at det passer for rullestol.",
+      "translation": { "ru": "субсидия, дотация" }
+    },
+    {
+      "id": "barnehageplass",
+      "word": "en barnehageplass",
+      "partOfSpeech": "noun",
+      "explanation": "En plass i en barnehage.",
+      "example": "Alle barn som har fylt ett år, har rett til barnehageplass.",
+      "translation": { "ru": "место в детском саду" }
+    },
+    {
+      "id": "kontantstotte",
+      "word": "kontantstøtte",
+      "partOfSpeech": "noun",
+      "explanation": "Penger til foreldre som ikke bruker barnehage.",
+      "example": "De fikk kontantstøtte i ett år fordi de valgte å ha barnet hjemme.",
+      "translation": { "ru": "денежная помощь (вместо детского сада)" }
+    }
+  ]
+}

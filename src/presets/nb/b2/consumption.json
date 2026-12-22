@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "forbruk",
+      "word": "et forbruk",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye man bruker eller kjøper.",
+      "example": "Hvis vi skal nå klimamålene, må vi redusere forbruket av både klær og elektronikk.",
+      "translation": { "ru": "потребление" }
+    },
+    {
+      "id": "kjopekraft",
+      "word": "kjøpekraft",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye man kan kjøpe for pengene.",
+      "example": "Kjøpekraften har gått ned fordi prisene har steget mer enn lønningene.",
+      "translation": { "ru": "покупательная способность" }
+    },
+    {
+      "id": "kjopepress",
+      "word": "et kjøpepress",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av å måtte kjøpe ting.",
+      "example": "Det er et stort kjøpepress før jul, særlig for familier med barn.",
+      "translation": { "ru": "давление (необходимость) покупать" }
+    },
+    {
+      "id": "impulskjop",
+      "word": "et impulskjøp",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man kjøper uten å planlegge.",
+      "example": "Jakken var et impulskjøp som jeg angret på allerede dagen etter.",
+      "translation": { "ru": "спонтанная покупка" }
+    },
+    {
+      "id": "netthandel",
+      "word": "netthandel",
+      "partOfSpeech": "noun",
+      "explanation": "Kjøp og salg på internett.",
+      "example": "Netthandelen vokser hvert år, mens mange små butikker i sentrum må stenge.",
+      "translation": { "ru": "интернет-торговля" }
+    },
+    {
+      "id": "kvalitet",
+      "word": "en kvalitet",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor god noe er.",
+      "example": "Billige klær har ofte dårlig kvalitet og må kastes etter kort tid.",
+      "translation": { "ru": "качество" }
+    },
+    {
+      "id": "holdbar",
+      "word": "holdbar",
+      "partOfSpeech": "adjective",
+      "explanation": "Som varer lenge.",
+      "example": "Hvis vi kjøper mer holdbare produkter, trenger vi ikke å bytte dem ut så ofte.",
+      "translation": { "ru": "долговечный, прочный" }
+    },
+    {
+      "id": "bruktbutikk",
+      "word": "en bruktbutikk",
+      "partOfSpeech": "noun",
+      "explanation": "En butikk som selger brukte ting.",
+      "example": "Hun kjøper nesten alle klærne sine i bruktbutikker, både for miljøets og lommebokens skyld.",
+      "translation": { "ru": "секонд-хенд" }
+    },
+    {
+      "id": "gjenbruke",
+      "word": "å gjenbruke",
+      "partOfSpeech": "verb",
+      "explanation": "Å bruke noe om igjen. (gjenbruker – gjenbrukte – har gjenbrukt)",
+      "example": "Vi gjenbruker glass og poser i stedet for å kaste dem.",
+      "translation": { "ru": "использовать повторно" }
+    },
+    {
+      "id": "baerekraftig",
+      "word": "bærekraftig",
+      "partOfSpeech": "adjective",
+      "explanation": "Som ikke ødelegger for framtiden.",
+      "example": "Vi trenger et mer bærekraftig forbruk som ikke går ut over framtidige generasjoner.",
+      "translation": { "ru": "устойчивый (экологически)" }
+    },
+    {
+      "id": "annonse",
+      "word": "en annonse",
+      "partOfSpeech": "noun",
+      "explanation": "En betalt melding om en vare eller tjeneste.",
+      "example": "Jeg så en annonse på nettet for en sofa som var akkurat det vi trengte.",
+      "translation": { "ru": "объявление, реклама" }
+    },
+    {
+      "id": "malgruppe",
+      "word": "en målgruppe",
+      "partOfSpeech": "noun",
+      "explanation": "Gruppen man vil nå med et produkt.",
+      "example": "Målgruppen for den nye appen er unge voksne som bor alene.",
+      "translation": { "ru": "целевая аудитория" }
+    },
+    {
+      "id": "merkevare",
+      "word": "en merkevare",
+      "partOfSpeech": "noun",
+      "explanation": "En vare fra et kjent merke.",
+      "example": "Merkevarer er ofte dyrere, men ikke nødvendigvis av bedre kvalitet.",
+      "translation": { "ru": "брендовый товар" }
+    },
+    {
+      "id": "lavpriskjede",
+      "word": "en lavpriskjede",
+      "partOfSpeech": "noun",
+      "explanation": "En kjede med billige butikker.",
+      "example": "Vi handler mest i lavpriskjeder fordi matprisene har økt så mye.",
+      "translation": { "ru": "сеть дешёвых магазинов" }
+    },
+    {
+      "id": "kjede",
+      "word": "en kjede",
+      "partOfSpeech": "noun",
+      "explanation": "Mange butikker med samme eier. Også: et smykke rundt halsen.",
+      "example": "Kjeden har butikker i hele landet og planlegger å åpne flere i Sverige.",
+      "translation": { "ru": "сеть (магазинов); цепь, цепочка" }
+    },
+    {
+      "id": "prisstigning",
+      "word": "en prisstigning",
+      "partOfSpeech": "noun",
+      "explanation": "Når prisene går opp.",
+      "example": "Prisstigningen rammer barnefamilier og pensjonister hardest.",
+      "translation": { "ru": "рост цен" }
+    },
+    {
+      "id": "sammenligne",
+      "word": "å sammenligne",
+      "partOfSpeech": "verb",
+      "explanation": "Å se på likheter og forskjeller. (sammenligner – sammenlignet – har sammenlignet)",
+      "example": "Det lønner seg å sammenligne prisene i flere butikker før du kjøper noe dyrt.",
+      "translation": { "ru": "сравнивать" }
+    },
+    {
+      "id": "bonus",
+      "word": "en bonus",
+      "partOfSpeech": "noun",
+      "explanation": "Ekstra penger eller fordeler.",
+      "example": "I tillegg til fast lønn får de ansatte en bonus hvis bedriften går med overskudd.",
+      "translation": { "ru": "бонус" }
+    },
+    {
+      "id": "kredittkort",
+      "word": "et kredittkort",
+      "partOfSpeech": "noun",
+      "explanation": "Et kort man betaler med og gjør opp for senere.",
+      "example": "Han har så mye gjeld på kredittkortet at han ikke klarer å betale ned.",
+      "translation": { "ru": "кредитная карта" }
+    },
+    {
+      "id": "forbrukslan",
+      "word": "et forbrukslån",
+      "partOfSpeech": "noun",
+      "explanation": "Et lån uten sikkerhet, ofte med høy rente.",
+      "example": "Forbrukslån har svært høy rente, så de bør bare brukes i nødstilfeller.",
+      "translation": { "ru": "потребительский кредит" }
+    },
+    {
+      "id": "betalingsanmerkning",
+      "word": "en betalingsanmerkning",
+      "partOfSpeech": "noun",
+      "explanation": "En registrering om at man ikke har betalt gjeld.",
+      "example": "Han fikk betalingsanmerkning etter en ubetalt regning, og nå får han ikke lån.",
+      "translation": { "ru": "отметка о неуплате долга" }
+    },
+    {
+      "id": "materialistisk",
+      "word": "materialistisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Veldig opptatt av penger og ting.",
+      "example": "Mange mener at samfunnet har blitt mer materialistisk de siste tiårene.",
+      "translation": { "ru": "материалистичный" }
+    },
+    {
+      "id": "inkasso",
+      "word": "inkasso",
+      "partOfSpeech": "noun",
+      "explanation": "Innkreving av ubetalte regninger.",
+      "example": "Regningen gikk til inkasso fordi den ikke ble betalt innen fristen.",
+      "translation": { "ru": "взыскание долгов" }
+    }
+  ]
+}

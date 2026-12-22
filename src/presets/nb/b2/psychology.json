@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "psykolog",
+      "word": "en psykolog",
+      "partOfSpeech": "noun",
+      "explanation": "En som behandler psykiske problemer, ofte med samtaler.",
+      "example": "Hun går til psykolog én gang i uken for å lære å håndtere angsten.",
+      "translation": { "ru": "психолог" }
+    },
+    {
+      "id": "depresjon",
+      "word": "en depresjon",
+      "partOfSpeech": "noun",
+      "explanation": "En sykdom med langvarig tristhet og lite energi.",
+      "example": "Han slet med depresjon i flere år før han turte å be om hjelp.",
+      "translation": { "ru": "депрессия" }
+    },
+    {
+      "id": "angst",
+      "word": "angst",
+      "partOfSpeech": "noun",
+      "explanation": "Sterk frykt eller uro.",
+      "example": "Hun har angst i sosiale situasjoner og unngår derfor store selskap.",
+      "translation": { "ru": "тревога, страх" }
+    },
+    {
+      "id": "bekymring",
+      "word": "en bekymring",
+      "partOfSpeech": "noun",
+      "explanation": "Det man bekymrer seg for.",
+      "example": "Han har mange bekymringer, særlig når det gjelder økonomien.",
+      "translation": { "ru": "беспокойство, тревога" }
+    },
+    {
+      "id": "slite-med",
+      "word": "å slite med",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha det vanskelig med noe over tid.",
+      "example": "Mange unge sliter med stress og press på skolen.",
+      "translation": { "ru": "мучиться, бороться с" }
+    },
+    {
+      "id": "utbrent",
+      "word": "utbrent",
+      "partOfSpeech": "adjective",
+      "explanation": "Helt utmattet etter for mye stress over lang tid.",
+      "example": "Etter flere år med lange arbeidsdager ble hun helt utbrent.",
+      "translation": { "ru": "выгоревший" }
+    },
+    {
+      "id": "selvbilde",
+      "word": "et selvbilde",
+      "partOfSpeech": "noun",
+      "explanation": "Hvordan man ser på seg selv.",
+      "example": "Forskning viser at sosiale medier kan påvirke selvbildet til unge negativt.",
+      "translation": { "ru": "самооценка, образ себя" }
+    },
+    {
+      "id": "selvtillit",
+      "word": "selvtillit",
+      "partOfSpeech": "noun",
+      "explanation": "Tro på egne evner.",
+      "example": "Han har lav selvtillit og tror ikke at han er god nok.",
+      "translation": { "ru": "уверенность в себе" }
+    },
+    {
+      "id": "mestre",
+      "word": "å mestre",
+      "partOfSpeech": "verb",
+      "explanation": "Å klare noe godt. (mestrer – mestret – har mestret)",
+      "example": "Etter noen måneder mestrer hun jobben godt og har fått mer ansvar.",
+      "translation": { "ru": "справляться, владеть" }
+    },
+    {
+      "id": "motivasjon",
+      "word": "motivasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Lysten og grunnen til å gjøre noe.",
+      "example": "Jeg mangler motivasjon til å trene når det er mørkt og kaldt ute.",
+      "translation": { "ru": "мотивация" }
+    },
+    {
+      "id": "pavirke",
+      "word": "å påvirke",
+      "partOfSpeech": "verb",
+      "explanation": "Å ha virkning på noe eller noen. (påvirker – påvirket – har påvirket)",
+      "example": "Været påvirker humøret mitt mer enn jeg liker å innrømme.",
+      "translation": { "ru": "влиять" }
+    },
+    {
+      "id": "pavirkning",
+      "word": "en påvirkning",
+      "partOfSpeech": "noun",
+      "explanation": "Det at noe påvirker.",
+      "example": "Venner har ofte større påvirkning på ungdom enn foreldrene har.",
+      "translation": { "ru": "влияние" }
+    },
+    {
+      "id": "atferd",
+      "word": "en atferd",
+      "partOfSpeech": "noun",
+      "explanation": "Måten man oppfører seg på.",
+      "example": "Etter flyttingen har hunden endret atferd og blitt mer engstelig.",
+      "translation": { "ru": "поведение" }
+    },
+    {
+      "id": "hukommelse",
+      "word": "en hukommelse",
+      "partOfSpeech": "noun",
+      "explanation": "Evnen til å huske.",
+      "example": "Hun har så god hukommelse at hun husker telefonnumrene til alle venninnene sine.",
+      "translation": { "ru": "память" }
+    },
+    {
+      "id": "konsentrere-seg",
+      "word": "å konsentrere seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å rette all oppmerksomhet mot noe. (konsentrerer – konsentrerte – har konsentrert)",
+      "example": "Jeg klarer ikke å konsentrere meg når det er så mye bråk rundt meg.",
+      "translation": { "ru": "сосредоточиться" }
+    },
+    {
+      "id": "oppmerksomhet",
+      "word": "oppmerksomhet",
+      "partOfSpeech": "noun",
+      "explanation": "Det å følge med på noe.",
+      "example": "Det minste barnet trenger mye oppmerksomhet, særlig om kvelden.",
+      "translation": { "ru": "внимание" }
+    },
+    {
+      "id": "takle",
+      "word": "å takle",
+      "partOfSpeech": "verb",
+      "explanation": "Å klare å håndtere noe vanskelig. (takler – taklet – har taklet)",
+      "example": "Hvordan takler du stress når du har mange frister samtidig?",
+      "translation": { "ru": "справляться" }
+    },
+    {
+      "id": "traume",
+      "word": "et traume",
+      "partOfSpeech": "noun",
+      "explanation": "En sterk, vond opplevelse som setter spor.",
+      "example": "Krigen ga ham et traume som han fortsatt sliter med.",
+      "translation": { "ru": "(психическая) травма" }
+    },
+    {
+      "id": "sarbar",
+      "word": "sårbar",
+      "partOfSpeech": "adjective",
+      "explanation": "Lett å skade, fysisk eller psykisk.",
+      "example": "Barn som har opplevd vold, er ekstra sårbare og trenger trygge voksne.",
+      "translation": { "ru": "уязвимый" }
+    },
+    {
+      "id": "terapi",
+      "word": "en terapi",
+      "partOfSpeech": "noun",
+      "explanation": "Behandling, ofte samtaler med en psykolog.",
+      "example": "Terapien hjalp henne mye, og nå har hun det mye bedre.",
+      "translation": { "ru": "терапия" }
+    },
+    {
+      "id": "ensomhet",
+      "word": "ensomhet",
+      "partOfSpeech": "noun",
+      "explanation": "Følelsen av å være alene.",
+      "example": "Ensomhet er et stort problem blant eldre, men også blant unge.",
+      "translation": { "ru": "одиночество" }
+    },
+    {
+      "id": "behov",
+      "word": "et behov",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man trenger.",
+      "example": "Alle mennesker har et grunnleggende behov for å bli sett og hørt.",
+      "translation": { "ru": "потребность" }
+    },
+    {
+      "id": "fortrenge",
+      "word": "å fortrenge",
+      "partOfSpeech": "verb",
+      "explanation": "Å skyve vonde tanker bort fra bevisstheten. (fortrenger – fortrengte – har fortrengt)",
+      "example": "Han fortrengte minnene fra krigen i mange år før han begynte å snakke om dem.",
+      "translation": { "ru": "вытеснять (из сознания)" }
+    },
+    {
+      "id": "minne",
+      "word": "et minne",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man husker.",
+      "example": "Jeg har mange gode minner fra barndommen på bestemors gård.",
+      "translation": { "ru": "воспоминание" }
+    }
+  ]
+}

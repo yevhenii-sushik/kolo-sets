@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "forsinkelse",
+      "word": "en forsinkelse",
+      "partOfSpeech": "noun",
+      "explanation": "Når noe kommer senere enn planlagt.",
+      "example": "Det er en forsinkelse på 30 minutter.",
+      "translation": { "ru": "задержка" }
+    },
+    {
+      "id": "forsinket",
+      "word": "forsinket",
+      "partOfSpeech": "adjective",
+      "explanation": "Kommer senere enn planlagt.",
+      "example": "Flyet er forsinket på grunn av tåke, så vi venter på flyplassen.",
+      "translation": { "ru": "задерживается" }
+    },
+    {
+      "id": "innstilt",
+      "word": "innstilt",
+      "partOfSpeech": "adjective",
+      "explanation": "Avlyst, om tog, fly eller buss.",
+      "example": "Toget er innstilt på grunn av snø.",
+      "translation": { "ru": "отменён (о рейсе)" }
+    },
+    {
+      "id": "miste-flyet",
+      "word": "å miste flyet",
+      "partOfSpeech": "phrase",
+      "explanation": "Å komme for sent til flyet.",
+      "example": "Vi mistet flyet og måtte vente til neste dag.",
+      "translation": { "ru": "опоздать на самолёт" }
+    },
+    {
+      "id": "innsjekking",
+      "word": "en innsjekking",
+      "partOfSpeech": "noun",
+      "explanation": "Der man leverer bagasje og får boardingkort.",
+      "example": "Innsjekkingen stenger 45 minutter før avgang.",
+      "translation": { "ru": "регистрация" }
+    },
+    {
+      "id": "sjekke-inn",
+      "word": "å sjekke inn",
+      "partOfSpeech": "phrase",
+      "explanation": "Å melde seg på hotellet eller flyplassen.",
+      "example": "Vi kan sjekke inn klokka tre.",
+      "translation": { "ru": "зарегистрироваться, заселиться" }
+    },
+    {
+      "id": "boardingkort",
+      "word": "et boardingkort",
+      "partOfSpeech": "noun",
+      "explanation": "Billetten man viser når man går om bord i flyet.",
+      "example": "Ha boardingkortet og passet klart når du går til gaten.",
+      "translation": { "ru": "посадочный талон" }
+    },
+    {
+      "id": "sikkerhetskontroll",
+      "word": "en sikkerhetskontroll",
+      "partOfSpeech": "noun",
+      "explanation": "Kontrollen av vesker og personer på flyplassen.",
+      "example": "Det var lang kø i sikkerhetskontrollen.",
+      "translation": { "ru": "досмотр" }
+    },
+    {
+      "id": "toll",
+      "word": "en toll",
+      "partOfSpeech": "noun",
+      "explanation": "Kontroll av varer man tar med inn i landet. Også: avgiften man betaler.",
+      "example": "Har du noe å fortolle? Gå til tollen.",
+      "translation": { "ru": "таможня; пошлина" }
+    },
+    {
+      "id": "borte",
+      "word": "borte",
+      "partOfSpeech": "adjective",
+      "explanation": "Ikke der lenger.",
+      "example": "Kofferten min er borte, og jeg har ingen klær med meg.",
+      "translation": { "ru": "пропавший" }
+    },
+    {
+      "id": "hittegods",
+      "word": "et hittegods",
+      "partOfSpeech": "noun",
+      "explanation": "Ting som noen har mistet, og som andre har funnet.",
+      "example": "Hvis du har mistet noe på toget, kan du spørre etter hittegods.",
+      "translation": { "ru": "найденные вещи, бюро находок" }
+    },
+    {
+      "id": "reiseforsikring",
+      "word": "en reiseforsikring",
+      "partOfSpeech": "noun",
+      "explanation": "Forsikring som hjelper deg hvis noe skjer på reise.",
+      "example": "Har du reiseforsikring, i tilfelle du blir syk i utlandet?",
+      "translation": { "ru": "туристическая страховка" }
+    },
+    {
+      "id": "ambassade",
+      "word": "en ambassade",
+      "partOfSpeech": "noun",
+      "explanation": "Et lands kontor i et annet land.",
+      "example": "Jeg mistet passet og måtte gå til ambassaden.",
+      "translation": { "ru": "посольство" }
+    },
+    {
+      "id": "erstatte",
+      "word": "å erstatte",
+      "partOfSpeech": "verb",
+      "explanation": "Å betale for noe som er ødelagt eller borte. Også: å bytte ut. (erstatter – erstattet – har erstattet)",
+      "example": "Flyselskapet erstattet kofferten som ble ødelagt.",
+      "translation": { "ru": "возмещать; заменять" }
+    },
+    {
+      "id": "erstatning",
+      "word": "en erstatning",
+      "partOfSpeech": "noun",
+      "explanation": "Penger man får når noe er ødelagt eller borte.",
+      "example": "Vi fikk erstatning fordi flyet var mer enn tre timer forsinket.",
+      "translation": { "ru": "компенсация" }
+    },
+    {
+      "id": "omvei",
+      "word": "en omvei",
+      "partOfSpeech": "noun",
+      "explanation": "En lengre vei enn vanlig.",
+      "example": "Vi måtte ta en omvei på grunn av veiarbeid.",
+      "translation": { "ru": "объезд" }
+    },
+    {
+      "id": "veiarbeid",
+      "word": "et veiarbeid",
+      "partOfSpeech": "noun",
+      "explanation": "Arbeid på veien.",
+      "example": "Det er veiarbeid på E6, så det tar lenger tid å kjøre.",
+      "translation": { "ru": "дорожные работы" }
+    },
+    {
+      "id": "punktering",
+      "word": "en punktering",
+      "partOfSpeech": "noun",
+      "explanation": "Når det går hull på et dekk.",
+      "example": "Vi fikk punktering midt på fjellet.",
+      "translation": { "ru": "прокол шины" }
+    },
+    {
+      "id": "motorstopp",
+      "word": "et motorstopp",
+      "partOfSpeech": "noun",
+      "explanation": "Når motoren slutter å virke.",
+      "example": "Bilen fikk motorstopp midt på veien, og vi måtte ringe etter hjelp.",
+      "translation": { "ru": "поломка двигателя" }
+    },
+    {
+      "id": "reservasjon",
+      "word": "en reservasjon",
+      "partOfSpeech": "noun",
+      "explanation": "En bestilling på forhånd.",
+      "example": "Hotellet fant ikke reservasjonen vår, så vi måtte vente en time.",
+      "translation": { "ru": "бронь" }
+    },
+    {
+      "id": "fullbooket",
+      "word": "fullbooket",
+      "partOfSpeech": "adjective",
+      "explanation": "Har ingen ledige plasser.",
+      "example": "Hotellet er fullbooket i hele juli, så vi må finne et annet sted.",
+      "translation": { "ru": "полностью забронирован" }
+    },
+    {
+      "id": "tolk",
+      "word": "en tolk",
+      "partOfSpeech": "noun",
+      "explanation": "En som oversetter muntlig.",
+      "example": "Jeg trenger tolk hos legen fordi norsken min ikke er god nok ennå.",
+      "translation": { "ru": "переводчик (устный)" }
+    },
+    {
+      "id": "oversette",
+      "word": "å oversette",
+      "partOfSpeech": "verb",
+      "explanation": "Å skrive eller si noe på et annet språk. (oversetter – oversatte – har oversatt)",
+      "example": "Kan du oversette dette til engelsk?",
+      "translation": { "ru": "переводить" }
+    }
+  ]
+}

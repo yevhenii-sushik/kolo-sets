@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "hotell",
+      "word": "et hotell",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der man betaler for å sove på reise.",
+      "example": "Hotellet ligger ved sjøen.",
+      "translation": { "ru": "гостиница" }
+    },
+    {
+      "id": "overnatte",
+      "word": "å overnatte",
+      "partOfSpeech": "verb",
+      "explanation": "Å sove et sted for en natt. (overnatter – overnattet – har overnattet)",
+      "example": "Vi overnattet hos venner i Bergen.",
+      "translation": { "ru": "ночевать" }
+    },
+    {
+      "id": "koffert",
+      "word": "en koffert",
+      "partOfSpeech": "noun",
+      "explanation": "En stor veske til klær på reise.",
+      "example": "Kofferten er for tung.",
+      "translation": { "ru": "чемодан" }
+    },
+    {
+      "id": "pakke",
+      "word": "å pakke",
+      "partOfSpeech": "verb",
+      "explanation": "Å legge ting i en koffert eller sekk. (pakker – pakket – har pakket)",
+      "example": "Har du pakket ennå?",
+      "translation": { "ru": "собирать вещи, упаковывать" }
+    },
+    {
+      "id": "pass",
+      "word": "et pass",
+      "partOfSpeech": "noun",
+      "explanation": "En liten bok som viser hvem du er når du reiser til andre land.",
+      "example": "Husk passet!",
+      "translation": { "ru": "паспорт" }
+    },
+    {
+      "id": "i-utlandet",
+      "word": "i utlandet",
+      "partOfSpeech": "phrase",
+      "explanation": "I et annet land.",
+      "example": "Hun jobbet to år i utlandet.",
+      "translation": { "ru": "за границей" }
+    },
+    {
+      "id": "turist",
+      "word": "en turist",
+      "partOfSpeech": "noun",
+      "explanation": "En person som besøker et sted på ferie.",
+      "example": "Om sommeren er det mange turister i Oslo.",
+      "translation": { "ru": "турист" }
+    },
+    {
+      "id": "severdighet",
+      "word": "en severdighet",
+      "partOfSpeech": "noun",
+      "explanation": "Noe som er verdt å se.",
+      "example": "Hva er de største severdighetene i byen?",
+      "translation": { "ru": "достопримечательность" }
+    },
+    {
+      "id": "besoke",
+      "word": "å besøke",
+      "partOfSpeech": "verb",
+      "explanation": "Å dra for å se et sted eller en person. (besøker – besøkte – har besøkt)",
+      "example": "Vi besøker besteforeldrene våre i juli.",
+      "translation": { "ru": "посещать, навещать" }
+    },
+    {
+      "id": "strand",
+      "word": "en strand",
+      "partOfSpeech": "noun",
+      "explanation": "Sand ved sjøen.",
+      "example": "Barna leker på stranden.",
+      "translation": { "ru": "пляж" }
+    },
+    {
+      "id": "sjo",
+      "word": "en sjø",
+      "partOfSpeech": "noun",
+      "explanation": "Salt vann rundt landet. Også: et stort vann inne i landet.",
+      "example": "Vi bader i sjøen.",
+      "translation": { "ru": "море; озеро" }
+    },
+    {
+      "id": "hytte",
+      "word": "en hytte",
+      "partOfSpeech": "noun",
+      "explanation": "Et lite hus på fjellet, i skogen eller ved sjøen.",
+      "example": "Familien har en hytte på fjellet.",
+      "translation": { "ru": "домик, дача" }
+    },
+    {
+      "id": "fjell",
+      "word": "et fjell",
+      "partOfSpeech": "noun",
+      "explanation": "Et veldig høyt sted i naturen.",
+      "example": "Vi gikk helt opp på toppen av fjellet.",
+      "translation": { "ru": "гора" }
+    },
+    {
+      "id": "bagasje",
+      "word": "bagasje",
+      "partOfSpeech": "noun",
+      "explanation": "Kofferter og vesker på reise.",
+      "example": "Bagasjen kom ikke fram.",
+      "translation": { "ru": "багаж" }
+    },
+    {
+      "id": "ankomst",
+      "word": "en ankomst",
+      "partOfSpeech": "noun",
+      "explanation": "Når man kommer fram.",
+      "example": "Ankomst er klokka 14.20.",
+      "translation": { "ru": "прибытие" }
+    },
+    {
+      "id": "avgang",
+      "word": "en avgang",
+      "partOfSpeech": "noun",
+      "explanation": "Når et tog, et fly eller en buss går.",
+      "example": "Neste avgang er om ti minutter.",
+      "translation": { "ru": "отправление" }
+    },
+    {
+      "id": "utsikt",
+      "word": "utsikt",
+      "partOfSpeech": "noun",
+      "explanation": "Det man ser fra et høyt sted eller et vindu.",
+      "example": "Vi har fin utsikt over fjorden.",
+      "translation": { "ru": "вид" }
+    },
+    {
+      "id": "fjord",
+      "word": "en fjord",
+      "partOfSpeech": "noun",
+      "explanation": "En lang arm av havet inn i landet.",
+      "example": "Geirangerfjorden er veldig kjent.",
+      "translation": { "ru": "фьорд" }
+    },
+    {
+      "id": "suvenir",
+      "word": "en suvenir",
+      "partOfSpeech": "noun",
+      "explanation": "En ting man kjøper for å huske en reise.",
+      "example": "Jeg kjøpte en suvenir til mamma.",
+      "translation": { "ru": "сувенир" }
+    },
+    {
+      "id": "oppleve",
+      "word": "å oppleve",
+      "partOfSpeech": "verb",
+      "explanation": "Å være med på noe. (opplever – opplevde – har opplevd)",
+      "example": "Vi opplevde mye på reisen.",
+      "translation": { "ru": "переживать, испытывать" }
+    },
+    {
+      "id": "opplevelse",
+      "word": "en opplevelse",
+      "partOfSpeech": "noun",
+      "explanation": "Noe man har vært med på.",
+      "example": "Turen var en flott opplevelse.",
+      "translation": { "ru": "впечатление, событие" }
+    },
+    {
+      "id": "ha-det-goy",
+      "word": "å ha det gøy",
+      "partOfSpeech": "phrase",
+      "explanation": "Å ha det morsomt.",
+      "example": "Vi hadde det gøy på ferien!",
+      "translation": { "ru": "весело проводить время" }
+    },
+    {
+      "id": "campingplass",
+      "word": "en campingplass",
+      "partOfSpeech": "noun",
+      "explanation": "Et sted der man kan bo i telt eller bobil.",
+      "example": "Vi bodde på en campingplass ved sjøen.",
+      "translation": { "ru": "кемпинг" }
+    }
+  ]
+}

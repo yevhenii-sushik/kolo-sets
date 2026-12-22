@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "hovedsakelig",
+      "word": "hovedsakelig",
+      "partOfSpeech": "adverb",
+      "explanation": "For det meste.",
+      "example": "Kundene våre er hovedsakelig unge mennesker som bor i byene.",
+      "translation": { "ru": "главным образом" }
+    },
+    {
+      "id": "stort-sett",
+      "word": "stort sett",
+      "partOfSpeech": "phrase",
+      "explanation": "For det meste.",
+      "example": "Det har stort sett gått bra, selv om vi hadde noen problemer i starten.",
+      "translation": { "ru": "в основном" }
+    },
+    {
+      "id": "delvis",
+      "word": "delvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Til en viss grad, men ikke helt.",
+      "example": "Jeg er delvis enig med deg, men jeg tror du overdriver problemet.",
+      "translation": { "ru": "частично" }
+    },
+    {
+      "id": "fullstendig",
+      "word": "fullstendig",
+      "partOfSpeech": "adverb",
+      "explanation": "Helt og fullt, uten unntak.",
+      "example": "Etter tre dager uten søvn var han fullstendig utslitt.",
+      "translation": { "ru": "полностью" }
+    },
+    {
+      "id": "utelukkende",
+      "word": "utelukkende",
+      "partOfSpeech": "adverb",
+      "explanation": "Bare, ingenting annet.",
+      "example": "Butikken selger utelukkende økologisk mat fra lokale bønder.",
+      "translation": { "ru": "исключительно" }
+    },
+    {
+      "id": "angivelig",
+      "word": "angivelig",
+      "partOfSpeech": "adverb",
+      "explanation": "Etter det som blir sagt.",
+      "example": "Han er angivelig syk, men noen så ham på kino i går kveld.",
+      "translation": { "ru": "якобы, по сообщениям" }
+    },
+    {
+      "id": "tydeligvis",
+      "word": "tydeligvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Det er klart at.",
+      "example": "Hun har tydeligvis glemt avtalen, for hun svarer ikke på telefonen.",
+      "translation": { "ru": "очевидно" }
+    },
+    {
+      "id": "antakelig",
+      "word": "antakelig",
+      "partOfSpeech": "adverb",
+      "explanation": "Etter det man kan anta; sannsynligvis.",
+      "example": "Toget er forsinket, så han kommer antakelig ikke før i morgen.",
+      "translation": { "ru": "вероятно, наверное" }
+    },
+    {
+      "id": "sannsynligvis",
+      "word": "sannsynligvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Det som mest trolig er sant eller vil skje.",
+      "example": "Ifølge værmeldingen blir det sannsynligvis regn hele helgen.",
+      "translation": { "ru": "вероятно" }
+    },
+    {
+      "id": "muligens",
+      "word": "muligens",
+      "partOfSpeech": "adverb",
+      "explanation": "Kanskje; det kan hende.",
+      "example": "Vi kommer muligens litt sent, fordi det er mye trafikk på veien.",
+      "translation": { "ru": "возможно" }
+    },
+    {
+      "id": "trolig",
+      "word": "trolig",
+      "partOfSpeech": "adverb",
+      "explanation": "Etter det man tror; sannsynligvis.",
+      "example": "Brannen startet trolig i kjelleren, men politiet undersøker fortsatt saken.",
+      "translation": { "ru": "вероятно" }
+    },
+    {
+      "id": "nodvendigvis",
+      "word": "nødvendigvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Absolutt. Med «ikke»: ikke alltid.",
+      "example": "Det som er dyrt, er ikke nødvendigvis bedre enn det som er billig.",
+      "translation": { "ru": "обязательно, непременно" }
+    },
+    {
+      "id": "etter-hvert",
+      "word": "etter hvert",
+      "partOfSpeech": "phrase",
+      "explanation": "Litt etter litt, med tiden.",
+      "example": "Det var vanskelig i begynnelsen, men etter hvert ble det lettere å forstå dialekten.",
+      "translation": { "ru": "постепенно, со временем" }
+    },
+    {
+      "id": "forelopig",
+      "word": "foreløpig",
+      "partOfSpeech": "adverb",
+      "explanation": "Inntil videre, for nå.",
+      "example": "Foreløpig vet vi ingenting om årsaken til ulykken.",
+      "translation": { "ru": "пока, на данный момент" }
+    },
+    {
+      "id": "umiddelbart",
+      "word": "umiddelbart",
+      "partOfSpeech": "adverb",
+      "explanation": "Med en gang.",
+      "example": "Hvis du merker røyklukt, må du ringe brannvesenet umiddelbart.",
+      "translation": { "ru": "немедленно" }
+    },
+    {
+      "id": "bratt",
+      "word": "brått",
+      "partOfSpeech": "adverb",
+      "explanation": "Plutselig og uten forvarsel.",
+      "example": "Samtalen ble brått avbrutt da telefonen gikk tom for strøm.",
+      "translation": { "ru": "внезапно, резко" }
+    },
+    {
+      "id": "stadig",
+      "word": "stadig",
+      "partOfSpeech": "adverb",
+      "explanation": "Hele tiden, mer og mer.",
+      "example": "Det kommer stadig flere turister til Nord-Norge om vinteren.",
+      "translation": { "ru": "постоянно, всё (больше)" }
+    },
+    {
+      "id": "fremfor-alt",
+      "word": "fremfor alt",
+      "partOfSpeech": "phrase",
+      "explanation": "Mer enn noe annet; først og fremst.",
+      "example": "Vi trenger flere lærere, men fremfor alt trenger vi lærere som blir i yrket.",
+      "translation": { "ru": "прежде всего" }
+    },
+    {
+      "id": "forholdsvis",
+      "word": "forholdsvis",
+      "partOfSpeech": "adverb",
+      "explanation": "Ganske, sammenlignet med annet.",
+      "example": "Leiligheten er forholdsvis billig, med tanke på at den ligger midt i sentrum.",
+      "translation": { "ru": "сравнительно" }
+    },
+    {
+      "id": "i-det-hele-tatt",
+      "word": "i det hele tatt",
+      "partOfSpeech": "phrase",
+      "explanation": "Overhodet; brukes for å forsterke spørsmål og nektelser.",
+      "example": "Jeg lurer på om han i det hele tatt har lest rapporten.",
+      "translation": { "ru": "вообще" }
+    },
+    {
+      "id": "overhodet",
+      "word": "overhodet",
+      "partOfSpeech": "adverb",
+      "explanation": "I det hele tatt (oftest med «ikke»).",
+      "example": "Jeg har overhodet ikke tid til å hjelpe deg denne uken, dessverre.",
+      "translation": { "ru": "вообще (не), совсем (не)" }
+    },
+    {
+      "id": "knapt",
+      "word": "knapt",
+      "partOfSpeech": "adverb",
+      "explanation": "Nesten ikke.",
+      "example": "Naboene festet hele natten, så jeg sov knapt.",
+      "translation": { "ru": "едва, почти не" }
+    },
+    {
+      "id": "iallfall",
+      "word": "iallfall",
+      "partOfSpeech": "adverb",
+      "explanation": "I hvert fall, uansett.",
+      "example": "Lønnen er ikke høy, men det er iallfall bedre enn å være arbeidsledig.",
+      "translation": { "ru": "во всяком случае" }
+    },
+    {
+      "id": "dels-dels",
+      "word": "dels … dels",
+      "partOfSpeech": "conjunction",
+      "explanation": "Delvis det ene og delvis det andre.",
+      "example": "Han flyttet til Norge dels for jobben og dels fordi kona hans er norsk.",
+      "translation": { "ru": "отчасти … отчасти" }
+    },
+    {
+      "id": "omsider",
+      "word": "omsider",
+      "partOfSpeech": "adverb",
+      "explanation": "Endelig, etter lang tid.",
+      "example": "Etter en time i kulda kom bussen omsider.",
+      "translation": { "ru": "наконец-то" }
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "religion",
+      "word": "en religion",
+      "partOfSpeech": "noun",
+      "explanation": "Tro på en gud eller guder, med regler og ritualer.",
+      "example": "Det finnes mange religioner i Norge, selv om de fleste fortsatt er medlemmer av kirken.",
+      "translation": { "ru": "религия" }
+    },
+    {
+      "id": "religios",
+      "word": "religiøs",
+      "partOfSpeech": "adjective",
+      "explanation": "Som tror på en religion.",
+      "example": "Familien hennes er religiøs og går i moskeen hver fredag.",
+      "translation": { "ru": "религиозный" }
+    },
+    {
+      "id": "tro",
+      "word": "en tro",
+      "partOfSpeech": "noun",
+      "explanation": "Det man tror på.",
+      "example": "Troen er viktig for ham og gir ham styrke i vanskelige perioder.",
+      "translation": { "ru": "вера" }
+    },
+    {
+      "id": "pilegrim",
+      "word": "en pilegrim",
+      "partOfSpeech": "noun",
+      "explanation": "En som går en lang vei til et hellig sted av religiøse grunner.",
+      "example": "Hvert år går tusenvis av pilegrimer den gamle veien til Nidarosdomen i Trondheim.",
+      "translation": { "ru": "паломник" }
+    },
+    {
+      "id": "kristendom",
+      "word": "kristendom",
+      "partOfSpeech": "noun",
+      "explanation": "Religionen som bygger på Jesus.",
+      "example": "Kristendommen kom til Norge rundt år 1000 og endret samfunnet på mange måter.",
+      "translation": { "ru": "христианство" }
+    },
+    {
+      "id": "islam",
+      "word": "islam",
+      "partOfSpeech": "noun",
+      "explanation": "Religionen som bygger på profeten Muhammed.",
+      "example": "Islam er i dag den nest største religionen i Norge.",
+      "translation": { "ru": "ислам" }
+    },
+    {
+      "id": "moske",
+      "word": "en moské",
+      "partOfSpeech": "noun",
+      "explanation": "Et gudshus i islam.",
+      "example": "Det er flere moskeer i Oslo, og den største ligger på Grønland.",
+      "translation": { "ru": "мечеть" }
+    },
+    {
+      "id": "synagoge",
+      "word": "en synagoge",
+      "partOfSpeech": "noun",
+      "explanation": "Et gudshus i jødedommen.",
+      "example": "Synagogen ligger i sentrum og er åpen for besøkende på søndager.",
+      "translation": { "ru": "синагога" }
+    },
+    {
+      "id": "ateist",
+      "word": "en ateist",
+      "partOfSpeech": "noun",
+      "explanation": "En som ikke tror på noen gud.",
+      "example": "Han er ateist, men han synes likevel det er fint å synge julesanger i kirken.",
+      "translation": { "ru": "атеист" }
+    },
+    {
+      "id": "livssyn",
+      "word": "et livssyn",
+      "partOfSpeech": "noun",
+      "explanation": "Grunnleggende syn på livet og verdiene.",
+      "example": "I et mangfoldig samfunn må folk med ulike livssyn lære å leve sammen.",
+      "translation": { "ru": "мировоззрение" }
+    },
+    {
+      "id": "etikk",
+      "word": "etikk",
+      "partOfSpeech": "noun",
+      "explanation": "Læren om hva som er rett og galt.",
+      "example": "Etikk er et fag på skolen der elevene diskuterer hva som er rett og galt.",
+      "translation": { "ru": "этика" }
+    },
+    {
+      "id": "moral",
+      "word": "moral",
+      "partOfSpeech": "noun",
+      "explanation": "Ideer om rett og galt.",
+      "example": "Han har høy moral og ville aldri jukset, selv om ingen ville merket det.",
+      "translation": { "ru": "мораль, нравственность" }
+    },
+    {
+      "id": "etisk",
+      "word": "etisk",
+      "partOfSpeech": "adjective",
+      "explanation": "Som har med rett og galt å gjøre.",
+      "example": "Det er et etisk dilemma om leger skal kunne hjelpe pasienter med å dø.",
+      "translation": { "ru": "этический" }
+    },
+    {
+      "id": "dilemma",
+      "word": "et dilemma",
+      "partOfSpeech": "noun",
+      "explanation": "Et valg mellom to vanskelige alternativer.",
+      "example": "Hun sto overfor et vanskelig dilemma: skulle hun si sannheten eller beskytte vennen?",
+      "translation": { "ru": "дилемма" }
+    },
+    {
+      "id": "samvittighet",
+      "word": "en samvittighet",
+      "partOfSpeech": "noun",
+      "explanation": "Den indre stemmen om rett og galt.",
+      "example": "Jeg har dårlig samvittighet fordi jeg glemte bursdagen til mamma.",
+      "translation": { "ru": "совесть" }
+    },
+    {
+      "id": "konvertere",
+      "word": "å konvertere",
+      "partOfSpeech": "verb",
+      "explanation": "Å gå over til en annen religion. (konverterer – konverterte – har konvertert)",
+      "example": "Hun konverterte til islam da hun giftet seg, men familien hennes er kristen.",
+      "translation": { "ru": "принять другую веру" }
+    },
+    {
+      "id": "prest",
+      "word": "en prest",
+      "partOfSpeech": "noun",
+      "explanation": "En som leder gudstjenester i kirken.",
+      "example": "Presten viet paret i den lille kirken der de begge var døpt.",
+      "translation": { "ru": "священник" }
+    },
+    {
+      "id": "gudstjeneste",
+      "word": "en gudstjeneste",
+      "partOfSpeech": "noun",
+      "explanation": "Et møte i kirken med bønn og sang.",
+      "example": "Mange som ellers aldri går i kirken, går på gudstjeneste på julaften.",
+      "translation": { "ru": "богослужение" }
+    },
+    {
+      "id": "dope",
+      "word": "å døpe",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta noen inn i kirken med vann. (døper – døpte – har døpt)",
+      "example": "Babyen ble døpt i den samme kirken som foreldrene giftet seg i.",
+      "translation": { "ru": "крестить" }
+    },
+    {
+      "id": "begravelse",
+      "word": "en begravelse",
+      "partOfSpeech": "noun",
+      "explanation": "Seremonien når en død blir begravet.",
+      "example": "Begravelsen var i går, og hele bygda møtte opp for å ta farvel.",
+      "translation": { "ru": "похороны" }
+    },
+    {
+      "id": "seremoni",
+      "word": "en seremoni",
+      "partOfSpeech": "noun",
+      "explanation": "En formell handling med faste ritualer.",
+      "example": "Seremonien varte i en time og ble avsluttet med en sang.",
+      "translation": { "ru": "церемония" }
+    },
+    {
+      "id": "toleranse",
+      "word": "toleranse",
+      "partOfSpeech": "noun",
+      "explanation": "Det å godta at andre tenker annerledes.",
+      "example": "Toleranse for andres meninger er en forutsetning i et mangfoldig samfunn.",
+      "translation": { "ru": "терпимость" }
+    },
+    {
+      "id": "verdighet",
+      "word": "verdighet",
+      "partOfSpeech": "noun",
+      "explanation": "Respekt for et menneskes verdi.",
+      "example": "Alle har rett til å bli behandlet med verdighet, også når de er gamle og syke.",
+      "translation": { "ru": "достоинство" }
+    },
+    {
+      "id": "skyld",
+      "word": "skyld",
+      "partOfSpeech": "noun",
+      "explanation": "Ansvar for noe galt.",
+      "example": "Det var ikke din skyld at prosjektet mislyktes, så du trenger ikke å be om unnskyldning.",
+      "translation": { "ru": "вина" }
+    }
+  ]
+}

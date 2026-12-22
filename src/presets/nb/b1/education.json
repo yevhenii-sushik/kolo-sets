@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "utdanning",
+      "word": "en utdanning",
+      "partOfSpeech": "noun",
+      "explanation": "Det man har lært på skole og universitet.",
+      "example": "Hun har utdanning som sykepleier fra Universitetet i Oslo.",
+      "translation": { "ru": "образование" }
+    },
+    {
+      "id": "utdanne-seg",
+      "word": "å utdanne seg",
+      "partOfSpeech": "verb",
+      "explanation": "Å ta en utdanning. (utdanner – utdannet – har utdannet)",
+      "example": "Han utdanner seg til elektriker og er ferdig neste år.",
+      "translation": { "ru": "учиться на (кого-то)" }
+    },
+    {
+      "id": "bachelor",
+      "word": "en bachelor",
+      "partOfSpeech": "noun",
+      "explanation": "En utdanning på tre år ved et universitet eller en høyskole.",
+      "example": "Jeg har en bachelor i økonomi.",
+      "translation": { "ru": "бакалавр (степень)" }
+    },
+    {
+      "id": "master",
+      "word": "en master",
+      "partOfSpeech": "noun",
+      "explanation": "En utdanning på to år etter bachelor.",
+      "example": "Etter bacheloren tar hun nå master i psykologi.",
+      "translation": { "ru": "магистр (степень)" }
+    },
+    {
+      "id": "hoyskole",
+      "word": "en høyskole",
+      "partOfSpeech": "noun",
+      "explanation": "En skole for høyere utdanning, ofte mer praktisk enn et universitet.",
+      "example": "Han studerer ved en høyskole i Bergen.",
+      "translation": { "ru": "высшее учебное заведение" }
+    },
+    {
+      "id": "forelesning",
+      "word": "en forelesning",
+      "partOfSpeech": "noun",
+      "explanation": "Når en lærer på universitetet snakker for mange studenter.",
+      "example": "Forelesningen begynner kvart over ti, så vi må skynde oss.",
+      "translation": { "ru": "лекция" }
+    },
+    {
+      "id": "semester",
+      "word": "et semester",
+      "partOfSpeech": "noun",
+      "explanation": "Et halvt studieår.",
+      "example": "Vi har eksamen på slutten av semesteret.",
+      "translation": { "ru": "семестр" }
+    },
+    {
+      "id": "studielan",
+      "word": "et studielån",
+      "partOfSpeech": "noun",
+      "explanation": "Lån til å studere. I Norge kommer det fra Lånekassen.",
+      "example": "Jeg har studielån fra Lånekassen som jeg må betale tilbake.",
+      "translation": { "ru": "студенческий кредит" }
+    },
+    {
+      "id": "stipend",
+      "word": "et stipend",
+      "partOfSpeech": "noun",
+      "explanation": "Penger til studier som man ikke må betale tilbake.",
+      "example": "Hun fikk stipend for å studere i utlandet.",
+      "translation": { "ru": "стипендия" }
+    },
+    {
+      "id": "innlevering",
+      "word": "en innlevering",
+      "partOfSpeech": "noun",
+      "explanation": "En oppgave man leverer til læreren.",
+      "example": "Innleveringen må være ferdig i morgen.",
+      "translation": { "ru": "работа для сдачи" }
+    },
+    {
+      "id": "masteroppgave",
+      "word": "en masteroppgave",
+      "partOfSpeech": "noun",
+      "explanation": "En stor skriftlig oppgave på slutten av en master.",
+      "example": "Hun skriver masteroppgave om hvordan klimaet påvirker fisket.",
+      "translation": { "ru": "магистерская работа" }
+    },
+    {
+      "id": "godkjenne",
+      "word": "å godkjenne",
+      "partOfSpeech": "verb",
+      "explanation": "Å si offisielt at noe er bra nok. (godkjenner – godkjente – har godkjent)",
+      "example": "Utdanningen min er godkjent i Norge.",
+      "translation": { "ru": "одобрять, признавать" }
+    },
+    {
+      "id": "vitnemal",
+      "word": "et vitnemål",
+      "partOfSpeech": "noun",
+      "explanation": "Et papir som viser at man har fullført en skole.",
+      "example": "Du må sende vitnemålet fra videregående sammen med søknaden.",
+      "translation": { "ru": "аттестат, диплом" }
+    },
+    {
+      "id": "grad",
+      "word": "en grad",
+      "partOfSpeech": "noun",
+      "explanation": "En tittel man får etter studier, som bachelor eller master. Også: en del av en skala.",
+      "example": "Hun har en grad i jus.",
+      "translation": { "ru": "степень; градус" }
+    },
+    {
+      "id": "fullfore",
+      "word": "å fullføre",
+      "partOfSpeech": "verb",
+      "explanation": "Å gjøre noe helt ferdig. (fullfører – fullførte – har fullført)",
+      "example": "Han fullførte studiet på tre år.",
+      "translation": { "ru": "завершать" }
+    },
+    {
+      "id": "stryke",
+      "word": "å stryke",
+      "partOfSpeech": "verb",
+      "explanation": "Å ikke bestå en eksamen. (stryker – strøk – har strøket)",
+      "example": "Jeg strøk på eksamen og må ta den igjen.",
+      "translation": { "ru": "провалить (экзамен)" }
+    },
+    {
+      "id": "studium",
+      "word": "et studium",
+      "partOfSpeech": "noun",
+      "explanation": "En utdanning ved universitet eller høyskole. Flertall: studier.",
+      "example": "Studiet tar fem år, men hun vil bli ferdig på fire.",
+      "translation": { "ru": "учёба, программа обучения" }
+    },
+    {
+      "id": "laerebok",
+      "word": "en lærebok",
+      "partOfSpeech": "noun",
+      "explanation": "En bok man bruker for å lære et fag.",
+      "example": "Læreboken er ganske dyr, så jeg kjøpte den brukt.",
+      "translation": { "ru": "учебник" }
+    },
+    {
+      "id": "voksenopplaering",
+      "word": "en voksenopplæring",
+      "partOfSpeech": "noun",
+      "explanation": "Skole for voksne, for eksempel norskkurs.",
+      "example": "Hun lærer norsk på voksenopplæringen tre dager i uken.",
+      "translation": { "ru": "обучение взрослых" }
+    },
+    {
+      "id": "lese-til-eksamen",
+      "word": "å lese til eksamen",
+      "partOfSpeech": "phrase",
+      "explanation": "Å forberede seg til en eksamen.",
+      "example": "Jeg leser til eksamen hele helgen.",
+      "translation": { "ru": "готовиться к экзамену" }
+    },
+    {
+      "id": "studieplass",
+      "word": "en studieplass",
+      "partOfSpeech": "noun",
+      "explanation": "En plass ved et studium.",
+      "example": "Det er få studieplasser på medisin.",
+      "translation": { "ru": "учебное место" }
+    },
+    {
+      "id": "fagskole",
+      "word": "en fagskole",
+      "partOfSpeech": "noun",
+      "explanation": "En praktisk utdanning etter videregående.",
+      "example": "Han gikk på fagskole og ble tekniker.",
+      "translation": { "ru": "профессиональное училище" }
+    },
+    {
+      "id": "opptak",
+      "word": "et opptak",
+      "partOfSpeech": "noun",
+      "explanation": "Når en skole velger hvem som får plass.",
+      "example": "Opptaket til medisin er vanskelig fordi så mange søker.",
+      "translation": { "ru": "приём, зачисление" }
+    }
+  ]
+}

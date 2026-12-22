@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "soknad",
+      "word": "en søknad",
+      "partOfSpeech": "noun",
+      "explanation": "Et brev der man ber om en jobb eller en plass.",
+      "example": "Jeg skrev en søknad på jobben.",
+      "translation": { "ru": "заявление, заявка" }
+    },
+    {
+      "id": "soke",
+      "word": "å søke",
+      "partOfSpeech": "verb",
+      "explanation": "Å be om en jobb eller en plass. Også: å lete. (søker – søkte – har søkt)",
+      "example": "Hun søkte på ti stillinger før hun fikk sitt første intervju.",
+      "translation": { "ru": "подавать заявку; искать" }
+    },
+    {
+      "id": "stillingsannonse",
+      "word": "en stillingsannonse",
+      "partOfSpeech": "noun",
+      "explanation": "En annonse om en ledig jobb.",
+      "example": "Jeg så en interessant stillingsannonse på nettet.",
+      "translation": { "ru": "объявление о вакансии" }
+    },
+    {
+      "id": "cv",
+      "word": "en CV",
+      "partOfSpeech": "noun",
+      "explanation": "En oversikt over utdanning og erfaring.",
+      "example": "Husk å oppdatere CV-en din før du søker på nye jobber.",
+      "translation": { "ru": "резюме" }
+    },
+    {
+      "id": "intervju",
+      "word": "et intervju",
+      "partOfSpeech": "noun",
+      "explanation": "Et møte der arbeidsgiveren stiller spørsmål. Også: en samtale for en avis.",
+      "example": "Jeg skal på intervju på tirsdag.",
+      "translation": { "ru": "собеседование; интервью" }
+    },
+    {
+      "id": "kalle-inn",
+      "word": "å kalle inn",
+      "partOfSpeech": "phrase",
+      "explanation": "Å be noen komme til et møte, for eksempel et intervju.",
+      "example": "De kalte meg inn til intervju.",
+      "translation": { "ru": "вызывать, приглашать" }
+    },
+    {
+      "id": "referanse",
+      "word": "en referanse",
+      "partOfSpeech": "noun",
+      "explanation": "En person som kan si noe om hvordan du jobber.",
+      "example": "Kan du oppgi to referanser fra tidligere arbeidsgivere?",
+      "translation": { "ru": "рекомендатель, рекомендация" }
+    },
+    {
+      "id": "attest",
+      "word": "en attest",
+      "partOfSpeech": "noun",
+      "explanation": "Et papir fra en tidligere arbeidsgiver om jobben din.",
+      "example": "Jeg har attest fra den forrige jobben min.",
+      "translation": { "ru": "характеристика с прежней работы" }
+    },
+    {
+      "id": "kvalifikasjon",
+      "word": "en kvalifikasjon",
+      "partOfSpeech": "noun",
+      "explanation": "Utdanning og erfaring som gjør deg egnet.",
+      "example": "Hvilke kvalifikasjoner krever stillingen, og har du dem?",
+      "translation": { "ru": "квалификация" }
+    },
+    {
+      "id": "kreve",
+      "word": "å kreve",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at noe er nødvendig. (krever – krevde – har krevd)",
+      "example": "Jobben krever førerkort og gode norskkunnskaper.",
+      "translation": { "ru": "требовать" }
+    },
+    {
+      "id": "soknadsfrist",
+      "word": "en søknadsfrist",
+      "partOfSpeech": "noun",
+      "explanation": "Siste dag man kan søke.",
+      "example": "Søknadsfristen er 1. mars, så du har to uker igjen.",
+      "translation": { "ru": "срок подачи заявки" }
+    },
+    {
+      "id": "arbeidsledig",
+      "word": "arbeidsledig",
+      "partOfSpeech": "adjective",
+      "explanation": "Har ikke jobb, men vil jobbe.",
+      "example": "Han har vært arbeidsledig i et halvt år.",
+      "translation": { "ru": "безработный" }
+    },
+    {
+      "id": "nav",
+      "word": "NAV",
+      "partOfSpeech": "noun",
+      "explanation": "Det offentlige kontoret for arbeid og velferd.",
+      "example": "Jeg meldte meg som arbeidssøker hos NAV.",
+      "translation": { "ru": "НАВ (служба труда и соцобеспечения)" }
+    },
+    {
+      "id": "arbeidssoker",
+      "word": "en arbeidssøker",
+      "partOfSpeech": "noun",
+      "explanation": "En som leter etter jobb.",
+      "example": "Det er mange arbeidssøkere i byen.",
+      "translation": { "ru": "соискатель" }
+    },
+    {
+      "id": "provetid",
+      "word": "en prøvetid",
+      "partOfSpeech": "noun",
+      "explanation": "De første månedene i en ny jobb, når begge lettere kan avslutte.",
+      "example": "Prøvetiden er seks måneder, og etter det får du fast stilling.",
+      "translation": { "ru": "испытательный срок" }
+    },
+    {
+      "id": "arbeidskontrakt",
+      "word": "en arbeidskontrakt",
+      "partOfSpeech": "noun",
+      "explanation": "En skriftlig avtale mellom arbeidsgiver og arbeidstaker.",
+      "example": "Les arbeidskontrakten nøye før du skriver under.",
+      "translation": { "ru": "трудовой договор" }
+    },
+    {
+      "id": "tilby",
+      "word": "å tilby",
+      "partOfSpeech": "verb",
+      "explanation": "Å si at man kan gi noe. (tilbyr – tilbød – har tilbudt)",
+      "example": "De ringte i går og tilbød meg jobben!",
+      "translation": { "ru": "предлагать" }
+    },
+    {
+      "id": "motivert",
+      "word": "motivert",
+      "partOfSpeech": "adjective",
+      "explanation": "Har lyst og energi til å gjøre noe.",
+      "example": "Jeg er motivert for å lære.",
+      "translation": { "ru": "мотивированный" }
+    },
+    {
+      "id": "passe-til",
+      "word": "å passe til",
+      "partOfSpeech": "phrase",
+      "explanation": "Å være riktig for noe.",
+      "example": "Jeg tror jeg passer godt til stillingen.",
+      "translation": { "ru": "подходить для" }
+    },
+    {
+      "id": "lonnsforventning",
+      "word": "en lønnsforventning",
+      "partOfSpeech": "noun",
+      "explanation": "Hvor mye lønn man håper å få.",
+      "example": "På intervjuet spurte de hva lønnsforventningene mine var.",
+      "translation": { "ru": "ожидания по зарплате" }
+    },
+    {
+      "id": "praksisplass",
+      "word": "en praksisplass",
+      "partOfSpeech": "noun",
+      "explanation": "En plass der man jobber for å lære, ofte uten lønn.",
+      "example": "Hun fikk praksisplass i en barnehage.",
+      "translation": { "ru": "место практики, стажировка" }
+    },
+    {
+      "id": "fa-jobb",
+      "word": "å få jobb",
+      "partOfSpeech": "phrase",
+      "explanation": "Å bli ansatt.",
+      "example": "Han fikk jobb som sjåfør etter at han tok førerkort for buss.",
+      "translation": { "ru": "получить работу" }
+    }
+  ]
+}
