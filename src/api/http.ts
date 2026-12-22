@@ -2,7 +2,11 @@
 import { auth } from "../firebase/config";
 
 export class ApiError extends Error {
-  constructor(public status: number) {
+  // body — тело отказа, если сервер его прислал: экзамены объясняют отказ кодом и сроком ({ error, retryAt })
+  constructor(
+    public status: number,
+    public body?: Record<string, unknown>,
+  ) {
     super(`api ${status}`);
   }
 }
@@ -15,6 +19,9 @@ export async function post<T>(path: string, body: unknown): Promise<T> {
     headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
     body: JSON.stringify(body),
   });
-  if (!res.ok) throw new ApiError(res.status);
+  if (!res.ok) {
+    const reply = await res.json().catch(() => undefined);
+    throw new ApiError(res.status, reply && typeof reply === "object" && !Array.isArray(reply) ? reply : undefined);
+  }
   return res.json() as Promise<T>;
 }

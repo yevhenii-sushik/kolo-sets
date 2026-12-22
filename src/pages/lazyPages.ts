@@ -32,6 +32,8 @@ export const pages = {
   admin: () => import("./admin/AdminPage"),
   // Набор по ссылке — публичная страница, открывается и без входа (docs/specs/07-shared-sets.md)
   sharedSet: () => import("./shared/SharedSetPage"),
+  // Экзамен уровня (docs/specs/15-words-tab.md, С7) — редкий экран, грузится по первому переходу
+  exam: () => import("./exam/ExamPage"),
 };
 
 // Что открывают чаще всего: вкладки, сессия Perigee, карточки и редактор набора.

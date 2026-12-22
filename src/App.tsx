@@ -57,6 +57,7 @@ const CoursesPage = lazy(pages.courses);
 const AddCoursePage = lazy(pages.addCourse);
 const AdminPage = lazy(pages.admin);
 const SharedSetPage = lazy(pages.sharedSet);
+const ExamPage = lazy(pages.exam);
 
 // Ссылка на убранный режим набора → похожий режим того же набора
 function SetRedirect({ to }: { to: "speed" | "learn" }) {
@@ -212,6 +213,8 @@ function AppContent() {
         <Route path="/collection/:id/match" element={<SetRedirect to="learn" />} />
         <Route path="/review" element={<Navigate to="/learn" replace />} />
         <Route path="/learn" element={<PerigeeSessionPage />} />
+        {/* Экзамен уровня: :level — уровень, который он подтверждает (docs/specs/15-words-tab.md, С7) */}
+        <Route path="/exam/:course/:level" element={<ExamPage />} />
       </Route>
 
       <Route

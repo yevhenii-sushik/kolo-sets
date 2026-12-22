@@ -200,6 +200,12 @@ describe("языки перевода по уровням", () => {
     expect(firstMissingPreset("nb", a1, "en")).toBeNull();
     expect(firstMissingPreset("nb", a1, "ru")?.level).toBe("A2");
   });
+
+  it("…и тему уровня, закрытого до экзамена (docs/specs/15-words-tab.md, С7)", () => {
+    const a1 = new Set(PRESET_TOPICS.A1.map((topic) => `nb-a1-${topic}`));
+    expect(firstMissingPreset("nb", a1, "ru", (level) => level === "A1")).toBeNull();
+    expect(firstMissingPreset("nb", new Set(), "ru", (level) => level === "A1")?.level).toBe("A1");
+  });
 });
 
 describe("parsePresetId", () => {
