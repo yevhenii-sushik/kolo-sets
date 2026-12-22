@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "klasse",
       "word": "en klasse",
       "partOfSpeech": "noun",
       "explanation": "En gruppe elever som har timer sammen.",
+      "explanationTr": { "ru": "Группа учеников, которые учатся вместе, а также год обучения: «i tredje klasse»." },
       "example": "Det er 25 elever i klassen.",
       "translation": { "ru": "класс" }
     },
@@ -14,6 +15,7 @@
       "word": "et klasserom",
       "partOfSpeech": "noun",
       "explanation": "Rommet der klassen har timer.",
+      "explanationTr": { "ru": "Комната в школе, где проходят уроки." },
       "example": "Klasserommet er i andre etasje.",
       "translation": { "ru": "классная комната" }
     },
@@ -22,6 +24,7 @@
       "word": "et fag",
       "partOfSpeech": "noun",
       "explanation": "Det man lærer om på skolen, for eksempel matte.",
+      "explanationTr": { "ru": "То, что изучают в школе как отдельный предмет: математика, норвежский, история." },
       "example": "Hva er favorittfaget ditt?",
       "translation": { "ru": "предмет" }
     },
@@ -30,6 +33,7 @@
       "word": "matematikk",
       "partOfSpeech": "noun",
       "explanation": "Faget med tall og regning. Kort: matte.",
+      "explanationTr": { "ru": "Предмет о числах и вычислениях; в речи — «matte»." },
       "example": "Matematikk er vanskelig for meg.",
       "translation": { "ru": "математика" }
     },
@@ -38,6 +42,7 @@
       "word": "en prøve",
       "partOfSpeech": "noun",
       "explanation": "En liten test på skolen.",
+      "explanationTr": { "ru": "Проверочная работа на уроке; «prøve» — ещё и глагол «пробовать»." },
       "example": "Vi har prøve i engelsk på fredag.",
       "translation": { "ru": "контрольная, тест" }
     },
@@ -46,6 +51,7 @@
       "word": "en eksamen",
       "partOfSpeech": "noun",
       "explanation": "En stor prøve.",
+      "explanationTr": { "ru": "Большая важная проверка в конце года или курса." },
       "example": "Eksamenen er i juni.",
       "translation": { "ru": "экзамен" }
     },
@@ -54,6 +60,7 @@
       "word": "en karakter",
       "partOfSpeech": "noun",
       "explanation": "Tallet man får for en prøve.",
+      "explanationTr": { "ru": "Оценка за работу; в норвежской школе от 1 до 6, где 6 — лучшая." },
       "example": "Hun fikk en god karakter.",
       "translation": { "ru": "оценка" }
     },
@@ -62,6 +69,7 @@
       "word": "å bestå",
       "partOfSpeech": "verb",
       "explanation": "Å klare en prøve eller eksamen. (består – besto – har bestått)",
+      "explanationTr": { "ru": "Успешно сдать экзамен или тест; не сдать — «stryke»." },
       "example": "Jeg besto eksamen!",
       "translation": { "ru": "сдать (экзамен)" }
     },
@@ -70,6 +78,7 @@
       "word": "å øve",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe mange ganger for å bli flinkere. (øver – øvde – har øvd)",
+      "explanationTr": { "ru": "Повторять много раз, чтобы стало лучше получаться: «øve på norsk»." },
       "example": "Jeg øver på norsk hver dag.",
       "translation": { "ru": "упражняться" }
     },
@@ -78,6 +87,7 @@
       "word": "å forklare",
       "partOfSpeech": "verb",
       "explanation": "Å si hvordan noe er, slik at andre forstår. (forklarer – forklarte – har forklart)",
+      "explanationTr": { "ru": "Рассказать так, чтобы другой понял." },
       "example": "Kan du forklare det en gang til?",
       "translation": { "ru": "объяснять" }
     },
@@ -86,6 +96,7 @@
       "word": "å spørre",
       "partOfSpeech": "verb",
       "explanation": "Å si noe fordi man vil vite svaret. (spør – spurte – har spurt)",
+      "explanationTr": { "ru": "Задать вопрос, чтобы узнать; «spørre om hjelp» — попросить помощи." },
       "example": "Kan jeg spørre deg om noe?",
       "translation": { "ru": "спрашивать" }
     },
@@ -94,6 +105,7 @@
       "word": "å svare",
       "partOfSpeech": "verb",
       "explanation": "Å si noe tilbake når noen spør. (svarer – svarte – har svart)",
+      "explanationTr": { "ru": "Сказать что-то в ответ на вопрос или письмо." },
       "example": "Han svarte ikke på spørsmålet.",
       "translation": { "ru": "отвечать" }
     },
@@ -102,6 +114,7 @@
       "word": "et spørsmål",
       "partOfSpeech": "noun",
       "explanation": "Noe man spør om.",
+      "explanationTr": { "ru": "То, что спрашивают, чтобы узнать ответ." },
       "example": "Har dere noen spørsmål?",
       "translation": { "ru": "вопрос" }
     },
@@ -110,6 +123,7 @@
       "word": "et svar",
       "partOfSpeech": "noun",
       "explanation": "Det man sier når noen spør.",
+      "explanationTr": { "ru": "То, что говорят или пишут в ответ на вопрос." },
       "example": "Svaret er riktig.",
       "translation": { "ru": "ответ" }
     },
@@ -118,6 +132,7 @@
       "word": "riktig",
       "partOfSpeech": "adjective",
       "explanation": "Ikke feil.",
+      "explanationTr": { "ru": "Без ошибки, как нужно; в речи также «верно!», «точно»." },
       "example": "Det er helt riktig.",
       "translation": { "ru": "правильный" }
     },
@@ -126,6 +141,7 @@
       "word": "feil",
       "partOfSpeech": "adjective",
       "explanation": "Ikke riktig. Også: en feil.",
+      "explanationTr": { "ru": "Неправильный, а также сама ошибка: «Det er feil» — это неправильно." },
       "example": "Det er feil. Prøv igjen.",
       "translation": { "ru": "неправильный; ошибка" }
     },
@@ -134,6 +150,7 @@
       "word": "en ordbok",
       "partOfSpeech": "noun",
       "explanation": "En bok som forklarer eller oversetter ord.",
+      "explanationTr": { "ru": "Книга или сайт, где объясняют или переводят слова." },
       "example": "Slå opp ordet i ordboken.",
       "translation": { "ru": "словарь" }
     },
@@ -142,6 +159,7 @@
       "word": "en ungdomsskole",
       "partOfSpeech": "noun",
       "explanation": "Skolen for barn mellom 13 og 16 år.",
+      "explanationTr": { "ru": "Школа для подростков 13–16 лет, после начальной «barneskole»." },
       "example": "Sønnen min går på ungdomsskolen.",
       "translation": { "ru": "средняя школа (8–10 классы)" }
     },
@@ -150,6 +168,7 @@
       "word": "en videregående skole",
       "partOfSpeech": "noun",
       "explanation": "Skolen etter ungdomsskolen, for ungdom fra 16 til 19 år.",
+      "explanationTr": { "ru": "Школа после ungdomsskole, для 16–19 лет: готовит к вузу или к профессии." },
       "example": "Hun går på videregående.",
       "translation": { "ru": "старшая школа" }
     },
@@ -158,6 +177,7 @@
       "word": "et universitet",
       "partOfSpeech": "noun",
       "explanation": "Der man studerer etter videregående.",
+      "explanationTr": { "ru": "Высшее учебное заведение, где учатся после школы." },
       "example": "Han studerer ved Universitetet i Oslo.",
       "translation": { "ru": "университет" }
     },
@@ -166,6 +186,7 @@
       "word": "å notere",
       "partOfSpeech": "verb",
       "explanation": "Å skrive ned noe man vil huske. (noterer – noterte – har notert)",
+      "explanationTr": { "ru": "Быстро записать то, что хочешь запомнить." },
       "example": "Noter det viktigste.",
       "translation": { "ru": "записывать" }
     },
@@ -174,6 +195,7 @@
       "word": "et emne",
       "partOfSpeech": "noun",
       "explanation": "Det noe handler om.",
+      "explanationTr": { "ru": "То, о чём говорят или пишут; в вузе — отдельный курс." },
       "example": "Dagens emne er norsk historie.",
       "translation": { "ru": "тема" }
     },
@@ -182,6 +204,7 @@
       "word": "å glemme",
       "partOfSpeech": "verb",
       "explanation": "Å ikke huske. (glemmer – glemte – har glemt)",
+      "explanationTr": { "ru": "Не вспомнить что-то или забыть взять: «Jeg glemte nøkkelen»." },
       "example": "Jeg glemte boken hjemme.",
       "translation": { "ru": "забывать" }
     },
@@ -190,6 +213,7 @@
       "word": "å huske",
       "partOfSpeech": "verb",
       "explanation": "Å ha noe i hodet. (husker – husket – har husket)",
+      "explanationTr": { "ru": "Хранить в памяти или вспомнить; «Husk!» — не забудь!" },
       "example": "Husker du navnet hennes?",
       "translation": { "ru": "помнить" }
     }

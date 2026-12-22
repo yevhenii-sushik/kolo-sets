@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "kropp",
       "word": "en kropp",
       "partOfSpeech": "noun",
       "explanation": "Alt fra hodet til føttene.",
+      "explanationTr": { "ru": "Весь человек целиком, от головы до ног." },
       "example": "Det er bra for kroppen å gå tur.",
       "translation": { "en": "body", "ru": "тело", "uk": "тіло", "de": "der Körper", "es": "el cuerpo", "fr": "le corps", "pt-BR": "o corpo", "lt": "kūnas" }
     },
@@ -14,6 +15,7 @@
       "word": "et hode",
       "partOfSpeech": "noun",
       "explanation": "Den øverste delen av kroppen.",
+      "explanationTr": { "ru": "Верхняя часть тела, где глаза, рот и мозг." },
       "example": "Jeg har vondt i hodet.",
       "translation": { "en": "head", "ru": "голова", "uk": "голова", "de": "der Kopf", "es": "la cabeza", "fr": "la tête", "pt-BR": "a cabeça", "lt": "galva" }
     },
@@ -22,6 +24,7 @@
       "word": "et øye",
       "partOfSpeech": "noun",
       "explanation": "Vi ser med øynene.",
+      "explanationTr": { "ru": "Орган, которым видят; мн. ч. неправильное — «øyne»." },
       "example": "Jeg har fått noe i øyet.",
       "translation": { "en": "eye", "ru": "глаз", "uk": "око", "de": "das Auge", "es": "el ojo", "fr": "l'œil", "pt-BR": "o olho", "lt": "akis" }
     },
@@ -30,6 +33,7 @@
       "word": "et øre",
       "partOfSpeech": "noun",
       "explanation": "Vi hører med ørene.",
+      "explanationTr": { "ru": "Орган, которым слышат; мн. ч. «ører»." },
       "example": "Han har vondt i øret.",
       "translation": { "en": "ear", "ru": "ухо", "uk": "вухо", "de": "das Ohr", "es": "la oreja", "fr": "l'oreille", "pt-BR": "a orelha", "lt": "ausis" }
     },
@@ -38,6 +42,7 @@
       "word": "en nese",
       "partOfSpeech": "noun",
       "explanation": "Vi lukter med den.",
+      "explanationTr": { "ru": "Часть лица, которой дышат и чувствуют запахи." },
       "example": "Barnet har en liten nese.",
       "translation": { "en": "nose", "ru": "нос", "uk": "ніс", "de": "die Nase", "es": "la nariz", "fr": "le nez", "pt-BR": "o nariz", "lt": "nosis" }
     },
@@ -46,6 +51,7 @@
       "word": "en munn",
       "partOfSpeech": "noun",
       "explanation": "Vi spiser og snakker med den.",
+      "explanationTr": { "ru": "Часть лица, которой едят и говорят." },
       "example": "Åpne munnen, takk.",
       "translation": { "en": "mouth", "ru": "рот", "uk": "рот", "de": "der Mund", "es": "la boca", "fr": "la bouche", "pt-BR": "a boca", "lt": "burna" }
     },
@@ -54,6 +60,7 @@
       "word": "en tann",
       "partOfSpeech": "noun",
       "explanation": "Vi tygger maten med tennene.",
+      "explanationTr": { "ru": "Твёрдая белая часть во рту, которой жуют; мн. ч. «tenner»." },
       "example": "Gutten har mistet en tann.",
       "translation": { "en": "tooth", "ru": "зуб", "uk": "зуб", "de": "der Zahn", "es": "el diente", "fr": "la dent", "pt-BR": "o dente", "lt": "dantis" }
     },
@@ -62,6 +69,7 @@
       "word": "en hånd",
       "partOfSpeech": "noun",
       "explanation": "Den har fem fingre.",
+      "explanationTr": { "ru": "Кисть руки с пятью пальцами; вся рука до плеча — «en arm»; мн. ч. «hender»." },
       "example": "Hun holder meg i hånden.",
       "translation": { "en": "hand", "ru": "рука", "uk": "рука", "de": "die Hand", "es": "la mano", "fr": "la main", "pt-BR": "a mão", "lt": "ranka" }
     },
@@ -70,6 +78,7 @@
       "word": "en fot",
       "partOfSpeech": "noun",
       "explanation": "Den nederste delen av beinet. Vi står på føttene.",
+      "explanationTr": { "ru": "Нижняя часть ноги, на которой стоят; мн. ч. «føtter»." },
       "example": "Skoen er for liten for foten min.",
       "translation": { "en": "foot", "ru": "ступня", "uk": "ступня", "de": "der Fuß", "es": "el pie", "fr": "le pied", "pt-BR": "o pé", "lt": "pėda" }
     },
@@ -78,6 +87,7 @@
       "word": "et bein",
       "partOfSpeech": "noun",
       "explanation": "Vi har to. Vi går på dem.",
+      "explanationTr": { "ru": "Вся нога целиком; то же слово значит «кость»." },
       "example": "Jeg har vondt i beinet etter turen.",
       "translation": { "en": "leg", "ru": "нога", "uk": "нога", "de": "das Bein", "es": "la pierna", "fr": "la jambe", "pt-BR": "a perna", "lt": "koja" }
     },
@@ -86,6 +96,7 @@
       "word": "en mage",
       "partOfSpeech": "noun",
       "explanation": "Maten går ned i magen.",
+      "explanationTr": { "ru": "Передняя часть тела ниже груди, а также желудок: «vondt i magen» — болит живот." },
       "example": "Jeg har vondt i magen.",
       "translation": { "en": "stomach, tummy", "ru": "живот", "uk": "живіт", "de": "der Bauch, der Magen", "es": "el estómago, la barriga", "fr": "le ventre", "pt-BR": "a barriga, o estômago", "lt": "pilvas" }
     },
@@ -94,6 +105,7 @@
       "word": "en rygg",
       "partOfSpeech": "noun",
       "explanation": "Baksiden av kroppen.",
+      "explanationTr": { "ru": "Задняя сторона тела от шеи до поясницы." },
       "example": "Han ligger på ryggen.",
       "translation": { "en": "back", "ru": "спина", "uk": "спина", "de": "der Rücken", "es": "la espalda", "fr": "le dos", "pt-BR": "as costas", "lt": "nugara" }
     },
@@ -102,6 +114,7 @@
       "word": "syk",
       "partOfSpeech": "adjective",
       "explanation": "Ikke frisk.",
+      "explanationTr": { "ru": "Когда плохо себя чувствуешь и не можешь работать; «sykemeldt» — на больничном." },
       "example": "Jeg er syk i dag og blir hjemme.",
       "translation": { "en": "ill, sick", "ru": "больной", "uk": "хворий", "de": "krank", "es": "enfermo", "fr": "malade", "pt-BR": "doente", "lt": "sergantis" }
     },
@@ -110,6 +123,7 @@
       "word": "frisk",
       "partOfSpeech": "adjective",
       "explanation": "Ikke syk.",
+      "explanationTr": { "ru": "Без болезни; о воздухе и еде — «свежий»." },
       "example": "Er du frisk igjen?",
       "translation": { "en": "healthy, well", "ru": "здоровый", "uk": "здоровий", "de": "gesund", "es": "sano", "fr": "en bonne santé", "pt-BR": "saudável", "lt": "sveikas" }
     },
@@ -118,6 +132,7 @@
       "word": "en lege",
       "partOfSpeech": "noun",
       "explanation": "Hjelper folk som er syke.",
+      "explanationTr": { "ru": "Человек, который лечит; в Норвегии сначала идут к своему врачу — «fastlege»." },
       "example": "Du må gå til legen.",
       "translation": { "en": "doctor", "ru": "врач", "uk": "лікар", "de": "der Arzt, die Ärztin", "es": "el médico", "fr": "le médecin", "pt-BR": "o médico", "lt": "gydytojas" }
     },
@@ -126,6 +141,7 @@
       "word": "et sykehus",
       "partOfSpeech": "noun",
       "explanation": "Der syke folk får hjelp av leger.",
+      "explanationTr": { "ru": "Место, где лежат и лечатся тяжело больные люди." },
       "example": "Han ligger på sykehuset.",
       "translation": { "en": "hospital", "ru": "больница", "uk": "лікарня", "de": "das Krankenhaus", "es": "el hospital", "fr": "l'hôpital", "pt-BR": "o hospital", "lt": "ligoninė" }
     },
@@ -134,6 +150,7 @@
       "word": "et apotek",
       "partOfSpeech": "noun",
       "explanation": "En butikk som selger medisiner.",
+      "explanationTr": { "ru": "Магазин, где продают лекарства, в том числе по рецепту." },
       "example": "Apoteket er åpent til klokka ti.",
       "translation": { "en": "pharmacy, chemist's", "ru": "аптека", "uk": "аптека", "de": "die Apotheke", "es": "la farmacia", "fr": "la pharmacie", "pt-BR": "a farmácia", "lt": "vaistinė" }
     },
@@ -142,6 +159,7 @@
       "word": "en medisin",
       "partOfSpeech": "noun",
       "explanation": "Vi tar den når vi er syke.",
+      "explanationTr": { "ru": "То, что принимают, чтобы вылечиться: таблетки, капли, сироп." },
       "example": "Husk å ta medisinen!",
       "translation": { "en": "medicine", "ru": "лекарство", "uk": "ліки", "de": "das Medikament", "es": "el medicamento", "fr": "le médicament", "pt-BR": "o remédio", "lt": "vaistai" }
     },
@@ -150,6 +168,7 @@
       "word": "Jeg har vondt i …",
       "partOfSpeech": "phrase",
       "explanation": "Vi sier hvor det gjør vondt.",
+      "explanationTr": { "ru": "Так говорят, где болит: после «i» идёт часть тела — «vondt i hodet»." },
       "example": "Jeg har vondt i halsen.",
       "translation": { "en": "My … hurts.", "ru": "У меня болит …", "uk": "У мене болить …", "de": "Mir tut … weh.", "es": "Me duele …", "fr": "J'ai mal à …", "pt-BR": "Estou com dor de …", "lt": "Man skauda …" }
     },
@@ -158,6 +177,7 @@
       "word": "Det gjør vondt.",
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når noe er vondt.",
+      "explanationTr": { "ru": "Говорят, когда что-то причиняет боль прямо сейчас." },
       "example": "Au! Det gjør vondt.",
       "translation": { "en": "It hurts.", "ru": "Больно.", "uk": "Боляче.", "de": "Es tut weh.", "es": "Duele.", "fr": "Ça fait mal.", "pt-BR": "Dói.", "lt": "Skauda." }
     },
@@ -166,6 +186,7 @@
       "word": "Hjelp!",
       "partOfSpeech": "interjection",
       "explanation": "Vi roper det når vi trenger hjelp nå.",
+      "explanationTr": { "ru": "Крик, когда срочно нужна помощь; телефон скорой в Норвегии — 113." },
       "example": "Hjelp! Ring 113!",
       "translation": { "en": "Help!", "ru": "Помогите!", "uk": "Допоможіть!", "de": "Hilfe!", "es": "¡Socorro!, ¡Ayuda!", "fr": "Au secours !", "pt-BR": "Socorro!", "lt": "Padėkite!" }
     }

@@ -1,11 +1,12 @@
 {
-  "version": 3,
+  "version": 4,
   "cards": [
     {
       "id": "hva",
       "word": "hva",
       "partOfSpeech": "pronoun",
       "explanation": "Vi spør om en ting.",
+      "explanationTr": { "ru": "Вопрос о предмете или действии: «Hva gjør du?»; переспросить — «Hva?»." },
       "example": "Hva er det?",
       "translation": { "en": "what", "ru": "что", "uk": "що", "de": "was", "es": "qué", "fr": "quoi, que", "pt-BR": "o que", "lt": "kas" }
     },
@@ -14,6 +15,7 @@
       "word": "hvem",
       "partOfSpeech": "pronoun",
       "explanation": "Vi spør om en person.",
+      "explanationTr": { "ru": "Вопрос о человеке." },
       "example": "Hvem er det?",
       "translation": { "en": "who", "ru": "кто", "uk": "хто", "de": "wer", "es": "quién", "fr": "qui", "pt-BR": "quem", "lt": "kas (apie žmogų)" }
     },
@@ -22,6 +24,7 @@
       "word": "hvor",
       "partOfSpeech": "adverb",
       "explanation": "Vi spør om et sted.",
+      "explanationTr": { "ru": "Вопрос о месте — и «где», и «куда»; с прилагательным — «насколько»: «hvor gammel»." },
       "example": "Hvor bor du?",
       "translation": { "en": "where", "ru": "где, куда", "uk": "де, куди", "de": "wo", "es": "dónde", "fr": "où", "pt-BR": "onde", "lt": "kur" }
     },
@@ -30,6 +33,7 @@
       "word": "når",
       "partOfSpeech": "adverb",
       "explanation": "Vi spør om tid.",
+      "explanationTr": { "ru": "Вопрос о времени; в предложении «når» значит и «когда» как союз." },
       "example": "Når kommer bussen?",
       "translation": { "en": "when", "ru": "когда", "uk": "коли", "de": "wann", "es": "cuándo", "fr": "quand", "pt-BR": "quando", "lt": "kada" }
     },
@@ -38,6 +42,7 @@
       "word": "hvorfor",
       "partOfSpeech": "adverb",
       "explanation": "Vi spør om grunnen.",
+      "explanationTr": { "ru": "Вопрос о причине; отвечают обычно с «fordi»." },
       "example": "Hvorfor er du sen?",
       "translation": { "en": "why", "ru": "почему", "uk": "чому", "de": "warum", "es": "por qué", "fr": "pourquoi", "pt-BR": "por que", "lt": "kodėl" }
     },
@@ -46,6 +51,7 @@
       "word": "hvordan",
       "partOfSpeech": "adverb",
       "explanation": "Vi spør om måten.",
+      "explanationTr": { "ru": "Вопрос о способе или состоянии: «Hvordan går det?»." },
       "example": "Hvordan sier man «takk» på engelsk?",
       "translation": { "en": "how", "ru": "как", "uk": "як", "de": "wie", "es": "cómo", "fr": "comment", "pt-BR": "como", "lt": "kaip" }
     },
@@ -54,6 +60,7 @@
       "word": "hvilken",
       "partOfSpeech": "pronoun",
       "explanation": "Vi spør om én av flere. Også: hvilket, hvilke.",
+      "explanationTr": { "ru": "Выбор из нескольких: «hvilken» — для слов с «en», «hvilket» — с «et», «hvilke» — во мн. ч." },
       "example": "Hvilken buss går til sentrum?",
       "translation": { "en": "which", "ru": "какой, который", "uk": "який, котрий", "de": "welcher", "es": "cuál", "fr": "quel", "pt-BR": "qual", "lt": "kuris, koks" }
     },
@@ -62,6 +69,7 @@
       "word": "i",
       "partOfSpeech": "preposition",
       "explanation": "",
+      "explanationTr": { "ru": "Внутри чего-то, а также о странах и городах: «i Norge», «i Oslo»." },
       "example": "Jeg bor i Norge.",
       "translation": { "en": "in", "ru": "в", "uk": "в, у", "de": "in", "es": "en", "fr": "dans, en", "pt-BR": "em, dentro de", "lt": "į, -e (viduje)" }
     },
@@ -70,6 +78,7 @@
       "word": "på",
       "partOfSpeech": "preposition",
       "explanation": "",
+      "explanationTr": { "ru": "На поверхности, а также о многих местах и событиях: «på jobb», «på kino», «på skolen»." },
       "example": "Boken ligger på bordet.",
       "translation": { "en": "on, at", "ru": "на", "uk": "на", "de": "auf, an", "es": "sobre, encima de", "fr": "sur", "pt-BR": "sobre, em cima de", "lt": "ant" }
     },
@@ -78,6 +87,7 @@
       "word": "med",
       "partOfSpeech": "preposition",
       "explanation": "",
+      "explanationTr": { "ru": "Вместе с кем-то или при помощи чего-то: «med bussen» — на автобусе." },
       "example": "Jeg drikker kaffe med melk.",
       "translation": { "en": "with", "ru": "с", "uk": "з, разом з", "de": "mit", "es": "con", "fr": "avec", "pt-BR": "com", "lt": "su" }
     },
@@ -86,6 +96,7 @@
       "word": "til",
       "partOfSpeech": "preposition",
       "explanation": "",
+      "explanationTr": { "ru": "Направление — куда или к кому: «til Bergen», «til legen»." },
       "example": "Vi skal til Bergen.",
       "translation": { "en": "to", "ru": "к, в (куда)", "uk": "до", "de": "zu, nach", "es": "a", "fr": "à", "pt-BR": "para", "lt": "į, pas (kur)" }
     },
@@ -94,6 +105,7 @@
       "word": "fra",
       "partOfSpeech": "preposition",
       "explanation": "",
+      "explanationTr": { "ru": "Откуда или от кого: «fra Russland», «brev fra mamma»." },
       "example": "Jeg er fra Syria.",
       "translation": { "en": "from", "ru": "из, от", "uk": "від, із", "de": "von, aus", "es": "de, desde", "fr": "de", "pt-BR": "de", "lt": "iš, nuo" }
     },
@@ -102,6 +114,7 @@
       "word": "og",
       "partOfSpeech": "conjunction",
       "explanation": "",
+      "explanationTr": { "ru": "Соединяет два слова или две части фразы." },
       "example": "Jeg liker te og kaffe.",
       "translation": { "en": "and", "ru": "и", "uk": "і, та", "de": "und", "es": "y", "fr": "et", "pt-BR": "e", "lt": "ir" }
     },
@@ -110,6 +123,7 @@
       "word": "men",
       "partOfSpeech": "conjunction",
       "explanation": "",
+      "explanationTr": { "ru": "Противопоставляет: вторая часть идёт против ожидания." },
       "example": "Jeg er trøtt, men glad.",
       "translation": { "en": "but", "ru": "но", "uk": "але", "de": "aber", "es": "pero", "fr": "mais", "pt-BR": "mas", "lt": "bet" }
     },
@@ -118,6 +132,7 @@
       "word": "eller",
       "partOfSpeech": "conjunction",
       "explanation": "",
+      "explanationTr": { "ru": "Выбор из двух и больше вариантов." },
       "example": "Vil du ha te eller kaffe?",
       "translation": { "en": "or", "ru": "или", "uk": "або", "de": "oder", "es": "o", "fr": "ou", "pt-BR": "ou", "lt": "arba" }
     },
@@ -126,6 +141,7 @@
       "word": "fordi",
       "partOfSpeech": "conjunction",
       "explanation": "Vi forklarer hvorfor.",
+      "explanationTr": { "ru": "Объясняет причину; после него порядок слов как в обычном предложении." },
       "example": "Jeg blir hjemme fordi jeg er syk.",
       "translation": { "en": "because", "ru": "потому что", "uk": "тому що, бо", "de": "weil", "es": "porque", "fr": "parce que", "pt-BR": "porque", "lt": "nes, todėl kad" }
     },
@@ -134,6 +150,7 @@
       "word": "ikke",
       "partOfSpeech": "adverb",
       "explanation": "Står ofte etter «er», «har» eller «snakker»: Jeg snakker ikke …",
+      "explanationTr": { "ru": "Отрицание: обычно стоит после глагола — «Jeg snakker ikke tysk»." },
       "example": "Jeg snakker ikke tysk.",
       "translation": { "en": "not", "ru": "не", "uk": "не", "de": "nicht", "es": "no (+ verbo)", "fr": "ne … pas", "pt-BR": "não (+ verbo)", "lt": "ne" }
     },
@@ -142,6 +159,7 @@
       "word": "også",
       "partOfSpeech": "adverb",
       "explanation": "",
+      "explanationTr": { "ru": "Добавляет: и это тоже, вдобавок." },
       "example": "Jeg kommer også!",
       "translation": { "en": "also, too", "ru": "тоже, также", "uk": "теж, також", "de": "auch", "es": "también", "fr": "aussi", "pt-BR": "também", "lt": "taip pat, irgi" }
     },
@@ -150,6 +168,7 @@
       "word": "veldig",
       "partOfSpeech": "adverb",
       "explanation": "",
+      "explanationTr": { "ru": "Усиливает прилагательное или наречие: «veldig bra»." },
       "example": "Det er veldig kaldt ute.",
       "translation": { "en": "very", "ru": "очень", "uk": "дуже", "de": "sehr", "es": "muy", "fr": "très", "pt-BR": "muito (+ adjetivo)", "lt": "labai" }
     },
@@ -158,6 +177,7 @@
       "word": "mye",
       "partOfSpeech": "adverb",
       "explanation": "Motsatt av litt.",
+      "explanationTr": { "ru": "Большое количество того, что не считают поштучно: «mye vann»; для штук — «mange»." },
       "example": "Takk så mye!",
       "translation": { "en": "much, a lot", "ru": "много", "uk": "багато", "de": "viel", "es": "mucho", "fr": "beaucoup", "pt-BR": "muito (quantidade)", "lt": "daug" }
     },
@@ -166,6 +186,7 @@
       "word": "litt",
       "partOfSpeech": "adverb",
       "explanation": "Motsatt av mye.",
+      "explanationTr": { "ru": "Небольшое количество; «vent litt» — подожди немного." },
       "example": "Vent litt!",
       "translation": { "en": "a little, a bit", "ru": "немного", "uk": "трохи", "de": "ein bisschen", "es": "un poco", "fr": "un peu", "pt-BR": "um pouco", "lt": "truputį, šiek tiek" }
     },
@@ -174,6 +195,7 @@
       "word": "her",
       "partOfSpeech": "adverb",
       "explanation": "Motsatt av der.",
+      "explanationTr": { "ru": "В этом месте, рядом с говорящим; там — «der»." },
       "example": "Jeg bor her.",
       "translation": { "en": "here", "ru": "здесь, тут", "uk": "тут", "de": "hier", "es": "aquí", "fr": "ici", "pt-BR": "aqui", "lt": "čia" }
     }

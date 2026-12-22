@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "hus",
       "word": "et hus",
       "partOfSpeech": "noun",
       "explanation": "Et bygg der folk bor.",
+      "explanationTr": { "ru": "Здание, где живут люди; часто отдельный дом для одной семьи." },
       "example": "Vi bor i et rødt hus.",
       "translation": { "en": "house", "ru": "дом", "uk": "будинок", "de": "das Haus", "es": "la casa", "fr": "la maison", "pt-BR": "a casa", "lt": "namas" }
     },
@@ -14,6 +15,7 @@
       "word": "en leilighet",
       "partOfSpeech": "noun",
       "explanation": "Et hjem i et hus der mange familier bor.",
+      "explanationTr": { "ru": "Жильё из нескольких комнат в доме, где живёт много семей." },
       "example": "Leiligheten har tre rom.",
       "translation": { "en": "flat, apartment", "ru": "квартира", "uk": "квартира", "de": "die Wohnung", "es": "el apartamento", "fr": "l'appartement", "pt-BR": "o apartamento", "lt": "butas" }
     },
@@ -22,6 +24,7 @@
       "word": "et rom",
       "partOfSpeech": "noun",
       "explanation": "En del av et hus eller en leilighet.",
+      "explanationTr": { "ru": "Любое помещение в доме или квартире." },
       "example": "Rommet mitt er lite.",
       "translation": { "en": "room", "ru": "комната", "uk": "кімната", "de": "das Zimmer", "es": "la habitación", "fr": "la pièce", "pt-BR": "o cômodo", "lt": "kambarys" }
     },
@@ -30,6 +33,7 @@
       "word": "et kjøkken",
       "partOfSpeech": "noun",
       "explanation": "Rommet der vi lager mat.",
+      "explanationTr": { "ru": "Комната, где готовят, а в норвежских семьях часто и едят." },
       "example": "Vi spiser frokost på kjøkkenet.",
       "translation": { "en": "kitchen", "ru": "кухня", "uk": "кухня", "de": "die Küche", "es": "la cocina", "fr": "la cuisine", "pt-BR": "a cozinha", "lt": "virtuvė" }
     },
@@ -38,6 +42,7 @@
       "word": "et bad",
       "partOfSpeech": "noun",
       "explanation": "Rommet der vi dusjer og vasker oss.",
+      "explanationTr": { "ru": "Комната с душем или ванной, обычно вместе с туалетом." },
       "example": "Badet er ved siden av soverommet.",
       "translation": { "en": "bathroom", "ru": "ванная", "uk": "ванна кімната", "de": "das Badezimmer, das Bad", "es": "el baño", "fr": "la salle de bains", "pt-BR": "o banheiro", "lt": "vonios kambarys" }
     },
@@ -46,6 +51,7 @@
       "word": "en stue",
       "partOfSpeech": "noun",
       "explanation": "Rommet der vi sitter og ser på TV.",
+      "explanationTr": { "ru": "Общая комната, где сидят, смотрят телевизор и принимают гостей." },
       "example": "Vi ser på TV i stuen.",
       "translation": { "en": "living room", "ru": "гостиная", "uk": "вітальня", "de": "das Wohnzimmer", "es": "el salón, la sala de estar", "fr": "le salon", "pt-BR": "a sala de estar", "lt": "svetainė" }
     },
@@ -54,6 +60,7 @@
       "word": "et soverom",
       "partOfSpeech": "noun",
       "explanation": "Rommet der vi sover.",
+      "explanationTr": { "ru": "Комната, где спят." },
       "example": "Soverommet er stort.",
       "translation": { "en": "bedroom", "ru": "спальня", "uk": "спальня", "de": "das Schlafzimmer", "es": "el dormitorio", "fr": "la chambre", "pt-BR": "o quarto", "lt": "miegamasis" }
     },
@@ -62,6 +69,7 @@
       "word": "en dør",
       "partOfSpeech": "noun",
       "explanation": "Vi går inn og ut gjennom den.",
+      "explanationTr": { "ru": "То, через что входят в комнату или дом и выходят." },
       "example": "Kan du lukke døren?",
       "translation": { "en": "door", "ru": "дверь", "uk": "двері", "de": "die Tür", "es": "la puerta", "fr": "la porte", "pt-BR": "a porta", "lt": "durys" }
     },
@@ -70,6 +78,7 @@
       "word": "et vindu",
       "partOfSpeech": "noun",
       "explanation": "Vi ser ut gjennom det.",
+      "explanationTr": { "ru": "Проём со стеклом в стене, через который смотрят на улицу." },
       "example": "Åpne vinduet, det er varmt her.",
       "translation": { "en": "window", "ru": "окно", "uk": "вікно", "de": "das Fenster", "es": "la ventana", "fr": "la fenêtre", "pt-BR": "a janela", "lt": "langas" }
     },
@@ -78,6 +87,7 @@
       "word": "et bord",
       "partOfSpeech": "noun",
       "explanation": "Vi spiser og jobber ved det.",
+      "explanationTr": { "ru": "Мебель, за которой едят или работают." },
       "example": "Maten står på bordet.",
       "translation": { "en": "table", "ru": "стол", "uk": "стіл", "de": "der Tisch", "es": "la mesa", "fr": "la table", "pt-BR": "a mesa", "lt": "stalas" }
     },
@@ -86,6 +96,7 @@
       "word": "en stol",
       "partOfSpeech": "noun",
       "explanation": "Vi sitter på den.",
+      "explanationTr": { "ru": "Мебель, на которой сидит один человек." },
       "example": "Sett deg på stolen.",
       "translation": { "en": "chair", "ru": "стул", "uk": "стілець", "de": "der Stuhl", "es": "la silla", "fr": "la chaise", "pt-BR": "a cadeira", "lt": "kėdė" }
     },
@@ -94,6 +105,7 @@
       "word": "en seng",
       "partOfSpeech": "noun",
       "explanation": "Vi sover i den.",
+      "explanationTr": { "ru": "Мебель, на которой спят." },
       "example": "Sengen min er stor.",
       "translation": { "en": "bed", "ru": "кровать", "uk": "ліжко", "de": "das Bett", "es": "la cama", "fr": "le lit", "pt-BR": "a cama", "lt": "lova" }
     },
@@ -102,6 +114,7 @@
       "word": "en sofa",
       "partOfSpeech": "noun",
       "explanation": "En stor, myk stol for to eller flere.",
+      "explanationTr": { "ru": "Мягкое сиденье для двоих и больше людей." },
       "example": "Katten sover på sofaen.",
       "translation": { "en": "sofa", "ru": "диван", "uk": "диван", "de": "das Sofa", "es": "el sofá", "fr": "le canapé", "pt-BR": "o sofá", "lt": "sofa" }
     },
@@ -110,6 +123,7 @@
       "word": "et kjøleskap",
       "partOfSpeech": "noun",
       "explanation": "Et kaldt skap for mat.",
+      "explanationTr": { "ru": "Шкаф, в котором продукты хранятся в холоде." },
       "example": "Melken står i kjøleskapet.",
       "translation": { "en": "fridge", "ru": "холодильник", "uk": "холодильник", "de": "der Kühlschrank", "es": "la nevera", "fr": "le frigo", "pt-BR": "a geladeira", "lt": "šaldytuvas" }
     },
@@ -118,6 +132,7 @@
       "word": "en lampe",
       "partOfSpeech": "noun",
       "explanation": "Den gir lys.",
+      "explanationTr": { "ru": "Прибор, который даёт свет." },
       "example": "Lampen på bordet er ny.",
       "translation": { "en": "lamp", "ru": "лампа", "uk": "лампа", "de": "die Lampe", "es": "la lámpara", "fr": "la lampe", "pt-BR": "a luminária", "lt": "lempa" }
     },
@@ -126,6 +141,7 @@
       "word": "en nøkkel",
       "partOfSpeech": "noun",
       "explanation": "Vi låser døren med den.",
+      "explanationTr": { "ru": "Предмет, которым запирают и открывают дверь." },
       "example": "Jeg finner ikke nøkkelen min!",
       "translation": { "en": "key", "ru": "ключ", "uk": "ключ", "de": "der Schlüssel", "es": "la llave", "fr": "la clé", "pt-BR": "a chave", "lt": "raktas" }
     },
@@ -134,6 +150,7 @@
       "word": "en dusj",
       "partOfSpeech": "noun",
       "explanation": "Vi vasker oss under den.",
+      "explanationTr": { "ru": "Струя воды сверху, под которой моются; «ta en dusj» — принять душ." },
       "example": "Jeg tar en dusj hver morgen.",
       "translation": { "en": "shower", "ru": "душ", "uk": "душ", "de": "die Dusche", "es": "la ducha", "fr": "la douche", "pt-BR": "o chuveiro", "lt": "dušas" }
     },
@@ -142,6 +159,7 @@
       "word": "en hage",
       "partOfSpeech": "noun",
       "explanation": "Gress og blomster rundt huset.",
+      "explanationTr": { "ru": "Участок у дома с травой, цветами или деревьями." },
       "example": "Barna leker i hagen.",
       "translation": { "en": "garden", "ru": "сад", "uk": "сад", "de": "der Garten", "es": "el jardín", "fr": "le jardin", "pt-BR": "o jardim", "lt": "sodas" }
     },
@@ -150,6 +168,7 @@
       "word": "en etasje",
       "partOfSpeech": "noun",
       "explanation": "Et nivå i et hus.",
+      "explanationTr": { "ru": "Уровень в здании; в Норвегии счёт этажей начинается с первого, на уровне земли." },
       "example": "Huset har to etasjer.",
       "translation": { "en": "floor, storey", "ru": "этаж", "uk": "поверх", "de": "der Stock, die Etage", "es": "la planta", "fr": "l'étage", "pt-BR": "o andar", "lt": "aukštas" }
     },
@@ -158,6 +177,7 @@
       "word": "å bo",
       "partOfSpeech": "verb",
       "explanation": "Ha hjemmet sitt et sted. Nå: bor.",
+      "explanationTr": { "ru": "Иметь своё жильё где-то; про постоянное место жительства." },
       "example": "Jeg bor i Oslo.",
       "translation": { "en": "to live", "ru": "жить", "uk": "жити", "de": "wohnen", "es": "vivir", "fr": "habiter", "pt-BR": "morar", "lt": "gyventi" }
     },
@@ -166,6 +186,7 @@
       "word": "hjemme",
       "partOfSpeech": "adverb",
       "explanation": "I huset eller leiligheten din.",
+      "explanationTr": { "ru": "У себя дома, а не по пути; «hjem» — домой, куда." },
       "example": "Er du hjemme i kveld?",
       "translation": { "en": "at home", "ru": "дома", "uk": "вдома", "de": "zu Hause", "es": "en casa", "fr": "chez moi, à la maison", "pt-BR": "em casa", "lt": "namie" }
     }

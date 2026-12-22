@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "lykkelig",
       "word": "lykkelig",
       "partOfSpeech": "adjective",
       "explanation": "Veldig glad, over lang tid.",
+      "explanationTr": { "ru": "Глубоко и надолго счастлив — сильнее, чем просто «glad»." },
       "example": "De er lykkelige sammen.",
       "translation": { "ru": "счастливый" }
     },
@@ -14,6 +15,7 @@
       "word": "sint",
       "partOfSpeech": "adjective",
       "explanation": "Har en sterk, dårlig følelse når noe er galt.",
+      "explanationTr": { "ru": "Сильно недоволен и раздражён: «sint på noen» — злиться на кого-то." },
       "example": "Han ble sint da han tapte.",
       "translation": { "ru": "злой, сердитый" }
     },
@@ -22,6 +24,7 @@
       "word": "redd",
       "partOfSpeech": "adjective",
       "explanation": "Føler fare.",
+      "explanationTr": { "ru": "Когда страшно: «Jeg er redd for hunder» — я боюсь собак." },
       "example": "Er du redd for hunder?",
       "translation": { "ru": "испуганный; бояться" }
     },
@@ -30,6 +33,7 @@
       "word": "nervøs",
       "partOfSpeech": "adjective",
       "explanation": "Urolig før noe viktig.",
+      "explanationTr": { "ru": "Беспокойный перед чем-то важным: экзаменом, встречей, выступлением." },
       "example": "Jeg er nervøs før eksamen.",
       "translation": { "ru": "нервный, волнующийся" }
     },
@@ -38,6 +42,7 @@
       "word": "skuffet",
       "partOfSpeech": "adjective",
       "explanation": "Føler seg dårlig fordi noe ikke ble som man håpet.",
+      "explanationTr": { "ru": "Когда вышло хуже, чем ты надеялся." },
       "example": "Hun var skuffet over resultatet.",
       "translation": { "ru": "разочарованный" }
     },
@@ -46,6 +51,7 @@
       "word": "overrasket",
       "partOfSpeech": "adjective",
       "explanation": "Opplever noe man ikke ventet.",
+      "explanationTr": { "ru": "Когда случилось то, чего не ждал." },
       "example": "Jeg ble overrasket over gaven.",
       "translation": { "ru": "удивлённый" }
     },
@@ -54,6 +60,7 @@
       "word": "stolt",
       "partOfSpeech": "adjective",
       "explanation": "Glad for noe man selv eller andre har gjort.",
+      "explanationTr": { "ru": "Рад и доволен тем, что сделал ты или близкий: «stolt av deg» — горжусь тобой." },
       "example": "Jeg er stolt av deg!",
       "translation": { "ru": "гордый" }
     },
@@ -62,6 +69,7 @@
       "word": "ensom",
       "partOfSpeech": "adjective",
       "explanation": "Føler seg alene.",
+      "explanationTr": { "ru": "Грустит от одиночества, когда рядом нет близких; просто один — «alene»." },
       "example": "Mange eldre føler seg ensomme.",
       "translation": { "ru": "одинокий" }
     },
@@ -70,6 +78,7 @@
       "word": "forelsket",
       "partOfSpeech": "adjective",
       "explanation": "Har sterke følelser for en person.",
+      "explanationTr": { "ru": "Испытывает романтические чувства к кому-то: «forelsket i» — влюблён в." },
       "example": "Hun er forelsket i ham.",
       "translation": { "ru": "влюблённый" }
     },
@@ -78,6 +87,7 @@
       "word": "å savne",
       "partOfSpeech": "verb",
       "explanation": "Å være trist fordi noen eller noe er borte. (savner – savnet – har savnet)",
+      "explanationTr": { "ru": "Грустить без того, кого или чего нет рядом: «Jeg savner deg» — я скучаю по тебе." },
       "example": "Jeg savner familien min.",
       "translation": { "ru": "скучать" }
     },
@@ -86,6 +96,7 @@
       "word": "å glede seg til",
       "partOfSpeech": "phrase",
       "explanation": "Å vente på noe fint.",
+      "explanationTr": { "ru": "Радоваться заранее тому, что будет: «Jeg gleder meg til ferien!»." },
       "example": "Jeg gleder meg til sommeren!",
       "translation": { "ru": "ждать с радостью" }
     },
@@ -94,6 +105,7 @@
       "word": "å bekymre seg",
       "partOfSpeech": "verb",
       "explanation": "Å tenke mye på noe som kan gå galt. (bekymrer – bekymret – har bekymret)",
+      "explanationTr": { "ru": "Тревожиться о том, что может случиться плохое." },
       "example": "Ikke bekymre deg, det går bra.",
       "translation": { "ru": "беспокоиться" }
     },
@@ -102,6 +114,7 @@
       "word": "å elske",
       "partOfSpeech": "verb",
       "explanation": "Å være veldig glad i noen eller noe. (elsker – elsket – har elsket)",
+      "explanationTr": { "ru": "Очень сильно любить человека или что-то; сильнее, чем «være glad i»." },
       "example": "Jeg elsker deg.",
       "translation": { "ru": "любить" }
     },
@@ -110,6 +123,7 @@
       "word": "å hate",
       "partOfSpeech": "verb",
       "explanation": "Motsatt av å elske. (hater – hatet – har hatet)",
+      "explanationTr": { "ru": "Испытывать сильную неприязнь; в речи часто в шутку: «Jeg hater mandager»." },
       "example": "Jeg hater å stå opp tidlig.",
       "translation": { "ru": "ненавидеть" }
     },
@@ -118,6 +132,7 @@
       "word": "en følelse",
       "partOfSpeech": "noun",
       "explanation": "Noe man føler, som glede eller sinne.",
+      "explanationTr": { "ru": "То, что человек испытывает внутри: радость, страх, злость." },
       "example": "Det er en rar følelse.",
       "translation": { "ru": "чувство" }
     },
@@ -126,6 +141,7 @@
       "word": "å gråte",
       "partOfSpeech": "verb",
       "explanation": "Det kommer tårer fra øynene. (gråter – gråt – har grått)",
+      "explanationTr": { "ru": "Лить слёзы от горя, боли или радости." },
       "example": "Babyen gråter.",
       "translation": { "ru": "плакать" }
     },
@@ -134,6 +150,7 @@
       "word": "å le",
       "partOfSpeech": "verb",
       "explanation": "Å lage lyd fordi noe er morsomt. (ler – lo – har ledd)",
+      "explanationTr": { "ru": "Издавать звуки от смешного; «le av» — смеяться над." },
       "example": "Vi lo hele kvelden.",
       "translation": { "ru": "смеяться" }
     },
@@ -142,6 +159,7 @@
       "word": "å smile",
       "partOfSpeech": "verb",
       "explanation": "Å vise glede med munnen. (smiler – smilte – har smilt)",
+      "explanationTr": { "ru": "Показывать радость губами, без звука." },
       "example": "Hun smiler alltid.",
       "translation": { "ru": "улыбаться" }
     },
@@ -150,6 +168,7 @@
       "word": "fornøyd",
       "partOfSpeech": "adjective",
       "explanation": "Glad fordi noe ble bra.",
+      "explanationTr": { "ru": "Доволен результатом: всё получилось как надо." },
       "example": "Er du fornøyd med det nye huset?",
       "translation": { "ru": "довольный" }
     },
@@ -158,6 +177,7 @@
       "word": "sjalu",
       "partOfSpeech": "adjective",
       "explanation": "Vil ikke at andre skal ha det man har, eller den man er glad i.",
+      "explanationTr": { "ru": "Ревнует или завидует: не хочет делить человека или то, что есть у другого." },
       "example": "Han ble sjalu på broren sin.",
       "translation": { "ru": "ревнивый, завидующий" }
     },
@@ -166,6 +186,7 @@
       "word": "stresset",
       "partOfSpeech": "adjective",
       "explanation": "Har for mye å gjøre og for lite tid.",
+      "explanationTr": { "ru": "Когда слишком много дел и мало времени, и это давит." },
       "example": "Jeg er så stresset på jobben.",
       "translation": { "ru": "в стрессе" }
     },
@@ -174,6 +195,7 @@
       "word": "lei seg",
       "partOfSpeech": "phrase",
       "explanation": "Trist.",
+      "explanationTr": { "ru": "Грустный, расстроенный; «Jeg er lei meg» — мне жаль, мне грустно." },
       "example": "Hun er lei seg fordi katten døde.",
       "translation": { "ru": "расстроенный, грустный" }
     },
@@ -182,6 +204,7 @@
       "word": "å være lei av",
       "partOfSpeech": "phrase",
       "explanation": "Å ikke orke mer av noe.",
+      "explanationTr": { "ru": "Когда что-то так надоело, что больше не хочется: «Jeg er lei av regn»." },
       "example": "Jeg er lei av regn.",
       "translation": { "ru": "надоело" }
     }

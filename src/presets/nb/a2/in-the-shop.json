@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "prove",
       "word": "å prøve",
       "partOfSpeech": "verb",
       "explanation": "Å ta på seg klær for å se om de passer. Også: å forsøke. (prøver – prøvde – har prøvd)",
+      "explanationTr": { "ru": "Надеть одежду, чтобы посмотреть, как сидит; в целом — попробовать сделать." },
       "example": "Kan jeg prøve denne jakken?",
       "translation": { "ru": "примерять; пробовать" }
     },
@@ -14,6 +15,7 @@
       "word": "et prøverom",
       "partOfSpeech": "noun",
       "explanation": "Et lite rom i butikken der man prøver klær.",
+      "explanationTr": { "ru": "Кабинка в магазине, где меряют одежду." },
       "example": "Prøverommet er der borte.",
       "translation": { "ru": "примерочная" }
     },
@@ -22,6 +24,7 @@
       "word": "å passe",
       "partOfSpeech": "verb",
       "explanation": "Å ha riktig størrelse. (passer – passet – har passet)",
+      "explanationTr": { "ru": "Подходить по размеру или по ситуации: «Passer det?» — подходит?" },
       "example": "Buksen passer ikke.",
       "translation": { "ru": "подходить (по размеру)" }
     },
@@ -30,6 +33,7 @@
       "word": "å selge",
       "partOfSpeech": "verb",
       "explanation": "Å gi noe mot penger. (selger – solgte – har solgt)",
+      "explanationTr": { "ru": "Отдавать товар за деньги; прошедшее — «solgte»." },
       "example": "De selger brukte bøker.",
       "translation": { "ru": "продавать" }
     },
@@ -38,6 +42,7 @@
       "word": "et salg",
       "partOfSpeech": "noun",
       "explanation": "Når varer er billigere enn vanlig.",
+      "explanationTr": { "ru": "Продажа товаров, а также распродажа со скидками: «på salg»." },
       "example": "Skoene var på salg.",
       "translation": { "ru": "распродажа; продажа" }
     },
@@ -46,6 +51,7 @@
       "word": "en rabatt",
       "partOfSpeech": "noun",
       "explanation": "Når man betaler mindre enn vanlig pris.",
+      "explanationTr": { "ru": "Уменьшение цены, например для студентов или по карте магазина." },
       "example": "Studenter får ti prosent rabatt.",
       "translation": { "ru": "скидка" }
     },
@@ -54,6 +60,7 @@
       "word": "å returnere",
       "partOfSpeech": "verb",
       "explanation": "Å levere tilbake en vare. (returnerer – returnerte – har returnert)",
+      "explanationTr": { "ru": "Вернуть купленный товар в магазин; в Норвегии обычно сохраняют чек." },
       "example": "Kan jeg returnere genseren?",
       "translation": { "ru": "возвращать (товар)" }
     },
@@ -62,6 +69,7 @@
       "word": "en vare",
       "partOfSpeech": "noun",
       "explanation": "Noe man kan kjøpe i en butikk.",
+      "explanationTr": { "ru": "Всё, что продаётся в магазине; во мн. ч. «varer» — покупки." },
       "example": "Varene kommer på mandag.",
       "translation": { "ru": "товар" }
     },
@@ -70,6 +78,7 @@
       "word": "et kjøpesenter",
       "partOfSpeech": "noun",
       "explanation": "Et stort hus med mange butikker.",
+      "explanationTr": { "ru": "Большое здание со многими магазинами и кафе." },
       "example": "Vi møtes på kjøpesenteret.",
       "translation": { "ru": "торговый центр" }
     },
@@ -78,6 +87,7 @@
       "word": "en handlekurv",
       "partOfSpeech": "noun",
       "explanation": "En kurv man har varene i mens man handler.",
+      "explanationTr": { "ru": "Корзина, в которую кладут товары в магазине; в интернет-магазине — корзина покупок." },
       "example": "Ta en handlekurv ved døren.",
       "translation": { "ru": "корзина для покупок" }
     },
@@ -86,6 +96,7 @@
       "word": "en handleliste",
       "partOfSpeech": "noun",
       "explanation": "En liste over det man skal kjøpe.",
+      "explanationTr": { "ru": "Записка, что нужно купить." },
       "example": "Glemte du handlelisten?",
       "translation": { "ru": "список покупок" }
     },
@@ -94,6 +105,7 @@
       "word": "å veie",
       "partOfSpeech": "verb",
       "explanation": "Å finne ut hvor tung noe er. (veier – veide – har veid)",
+      "explanationTr": { "ru": "Измерить вес на весах, а также иметь вес: «Den veier to kilo»." },
       "example": "Du må veie frukten selv.",
       "translation": { "ru": "взвешивать; весить" }
     },
@@ -102,6 +114,7 @@
       "word": "et kilo",
       "partOfSpeech": "noun",
       "explanation": "Tusen gram.",
+      "explanationTr": { "ru": "Тысяча граммов; «en kilo» тоже правильно." },
       "example": "Et kilo poteter, takk.",
       "translation": { "ru": "килограмм" }
     },
@@ -110,6 +123,7 @@
       "word": "en liter",
       "partOfSpeech": "noun",
       "explanation": "En flaske melk er ofte en liter.",
+      "explanationTr": { "ru": "Мера жидкости: пакет молока обычно литр." },
       "example": "En liter melk koster 25 kroner.",
       "translation": { "ru": "литр" }
     },
@@ -118,6 +132,7 @@
       "word": "en flaske",
       "partOfSpeech": "noun",
       "explanation": "Glass eller plast med noe å drikke i.",
+      "explanationTr": { "ru": "Стеклянная или пластиковая ёмкость с узким горлом для напитков; в Норвегии бутылки сдают в автомат за деньги — «pant»." },
       "example": "Kjøp to flasker vann.",
       "translation": { "ru": "бутылка" }
     },
@@ -126,6 +141,7 @@
       "word": "en boks",
       "partOfSpeech": "noun",
       "explanation": "En liten ting man har mat eller andre ting i.",
+      "explanationTr": { "ru": "Металлическая или пластиковая ёмкость: банка консервов, коробочка." },
       "example": "En boks tomater, takk.",
       "translation": { "ru": "банка, коробка" }
     },
@@ -134,6 +150,7 @@
       "word": "å stå i kø",
       "partOfSpeech": "phrase",
       "explanation": "Å vente etter hverandre.",
+      "explanationTr": { "ru": "Ждать своей очереди друг за другом; норвежцы строго соблюдают очередь." },
       "example": "Vi sto i kø ved kassen.",
       "translation": { "ru": "стоять в очереди" }
     },
@@ -142,6 +159,7 @@
       "word": "en garanti",
       "partOfSpeech": "noun",
       "explanation": "Et løfte om at varen blir reparert hvis den blir ødelagt.",
+      "explanationTr": { "ru": "Обещание продавца бесплатно починить или заменить товар, если он сломается." },
       "example": "Telefonen har to års garanti.",
       "translation": { "ru": "гарантия" }
     },
@@ -150,6 +168,7 @@
       "word": "gratis",
       "partOfSpeech": "adjective",
       "explanation": "Koster ingenting.",
+      "explanationTr": { "ru": "Не стоит ни кроны." },
       "example": "Posen er gratis.",
       "translation": { "ru": "бесплатный" }
     },
@@ -158,6 +177,7 @@
       "word": "et merke",
       "partOfSpeech": "noun",
       "explanation": "Navnet på firmaet som lager noe.",
+      "explanationTr": { "ru": "Название фирмы, которая делает товар, а также знак или метка." },
       "example": "Hvilket merke er joggeskoene?",
       "translation": { "ru": "марка, бренд" }
     },
@@ -166,6 +186,7 @@
       "word": "å bruke penger",
       "partOfSpeech": "phrase",
       "explanation": "Å betale for ting.",
+      "explanationTr": { "ru": "Платить за что-то; «bruke mye penger» — много тратить." },
       "example": "Jeg bruker for mye penger på klær.",
       "translation": { "ru": "тратить деньги" }
     },
@@ -174,6 +195,7 @@
       "word": "å handle på nett",
       "partOfSpeech": "phrase",
       "explanation": "Å kjøpe ting på internett.",
+      "explanationTr": { "ru": "Заказывать товары через интернет-магазин." },
       "example": "Jeg handler mye på nett.",
       "translation": { "ru": "покупать в интернете" }
     },
@@ -182,6 +204,7 @@
       "word": "brukt",
       "partOfSpeech": "adjective",
       "explanation": "Ikke ny, noen andre har hatt den før.",
+      "explanationTr": { "ru": "Был уже у кого-то в пользовании, не новый." },
       "example": "Han kjøpte en brukt sykkel.",
       "translation": { "ru": "подержанный, б/у" }
     }

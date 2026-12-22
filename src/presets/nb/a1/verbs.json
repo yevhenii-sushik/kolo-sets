@@ -1,11 +1,12 @@
 {
-  "version": 3,
+  "version": 4,
   "cards": [
     {
       "id": "vaere",
       "word": "å være",
       "partOfSpeech": "verb",
       "explanation": "Nå: er. Jeg er, du er, hun er.",
+      "explanationTr": { "ru": "Главный глагол: «er» — одна форма для всех лиц, «jeg er, vi er»." },
       "example": "Det er fint å være her.",
       "translation": { "en": "to be", "ru": "быть", "uk": "бути", "de": "sein", "es": "ser, estar", "fr": "être", "pt-BR": "ser, estar", "lt": "būti" }
     },
@@ -14,6 +15,7 @@
       "word": "å ha",
       "partOfSpeech": "verb",
       "explanation": "Når noe er ditt: Jeg har en bil. Nå: har.",
+      "explanationTr": { "ru": "Владеть чем-то, а также вспомогательный глагол прошедшего: «jeg har spist»." },
       "example": "Jeg har en katt.",
       "translation": { "en": "to have", "ru": "иметь", "uk": "мати", "de": "haben", "es": "tener", "fr": "avoir", "pt-BR": "ter", "lt": "turėti" }
     },
@@ -22,6 +24,7 @@
       "word": "å gå",
       "partOfSpeech": "verb",
       "explanation": "Å bevege seg på beina. Nå: går.",
+      "explanationTr": { "ru": "Идти пешком; о транспорте «går» значит «ходит по расписанию»: «Bussen går klokka sju»." },
       "example": "Jeg går til jobben hver dag.",
       "translation": { "en": "to go, to walk", "ru": "идти, ходить", "uk": "іти, ходити", "de": "gehen", "es": "ir, caminar", "fr": "aller, marcher", "pt-BR": "ir, andar", "lt": "eiti, vaikščioti" }
     },
@@ -30,6 +33,7 @@
       "word": "å komme",
       "partOfSpeech": "verb",
       "explanation": "Å være på vei hit. Nå: kommer.",
+      "explanationTr": { "ru": "Двигаться к месту, где говорящий, или прибывать куда-то; «komme fra» — быть родом из." },
       "example": "Når kommer du hjem?",
       "translation": { "en": "to come", "ru": "приходить, прийти", "uk": "приходити, прийти", "de": "kommen", "es": "venir", "fr": "venir", "pt-BR": "vir", "lt": "ateiti" }
     },
@@ -38,6 +42,7 @@
       "word": "å gjøre",
       "partOfSpeech": "verb",
       "explanation": "Nå: gjør. Hva gjør du?",
+      "explanationTr": { "ru": "Самый общий глагол для любого действия: «Hva gjør du?» — что ты делаешь?" },
       "example": "Hva gjør du nå?",
       "translation": { "en": "to do", "ru": "делать", "uk": "робити", "de": "machen, tun", "es": "hacer", "fr": "faire", "pt-BR": "fazer", "lt": "daryti" }
     },
@@ -46,6 +51,7 @@
       "word": "å lage",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe nytt, for eksempel mat. Nå: lager.",
+      "explanationTr": { "ru": "Создавать что-то своими руками; «lage mat» — готовить еду." },
       "example": "Pappa lager middag.",
       "translation": { "en": "to make", "ru": "готовить, создавать", "uk": "готувати, створювати", "de": "machen (herstellen), kochen", "es": "preparar, hacer (algo nuevo)", "fr": "préparer, fabriquer", "pt-BR": "preparar, fazer (algo novo)", "lt": "gaminti, kurti" }
     },
@@ -54,6 +60,7 @@
       "word": "å si",
       "partOfSpeech": "verb",
       "explanation": "Å bruke ord. Nå: sier.",
+      "explanationTr": { "ru": "Произносить слова: «si hei», «si ja»; прошедшее — «sa»." },
       "example": "Hun sier at hun er syk.",
       "translation": { "en": "to say", "ru": "сказать, говорить", "uk": "сказати, казати", "de": "sagen", "es": "decir", "fr": "dire", "pt-BR": "dizer", "lt": "sakyti, pasakyti" }
     },
@@ -62,6 +69,7 @@
       "word": "å snakke",
       "partOfSpeech": "verb",
       "explanation": "Å si noe med ord til noen. Nå: snakker.",
+      "explanationTr": { "ru": "Говорить, беседовать с кем-то или говорить на языке: «snakke norsk»." },
       "example": "Snakker du norsk?",
       "translation": { "en": "to speak, to talk", "ru": "разговаривать, говорить (на языке)", "uk": "розмовляти, говорити", "de": "sprechen", "es": "hablar", "fr": "parler", "pt-BR": "falar", "lt": "kalbėti, kalbėtis" }
     },
@@ -70,6 +78,7 @@
       "word": "å se",
       "partOfSpeech": "verb",
       "explanation": "Vi ser med øynene. Nå: ser.",
+      "explanationTr": { "ru": "Видеть глазами; «se på» — смотреть на что-то, «se på TV»." },
       "example": "Jeg ser deg i morgen!",
       "translation": { "en": "to see, to look", "ru": "видеть, смотреть", "uk": "бачити, дивитися", "de": "sehen", "es": "ver, mirar", "fr": "voir, regarder", "pt-BR": "ver, olhar", "lt": "matyti, žiūrėti" }
     },
@@ -78,6 +87,7 @@
       "word": "å høre",
       "partOfSpeech": "verb",
       "explanation": "Vi hører med ørene. Nå: hører.",
+      "explanationTr": { "ru": "Слышать ушами; «høre på» — слушать, «høre på musikk»." },
       "example": "Hører du meg?",
       "translation": { "en": "to hear, to listen", "ru": "слышать, слушать", "uk": "чути, слухати", "de": "hören", "es": "oír, escuchar", "fr": "entendre, écouter", "pt-BR": "ouvir, escutar", "lt": "girdėti, klausyti" }
     },
@@ -86,6 +96,7 @@
       "word": "å skrive",
       "partOfSpeech": "verb",
       "explanation": "Å lage ord med penn eller på PC. Nå: skriver.",
+      "explanationTr": { "ru": "Писать рукой или набирать на компьютере." },
       "example": "Hun skriver en e-post.",
       "translation": { "en": "to write", "ru": "писать", "uk": "писати", "de": "schreiben", "es": "escribir", "fr": "écrire", "pt-BR": "escrever", "lt": "rašyti" }
     },
@@ -94,6 +105,7 @@
       "word": "å sove",
       "partOfSpeech": "verb",
       "explanation": "Vi gjør det i sengen om natten. Nå: sover.",
+      "explanationTr": { "ru": "Находиться во сне, отдыхать ночью." },
       "example": "Babyen sover.",
       "translation": { "en": "to sleep", "ru": "спать", "uk": "спати", "de": "schlafen", "es": "dormir", "fr": "dormir", "pt-BR": "dormir", "lt": "miegoti" }
     },
@@ -102,6 +114,7 @@
       "word": "å like",
       "partOfSpeech": "verb",
       "explanation": "Synes at noe er bra. Nå: liker.",
+      "explanationTr": { "ru": "Иметь хорошее отношение к чему-то: «Jeg liker kaffe» — я люблю кофе; про сильную любовь — «elske»." },
       "example": "Jeg liker kaffe.",
       "translation": { "en": "to like", "ru": "нравиться, любить", "uk": "подобатися, любити", "de": "mögen", "es": "gustar", "fr": "aimer", "pt-BR": "gostar (de)", "lt": "patikti, mėgti" }
     },
@@ -110,6 +123,7 @@
       "word": "å kunne",
       "partOfSpeech": "verb",
       "explanation": "Nå: kan. Jeg kan svømme.",
+      "explanationTr": { "ru": "Уметь или иметь возможность; после «kan» идёт глагол без «å»." },
       "example": "Jeg kan snakke engelsk.",
       "translation": { "en": "can, to be able to", "ru": "мочь, уметь", "uk": "могти, вміти", "de": "können", "es": "poder", "fr": "pouvoir", "pt-BR": "poder", "lt": "galėti, mokėti" }
     },
@@ -118,6 +132,7 @@
       "word": "å ville",
       "partOfSpeech": "verb",
       "explanation": "Ha lyst til noe. Nå: vil.",
+      "explanationTr": { "ru": "Хотеть что-то сделать: «Jeg vil sove»; после «vil» глагол без «å»." },
       "example": "Jeg vil hjem!",
       "translation": { "en": "to want", "ru": "хотеть", "uk": "хотіти", "de": "wollen", "es": "querer", "fr": "vouloir", "pt-BR": "querer", "lt": "norėti" }
     },
@@ -126,6 +141,7 @@
       "word": "å måtte",
       "partOfSpeech": "verb",
       "explanation": "Nå: må. Jeg må jobbe i dag.",
+      "explanationTr": { "ru": "Быть обязанным, когда без этого никак: «Jeg må gå»; после «må» глагол без «å»." },
       "example": "Vi må stå opp tidlig.",
       "translation": { "en": "must, to have to", "ru": "быть должным, нужно", "uk": "мусити, треба", "de": "müssen", "es": "tener que, deber", "fr": "devoir", "pt-BR": "ter que, dever", "lt": "turėti (privalėti), reikėti" }
     },
@@ -134,6 +150,7 @@
       "word": "å vite",
       "partOfSpeech": "verb",
       "explanation": "Ha svaret i hodet. Nå: vet.",
+      "explanationTr": { "ru": "Знать факт: «Jeg vet det»; знать человека — «kjenne»." },
       "example": "Jeg vet ikke.",
       "translation": { "en": "to know", "ru": "знать", "uk": "знати", "de": "wissen", "es": "saber", "fr": "savoir", "pt-BR": "saber", "lt": "žinoti" }
     },
@@ -142,6 +159,7 @@
       "word": "å ta",
       "partOfSpeech": "verb",
       "explanation": "Nå: tar.",
+      "explanationTr": { "ru": "Брать рукой, а также ехать на транспорте: «ta bussen»." },
       "example": "Hun tar med seg paraplyen.",
       "translation": { "en": "to take", "ru": "брать, взять", "uk": "брати, взяти", "de": "nehmen", "es": "tomar, coger", "fr": "prendre", "pt-BR": "pegar, levar", "lt": "imti, paimti" }
     },
@@ -150,6 +168,7 @@
       "word": "å gi",
       "partOfSpeech": "verb",
       "explanation": "Motsatt av å ta. Nå: gir.",
+      "explanationTr": { "ru": "Передавать что-то другому человеку; прошедшее — «ga»." },
       "example": "Hun gir meg en blomst.",
       "translation": { "en": "to give", "ru": "давать, дать", "uk": "давати, дати", "de": "geben", "es": "dar", "fr": "donner", "pt-BR": "dar", "lt": "duoti" }
     },
@@ -158,6 +177,7 @@
       "word": "å hjelpe",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe for andre. Nå: hjelper.",
+      "explanationTr": { "ru": "Делать что-то для другого, когда ему трудно." },
       "example": "Kan du hjelpe meg?",
       "translation": { "en": "to help", "ru": "помогать", "uk": "допомагати", "de": "helfen", "es": "ayudar", "fr": "aider", "pt-BR": "ajudar", "lt": "padėti" }
     },
@@ -166,6 +186,7 @@
       "word": "å vente",
       "partOfSpeech": "verb",
       "explanation": "Å være på et sted til noe skjer. Nå: venter.",
+      "explanationTr": { "ru": "Оставаться на месте, пока что-то не случится; «vente på» — ждать кого-то." },
       "example": "Vi venter på bussen.",
       "translation": { "en": "to wait", "ru": "ждать", "uk": "чекати", "de": "warten", "es": "esperar", "fr": "attendre", "pt-BR": "esperar", "lt": "laukti" }
     },
@@ -174,6 +195,7 @@
       "word": "å finne",
       "partOfSpeech": "verb",
       "explanation": "Å se det du leter etter. Nå: finner.",
+      "explanationTr": { "ru": "Обнаружить то, что искал; «finne ut» — выяснить." },
       "example": "Hvor kan jeg finne et apotek?",
       "translation": { "en": "to find", "ru": "находить, найти", "uk": "знаходити, знайти", "de": "finden", "es": "encontrar", "fr": "trouver", "pt-BR": "encontrar, achar", "lt": "rasti" }
     }

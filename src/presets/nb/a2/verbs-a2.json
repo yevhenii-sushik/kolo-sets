@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "begynne",
       "word": "å begynne",
       "partOfSpeech": "verb",
       "explanation": "Å starte. (begynner – begynte – har begynt)",
+      "explanationTr": { "ru": "Сделать первый шаг чего-то: «Filmen begynner klokka åtte»." },
       "example": "Filmen begynner klokka ni.",
       "translation": { "ru": "начинать" }
     },
@@ -14,6 +15,7 @@
       "word": "å slutte",
       "partOfSpeech": "verb",
       "explanation": "Å stoppe med noe. (slutter – sluttet – har sluttet)",
+      "explanationTr": { "ru": "Прекратить делать что-то: бросить курить, уйти с работы — «slutte i jobben»." },
       "example": "Han sluttet å røyke.",
       "translation": { "ru": "прекращать, бросать" }
     },
@@ -22,6 +24,7 @@
       "word": "å åpne",
       "partOfSpeech": "verb",
       "explanation": "Motsatt av å lukke. (åpner – åpnet – har åpnet)",
+      "explanationTr": { "ru": "Сделать так, чтобы можно было войти или увидеть внутри: дверь, окно, магазин." },
       "example": "Kan du åpne vinduet?",
       "translation": { "ru": "открывать" }
     },
@@ -30,6 +33,7 @@
       "word": "å lukke",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre at noe ikke er åpent. (lukker – lukket – har lukket)",
+      "explanationTr": { "ru": "Сделать так, чтобы было закрыто: дверь, окно, книгу." },
       "example": "Lukk døren, er du snill.",
       "translation": { "ru": "закрывать" }
     },
@@ -38,6 +42,7 @@
       "word": "å sette",
       "partOfSpeech": "verb",
       "explanation": "Å plassere noe. (setter – satte – har satt)",
+      "explanationTr": { "ru": "Поставить или посадить что-то: «sette koppen på bordet», «sette seg» — сесть." },
       "example": "Sett vesken på stolen.",
       "translation": { "ru": "ставить, сажать" }
     },
@@ -46,6 +51,7 @@
       "word": "å legge",
       "partOfSpeech": "verb",
       "explanation": "Å plassere noe ned. (legger – la – har lagt)",
+      "explanationTr": { "ru": "Положить что-то горизонтально: «legge boka på bordet»; «legge seg» — лечь." },
       "example": "Legg nøklene på bordet.",
       "translation": { "ru": "класть" }
     },
@@ -54,6 +60,7 @@
       "word": "å ligge",
       "partOfSpeech": "verb",
       "explanation": "Å være med hele kroppen ned, som i sengen. (ligger – lå – har ligget)",
+      "explanationTr": { "ru": "Находиться в лежачем положении, а также располагаться: «Oslo ligger i Norge»." },
       "example": "Boken ligger på bordet.",
       "translation": { "ru": "лежать" }
     },
@@ -62,6 +69,7 @@
       "word": "å stå",
       "partOfSpeech": "verb",
       "explanation": "Å være på beina, ikke sitte eller ligge. (står – sto – har stått)",
+      "explanationTr": { "ru": "Находиться на ногах, а также о надписи: «Det står i avisen» — написано в газете." },
       "example": "Flasken står i kjøleskapet.",
       "translation": { "ru": "стоять" }
     },
@@ -70,6 +78,7 @@
       "word": "å sitte",
       "partOfSpeech": "verb",
       "explanation": "Å være på en stol. (sitter – satt – har sittet)",
+      "explanationTr": { "ru": "Находиться на стуле или диване, в положении сидя." },
       "example": "Vi sitter i stuen.",
       "translation": { "ru": "сидеть" }
     },
@@ -78,6 +87,7 @@
       "word": "å bruke",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe med en ting. (bruker – brukte – har brukt)",
+      "explanationTr": { "ru": "Применять что-то для дела; «bruke tid» — тратить время." },
       "example": "Hvilken app bruker du?",
       "translation": { "ru": "использовать" }
     },
@@ -86,6 +96,7 @@
       "word": "å trenge",
       "partOfSpeech": "verb",
       "explanation": "Å måtte ha. (trenger – trengte – har trengt)",
+      "explanationTr": { "ru": "Нуждаться в чём-то: «Jeg trenger hjelp»; «trenger ikke» — не нужно." },
       "example": "Jeg trenger hjelp.",
       "translation": { "ru": "нуждаться" }
     },
@@ -94,6 +105,7 @@
       "word": "å tro",
       "partOfSpeech": "verb",
       "explanation": "Å mene at noe er sant. (tror – trodde – har trodd)",
+      "explanationTr": { "ru": "Думать, не будучи уверенным: «Jeg tror det» — думаю, да; а также верить." },
       "example": "Jeg tror det blir regn.",
       "translation": { "ru": "думать, верить" }
     },
@@ -102,6 +114,7 @@
       "word": "å tenke",
       "partOfSpeech": "verb",
       "explanation": "Å bruke hodet. (tenker – tenkte – har tenkt)",
+      "explanationTr": { "ru": "Думать головой, размышлять; «tenke på» — думать о ком-то." },
       "example": "Hva tenker du på?",
       "translation": { "ru": "думать" }
     },
@@ -110,6 +123,7 @@
       "word": "å mene",
       "partOfSpeech": "verb",
       "explanation": "Å tenke noe om noe og si det: Jeg mener at det er bra. (mener – mente – har ment)",
+      "explanationTr": { "ru": "Иметь мнение или подразумевать: «Hva mener du?» — что ты имеешь в виду?" },
       "example": "Hva mener du?",
       "translation": { "ru": "считать; иметь в виду" }
     },
@@ -118,6 +132,7 @@
       "word": "å bli",
       "partOfSpeech": "verb",
       "explanation": "Å begynne å være noe: Han blir lærer. Også: å være igjen. (blir – ble – har blitt)",
+      "explanationTr": { "ru": "Становиться кем-то или каким-то, а также оставаться: «bli hjemme» — остаться дома." },
       "example": "Hun ble lege. Vi blir hjemme i dag.",
       "translation": { "ru": "становиться; оставаться" }
     },
@@ -126,6 +141,7 @@
       "word": "å bære",
       "partOfSpeech": "verb",
       "explanation": "Å ha noe i hendene og flytte det. (bærer – bar – har båret)",
+      "explanationTr": { "ru": "Нести в руках или на себе тяжёлое." },
       "example": "Kan du bære kofferten?",
       "translation": { "ru": "нести" }
     },
@@ -134,6 +150,7 @@
       "word": "å følge",
       "partOfSpeech": "verb",
       "explanation": "Å gå med eller etter noen. (følger – fulgte – har fulgt)",
+      "explanationTr": { "ru": "Идти вслед за кем-то или провожать, а также следовать совету или правилу." },
       "example": "Jeg følger deg hjem.",
       "translation": { "ru": "следовать, провожать" }
     },
@@ -142,6 +159,7 @@
       "word": "å miste",
       "partOfSpeech": "verb",
       "explanation": "Å ikke ha noe lenger. (mister – mistet – har mistet)",
+      "explanationTr": { "ru": "Потерять вещь или человека; «miste bussen» — опоздать на автобус." },
       "example": "Jeg har mistet nøkkelen.",
       "translation": { "ru": "терять" }
     },
@@ -150,6 +168,7 @@
       "word": "å vise",
       "partOfSpeech": "verb",
       "explanation": "Å la noen se. (viser – viste – har vist)",
+      "explanationTr": { "ru": "Дать посмотреть, показать дорогу или объяснить на примере." },
       "example": "Kan du vise meg veien?",
       "translation": { "ru": "показывать" }
     },
@@ -158,6 +177,7 @@
       "word": "å skje",
       "partOfSpeech": "verb",
       "explanation": "Å hende. (skjer – skjedde – har skjedd)",
+      "explanationTr": { "ru": "Происходить: «Hva skjer?» — что происходит?, что нового?" },
       "example": "Hva skjedde?",
       "translation": { "ru": "происходить, случаться" }
     },
@@ -166,6 +186,7 @@
       "word": "å bestemme",
       "partOfSpeech": "verb",
       "explanation": "Å velge hva som skal skje. (bestemmer – bestemte – har bestemt)",
+      "explanationTr": { "ru": "Принять решение, а также распоряжаться: «Det er jeg som bestemmer»." },
       "example": "Vi har bestemt oss for å flytte.",
       "translation": { "ru": "решать" }
     },
@@ -174,6 +195,7 @@
       "word": "å velge",
       "partOfSpeech": "verb",
       "explanation": "Å ta en av flere. (velger – valgte – har valgt)",
+      "explanationTr": { "ru": "Выбрать одно из нескольких; «et valg» — выбор, выборы." },
       "example": "Velg en farge.",
       "translation": { "ru": "выбирать" }
     },
@@ -182,6 +204,7 @@
       "word": "å forstå",
       "partOfSpeech": "verb",
       "explanation": "Å skjønne. (forstår – forsto – har forstått)",
+      "explanationTr": { "ru": "Понять смысл; в речи часто «skjønne»." },
       "example": "Forstår du meg?",
       "translation": { "ru": "понимать" }
     },
@@ -190,6 +213,7 @@
       "word": "å holde",
       "partOfSpeech": "verb",
       "explanation": "Å ha noe i hånden. (holder – holdt – har holdt)",
+      "explanationTr": { "ru": "Держать в руках, а также сдерживать слово: «holde det du lover»." },
       "example": "Hold hånden min.",
       "translation": { "ru": "держать" }
     }

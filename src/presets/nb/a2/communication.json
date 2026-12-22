@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "mobil",
       "word": "en mobil",
       "partOfSpeech": "noun",
       "explanation": "En telefon man har med seg.",
+      "explanationTr": { "ru": "Телефон, который всегда с собой; говорят и «mobiltelefon»." },
       "example": "Mobilen min er tom for strøm.",
       "translation": { "ru": "мобильный телефон" }
     },
@@ -14,6 +15,7 @@
       "word": "å ringe",
       "partOfSpeech": "verb",
       "explanation": "Å bruke telefonen for å snakke med noen. (ringer – ringte – har ringt)",
+      "explanationTr": { "ru": "Звонить кому-то по телефону, а также звенеть — о звонке." },
       "example": "Jeg ringer deg i kveld.",
       "translation": { "ru": "звонить" }
     },
@@ -22,6 +24,7 @@
       "word": "en melding",
       "partOfSpeech": "noun",
       "explanation": "En kort tekst på telefonen.",
+      "explanationTr": { "ru": "Короткий текст на телефоне или в приложении; «sende en melding» — написать сообщение." },
       "example": "Jeg sendte deg en melding.",
       "translation": { "ru": "сообщение" }
     },
@@ -30,6 +33,7 @@
       "word": "å sende",
       "partOfSpeech": "verb",
       "explanation": "Å få noe til å gå til en annen. (sender – sendte – har sendt)",
+      "explanationTr": { "ru": "Сделать так, чтобы что-то дошло до другого: письмо, посылку, сообщение." },
       "example": "Kan du sende meg adressen?",
       "translation": { "ru": "отправлять" }
     },
@@ -38,6 +42,7 @@
       "word": "å få",
       "partOfSpeech": "verb",
       "explanation": "Å ta imot noe. (får – fikk – har fått)",
+      "explanationTr": { "ru": "Получить что-то; «Kan jeg få…?» — можно мне…?; с глаголом — «смочь, получить возможность»." },
       "example": "Fikk du e-posten min?",
       "translation": { "ru": "получать" }
     },
@@ -46,6 +51,7 @@
       "word": "en e-post",
       "partOfSpeech": "noun",
       "explanation": "Et brev på internett.",
+      "explanationTr": { "ru": "Письмо через интернет, а также сам почтовый ящик." },
       "example": "Jeg svarer på e-poster om morgenen.",
       "translation": { "ru": "электронное письмо, почта" }
     },
@@ -54,6 +60,7 @@
       "word": "et passord",
       "partOfSpeech": "noun",
       "explanation": "Et hemmelig ord man logger inn med.",
+      "explanationTr": { "ru": "Секретное слово или код для входа в программу или сайт." },
       "example": "Jeg har glemt passordet.",
       "translation": { "ru": "пароль" }
     },
@@ -62,6 +69,7 @@
       "word": "å logge inn",
       "partOfSpeech": "phrase",
       "explanation": "Å skrive navn og passord for å komme inn.",
+      "explanationTr": { "ru": "Ввести имя и пароль, чтобы попасть в аккаунт; выйти — «logge ut»." },
       "example": "Logg inn med BankID.",
       "translation": { "ru": "войти (в систему)" }
     },
@@ -70,6 +78,7 @@
       "word": "et nettsted",
       "partOfSpeech": "noun",
       "explanation": "En side på internett.",
+      "explanationTr": { "ru": "Сайт в интернете; в речи чаще «nettside»." },
       "example": "Du finner informasjonen på nettstedet vårt.",
       "translation": { "ru": "сайт" }
     },
@@ -78,6 +87,7 @@
       "word": "å laste ned",
       "partOfSpeech": "phrase",
       "explanation": "Å hente et program eller en fil til telefonen eller PC-en.",
+      "explanationTr": { "ru": "Получить файл или программу из интернета себе на устройство; загрузить в сеть — «laste opp»." },
       "example": "Last ned appen gratis.",
       "translation": { "ru": "скачивать" }
     },
@@ -86,6 +96,7 @@
       "word": "en app",
       "partOfSpeech": "noun",
       "explanation": "Et program på mobilen.",
+      "explanationTr": { "ru": "Программа на телефоне или планшете." },
       "example": "Jeg betaler med en app.",
       "translation": { "ru": "приложение" }
     },
@@ -94,6 +105,7 @@
       "word": "å google",
       "partOfSpeech": "verb",
       "explanation": "Å søke etter noe på internett. (googler – googlet – har googlet)",
+      "explanationTr": { "ru": "Искать что-то в интернете, обычно в Google." },
       "example": "Jeg googlet adressen.",
       "translation": { "ru": "гуглить" }
     },
@@ -102,6 +114,7 @@
       "word": "en skjerm",
       "partOfSpeech": "noun",
       "explanation": "Glasset på telefonen eller PC-en der man ser bilder og tekst.",
+      "explanationTr": { "ru": "Стекло на телефоне, компьютере или телевизоре, где показываются картинки и текст." },
       "example": "Skjermen er knust.",
       "translation": { "ru": "экран" }
     },
@@ -110,6 +123,7 @@
       "word": "en lader",
       "partOfSpeech": "noun",
       "explanation": "Ledningen man lader telefonen med.",
+      "explanationTr": { "ru": "Провод или устройство, которым заряжают телефон." },
       "example": "Har du en lader jeg kan låne?",
       "translation": { "ru": "зарядка, зарядное устройство" }
     },
@@ -118,6 +132,7 @@
       "word": "et batteri",
       "partOfSpeech": "noun",
       "explanation": "Det som gir strøm til telefonen.",
+      "explanationTr": { "ru": "То, что даёт телефону электричество; «batteriet er tomt» — батарея села." },
       "example": "Batteriet er nesten tomt.",
       "translation": { "ru": "батарея, аккумулятор" }
     },
@@ -126,6 +141,7 @@
       "word": "et nett",
       "partOfSpeech": "noun",
       "explanation": "Internett. Også: et nett til å fiske med.",
+      "explanationTr": { "ru": "Интернет, а также сетка, например рыболовная; «på nettet» — в интернете." },
       "example": "Jeg har ikke nett her.",
       "translation": { "ru": "сеть, интернет" }
     },
@@ -134,6 +150,7 @@
       "word": "å legge på",
       "partOfSpeech": "phrase",
       "explanation": "Å avslutte en telefonsamtale.",
+      "explanationTr": { "ru": "Закончить телефонный разговор." },
       "example": "Hun la på før jeg fikk svart.",
       "translation": { "ru": "положить трубку" }
     },
@@ -142,6 +159,7 @@
       "word": "en samtale",
       "partOfSpeech": "noun",
       "explanation": "Når to eller flere snakker sammen.",
+      "explanationTr": { "ru": "Разговор между людьми, в том числе по телефону." },
       "example": "Vi hadde en lang samtale.",
       "translation": { "ru": "разговор" }
     },
@@ -150,6 +168,7 @@
       "word": "å chatte",
       "partOfSpeech": "verb",
       "explanation": "Å skrive korte meldinger fram og tilbake. (chatter – chattet – har chattet)",
+      "explanationTr": { "ru": "Быстро переписываться короткими сообщениями." },
       "example": "Vi chatter hver kveld.",
       "translation": { "ru": "переписываться, чатиться" }
     },
@@ -158,6 +177,7 @@
       "word": "å ta et bilde",
       "partOfSpeech": "phrase",
       "explanation": "Å lage et bilde med kamera eller mobil.",
+      "explanationTr": { "ru": "Сделать снимок камерой или телефоном." },
       "example": "Kan du ta et bilde av oss?",
       "translation": { "ru": "сфотографировать" }
     },
@@ -166,6 +186,7 @@
       "word": "et nummer",
       "partOfSpeech": "noun",
       "explanation": "Tallene man ringer.",
+      "explanationTr": { "ru": "Номер телефона, дома или места; «Hva er nummeret ditt?»." },
       "example": "Hva er nummeret ditt?",
       "translation": { "ru": "номер" }
     },
@@ -174,6 +195,7 @@
       "word": "et brev",
       "partOfSpeech": "noun",
       "explanation": "En tekst på papir man sender i posten.",
+      "explanationTr": { "ru": "Письмо на бумаге, которое отправляют по почте." },
       "example": "Jeg fikk et brev fra banken.",
       "translation": { "ru": "письмо" }
     },
@@ -182,6 +204,7 @@
       "word": "å skru på",
       "partOfSpeech": "phrase",
       "explanation": "Å få en maskin eller lampe til å starte. Motsatt: å skru av.",
+      "explanationTr": { "ru": "Включить прибор или свет; выключить — «skru av»." },
       "example": "Skru på lyset, er du snill.",
       "translation": { "ru": "включать" }
     },
@@ -190,6 +213,7 @@
       "word": "en lenke",
       "partOfSpeech": "noun",
       "explanation": "Tekst man kan trykke på for å komme til en side.",
+      "explanationTr": { "ru": "Адрес, на который нажимают, чтобы открыть страницу; «en lenke» — ещё и цепь." },
       "example": "Jeg sender deg lenken.",
       "translation": { "ru": "ссылка" }
     }

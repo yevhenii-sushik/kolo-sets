@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "tom",
       "word": "tom",
       "partOfSpeech": "adjective",
       "explanation": "Uten noe inni.",
+      "explanationTr": { "ru": "В нём ничего нет: пустая бутылка, пустая комната." },
       "example": "Flasken er tom.",
       "translation": { "ru": "пустой" }
     },
@@ -14,6 +15,7 @@
       "word": "full",
       "partOfSpeech": "adjective",
       "explanation": "Det er ikke plass til mer.",
+      "explanationTr": { "ru": "Больше ничего не влезет; о человеке в разговоре — пьяный." },
       "example": "Bussen er full.",
       "translation": { "ru": "полный" }
     },
@@ -22,6 +24,7 @@
       "word": "myk",
       "partOfSpeech": "adjective",
       "explanation": "Ikke hard.",
+      "explanationTr": { "ru": "Легко поддаётся при нажатии: подушка, хлеб, кожа." },
       "example": "Puten er myk.",
       "translation": { "ru": "мягкий" }
     },
@@ -30,6 +33,7 @@
       "word": "hard",
       "partOfSpeech": "adjective",
       "explanation": "Ikke myk.",
+      "explanationTr": { "ru": "Не поддаётся при нажатии: камень, лёд; о работе — тяжёлый." },
       "example": "Brødet er hardt.",
       "translation": { "ru": "твёрдый, жёсткий" }
     },
@@ -38,6 +42,7 @@
       "word": "våt",
       "partOfSpeech": "adjective",
       "explanation": "Full av vann.",
+      "explanationTr": { "ru": "Пропитан водой, например после дождя." },
       "example": "Håret mitt er vått.",
       "translation": { "ru": "мокрый" }
     },
@@ -46,6 +51,7 @@
       "word": "tørr",
       "partOfSpeech": "adjective",
       "explanation": "Ikke våt.",
+      "explanationTr": { "ru": "Без воды и влаги: сухая одежда, сухая погода." },
       "example": "Klærne er tørre.",
       "translation": { "ru": "сухой" }
     },
@@ -54,6 +60,7 @@
       "word": "bred",
       "partOfSpeech": "adjective",
       "explanation": "Stor fra side til side.",
+      "explanationTr": { "ru": "Большой поперёк, с одной стороны до другой: широкая улица, река." },
       "example": "Veien er bred.",
       "translation": { "ru": "широкий" }
     },
@@ -62,6 +69,7 @@
       "word": "smal",
       "partOfSpeech": "adjective",
       "explanation": "Ikke bred.",
+      "explanationTr": { "ru": "Небольшой поперёк: узкая дорога, узкая дверь." },
       "example": "Gaten er veldig smal.",
       "translation": { "ru": "узкий" }
     },
@@ -70,6 +78,7 @@
       "word": "dyp",
       "partOfSpeech": "adjective",
       "explanation": "Går langt ned.",
+      "explanationTr": { "ru": "Уходит далеко вниз: глубокое озеро, глубокая тарелка." },
       "example": "Vannet er dypt her.",
       "translation": { "ru": "глубокий" }
     },
@@ -78,6 +87,7 @@
       "word": "farlig",
       "partOfSpeech": "adjective",
       "explanation": "Kan skade deg.",
+      "explanationTr": { "ru": "Может причинить вред или угрожает жизни." },
       "example": "Det er farlig å bade her.",
       "translation": { "ru": "опасный" }
     },
@@ -86,6 +96,7 @@
       "word": "trygg",
       "partOfSpeech": "adjective",
       "explanation": "Ikke farlig.",
+      "explanationTr": { "ru": "Без опасности, где можно чувствовать себя спокойно; Норвегию часто называют «et trygt land»." },
       "example": "Norge er et trygt land.",
       "translation": { "ru": "безопасный" }
     },
@@ -94,6 +105,7 @@
       "word": "sunn",
       "partOfSpeech": "adjective",
       "explanation": "Bra for kroppen.",
+      "explanationTr": { "ru": "Полезен для здоровья: «sunn mat»; о человеке — здоровый, крепкий." },
       "example": "Fisk er sunn mat.",
       "translation": { "ru": "полезный, здоровый" }
     },
@@ -102,6 +114,7 @@
       "word": "enkel",
       "partOfSpeech": "adjective",
       "explanation": "Lett, ikke komplisert.",
+      "explanationTr": { "ru": "Без сложностей, лёгкий для понимания; о вещи — скромный, без украшений." },
       "example": "Oppgaven er enkel.",
       "translation": { "ru": "простой" }
     },
@@ -110,6 +123,7 @@
       "word": "mulig",
       "partOfSpeech": "adjective",
       "explanation": "Kan skje.",
+      "explanationTr": { "ru": "Может случиться или получиться; «så fort som mulig» — как можно быстрее." },
       "example": "Er det mulig å få et glass vann?",
       "translation": { "ru": "возможный" }
     },
@@ -118,6 +132,7 @@
       "word": "umulig",
       "partOfSpeech": "adjective",
       "explanation": "Kan ikke skje.",
+      "explanationTr": { "ru": "Никак не может случиться или получиться." },
       "example": "Det er umulig å rekke toget nå.",
       "translation": { "ru": "невозможный" }
     },
@@ -126,6 +141,7 @@
       "word": "forskjellig",
       "partOfSpeech": "adjective",
       "explanation": "Ikke lik.",
+      "explanationTr": { "ru": "Не такой, как другой: «forskjellige farger» — разные цвета." },
       "example": "Vi er veldig forskjellige.",
       "translation": { "ru": "разный" }
     },
@@ -134,6 +150,7 @@
       "word": "lik",
       "partOfSpeech": "adjective",
       "explanation": "Ser ut som, er den samme.",
+      "explanationTr": { "ru": "Такой же или очень похожий: «Hun er lik moren sin»." },
       "example": "Tvillingene er helt like.",
       "translation": { "ru": "одинаковый, похожий" }
     },
@@ -142,6 +159,7 @@
       "word": "spennende",
       "partOfSpeech": "adjective",
       "explanation": "Gjør at man vil vite mer.",
+      "explanationTr": { "ru": "Так интересно, что хочется узнать, что дальше: фильм, поездка, работа." },
       "example": "Boken er veldig spennende.",
       "translation": { "ru": "захватывающий" }
     },
@@ -150,6 +168,7 @@
       "word": "interessant",
       "partOfSpeech": "adjective",
       "explanation": "Noe man vil vite mer om.",
+      "explanationTr": { "ru": "Вызывает интерес, хочется узнать больше." },
       "example": "Det var et interessant program.",
       "translation": { "ru": "интересный" }
     },
@@ -158,6 +177,7 @@
       "word": "rar",
       "partOfSpeech": "adjective",
       "explanation": "Ikke som vanlig.",
+      "explanationTr": { "ru": "Необычный и непонятный, не такой, как ожидаешь." },
       "example": "Maten smaker rart.",
       "translation": { "ru": "странный" }
     },
@@ -166,6 +186,7 @@
       "word": "vanlig",
       "partOfSpeech": "adjective",
       "explanation": "Slik det pleier å være.",
+      "explanationTr": { "ru": "Такой, как всегда бывает, ничего особенного; «som vanlig» — как обычно." },
       "example": "Det er vanlig å ta av seg skoene inne.",
       "translation": { "ru": "обычный" }
     },
@@ -174,6 +195,7 @@
       "word": "populær",
       "partOfSpeech": "adjective",
       "explanation": "Mange liker den.",
+      "explanationTr": { "ru": "Нравится многим людям." },
       "example": "Kafeen er veldig populær.",
       "translation": { "ru": "популярный" }
     },
@@ -182,6 +204,7 @@
       "word": "ledig",
       "partOfSpeech": "adjective",
       "explanation": "Ikke opptatt, fri.",
+      "explanationTr": { "ru": "Не занят: свободное место, свободная работа — «ledig stilling»." },
       "example": "Er denne plassen ledig?",
       "translation": { "ru": "свободный" }
     }

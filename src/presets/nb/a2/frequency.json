@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "alltid",
       "word": "alltid",
       "partOfSpeech": "adverb",
       "explanation": "Hver gang.",
+      "explanationTr": { "ru": "Каждый раз, без исключений." },
       "example": "Han kommer alltid for sent.",
       "translation": { "ru": "всегда" }
     },
@@ -14,6 +15,7 @@
       "word": "aldri",
       "partOfSpeech": "adverb",
       "explanation": "Ikke en eneste gang.",
+      "explanationTr": { "ru": "Ни разу, ни в какой момент." },
       "example": "Jeg har aldri vært i Tromsø.",
       "translation": { "ru": "никогда" }
     },
@@ -22,6 +24,7 @@
       "word": "ofte",
       "partOfSpeech": "adverb",
       "explanation": "Mange ganger.",
+      "explanationTr": { "ru": "Много раз, регулярно." },
       "example": "Vi spiser ofte fisk.",
       "translation": { "ru": "часто" }
     },
@@ -30,6 +33,7 @@
       "word": "sjelden",
       "partOfSpeech": "adverb",
       "explanation": "Ikke ofte.",
+      "explanationTr": { "ru": "Не часто, лишь изредка." },
       "example": "Det snør sjelden i Bergen.",
       "translation": { "ru": "редко" }
     },
@@ -38,6 +42,7 @@
       "word": "noen ganger",
       "partOfSpeech": "phrase",
       "explanation": "Ikke alltid, men av og til.",
+      "explanationTr": { "ru": "Не всегда, но бывает." },
       "example": "Noen ganger tar jeg bussen.",
       "translation": { "ru": "иногда" }
     },
@@ -46,6 +51,7 @@
       "word": "av og til",
       "partOfSpeech": "phrase",
       "explanation": "Noen ganger.",
+      "explanationTr": { "ru": "Иногда, время от времени; синоним «noen ganger»." },
       "example": "Av og til jobber jeg hjemmefra.",
       "translation": { "ru": "время от времени" }
     },
@@ -54,6 +60,7 @@
       "word": "hver dag",
       "partOfSpeech": "phrase",
       "explanation": "Alle dager.",
+      "explanationTr": { "ru": "Каждый день без пропусков; «hverdag» слитно — будний день." },
       "example": "Jeg leser hver dag.",
       "translation": { "ru": "каждый день" }
     },
@@ -62,6 +69,7 @@
       "word": "en gang",
       "partOfSpeech": "phrase",
       "explanation": "Én gang. Også: en dag for lenge siden.",
+      "explanationTr": { "ru": "«en gang» — один раз или когда-то давно; «to ganger» — два раза." },
       "example": "Jeg har vært der en gang.",
       "translation": { "ru": "однажды, один раз" }
     },
@@ -70,6 +78,7 @@
       "word": "to ganger i uken",
       "partOfSpeech": "phrase",
       "explanation": "To ganger hver uke.",
+      "explanationTr": { "ru": "Так говорят о частоте: «en gang i måneden» — раз в месяц." },
       "example": "Jeg trener to ganger i uken.",
       "translation": { "ru": "два раза в неделю" }
     },
@@ -78,6 +87,7 @@
       "word": "nettopp",
       "partOfSpeech": "adverb",
       "explanation": "For veldig kort tid siden.",
+      "explanationTr": { "ru": "Совсем недавно, только что: «Han har nettopp gått»." },
       "example": "Hun har nettopp gått.",
       "translation": { "ru": "только что" }
     },
@@ -86,6 +96,7 @@
       "word": "snart",
       "partOfSpeech": "adverb",
       "explanation": "Om kort tid.",
+      "explanationTr": { "ru": "Через короткое время; «Vi sees snart!» — до скорого!" },
       "example": "Vi er snart framme.",
       "translation": { "ru": "скоро" }
     },
@@ -94,6 +105,7 @@
       "word": "senere",
       "partOfSpeech": "adverb",
       "explanation": "Etter dette.",
+      "explanationTr": { "ru": "Через какое-то время, после этого; «Vi snakkes senere» — поговорим потом." },
       "example": "Vi snakkes senere!",
       "translation": { "ru": "позже" }
     },
@@ -102,6 +114,7 @@
       "word": "tidligere",
       "partOfSpeech": "adverb",
       "explanation": "Før.",
+      "explanationTr": { "ru": "Раньше, в прошлом или раньше обычного времени." },
       "example": "Tidligere bodde jeg i Russland.",
       "translation": { "ru": "раньше" }
     },
@@ -110,6 +123,7 @@
       "word": "for … siden",
       "partOfSpeech": "phrase",
       "explanation": "Sier hvor lang tid det er siden noe skjedde.",
+      "explanationTr": { "ru": "Сколько времени прошло: «for to år siden» — два года назад." },
       "example": "Jeg kom til Norge for to år siden.",
       "translation": { "ru": "… назад" }
     },
@@ -118,6 +132,7 @@
       "word": "om",
       "partOfSpeech": "preposition",
       "explanation": "Sier når noe skjer i framtiden.",
+      "explanationTr": { "ru": "О будущем: «om en time» — через час; «om morgenen» — по утрам." },
       "example": "Toget går om ti minutter.",
       "translation": { "ru": "через (о времени)" }
     },
@@ -126,6 +141,7 @@
       "word": "i fjor",
       "partOfSpeech": "adverb",
       "explanation": "Året før dette året.",
+      "explanationTr": { "ru": "Год, который был перед этим." },
       "example": "Vi var i Spania i fjor.",
       "translation": { "ru": "в прошлом году" }
     },
@@ -134,6 +150,7 @@
       "word": "neste",
       "partOfSpeech": "adjective",
       "explanation": "Den som kommer etter.",
+      "explanationTr": { "ru": "Тот, что будет следующим: «neste uke» — на следующей неделе." },
       "example": "Vi ses neste uke!",
       "translation": { "ru": "следующий" }
     },
@@ -142,6 +159,7 @@
       "word": "forrige",
       "partOfSpeech": "adjective",
       "explanation": "Den som kom før.",
+      "explanationTr": { "ru": "Тот, что был перед этим: «forrige uke» — на прошлой неделе." },
       "example": "Forrige helg var vi på hytten.",
       "translation": { "ru": "прошлый, предыдущий" }
     },
@@ -150,6 +168,7 @@
       "word": "lenge",
       "partOfSpeech": "adverb",
       "explanation": "En lang tid.",
+      "explanationTr": { "ru": "Длительное время; «Hvor lenge?» — как долго?" },
       "example": "Har du ventet lenge?",
       "translation": { "ru": "долго" }
     },
@@ -158,6 +177,7 @@
       "word": "fortsatt",
       "partOfSpeech": "adverb",
       "explanation": "Som før.",
+      "explanationTr": { "ru": "Так же, как было, до сих пор: «Han bor fortsatt i Oslo»." },
       "example": "Er du fortsatt syk?",
       "translation": { "ru": "всё ещё" }
     },
@@ -166,6 +186,7 @@
       "word": "ennå",
       "partOfSpeech": "adverb",
       "explanation": "Fram til nå.",
+      "explanationTr": { "ru": "До сих пор, пока ещё; часто с «ikke»: «ikke ennå» — ещё нет." },
       "example": "Jeg har ikke spist ennå.",
       "translation": { "ru": "ещё (не), пока" }
     },
@@ -174,6 +195,7 @@
       "word": "allerede",
       "partOfSpeech": "adverb",
       "explanation": "Før man ventet.",
+      "explanationTr": { "ru": "Раньше, чем ожидали: «Er du allerede her?»." },
       "example": "Er du allerede ferdig?",
       "translation": { "ru": "уже" }
     },
@@ -182,6 +204,7 @@
       "word": "igjen",
       "partOfSpeech": "adverb",
       "explanation": "En gang til.",
+      "explanationTr": { "ru": "Ещё раз, повторно; «Si det igjen» — скажи ещё раз." },
       "example": "Kan du si det igjen?",
       "translation": { "ru": "снова, опять" }
     },
@@ -190,6 +213,7 @@
       "word": "tidlig",
       "partOfSpeech": "adjective",
       "explanation": "Før vanlig tid. Motsatt av sen.",
+      "explanationTr": { "ru": "До обычного времени: «tidlig om morgenen» — рано утром." },
       "example": "Jeg står opp tidlig.",
       "translation": { "ru": "ранний, рано" }
     },
@@ -198,6 +222,7 @@
       "word": "sent",
       "partOfSpeech": "adverb",
       "explanation": "Etter vanlig tid.",
+      "explanationTr": { "ru": "После обычного времени; «for sent» — слишком поздно." },
       "example": "Det er sent, jeg må gå.",
       "translation": { "ru": "поздно" }
     }

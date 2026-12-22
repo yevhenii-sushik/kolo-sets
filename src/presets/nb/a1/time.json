@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "mandag",
       "word": "mandag",
       "partOfSpeech": "noun",
       "explanation": "Den første dagen i uken.",
+      "explanationTr": { "ru": "Первый день рабочей недели; дни недели пишутся со строчной буквы, «på mandag» — в понедельник." },
       "example": "På mandag begynner jeg på norskkurs.",
       "translation": { "en": "Monday", "ru": "понедельник", "uk": "понеділок", "de": "der Montag", "es": "el lunes", "fr": "le lundi", "pt-BR": "a segunda-feira", "lt": "pirmadienis" }
     },
@@ -14,6 +15,7 @@
       "word": "tirsdag",
       "partOfSpeech": "noun",
       "explanation": "Dagen etter mandag.",
+      "explanationTr": { "ru": "Второй день недели, идёт после понедельника." },
       "example": "Jeg trener hver tirsdag.",
       "translation": { "en": "Tuesday", "ru": "вторник", "uk": "вівторок", "de": "der Dienstag", "es": "el martes", "fr": "le mardi", "pt-BR": "a terça-feira", "lt": "antradienis" }
     },
@@ -22,6 +24,7 @@
       "word": "onsdag",
       "partOfSpeech": "noun",
       "explanation": "Dagen midt i uken.",
+      "explanationTr": { "ru": "Середина рабочей недели." },
       "example": "Vi har møte på onsdag.",
       "translation": { "en": "Wednesday", "ru": "среда", "uk": "середа", "de": "der Mittwoch", "es": "el miércoles", "fr": "le mercredi", "pt-BR": "a quarta-feira", "lt": "trečiadienis" }
     },
@@ -30,6 +33,7 @@
       "word": "torsdag",
       "partOfSpeech": "noun",
       "explanation": "Dagen før fredag.",
+      "explanationTr": { "ru": "Четвёртый день недели, накануне пятницы." },
       "example": "På torsdag er butikken åpen til klokka ni.",
       "translation": { "en": "Thursday", "ru": "четверг", "uk": "четвер", "de": "der Donnerstag", "es": "el jueves", "fr": "le jeudi", "pt-BR": "a quinta-feira", "lt": "ketvirtadienis" }
     },
@@ -38,6 +42,7 @@
       "word": "fredag",
       "partOfSpeech": "noun",
       "explanation": "Den siste arbeidsdagen i uken.",
+      "explanationTr": { "ru": "Последний рабочий день перед выходными." },
       "example": "Endelig fredag!",
       "translation": { "en": "Friday", "ru": "пятница", "uk": "п'ятниця", "de": "der Freitag", "es": "el viernes", "fr": "le vendredi", "pt-BR": "a sexta-feira", "lt": "penktadienis" }
     },
@@ -46,6 +51,7 @@
       "word": "lørdag",
       "partOfSpeech": "noun",
       "explanation": "Den første dagen i helgen.",
+      "explanationTr": { "ru": "Первый выходной день; многие магазины работают, но короче." },
       "example": "På lørdag går vi på tur.",
       "translation": { "en": "Saturday", "ru": "суббота", "uk": "субота", "de": "der Samstag", "es": "el sábado", "fr": "le samedi", "pt-BR": "o sábado", "lt": "šeštadienis" }
     },
@@ -54,6 +60,7 @@
       "word": "søndag",
       "partOfSpeech": "noun",
       "explanation": "Den siste dagen i uken.",
+      "explanationTr": { "ru": "Выходной день, когда в Норвегии почти все магазины закрыты." },
       "example": "Butikkene er stengt på søndag.",
       "translation": { "en": "Sunday", "ru": "воскресенье", "uk": "неділя", "de": "der Sonntag", "es": "el domingo", "fr": "le dimanche", "pt-BR": "o domingo", "lt": "sekmadienis" }
     },
@@ -62,6 +69,7 @@
       "word": "en dag",
       "partOfSpeech": "noun",
       "explanation": "24 timer.",
+      "explanationTr": { "ru": "Сутки или светлое время суток; «i dag» — сегодня." },
       "example": "Det var en fin dag.",
       "translation": { "en": "day", "ru": "день", "uk": "день", "de": "der Tag", "es": "el día", "fr": "le jour", "pt-BR": "o dia", "lt": "diena" }
     },
@@ -70,6 +78,7 @@
       "word": "en uke",
       "partOfSpeech": "noun",
       "explanation": "Sju dager, fra mandag til søndag.",
+      "explanationTr": { "ru": "Семь дней с понедельника по воскресенье; в Норвегии недели часто называют номером: «uke 32»." },
       "example": "Jeg er i Oslo en uke.",
       "translation": { "en": "week", "ru": "неделя", "uk": "тиждень", "de": "die Woche", "es": "la semana", "fr": "la semaine", "pt-BR": "a semana", "lt": "savaitė" }
     },
@@ -78,6 +87,7 @@
       "word": "en helg",
       "partOfSpeech": "noun",
       "explanation": "Lørdag og søndag.",
+      "explanationTr": { "ru": "Суббота и воскресенье вместе; «i helgen» — на выходных." },
       "example": "Hva skal du gjøre i helgen?",
       "translation": { "en": "weekend", "ru": "выходные", "uk": "вихідні", "de": "das Wochenende", "es": "el fin de semana", "fr": "le week-end", "pt-BR": "o fim de semana", "lt": "savaitgalis" }
     },
@@ -86,6 +96,7 @@
       "word": "en time",
       "partOfSpeech": "noun",
       "explanation": "60 minutter.",
+      "explanationTr": { "ru": "Шестьдесят минут; не путай с английским «time»: «en time» — это ровно час." },
       "example": "Filmen er to timer lang.",
       "translation": { "en": "hour", "ru": "час", "uk": "година", "de": "die Stunde", "es": "la hora", "fr": "l'heure", "pt-BR": "a hora", "lt": "valanda" }
     },
@@ -94,6 +105,7 @@
       "word": "et minutt",
       "partOfSpeech": "noun",
       "explanation": "60 sekunder.",
+      "explanationTr": { "ru": "Шестьдесят секунд; «vent et minutt» — подожди минутку." },
       "example": "Vent et minutt!",
       "translation": { "en": "minute", "ru": "минута", "uk": "хвилина", "de": "die Minute", "es": "el minuto", "fr": "la minute", "pt-BR": "o minuto", "lt": "minutė" }
     },
@@ -102,6 +114,7 @@
       "word": "i dag",
       "partOfSpeech": "adverb",
       "explanation": "Denne dagen.",
+      "explanationTr": { "ru": "Этот день, в который мы говорим." },
       "example": "I dag er det mandag.",
       "translation": { "en": "today", "ru": "сегодня", "uk": "сьогодні", "de": "heute", "es": "hoy", "fr": "aujourd'hui", "pt-BR": "hoje", "lt": "šiandien" }
     },
@@ -110,6 +123,7 @@
       "word": "i morgen",
       "partOfSpeech": "adverb",
       "explanation": "Dagen etter i dag.",
+      "explanationTr": { "ru": "День после сегодняшнего; не путай с «morgen» — утро." },
       "example": "Vi sees i morgen!",
       "translation": { "en": "tomorrow", "ru": "завтра", "uk": "завтра", "de": "morgen", "es": "mañana", "fr": "demain", "pt-BR": "amanhã", "lt": "rytoj" }
     },
@@ -118,6 +132,7 @@
       "word": "i går",
       "partOfSpeech": "adverb",
       "explanation": "Dagen før i dag.",
+      "explanationTr": { "ru": "День перед сегодняшним." },
       "example": "I går var jeg på jobb.",
       "translation": { "en": "yesterday", "ru": "вчера", "uk": "вчора", "de": "gestern", "es": "ayer", "fr": "hier", "pt-BR": "ontem", "lt": "vakar" }
     },
@@ -126,6 +141,7 @@
       "word": "nå",
       "partOfSpeech": "adverb",
       "explanation": "Akkurat i dette øyeblikket.",
+      "explanationTr": { "ru": "В этот самый момент; «akkurat nå» — прямо сейчас." },
       "example": "Jeg må gå nå.",
       "translation": { "en": "now", "ru": "сейчас", "uk": "зараз", "de": "jetzt", "es": "ahora", "fr": "maintenant", "pt-BR": "agora", "lt": "dabar" }
     },
@@ -134,6 +150,7 @@
       "word": "en morgen",
       "partOfSpeech": "noun",
       "explanation": "Den første delen av dagen.",
+      "explanationTr": { "ru": "Начало дня, примерно до обеда; «i morgen» — уже завтра, а «i morges» — сегодня утром." },
       "example": "Jeg drikker kaffe hver morgen.",
       "translation": { "en": "morning", "ru": "утро", "uk": "ранок", "de": "der Morgen", "es": "la mañana", "fr": "le matin", "pt-BR": "a manhã", "lt": "rytas" }
     },
@@ -142,6 +159,7 @@
       "word": "en kveld",
       "partOfSpeech": "noun",
       "explanation": "Den siste delen av dagen, før natten.",
+      "explanationTr": { "ru": "Время после обеда и до ночи; «i kveld» — сегодня вечером." },
       "example": "Hva gjør du i kveld?",
       "translation": { "en": "evening", "ru": "вечер", "uk": "вечір", "de": "der Abend", "es": "la noche (antes de dormir)", "fr": "le soir", "pt-BR": "a noite (antes de dormir)", "lt": "vakaras" }
     },
@@ -150,6 +168,7 @@
       "word": "en natt",
       "partOfSpeech": "noun",
       "explanation": "Når det er mørkt og vi sover.",
+      "explanationTr": { "ru": "Тёмное время, когда спят; «i natt» — этой ночью." },
       "example": "Jeg sov godt i natt.",
       "translation": { "en": "night", "ru": "ночь", "uk": "ніч", "de": "die Nacht", "es": "la noche (cuando dormimos)", "fr": "la nuit", "pt-BR": "a noite (quando dormimos)", "lt": "naktis" }
     },
@@ -158,6 +177,7 @@
       "word": "Hva er klokka?",
       "partOfSpeech": "phrase",
       "explanation": "Vi spør hvor mye klokka er.",
+      "explanationTr": { "ru": "Вопрос о времени на часах; отвечают «Den er…» или «Klokka er…»." },
       "example": "Unnskyld, hva er klokka? – Den er fem.",
       "translation": { "en": "What time is it?", "ru": "Который час?", "uk": "Котра година?", "de": "Wie spät ist es?", "es": "¿Qué hora es?", "fr": "Quelle heure est-il ?", "pt-BR": "Que horas são?", "lt": "Kiek valandų?" }
     }

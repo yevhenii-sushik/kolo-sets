@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "jul",
       "word": "jul",
       "partOfSpeech": "noun",
       "explanation": "Høytiden 24.–26. desember.",
+      "explanationTr": { "ru": "Главный зимний праздник; в Норвегии подарки открывают вечером 24 декабря." },
       "example": "God jul og godt nytt år!",
       "translation": { "ru": "Рождество" }
     },
@@ -14,6 +15,7 @@
       "word": "påske",
       "partOfSpeech": "noun",
       "explanation": "En høytid om våren. Mange går på ski i påsken.",
+      "explanationTr": { "ru": "Весенний праздник с несколькими выходными; многие норвежцы едут в горы кататься на лыжах." },
       "example": "I påsken er vi på hytten.",
       "translation": { "ru": "Пасха" }
     },
@@ -22,6 +24,7 @@
       "word": "nyttår",
       "partOfSpeech": "noun",
       "explanation": "Starten på et nytt år.",
+      "explanationTr": { "ru": "Начало нового года, праздник в ночь на 1 января с фейерверками." },
       "example": "Hvor feirer du nyttår?",
       "translation": { "ru": "Новый год" }
     },
@@ -30,6 +33,7 @@
       "word": "en nasjonaldag",
       "partOfSpeech": "noun",
       "explanation": "Landets egen dag. I Norge er det 17. mai.",
+      "explanationTr": { "ru": "Главный праздник страны; в Норвегии это 17 мая с детскими шествиями." },
       "example": "På nasjonaldagen går barna i tog.",
       "translation": { "ru": "национальный праздник" }
     },
@@ -38,6 +42,7 @@
       "word": "en bursdag",
       "partOfSpeech": "noun",
       "explanation": "Dagen man ble født.",
+      "explanationTr": { "ru": "День, когда ты родился, и праздник в этот день." },
       "example": "Når har du bursdag?",
       "translation": { "ru": "день рождения" }
     },
@@ -46,6 +51,7 @@
       "word": "å gratulere",
       "partOfSpeech": "verb",
       "explanation": "Å si til noen at man er glad for dem, for eksempel på bursdagen. (gratulerer – gratulerte – har gratulert)",
+      "explanationTr": { "ru": "Сказать человеку, что радуешься за него; «Gratulerer!» — поздравляю!" },
       "example": "Vi gratulerer deg med ny jobb!",
       "translation": { "ru": "поздравлять" }
     },
@@ -54,6 +60,7 @@
       "word": "Gratulerer med dagen!",
       "partOfSpeech": "phrase",
       "explanation": "Det vi sier på noens bursdag.",
+      "explanationTr": { "ru": "Поздравление с днём рождения или другим важным днём, дословно «поздравляю с днём»." },
       "example": "Gratulerer med dagen, mamma!",
       "translation": { "ru": "С днём рождения!" }
     },
@@ -62,6 +69,7 @@
       "word": "en gave",
       "partOfSpeech": "noun",
       "explanation": "Noe man gir til noen.",
+      "explanationTr": { "ru": "То, что дарят: на день рождения, Рождество; говорят и «presang»." },
       "example": "Takk for gaven!",
       "translation": { "ru": "подарок" }
     },
@@ -70,6 +78,7 @@
       "word": "å feire",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe spesielt på en stor dag. (feirer – feiret – har feiret)",
+      "explanationTr": { "ru": "Отмечать праздник или важное событие." },
       "example": "Vi feirer jul hos besteforeldrene.",
       "translation": { "ru": "праздновать" }
     },
@@ -78,6 +87,7 @@
       "word": "et selskap",
       "partOfSpeech": "noun",
       "explanation": "En fest med gjester. Også: et firma.",
+      "explanationTr": { "ru": "Гости, праздник дома, а также компания-фирма." },
       "example": "Vi har selskap på lørdag.",
       "translation": { "ru": "вечеринка, приём; компания" }
     },
@@ -86,6 +96,7 @@
       "word": "en fest",
       "partOfSpeech": "noun",
       "explanation": "Når mange møtes for å ha det gøy.",
+      "explanationTr": { "ru": "Праздник или вечеринка, где весело проводят время." },
       "example": "Kommer du på festen?",
       "translation": { "ru": "праздник, вечеринка" }
     },
@@ -94,6 +105,7 @@
       "word": "å invitere",
       "partOfSpeech": "verb",
       "explanation": "Å be noen komme. (inviterer – inviterte – har invitert)",
+      "explanationTr": { "ru": "Позвать кого-то в гости или на праздник." },
       "example": "Vi inviterer hele klassen.",
       "translation": { "ru": "приглашать" }
     },
@@ -102,6 +114,7 @@
       "word": "en gjest",
       "partOfSpeech": "noun",
       "explanation": "En som er på besøk.",
+      "explanationTr": { "ru": "Человек, который пришёл в гости или живёт в гостинице." },
       "example": "Gjestene kommer klokka seks.",
       "translation": { "ru": "гость" }
     },
@@ -110,6 +123,7 @@
       "word": "et bryllup",
       "partOfSpeech": "noun",
       "explanation": "Når to gifter seg.",
+      "explanationTr": { "ru": "Праздник, когда двое вступают в брак." },
       "example": "Bryllupet er i august.",
       "translation": { "ru": "свадьба" }
     },
@@ -118,6 +132,7 @@
       "word": "å gifte seg",
       "partOfSpeech": "verb",
       "explanation": "Å bli gift med noen. (gifter – giftet – har giftet)",
+      "explanationTr": { "ru": "Вступить в брак — одно слово и для мужчины, и для женщины: «gifte seg med»." },
       "example": "De giftet seg i fjor.",
       "translation": { "ru": "жениться, выходить замуж" }
     },
@@ -126,6 +141,7 @@
       "word": "en tradisjon",
       "partOfSpeech": "noun",
       "explanation": "Noe man gjør år etter år.",
+      "explanationTr": { "ru": "То, что делают из года в год, как принято." },
       "example": "Det er tradisjon å spise ribbe på julaften.",
       "translation": { "ru": "традиция" }
     },
@@ -134,6 +150,7 @@
       "word": "julaften",
       "partOfSpeech": "noun",
       "explanation": "Dagen og kvelden 24. desember.",
+      "explanationTr": { "ru": "Вечер 24 декабря — главный день норвежского Рождества." },
       "example": "På julaften åpner vi gavene.",
       "translation": { "ru": "сочельник" }
     },
@@ -142,6 +159,7 @@
       "word": "en kake",
       "partOfSpeech": "noun",
       "explanation": "Søt mat man baker til fest.",
+      "explanationTr": { "ru": "Сладкая выпечка для праздника: и торт, и пирог." },
       "example": "Hun bakte en sjokoladekake.",
       "translation": { "ru": "торт, пирог" }
     },
@@ -150,6 +168,7 @@
       "word": "et flagg",
       "partOfSpeech": "noun",
       "explanation": "Et stykke stoff med landets farger.",
+      "explanationTr": { "ru": "Ткань с цветами страны; 17 мая норвежцы вывешивают флаги повсюду." },
       "example": "Vi henger ut flagget 17. mai.",
       "translation": { "ru": "флаг" }
     },
@@ -158,6 +177,7 @@
       "word": "en helligdag",
       "partOfSpeech": "noun",
       "explanation": "En fridag fordi det er høytid.",
+      "explanationTr": { "ru": "Праздничный день, когда не работают, например на Рождество и Пасху." },
       "example": "Andre påskedag er en helligdag.",
       "translation": { "ru": "праздничный выходной день" }
     },
@@ -166,6 +186,7 @@
       "word": "å pynte",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe fint til fest. (pynter – pyntet – har pyntet)",
+      "explanationTr": { "ru": "Делать красивым к празднику: украшать ёлку, стол, комнату." },
       "example": "Vi pynter juletreet sammen.",
       "translation": { "ru": "украшать" }
     },
@@ -174,6 +195,7 @@
       "word": "en konfirmasjon",
       "partOfSpeech": "noun",
       "explanation": "En fest for ungdom på 14–15 år.",
+      "explanationTr": { "ru": "Праздник для подростков около 15 лет — церковный или светский, с подарками и гостями." },
       "example": "Hun hadde konfirmasjon i mai.",
       "translation": { "ru": "конфирмация" }
     },
@@ -182,6 +204,7 @@
       "word": "å skåle",
       "partOfSpeech": "verb",
       "explanation": "Å løfte glasset og drikke for noen. (skåler – skålte – har skålt)",
+      "explanationTr": { "ru": "Поднять бокалы и выпить за кого-то; «Skål!» — ваше здоровье!" },
       "example": "La oss skåle for brudeparet!",
       "translation": { "ru": "чокаться, поднимать тост" }
     }
