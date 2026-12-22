@@ -594,7 +594,9 @@
   "tabs": {
     "label": "Rinkiniai",
     "my": "Mano rinkiniai",
-    "kolo": "Kolo rinkiniai"
+    "kolo": "Kolo rinkiniai",
+    "myShort": "Mano",
+    "koloShort": "Kolo"
   },
   "ready": {
     "subtitle": "Teminiai Kolo žodžių rinkiniai. Pridėk vieną ir iš karto pradėk mokytis: nauji žodžiai ateina tavo tempu.",
@@ -614,6 +616,10 @@
     "noneText": "Pridedame juos kursas po kurso. Kol kas sukurk savo rinkinį: tai užtrunka minutę.",
     "onlyIn": "Kol kas {levels} išversti tik į {language} kalbą.",
     "showIn": "Rodyti {language} kalba",
+    "levelPicker": "Lygis",
+    "levelProgress": "Pridėta: {added} iš {total}",
+    "addedCaption": "pridėta",
+    "addNamed": "Pridėti „{name}“",
     "levels": {
       "A1": "Pradedantiesiems",
       "A2": "Pagrindai",

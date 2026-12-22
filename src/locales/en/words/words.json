@@ -574,7 +574,9 @@
   "tabs": {
     "label": "Sets",
     "my": "My sets",
-    "kolo": "Kolo sets"
+    "kolo": "Kolo sets",
+    "myShort": "Mine",
+    "koloShort": "Kolo"
   },
   "ready": {
     "subtitle": "Themed word sets from Kolo. Add one and start learning right away: new words come in at your own pace.",
@@ -594,6 +596,10 @@
     "noneText": "We're adding them course by course. For now, create your own set: it takes a minute.",
     "onlyIn": "For now, {levels} are translated into {language} only.",
     "showIn": "Show in {language}",
+    "levelPicker": "Level",
+    "levelProgress": "Added: {added} of {total}",
+    "addedCaption": "added",
+    "addNamed": "Add “{name}”",
     "levels": {
       "A1": "Beginner",
       "A2": "Elementary",

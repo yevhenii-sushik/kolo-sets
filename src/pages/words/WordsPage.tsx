@@ -1,4 +1,4 @@
-import { useState, useMemo, useCallback, useEffect, useRef } from "react";
+import { useState, useMemo, useCallback, useEffect, useId, useRef, type ReactNode } from "react";
 import { flushSync } from "react-dom";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import {
@@ -18,14 +18,14 @@ import {
 import { Badge, Button, Card, Field, Heading, IconButton, Input, Loading, Modal, Skeleton, Text, cx, useReveal } from "../../ui";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
-import { courseName } from "../../courses/languages";
-import CourseFlag from "../../components/courses/CourseFlag";
+import { courseFlag, courseName } from "../../courses/languages";
 import {
   buildCollection,
   deleteCollection,
   updateCollectionMeta,
   applyCollectionOrder,
   saveCollectionOrder,
+  isDueCard,
 } from "../../utils/storage";
 import { useData } from "../../contexts/DataContext";
 import { useAuth } from "../../contexts/AuthContext";
@@ -39,7 +39,6 @@ import ConfirmDialog from "../../components/ConfirmDialog";
 import Toast from "../../components/ui/Toast";
 import WordSearchResults from "../../components/cards/WordSearchResults";
 import { OrbitScene } from "../../components/scenes/OrbitScene";
-import { Segmented } from "../../components/other/SettingsList";
 import ReadySets from "../../components/presets/ReadySets";
 import { FIND_WORD_EVENT, searchCards } from "../../utils/wordSearch";
 import { saveInBackground } from "../../utils/backgroundSave";
@@ -66,7 +65,7 @@ import {
 import { CSS } from "@dnd-kit/utilities";
 import { hasPresets } from "../../presets";
 import { AnimatePresence, motion } from "framer-motion";
-import { DUR, tween } from "../../design/motion";
+import { DUR, PILL_SPRING, tween } from "../../design/motion";
 
 type WordsTab = "my" | "kolo";
 
@@ -421,12 +420,73 @@ function SectionLabel({ children, count, icon }: { children: React.ReactNode; co
   );
 }
 
+// Флаг курса на весь круг, как круглый значок: эмодзи крупнее круга, края флага срезаны. У языков без «своей»
+// страны — буквы кода, как в CourseFlag
+function RoundFlag({ code, voice }: { code: string; voice?: string }) {
+  const flag = courseFlag(code, voice);
+  return (
+    <span
+      aria-hidden
+      className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full bg-inset leading-none ring-1 ring-line sm:h-10 sm:w-10"
+    >
+      {flag ? (
+        <span className="block scale-125 text-5xl sm:scale-150">{flag}</span>
+      ) : (
+        <span className="font-display text-xs font-extrabold uppercase text-muted">{code.slice(0, 2)}</span>
+      )}
+    </span>
+  );
+}
+
+// Вкладки командной строки — чипы: у выбранной мягкая оранжевая подложка, она переезжает к новой вкладке, как
+// пилюля в Segmented. На телефоне подписи короткие («Мои», «Kolo»): в строке ещё поиск и «+»
+function BarTabs<T extends string>({
+  value,
+  options,
+  onChange,
+  label,
+}: {
+  value: T;
+  options: { value: T; label: string; short: string; icon?: ReactNode }[];
+  onChange: (v: T) => void;
+  label: string;
+}) {
+  const pill = useId();
+  return (
+    <div role="radiogroup" aria-label={label} className="flex gap-1">
+      {options.map((o) => {
+        const active = o.value === value;
+        return (
+          <button
+            key={o.value}
+            type="button"
+            role="radio"
+            aria-checked={active}
+            onClick={() => onChange(o.value)}
+            className={cx(
+              "relative flex h-11 items-center gap-1.5 rounded-full px-4 text-sm font-semibold transition-colors",
+              "focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent",
+              active ? "text-accent-ink" : "text-muted hover:text-fg",
+            )}
+          >
+            {active && <motion.span layoutId={pill} transition={PILL_SPRING} aria-hidden className="absolute inset-0 rounded-full bg-accent-soft" />}
+            {o.icon && <span className={cx("relative inline-flex", !active && "text-special")}>{o.icon}</span>}
+            <span className="relative sm:hidden">{o.short}</span>
+            <span className="relative max-sm:hidden">{o.label}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
 // ── Main Page ─────────────────────────────────────────────────────────────────
 export default function WordsPage() {
   const navigate = useNavigate();
   const { t, language } = useI18n();
   const lib = t.words.library;
-  const setsCount = (n: number) => plural(getLanguageInfo(language).htmlLang, n, lib.setsCount);
+  const htmlLang = getLanguageInfo(language).htmlLang;
+  const setsCount = (n: number) => plural(htmlLang, n, lib.setsCount);
   const { user } = useAuth();
   const {
     collections,
@@ -728,7 +788,10 @@ export default function WordsPage() {
         (prev) => {
           const params = new URLSearchParams(prev);
           if (next === "kolo") params.set("tab", "kolo");
-          else params.delete("tab");
+          else {
+            params.delete("tab");
+            params.delete("level"); // уровень вкладки Kolo (components/presets/ReadySets.tsx)
+          }
           return params;
         },
         { replace: true },
@@ -777,6 +840,17 @@ export default function WordsPage() {
   // Искать есть в чём — только когда в курсе есть слова; среди наборов Kolo поиска нет
   const reveal = useReveal(!contentReady);
   const canSearch = tab === "my" && contentReady && collections.some((c) => c.cards.length > 0);
+  // Слов во всех наборах курса и сколько из них ждёт повторения — строка рядом с названием курса.
+  // «Ждёт» — тот же isDueCard, что на главной и в сессии Perigee
+  const { wordsTotal, dueTotal } = useMemo(() => {
+    let words = 0;
+    let due = 0;
+    for (const c of collections) {
+      words += c.cards.length;
+      due += c.cards.filter(isDueCard).length;
+    }
+    return { wordsTotal: words, dueTotal: due };
+  }, [collections]);
   const searching = canSearch && query.trim().length > 0;
   const search = useMemo(() => (searching ? searchCards(collections, query) : null), [searching, collections, query]);
   const wantsFind = Boolean((location.state as { findWord?: boolean } | null)?.findWord);
@@ -846,102 +920,75 @@ export default function WordsPage() {
 
   return (
     <div>
-      {/* ── Шапка: заголовок и действия. На телефоне — одна строка: курс слева, кнопки-значки справа ── */}
-      <div className="mb-4 flex items-center justify-between gap-3 sm:mb-6 sm:gap-4">
-        {/* Заголовок — курс: на этой странице только его наборы и папки */}
-        <div className="flex min-w-0 items-center gap-3">
-          {activeCourse && (
-            <>
-              <CourseFlag code={activeCourse.id} voice={activeCourse.voice} size="md" className="sm:hidden" />
-              <CourseFlag code={activeCourse.id} voice={activeCourse.voice} size="lg" className="max-sm:hidden" />
-            </>
-          )}
-          <div className="grid min-w-0 gap-0.5 sm:gap-1">
+      {/* ── Шапка: курс и командная строка (вариант «Командная строка», 2026-12-22). Курс — флаг, название
+           и одна строка цифр; всё, что делают со списком, — в одной парящей панели: вкладки, поиск, папка и
+           новый набор. На телефоне «Новая папка» — значком у названия, а поиск свёрнут в значок и
+           раскрывается на всю панель, пока вкладок не видно ── */}
+      <div className="mb-8 grid gap-4 sm:mb-10 sm:gap-6">
+        <div className="flex items-center gap-3 sm:gap-4">
+          {activeCourse && <RoundFlag code={activeCourse.id} voice={activeCourse.voice} />}
+          {/* Заголовок — курс: на этой странице только его наборы и папки */}
+          <div className="min-w-0 flex-1 sm:flex sm:items-center sm:justify-between sm:gap-6">
             <Heading size={1} className="break-words">
               {activeCourse ? courseName(activeCourse.id, getLanguageInfo(language).htmlLang) : t.words.title}
             </Heading>
             {!collectionsLoading && collections.length > 0 && (
-              <Text size="sm" tone="muted">
-                {setsCount(collections.length)}
+              <Text size="sm" tone="muted" className="mt-1 flex flex-wrap items-center gap-x-1.5 sm:mt-0 sm:shrink-0 sm:text-base">
+                <span>{setsCount(collections.length)}</span>
+                {wordsTotal > 0 && (
+                  <>
+                    <span aria-hidden>·</span>
+                    <span>{plural(htmlLang, wordsTotal, t.words.collectionCard.words)}</span>
+                  </>
+                )}
+                {dueTotal > 0 && (
+                  <>
+                    <span aria-hidden>·</span>
+                    <span className="font-semibold text-accent-ink">{plural(htmlLang, dueTotal, t.words.perigee.due)}</span>
+                  </>
+                )}
               </Text>
             )}
           </div>
+          {tab === "my" && !openFolder && (
+            <IconButton variant="surface" label={lib.newFolder} onClick={() => openDraft("folder")} className="sm:hidden">
+              <FolderPlus size={18} />
+            </IconButton>
+          )}
         </div>
 
-        {/* Папки и свои наборы — дело вкладки «Мои наборы»; во вкладке Kolo кнопки только отвлекали бы.
-            На телефоне подписи прячутся, кнопки становятся круглыми; имя для скринридера — aria-label.
-            При смене вкладки кнопки растворяются, а не пропадают рывком */}
-        <AnimatePresence initial={false}>
-          {tab === "my" && (
-            <motion.div
-              key="my-actions"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              transition={tween(DUR.fast)}
-              className="flex shrink-0 items-center gap-2"
-            >
-              {!openFolder && (
-                <Button
-                  variant="secondary"
-                  aria-label={lib.newFolder}
-                  iconLeft={<FolderPlus size={18} />}
-                  onClick={() => openDraft("folder")}
-                  className="max-sm:w-11 max-sm:px-0"
-                >
-                  <span className="max-sm:hidden">{lib.newFolder}</span>
-                </Button>
-              )}
-              <Button
-                aria-label={t.words.addDeck}
-                iconLeft={<Plus size={18} />}
-                onClick={() => openDraft("set")}
-                className="max-sm:w-11 max-sm:px-0"
-              >
-                <span className="max-sm:hidden">{t.words.addDeck}</span>
-              </Button>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </div>
-
-      {/* ── Вкладки и поиск — одной строкой. На телефоне поиск свёрнут в значок рядом с вкладками и
-           раскрывается на всю строку; пока он открыт, вкладок не видно. В открытой папке вкладок нет —
-           там своя шапка с «Назад» ── */}
-      {(showTabs || canSearch) && (
-        // min-h-12 — высота поля поиска: без него во вкладке Kolo строка ниже и содержимое подпрыгивает
-        <div className="mb-6 flex min-h-12 items-center gap-2 sm:mb-8 sm:gap-3">
+        {/* ── Командная строка. Рамка загорается оранжевым, пока в поле поиска фокус ── */}
+        <div className="flex items-center gap-1 rounded-full border border-line bg-surface p-1.5 shadow-lg transition-colors has-[input:focus]:border-accent sm:gap-1.5">
           {showTabs && (
-            <div className={cx("min-w-0 flex-1 sm:w-80 sm:flex-none", searchShown && "max-sm:hidden")}>
-              <Segmented<WordsTab>
+            <div className={cx("shrink-0", searchShown && "max-sm:hidden")}>
+              <BarTabs<WordsTab>
                 label={t.words.tabs.label}
                 value={tab}
                 onChange={showTab}
                 options={[
-                  { value: "my", label: t.words.tabs.my },
-                  { value: "kolo", label: t.words.tabs.kolo, icon: <Sparkles size={16} aria-hidden /> },
+                  { value: "my", label: t.words.tabs.my, short: t.words.tabs.myShort },
+                  { value: "kolo", label: t.words.tabs.kolo, short: t.words.tabs.koloShort, icon: <Sparkles size={16} aria-hidden /> },
                 ]}
               />
             </div>
           )}
-          {canSearch && showTabs && !searchShown && (
-            <IconButton variant="surface" label={t.wordSearch.placeholder} onClick={openSearch} className="sm:hidden">
-              <Search size={18} />
-            </IconButton>
-          )}
+          {showTabs && canSearch && <span aria-hidden className="mx-2 h-7 w-px shrink-0 bg-line max-sm:hidden" />}
+
           {/* Найти слово: во всех наборах курса, в том числе в папках. Во вкладке Kolo поле растворяется */}
           <AnimatePresence initial={false}>
             {canSearch && (
-              <motion.div
+              <motion.label
                 key="search"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={tween(DUR.fast)}
-                className={cx("min-w-0 flex-1", showTabs && !searchShown && "max-sm:hidden")}
+                className={cx("flex h-11 min-w-0 flex-1 cursor-text items-center gap-2.5 pl-3", showTabs && !searchShown && "max-sm:hidden")}
               >
-                <Input
+                <Search size={18} aria-hidden className="shrink-0 text-faint" />
+                <input
                   ref={searchRef}
+                  type="search"
                   role="searchbox"
                   value={query}
                   onChange={(ev) => setQuery(ev.target.value)}
@@ -964,27 +1011,65 @@ export default function WordsPage() {
                   autoCorrect="off"
                   autoCapitalize="none"
                   spellCheck={false}
-                  iconLeft={<Search size={18} />}
-                  trailing={
-                    <>
-                      {(query || searchShown) && (
-                        <IconButton size="sm" label={t.wordSearch.clear} onClick={closeSearch} className={query ? undefined : "sm:hidden"}>
-                          <X size={16} />
-                        </IconButton>
-                      )}
-                      {!query && (
-                        <kbd className="mr-2.5 hidden rounded-md border border-line bg-surface px-1.5 py-0.5 text-2xs font-semibold text-faint md:inline">
-                          {FIND_SHORTCUT}
-                        </kbd>
-                      )}
-                    </>
-                  }
+                  // 16px текста — чтобы iOS не увеличивал страницу при фокусе
+                  className="h-full min-w-0 flex-1 bg-transparent text-base text-fg outline-none placeholder:text-hint [&::-webkit-search-cancel-button]:hidden"
                 />
+                {(query || searchShown) && (
+                  <IconButton size="sm" label={t.wordSearch.clear} onClick={closeSearch} className={query ? undefined : "sm:hidden"}>
+                    <X size={16} />
+                  </IconButton>
+                )}
+                {!query && (
+                  <kbd className="hidden shrink-0 rounded-md border border-line bg-bg px-1.5 py-0.5 text-2xs font-semibold text-faint md:inline">
+                    {FIND_SHORTCUT}
+                  </kbd>
+                )}
+              </motion.label>
+            )}
+          </AnimatePresence>
+
+          {/* Пустое место между вкладками и кнопками: когда поиска нет, а на телефоне — пока он свёрнут */}
+          {!canSearch && <span className="flex-1" />}
+          {canSearch && showTabs && !searchShown && (
+            <>
+              <span className="flex-1 sm:hidden" />
+              <IconButton label={t.wordSearch.placeholder} onClick={openSearch} className="sm:hidden">
+                <Search size={18} />
+              </IconButton>
+            </>
+          )}
+
+          {/* Папки и свои наборы — дело вкладки «Мои наборы»; во вкладке Kolo кнопки только отвлекали бы.
+              На телефоне «Создать набор» — круглая кнопка-значок; имя для скринридера — aria-label.
+              При смене вкладки кнопки растворяются, а не пропадают рывком */}
+          <AnimatePresence initial={false}>
+            {tab === "my" && (
+              <motion.div
+                key="my-actions"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={tween(DUR.fast)}
+                className="flex shrink-0 items-center gap-1.5"
+              >
+                {!openFolder && (
+                  <IconButton label={lib.newFolder} onClick={() => openDraft("folder")} className="max-sm:hidden">
+                    <FolderPlus size={18} />
+                  </IconButton>
+                )}
+                <Button
+                  aria-label={t.words.addDeck}
+                  iconLeft={<Plus size={18} />}
+                  onClick={() => openDraft("set")}
+                  className="max-sm:w-11 max-sm:px-0"
+                >
+                  <span className="max-sm:hidden">{t.words.addDeck}</span>
+                </Button>
               </motion.div>
             )}
           </AnimatePresence>
         </div>
-      )}
+      </div>
 
       {/* ── Content ── */}
       {/* Смена вкладки — старая растворяется, новая проявляется с небольшим сдвигом (как вкладки вида в профиле) */}

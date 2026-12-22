@@ -574,7 +574,9 @@
   "tabs": {
     "label": "Sett",
     "my": "Mine sett",
-    "kolo": "Kolo-sett"
+    "kolo": "Kolo-sett",
+    "myShort": "Mine",
+    "koloShort": "Kolo"
   },
   "ready": {
     "subtitle": "Tematiske ordsett fra Kolo. Legg til et sett og begynn å lære med en gang: nye ord kommer i ditt eget tempo.",
@@ -594,6 +596,10 @@
     "noneText": "Vi legger dem til kurs for kurs. Inntil videre kan du lage ditt eget sett – det tar et minutt.",
     "onlyIn": "Foreløpig er {levels} bare oversatt til {language}.",
     "showIn": "Vis på {language}",
+    "levelPicker": "Nivå",
+    "levelProgress": "Lagt til: {added} av {total}",
+    "addedCaption": "lagt til",
+    "addNamed": "Legg til «{name}»",
     "levels": {
       "A1": "Nybegynner",
       "A2": "Grunnleggende",
