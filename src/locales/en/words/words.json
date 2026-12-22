@@ -640,8 +640,11 @@
     "onlyIn": "For now, {levels} are translated into {language} only.",
     "showIn": "Show in {language}",
     "levelPicker": "Level",
-    "levelProgress": "Added: {added} of {total}",
-    "addedCaption": "added",
+    "levelProgress": "Sets added: {added} of {total}",
+    "startedCaption": "words started",
+    "wordsProgress": "Words started: {started} of {total}",
+    "ofWords": "of {total}",
+    "learned": "Learned",
     "addNamed": "Add “{name}”",
     "levels": {
       "A1": "Beginner",

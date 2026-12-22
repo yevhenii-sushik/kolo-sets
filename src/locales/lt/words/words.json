@@ -660,8 +660,11 @@
     "onlyIn": "Kol kas {levels} išversti tik į {language} kalbą.",
     "showIn": "Rodyti {language} kalba",
     "levelPicker": "Lygis",
-    "levelProgress": "Pridėta: {added} iš {total}",
-    "addedCaption": "pridėta",
+    "levelProgress": "Pridėta rinkinių: {added} iš {total}",
+    "startedCaption": "žodžių pradėta",
+    "wordsProgress": "Pradėta žodžių: {started} iš {total}",
+    "ofWords": "iš {total}",
+    "learned": "Išmoktas",
     "addNamed": "Pridėti „{name}“",
     "levels": {
       "A1": "Pradedantiesiems",

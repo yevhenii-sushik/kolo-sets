@@ -680,8 +680,11 @@
     "onlyIn": "Пока {levels} переведены только на {language}.",
     "showIn": "Перевод на {language}",
     "levelPicker": "Уровень",
-    "levelProgress": "Добавлено: {added} из {total}",
-    "addedCaption": "добавлено",
+    "levelProgress": "Наборов добавлено: {added} из {total}",
+    "startedCaption": "слов в работе",
+    "wordsProgress": "Слов в работе: {started} из {total}",
+    "ofWords": "из {total}",
+    "learned": "Выучен",
     "addNamed": "Добавить «{name}»",
     "levels": {
       "A1": "Начальный",

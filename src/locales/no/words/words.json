@@ -640,8 +640,11 @@
     "onlyIn": "Foreløpig er {levels} bare oversatt til {language}.",
     "showIn": "Vis på {language}",
     "levelPicker": "Nivå",
-    "levelProgress": "Lagt til: {added} av {total}",
-    "addedCaption": "lagt til",
+    "levelProgress": "Sett lagt til: {added} av {total}",
+    "startedCaption": "ord påbegynt",
+    "wordsProgress": "Ord påbegynt: {started} av {total}",
+    "ofWords": "av {total}",
+    "learned": "Lært",
     "addNamed": "Legg til «{name}»",
     "levels": {
       "A1": "Nybegynner",
