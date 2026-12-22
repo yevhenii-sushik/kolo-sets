@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo, useRef } from "react";
+import { useState, useEffect, useMemo, useRef, type ReactNode } from "react";
 import { DUR, tween } from "../../design/motion";
 import { useParams, useNavigate, useSearchParams } from "react-router-dom";
 import { motion, AnimatePresence, useScroll, useTransform, useMotionValueEvent } from "framer-motion";
@@ -28,6 +28,9 @@ import { setPlan } from "../../perigee/setPlan";
 import ReportMistakeModal, { type ReportTarget } from "../../components/presets/ReportMistakeModal";
 import Toast from "../../components/ui/Toast";
 import { NavHeaderPortal } from "../layouts/navHeaderSlot";
+import { DndContext, KeyboardSensor, PointerSensor, TouchSensor, closestCenter, useSensor, useSensors, type DragEndEvent } from "@dnd-kit/core";
+import { SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
+import { CSS } from "@dnd-kit/utilities";
 
 // Короткое появление по шкале движения (src/design/motion.ts): страница и так проявляется при переходе
 const fadeUp = (delay = 0) => ({
@@ -35,6 +38,34 @@ const fadeUp = (delay = 0) => ({
   animate: { opacity: 1, y: 0 },
   transition: { delay, ...tween(DUR.base) },
 });
+
+// ── Слово, которое можно перетащить (docs/specs/15-words-tab.md, 2.2). Тянуть — за язычок у верхнего края, как
+// колоду на «Словах»: нажатие на саму карточку открывает правку ──
+function SortableWord({ id, children }: { id: string; children: (handle: ReactNode) => ReactNode }) {
+  const { t } = useI18n();
+  const { attributes, listeners, setNodeRef, transform, transition, isDragging } = useSortable({ id });
+  return (
+    <div
+      ref={setNodeRef}
+      style={{ transform: CSS.Translate.toString(transform), transition, position: "relative", zIndex: isDragging ? 10 : "auto" }}
+      className={isDragging ? "rounded-3xl shadow-xl" : undefined}
+    >
+      {children(
+        <span
+          {...attributes}
+          {...listeners}
+          aria-label={t.words.editCollection.drag}
+          title={t.words.editCollection.drag}
+          // Нажатие на язычок — не нажатие на карточку (иначе после перетаскивания открывалась бы правка)
+          onClick={(ev) => ev.stopPropagation()}
+          className="absolute inset-x-24 top-0 z-10 grid h-5 cursor-grab touch-none place-items-center rounded-full outline-none focus-visible:ring-2 focus-visible:ring-accent active:cursor-grabbing"
+        >
+          <span className="h-1 w-9 rounded-full bg-track transition-colors group-hover:bg-faint/50" />
+        </span>,
+      )}
+    </div>
+  );
+}
 
 export default function CollectionEditPage() {
   const { id } = useParams<{ id: string }>();
@@ -179,6 +210,21 @@ export default function CollectionEditPage() {
   const handleEditCard = (cardId: string, cardData: Omit<Card, "id" | "srsData" | "createdAt">) => {
     if (!collection) return;
     setCollection({ ...collection, cards: collection.cards.map((card) => (card.id === cardId ? { ...card, ...cardData } : card)) });
+  };
+
+  // Перестановка слов: в базу уходят только места (pos) сдвинутых карточек — src/utils/setChanges.ts, placeCards.
+  // На телефоне — после удержания, чтобы листание списка не хватало карточки; с клавиатуры — пробел и стрелки
+  const sensors = useSensors(
+    useSensor(PointerSensor, { activationConstraint: { distance: 8 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 200, tolerance: 8 } }),
+    useSensor(KeyboardSensor, { coordinateGetter: sortableKeyboardCoordinates }),
+  );
+  const handleDragEnd = ({ active, over }: DragEndEvent) => {
+    if (!collection || !over || active.id === over.id) return;
+    const from = collection.cards.findIndex((c) => c.id === active.id);
+    const to = collection.cards.findIndex((c) => c.id === over.id);
+    if (from < 0 || to < 0) return;
+    setCollection({ ...collection, cards: arrayMove(collection.cards, from, to) });
   };
 
   const handleDeleteCard = async (cardId: string) => {
@@ -402,21 +448,30 @@ export default function CollectionEditPage() {
             </div>
           </UiCard>
         ) : (
-          <div className="grid gap-3">
-            {collection.cards.map((card: Card, i: number) => (
-              <motion.div key={card.id} {...fadeUp(Math.min(i, 8) * 0.02)}>
-                <CardListItem
-                  card={card}
-                  highlighted={card.id === highlightId}
-                  onSave={(cardData) => handleEditCard(card.id, cardData)}
-                  onDelete={() => handleDeleteCard(card.id)}
-                  onShare={() => setSharing(card)}
-                  onReport={collection.preset && card.presetCardId ? () => reportCard(card) : undefined}
-                  courseCode={courseCode}
-                />
-              </motion.div>
-            ))}
-          </div>
+          <DndContext sensors={sensors} collisionDetection={closestCenter} onDragEnd={handleDragEnd}>
+            <SortableContext items={collection.cards.map((c) => c.id)} strategy={verticalListSortingStrategy}>
+              <div className="grid gap-3">
+                {collection.cards.map((card: Card, i: number) => (
+                  <SortableWord key={card.id} id={card.id}>
+                    {(handle) => (
+                      <motion.div {...fadeUp(Math.min(i, 8) * 0.02)}>
+                        <CardListItem
+                          card={card}
+                          highlighted={card.id === highlightId}
+                          onSave={(cardData) => handleEditCard(card.id, cardData)}
+                          onDelete={() => handleDeleteCard(card.id)}
+                          onShare={() => setSharing(card)}
+                          onReport={collection.preset && card.presetCardId ? () => reportCard(card) : undefined}
+                          courseCode={courseCode}
+                          dragHandle={collection.cards.length > 1 ? handle : undefined}
+                        />
+                      </motion.div>
+                    )}
+                  </SortableWord>
+                ))}
+              </div>
+            </SortableContext>
+          </DndContext>
         )}
       </motion.section>
 

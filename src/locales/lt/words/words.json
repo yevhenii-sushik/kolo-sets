@@ -163,7 +163,8 @@
       "other": "{n} kartojimų"
     },
     "accuracy": "{n} % teisingai",
-    "scrollTop": "Į viršų"
+    "scrollTop": "Į viršų",
+    "drag": "Vilk, kad pakeistum tvarką"
   },
   "share": {
     "action": "Dalintis",

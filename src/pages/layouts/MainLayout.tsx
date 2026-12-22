@@ -173,8 +173,10 @@ export default function MainLayout() {
         <Sidebar open={open} />
 
         {/* pb-24 = ровно высота BottomNav (h-24=96px); pb-20 (80px) оставлял
-            низ страницы частично под нижним меню на мобилке */}
-        <main className="flex-1 w-full max-w-5xl mx-auto pt-6 pb-24 md:pb-6 px-5 sm:px-6 lg:px-8">
+            низ страницы частично под нижним меню на мобилке.
+            min-w-0: без него flex-элемент не уже своего содержимого, и на планшете рядом с боковым меню
+            «Слова» уезжали вбок на 110–190 px (docs/specs/15-words-tab.md, 2.3) */}
+        <main className="flex-1 w-full min-w-0 max-w-5xl mx-auto pt-6 pb-24 md:pb-6 px-5 sm:px-6 lg:px-8">
           <TrialBanner />
           <VerifyEmailBanner />
           <LegalUpdateBanner />

@@ -18,7 +18,7 @@ import {
 } from 'firebase/firestore';
 import { db } from './config';
 import { Card, Collection } from '../types';
-import type { SetChanges } from '../utils/setChanges';
+import { placeCards, type SetChanges } from '../utils/setChanges';
 import { DROPPED_PREF, type LearningPrefs, type PrefKey } from '../prefs/learning';
 import { normalizeUsername } from '../utils/username';
 import { cardsOf, toCardMap } from '../../server/core/cards';
@@ -151,13 +151,22 @@ export const saveCollectionChanges = async (userId: string, latest: Collection, 
   let nextPos = 0;
   for (const pos of positions.values()) nextPos = Math.max(nextPos, pos + 1);
   const byId = new Map(latest.cards.map((c) => [c.id, c]));
-  for (const id of new Set([...changes.cards, ...changes.deleted])) {
+  for (const id of changes.deleted) if (!byId.has(id)) positions.delete(id);
+  // Перестановка (docs/specs/15-words-tab.md, 2.2): новые места только у сдвинутых карточек. Место пишется
+  // одним полем cards.<id>.pos — правка той же карточки на другом устройстве не затирается
+  const moved = changes.order ? placeCards(latest.cards.map((c) => c.id), positions, nextPos) : new Map<string, number>();
+  const before = new Map([...moved.keys()].map((id) => [id, positions.get(id)]));
+  for (const [id, pos] of moved) positions.set(id, pos);
+  for (const id of new Set([...changes.cards, ...changes.deleted, ...moved.keys()])) {
     const card = byId.get(id);
     if (card) {
       // Новая карточка — в конец: так же, как её добавил редактор
       let pos = positions.get(id);
+      const known = before.has(id) ? before.get(id) !== undefined : pos !== undefined;
       if (pos === undefined) positions.set(id, (pos = nextPos++));
-      pairs.push(new FieldPath('cards', id), { ...cardToFirestore(card), pos });
+      // Карточку без записи целиком (её не меняли и она уже в базе) двигаем одним полем места
+      if (!changes.cards.has(id) && known) pairs.push(new FieldPath('cards', id, 'pos'), pos);
+      else pairs.push(new FieldPath('cards', id), { ...cardToFirestore(card), pos });
     } else {
       positions.delete(id);
       pairs.push(new FieldPath('cards', id), deleteField());
@@ -165,7 +174,19 @@ export const saveCollectionChanges = async (userId: string, latest: Collection, 
   }
   if (pairs.length === 0) return;
   const [field, value, ...more] = pairs;
-  await updateDoc(doc(db, 'users', userId, 'collections', latest.id), field as string | FieldPath, value, ...more);
+  try {
+    await updateDoc(doc(db, 'users', userId, 'collections', latest.id), field as string | FieldPath, value, ...more);
+  } catch (err) {
+    // Отказ: изменения вернутся в очередь (storage.ts), и повтор должен снова записать места — возвращаем
+    // прежние, если их не успела поменять следующая запись
+    for (const [id, pos] of moved) {
+      if (positions.get(id) !== pos) continue;
+      const old = before.get(id);
+      if (old === undefined) positions.delete(id);
+      else positions.set(id, old);
+    }
+    throw err;
+  }
 };
 
 // Точечно обновить метаданные коллекции (isFavorite, folderId, ...)
