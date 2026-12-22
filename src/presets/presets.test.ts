@@ -12,6 +12,8 @@ import {
   defaultTranslationLanguage,
   levelTranslationLanguages,
   nativeExplanationLanguages,
+  parsePresetId,
+  presetId,
 } from "./levels";
 import { firstMissingPreset, presetHasNativeExplanations } from "./index";
 
@@ -197,5 +199,14 @@ describe("языки перевода по уровням", () => {
     const a1 = new Set(PRESET_TOPICS.A1.map((topic) => `nb-a1-${topic}`));
     expect(firstMissingPreset("nb", a1, "en")).toBeNull();
     expect(firstMissingPreset("nb", a1, "ru")?.level).toBe("A2");
+  });
+});
+
+describe("parsePresetId", () => {
+  it("уровень и тема из id готового набора; свой набор — null", () => {
+    expect(parsePresetId(presetId("nb", "B1", "work"))).toEqual({ level: "B1", topic: "work" });
+    expect(parsePresetId("nb-a1-food")).toEqual({ level: "A1", topic: "food" });
+    expect(parsePresetId("my-set")).toBeNull();
+    expect(parsePresetId("nb-c1-x")).toBeNull();
   });
 });
