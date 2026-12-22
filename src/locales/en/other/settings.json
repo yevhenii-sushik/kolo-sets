@@ -147,5 +147,9 @@
   },
   "courses": {
     "title": "Courses and voices"
+  },
+  "explanations": {
+    "title": "Explanations always {lang}",
+    "desc": "In Kolo sets A1–A2 — straight away, not behind the button. But understanding it {course} first pays off: words stick better that way."
   }
 }

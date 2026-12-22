@@ -869,5 +869,15 @@
     "finished": "Šis egzaminas jau išsiųstas.",
     "notFound": "Tokio egzamino nėra.",
     "sendFailed": "Nepavyko išsiųsti atsakymų. Patikrink ryšį ir bandyk dar kartą – atsakymai išsaugoti šiame ekrane."
+  },
+  "explain": {
+    "in": {
+      "ru": "rusiškai",
+      "nb": "norvegiškai"
+    },
+    "always": "Visada {lang}",
+    "hint": "Pirmiausia pabandyk suprasti {lang} – taip žodžiai įsimenami tvirčiau.",
+    "saved": "Atlikta. Pakeisti gali mokymosi nustatymuose.",
+    "editNote": "Pakeitus paaiškinimą, paaiškinimas {lang} dings – jis parašytas Kolo tekstui."
   }
 }

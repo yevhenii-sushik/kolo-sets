@@ -55,7 +55,8 @@
             { "title": "On any device", "text": "Kolo runs in the browser on your computer and phone. Add it to your home screen and it opens like an app." },
             { "title": "In sync", "text": "With an account, your sets and progress are stored in the cloud and sync between your devices." },
             { "title": "Works offline", "text": "Lost your connection mid-session? Your session is saved and counted as soon as you're back online." },
-            { "title": "Levels and exams", "text": "In Norwegian with Russian translations, Kolo sets go by level, from A1 to B2. The next level opens with an exam: 40 questions, 80 % to pass. To go straight to B1 or B2, take a combined exam. Pass it and a level badge appears next to the course." }
+            { "title": "Levels and exams", "text": "In Norwegian with Russian translations, Kolo sets go by level, from A1 to B2. The next level opens with an exam: 40 questions, 80 % to pass. To go straight to B1 or B2, take a combined exam. Pass it and a level badge appears next to the course." },
+            { "title": "Explanations in Russian", "text": "In Norwegian A1–A2 with Russian translations, a word is explained in Norwegian, and a button next to it shows the explanation in Russian. You can keep Russian on for good — right from the card or in learning settings." }
           ]
         }
       ]

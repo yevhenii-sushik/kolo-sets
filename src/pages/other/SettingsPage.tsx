@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import {
   Bell,
@@ -40,7 +40,7 @@ import type { ReminderPrefs } from "../../prefs/learning";
 import { withIcons } from "../../components/InstallPrompt";
 import { playSound } from "../../utils/sounds";
 import { APP_LANGUAGES, getLanguageInfo } from "../../locales/languages";
-import { courseFlag, courseName } from "../../courses/languages";
+import { courseCodeFromLanguage, courseFlag, courseName } from "../../courses/languages";
 import { plural } from "../../utils/plural";
 import { Button, Modal, Select, Switch, Text, cx } from "../../ui";
 import ConfirmDialog from "../../components/ConfirmDialog";
@@ -50,6 +50,7 @@ import { Segmented, SettingsGroup, SettingsRow } from "../../components/other/Se
 import { DAILY_NEW_OPTIONS, DailyNew } from "../../prefs/learning";
 import { restartOnboarding } from "../../utils/firstRun";
 import { openSaveProgress } from "../../components/auth/SaveProgress";
+import { useLangPhrase } from "../../components/cards/Explanation";
 
 type Theme = "light" | "dark" | "system";
 
@@ -75,8 +76,12 @@ export default function SettingsPage() {
   const locale = getLanguageInfo(language).htmlLang;
   const { user, isTrial, logout, resetPassword, deleteAccount } = useAuth();
   // Настройки обучения — из аккаунта (src/prefs/learning.ts): одинаковые на всех устройствах
-  const { profile, activeCourse, refreshCollections, prefs, setPrefs, allFolders, addFolders } = useData();
-  const { sound: soundEnabled, dailyNew, reminder } = prefs;
+  const { profile, activeCourse, refreshCollections, prefs, setPrefs, allFolders, addFolders, allCollections } = useData();
+  const { sound: soundEnabled, dailyNew, reminder, nativeExplanations } = prefs;
+  const { phrase } = useLangPhrase();
+  // «Объяснения всегда на русском» (docs/specs/15-words-tab.md, С5б) — только тем, у кого есть такие объяснения:
+  // наборы Kolo норвежского A1–A2 с русским переводом. Язык и курс — из такого набора, а не зашиты
+  const nativeSource = useMemo(() => allCollections.find((c) => c.preset && c.cards.some((card) => card.explanationNative)), [allCollections]);
   const { confirm, confirmState, handleConfirm, handleCancel } = useConfirm();
   const { success, error, toastState, hideToast } = useToast();
 
@@ -425,6 +430,21 @@ export default function SettingsPage() {
               title={s.courses.title}
               value={`${courseFlag(activeCourse.id, activeCourse.voice) ?? ""} ${courseName(activeCourse.id, locale)}`.trim()}
               to="/courses"
+            />
+          )}
+          {nativeSource?.preset && (
+            <SettingsRow
+              icon={<Languages size={16} />}
+              tone="special"
+              title={s.explanations.title.replace("{lang}", phrase(nativeSource.preset.lang))}
+              description={s.explanations.desc.replace("{course}", phrase(nativeSource.courseId ?? courseCodeFromLanguage(nativeSource.language)))}
+              control={
+                <Switch
+                  checked={nativeExplanations}
+                  onChange={(next) => setPrefs({ nativeExplanations: next })}
+                  label={s.explanations.title.replace("{lang}", phrase(nativeSource.preset.lang))}
+                />
+              }
             />
           )}
           <SettingsRow

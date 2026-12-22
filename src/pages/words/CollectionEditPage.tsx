@@ -25,6 +25,7 @@ import ConfirmDialog from "../../components/ConfirmDialog";
 import StudyModeModal from "../../components/cards/StudyModeModal";
 import { SetPlanBar, SetPlanLegend } from "../../components/cards/SetPlanView";
 import { setPlan } from "../../perigee/setPlan";
+import { editCard } from "../../presets/build";
 import ReportMistakeModal, { type ReportTarget } from "../../components/presets/ReportMistakeModal";
 import Toast from "../../components/ui/Toast";
 import { NavHeaderPortal } from "../layouts/navHeaderSlot";
@@ -209,7 +210,8 @@ export default function CollectionEditPage() {
 
   const handleEditCard = (cardId: string, cardData: Omit<Card, "id" | "srsData" | "createdAt">) => {
     if (!collection) return;
-    setCollection({ ...collection, cards: collection.cards.map((card) => (card.id === cardId ? { ...card, ...cardData } : card)) });
+    // editCard: своё объяснение — без русского от Kolo (docs/specs/15-words-tab.md, С5б)
+    setCollection({ ...collection, cards: collection.cards.map((card) => (card.id === cardId ? editCard(card, cardData) : card)) });
   };
 
   // Перестановка слов: в базу уходят только места (pos) сдвинутых карточек — src/utils/setChanges.ts, placeCards.
@@ -463,6 +465,7 @@ export default function CollectionEditPage() {
                           onShare={() => setSharing(card)}
                           onReport={collection.preset && card.presetCardId ? () => reportCard(card) : undefined}
                           courseCode={courseCode}
+                          nativeLang={collection.preset?.lang}
                           dragHandle={collection.cards.length > 1 ? handle : undefined}
                         />
                       </motion.div>

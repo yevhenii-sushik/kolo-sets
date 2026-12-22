@@ -5,6 +5,7 @@ import { useI18n } from "../../contexts/I18nContext";
 import { Badge, IconButton, cx } from "../../ui";
 import { Strength } from "../../utils/srs";
 import { posLabel } from "../../data/partsOfSpeech";
+import Explanation, { useNativeExplanation } from "./Explanation";
 
 interface FlashcardProps {
   card: Card;
@@ -26,6 +27,8 @@ export default function Flashcard({ card, isFlipped, language = "nb-NO", onFlip,
   // Сверху — то, что было на лице (напоминание), ниже крупно — то, что нужно было вспомнить
   const prompt = reverse ? card.translation : card.word;
   const answer = reverse ? card.word : card.translation;
+  // Объяснение на родном языке — по кнопке (docs/specs/15-words-tab.md, С5б)
+  const { native, course } = useNativeExplanation(card);
 
   const stop = (fn: () => void) => (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -61,13 +64,13 @@ export default function Flashcard({ card, isFlipped, language = "nb-NO", onFlip,
                 <h3 dir="auto" className="font-display text-4xl font-extrabold leading-tight text-accent-ink wrap-break-word md:text-5xl">{answer}</h3>
               </div>
 
-              {card.explanation && (
+              {(card.explanation || native) && (
                 <div className="grid w-full gap-1.5">
                   <p className="flex items-center justify-center gap-1.5 text-xs font-semibold text-muted">
                     <BookOpen size={14} />
                     {f.explanation}
                   </p>
-                  <p dir="auto" className="text-base leading-relaxed text-fg md:text-lg">{card.explanation}</p>
+                  <Explanation key={card.id} text={card.explanation} native={native} course={course} align="center" className="text-base leading-relaxed text-fg md:text-lg" />
                 </div>
               )}
 

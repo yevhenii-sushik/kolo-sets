@@ -848,5 +848,15 @@
     "finished": "This exam has already been sent.",
     "notFound": "There's no such exam.",
     "sendFailed": "Couldn't send your answers. Check your connection and try again: they're kept on this screen."
+  },
+  "explain": {
+    "in": {
+      "ru": "in Russian",
+      "nb": "in Norwegian"
+    },
+    "always": "Always {lang}",
+    "hint": "Try to understand it {lang} first — words stick better that way.",
+    "saved": "Done. You can change this in learning settings.",
+    "editNote": "Change it and the explanation {lang} goes away — it was written for Kolo's text."
   }
 }

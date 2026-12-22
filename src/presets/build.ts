@@ -50,11 +50,25 @@ export function buildPresetCollection(set: PresetSet, o: BuildOptions): Collecti
   };
 }
 
+// Объяснение на родном языке — перевод объяснения Kolo, поэтому живёт, только пока норвежское объяснение в карточке
+// то же, что в файле (docs/specs/15-words-tab.md, С5б). Человек переписал объяснение по-своему — русское о другом
+// тексте, кнопка «на русском» показала бы чужое: поле уходит. Вернул текст Kolo — поле вернётся при сверке
+const sameExplanation = (card: Card, source: PresetCard) => card.explanation.trim() === (source.explanation ?? "").trim();
+
+// Правка слова в наборе (CardListItem → CollectionEditPage): новое объяснение — русское, сделанное к старому, уходит
+export function editCard(card: Card, patch: Omit<Card, "id" | "srsData" | "createdAt">): Card {
+  const next = { ...card, ...patch };
+  if (next.explanationNative === undefined || next.explanation.trim() === card.explanation.trim()) return next;
+  const { explanationNative: _stale, ...rest } = next;
+  return rest;
+}
+
 // Уже добавленный набор Kolo: поля, которые человек не правит сам, догоняют файл набора по presetCardId —
 // расписание, id и текст карточки не трогаем. Пока это объяснение на родном языке (explanationNative): оно
 // появилось после того, как наборы A1–A2 уже добавляли (docs/specs/15-words-tab.md, С5). Слово, перевод и
 // объяснение человек мог поправить сам, поэтому их исправления по новой version — отдельный шаг
-// (docs/specs/05-ready-sets.md, «Не в первой волне»). null — менять нечего, записи не будет
+// (docs/specs/05-ready-sets.md, «Не в первой волне»). Своё объяснение — без русского (sameExplanation).
+// null — менять нечего, записи не будет
 export function syncPresetCollection(col: Collection, set: PresetSet): Collection | null {
   if (!col.preset || col.preset.id !== set.id) return null;
   const lang = col.preset.lang;
@@ -63,7 +77,7 @@ export function syncPresetCollection(col: Collection, set: PresetSet): Collectio
   const cards = col.cards.map((card) => {
     const source = card.presetCardId ? byId.get(card.presetCardId) : undefined;
     if (!source) return card;
-    const text = nativeExplanation(source, lang).explanationNative;
+    const text = sameExplanation(card, source) ? nativeExplanation(source, lang).explanationNative : undefined;
     if (card.explanationNative === text) return card;
     changed = true;
     const { explanationNative: _old, ...rest } = card;

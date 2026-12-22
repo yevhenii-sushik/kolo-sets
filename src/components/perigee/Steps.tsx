@@ -17,6 +17,7 @@ import RatingBar from "../session/RatingBar";
 import { SWIPE, swipeLabels } from "../session/ratingLabels";
 import AnswerDiff from "../session/AnswerDiff";
 import QuestionCard, { ListenButton, QuestionPrompt, QuestionTag, StreakChip } from "../session/QuestionCard";
+import Explanation, { useNativeExplanation } from "../cards/Explanation";
 
 // Шаги сессии Perigee (docs/specs/perigee.md): знакомство, выбор, ввод, пропуск в примере, аудирование,
 // флэшкарта наоборот. Каждый шаг сам показывает разбор и зовёт onAnswer один раз — когда пользователь готов
@@ -109,6 +110,8 @@ const PosTag = ({ pos }: { pos?: string }) => {
 export function IntroStep({ card, voice, meta, onNext }: { card: CardData; voice?: string; meta: StepMeta; onNext: () => void }) {
   const { t } = useI18n();
   const p = t.words.perigee;
+  // Объяснение на родном языке — по кнопке (docs/specs/15-words-tab.md, С5б)
+  const { native, course } = useNativeExplanation(card);
   useEnter(true, onNext);
   return (
     <Shell>
@@ -120,9 +123,9 @@ export function IntroStep({ card, voice, meta, onNext }: { card: CardData; voice
           {card.translation}
         </p>
       </StepCard>
-      {(card.explanation || card.example) && (
+      {(card.explanation || card.example || native) && (
         <Card tone="inset" padding="sm" className="grid gap-1 text-center">
-          {card.explanation && <p dir="auto" className="text-sm text-fg">{card.explanation}</p>}
+          <Explanation key={card.id} text={card.explanation} native={native} course={course} align="center" className="text-sm text-fg" />
           {card.example && <p dir="auto" className="text-sm italic text-muted">{card.example}</p>}
         </Card>
       )}
@@ -307,6 +310,7 @@ export function TypeStep({
   const [text, setText] = useState("");
   const [verdict, setVerdict] = useState<AnswerVerdict | null>(null);
   const [added, setAdded] = useState(false);
+  const { native, course } = useNativeExplanation(card);
   const timer = useRef<ReturnType<typeof setTimeout>>();
   useEffect(() => () => clearTimeout(timer.current), []);
 
@@ -385,9 +389,9 @@ export function TypeStep({
           </div>
           {verdict.result !== "exact" && (
             <>
-              {(card.explanation || card.example) && (
+              {(card.explanation || card.example || native) && (
                 <Card tone="inset" padding="sm" className="grid gap-1 text-left">
-                  {card.explanation && <p dir="auto" className="text-sm text-muted">{card.explanation}</p>}
+                  <Explanation key={card.id} text={card.explanation} native={native} course={course} className="text-sm text-muted" />
                   {card.example && <p dir="auto" className="text-sm italic text-muted">{card.example}</p>}
                 </Card>
               )}

@@ -23,6 +23,13 @@ describe("parsePrefs", () => {
     expect(parsePrefs({ dailyNew: 5, sound: 1 })).toEqual({ dailyNew: 5 });
   });
 
+  it("объяснения на родном языке — только да или нет", () => {
+    expect(parsePrefs({ nativeExplanations: true })).toEqual({ nativeExplanations: true });
+    expect(parsePrefs({ nativeExplanations: false, sound: true })).toEqual({ nativeExplanations: false, sound: true });
+    expect(parsePrefs({ nativeExplanations: "ru" })).toEqual({});
+    expect(DEFAULT_PREFS.nativeExplanations).toBe(false);
+  });
+
   it("убранная цель дня не читается, но её видно, чтобы стереть из аккаунта", () => {
     expect(parsePrefs({ dailyNew: 5, dailyGoal: 15 })).toEqual({ dailyNew: 5 });
     expect(hasDroppedPref({ dailyNew: 5, dailyGoal: 15 })).toBe(true);
@@ -88,5 +95,12 @@ describe("копия на устройстве", () => {
     writeDevicePrefsTo(s.write, { sound: true, reminder: { enabled: false, hour: 7, minute: 45 } });
     expect([...s.data.keys()].sort()).toEqual(["kolo_reminder_v1", "soundEnabled"]);
     expect(devicePrefsFrom(s.read)).toEqual({ sound: true, reminder: { enabled: false, hour: 7, minute: 45 } });
+  });
+
+  it("объяснения на устройство не пишутся: их держит аккаунт (и его копия в кэше профиля)", () => {
+    const s = store();
+    writeDevicePrefsTo(s.write, { nativeExplanations: true });
+    expect(s.data.size).toBe(0);
+    expect(missingFromAccount({}, devicePrefsFrom(s.read))).toEqual({});
   });
 });
