@@ -156,7 +156,8 @@
       "other": "{n} repetisjoner"
     },
     "accuracy": "{n} % riktig",
-    "scrollTop": "Til toppen"
+    "scrollTop": "Til toppen",
+    "drag": "Dra for å endre rekkefølgen"
   },
   "share": {
     "action": "Del",

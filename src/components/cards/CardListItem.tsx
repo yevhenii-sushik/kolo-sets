@@ -1,12 +1,16 @@
-import { useState } from "react";
+import { useLayoutEffect, useRef, useState, type ReactNode, type TextareaHTMLAttributes } from "react";
+import { flushSync } from "react-dom";
+import { useAnimate, useReducedMotion } from "framer-motion";
 import { Flag, Pencil, Share2, Trash2 } from "lucide-react";
 import { Card } from "../../types";
 import { useI18n } from "../../contexts/I18nContext";
 import { getLanguageInfo } from "../../locales/languages";
+import { courseNameInline } from "../../courses/languages";
 import { plural } from "../../utils/plural";
 import { Badge, Button, IconButton, cx } from "../../ui";
-import WordFields, { WordDraft, trimWord } from "./WordFields";
-import { normalizePos, posLabel } from "../../data/partsOfSpeech";
+import { WordDraft, trimWord } from "./WordFields";
+import { POS_CODES, normalizePos, posLabel } from "../../data/partsOfSpeech";
+import { DUR, tween } from "../../design/motion";
 
 interface CardListItemProps {
   card: Card;
@@ -16,47 +20,179 @@ interface CardListItemProps {
   onReport?: () => void; // карточка из готового набора Kolo: ошибку можно отправить команде (ReportMistakeModal)
   highlighted?: boolean; // пришли к этой карточке из поиска на вкладке «Слова»
   courseCode: string; // язык курса — для подписей полей при правке
+  dragHandle?: ReactNode; // язычок перетаскивания (сортируемая обёртка в CollectionEditPage); при правке не показываем
 }
 
+type FieldKey = keyof WordDraft;
+
+// Поле правки на месте текста: те же шрифт и место, что у текста карточки. Отступ внутри погашен отступом
+// снаружи (-mx-2 -my-1), поэтому слово в поле стоит ровно там, где стояло на карточке
+const INLINE = "-mx-2 -my-1 w-[calc(100%+1rem)] rounded-xl bg-inset px-2 py-1 outline-none ring-accent placeholder:text-hint focus:ring-2";
+
 // Слово в списке набора: компактно — слово, часть речи, перевод, объяснение, пример, освоение.
-// По клику (или карандашу) превращается в форму правки.
-export default function CardListItem({ card, onSave, onDelete, onShare, onReport, highlighted = false, courseCode }: CardListItemProps) {
+// По нажатию (или карандашу) карточка сама становится формой (docs/specs/15-words-tab.md, 2.1): поля — на месте
+// текста тем же шрифтом, рамка и отступы те же, высота меняется плавно. Раньше её мгновенно заменяла форма
+// WordFields другой высоты и раскладки, и экран прыгал
+export default function CardListItem({ card, onSave, onDelete, onShare, onReport, highlighted = false, courseCode, dragHandle }: CardListItemProps) {
   const { t, language } = useI18n();
   const e = t.words.editCollection;
+  const f = e.fields;
   const [draft, setDraft] = useState<WordDraft | null>(null);
+  const [scope, animate] = useAnimate<HTMLDivElement>();
+  const reduceMotion = useReducedMotion();
+  const fieldRefs = useRef<Partial<Record<FieldKey, HTMLInputElement | HTMLTextAreaElement | null>>>({});
+  const editButtonRef = useRef<HTMLButtonElement>(null);
 
-  const startEditing = () =>
-    setDraft({
-      word: card.word,
-      translation: card.translation,
-      partOfSpeech: normalizePos(card.partOfSpeech),
-      explanation: card.explanation,
-      example: card.example,
+  // Смена вида: запоминаем высоту, меняем содержимое сразу (flushSync), меряем новую и ведём высоту от старой
+  // к новой. Верх карточки стоит на месте — она остаётся под пальцем, сдвигается только то, что ниже
+  const morph = (next: WordDraft | null, focus?: () => void) => {
+    const box = scope.current;
+    const from = box?.offsetHeight ?? 0;
+    flushSync(() => setDraft(next));
+    focus?.();
+    if (!box || reduceMotion) return;
+    box.style.height = "";
+    const to = box.offsetHeight;
+    if (from === to) return;
+    box.style.overflow = "hidden";
+    animate(box, { height: [from, to] }, tween(DUR.slow)).then(() => {
+      box.style.height = "";
+      box.style.overflow = "";
     });
+  };
+
+  // field — куда нажали: курсор встаёт в это поле, а не всегда в слово
+  const startEditing = (field: FieldKey = "word") =>
+    morph(
+      {
+        word: card.word,
+        translation: card.translation,
+        partOfSpeech: normalizePos(card.partOfSpeech),
+        explanation: card.explanation,
+        example: card.example,
+      },
+      () => {
+        const el = fieldRefs.current[field] ?? fieldRefs.current.word;
+        // preventScroll — страница не прокручивается к полю: оно и так там, куда нажали
+        el?.focus({ preventScroll: true });
+        el?.setSelectionRange?.(el.value.length, el.value.length);
+      },
+    );
+
+  const stopEditing = () => morph(null, () => editButtonRef.current?.focus({ preventScroll: true }));
+
+  const valid = !!draft && !!draft.word.trim() && !!draft.translation.trim();
+  const submit = () => {
+    if (!draft || !valid) return;
+    onSave(trimWord(draft));
+    stopEditing();
+  };
+  const set = (key: FieldKey) => (ev: { target: { value: string } }) => setDraft((d) => (d ? { ...d, [key]: ev.target.value } : d));
+  const bind = (key: FieldKey) => ({ id: `edit-${card.id}-${key}`, value: draft?.[key] ?? "", onChange: set(key) });
+  const refTo = (key: FieldKey) => (el: HTMLInputElement | HTMLTextAreaElement | null) => {
+    fieldRefs.current[key] = el;
+  };
+
+  const box = cx(
+    "relative rounded-3xl border bg-surface transition-[border-color,box-shadow] duration-500",
+    draft ? "border-accent" : highlighted ? "border-accent ring-4 ring-accent/20" : "border-line hover:border-accent/40",
+  );
 
   if (draft) {
-    const valid = draft.word.trim() && draft.translation.trim();
+    const lang = courseNameInline(courseCode, getLanguageInfo(language).htmlLang);
     return (
-      <form
-        onSubmit={(ev) => {
-          ev.preventDefault();
-          if (!valid) return;
-          onSave(trimWord(draft));
-          setDraft(null);
-        }}
-        onKeyDown={(ev) => ev.key === "Escape" && setDraft(null)}
-        className="grid gap-5 rounded-3xl border border-accent bg-surface p-5"
-      >
-        <WordFields value={draft} onChange={setDraft} idPrefix={`edit-${card.id}`} courseCode={courseCode} autoFocus />
-        <div className="flex justify-end gap-2">
-          <Button variant="secondary" onClick={() => setDraft(null)}>
-            {t.cancel}
-          </Button>
-          <Button type="submit" disabled={!valid}>
-            {t.save}
-          </Button>
-        </div>
-      </form>
+      <div ref={scope} id={`card-${card.id}`} className={box}>
+        <form
+          noValidate
+          onSubmit={(ev) => {
+            ev.preventDefault();
+            submit();
+          }}
+          onKeyDown={(ev) => {
+            if (ev.key === "Escape") {
+              ev.stopPropagation();
+              stopEditing();
+            }
+            // В многострочном поле Enter — новая строка, сохранить — ⌘/Ctrl + Enter
+            if (ev.key === "Enter" && (ev.metaKey || ev.ctrlKey)) {
+              ev.preventDefault();
+              submit();
+            }
+          }}
+          className="p-5"
+        >
+          {/* Слово и перевод — на своих местах, тем же шрифтом; справа, где были значки, — пусто */}
+          <div className="grid gap-0.5">
+            <input
+              {...bind("word")}
+              ref={refTo("word")}
+              dir="auto"
+              required
+              aria-label={f.word}
+              placeholder={f.word}
+              className={cx(INLINE, "font-display text-xl font-extrabold text-fg")}
+            />
+            <input
+              {...bind("translation")}
+              ref={refTo("translation")}
+              dir="auto"
+              required
+              aria-label={f.translation}
+              placeholder={f.translation}
+              className={cx(INLINE, "mt-1 text-base font-medium text-accent-ink")}
+            />
+          </div>
+
+          {/* Объяснение и пример — где были. 16 px, а не 14, как на карточке: иначе iOS увеличивает страницу */}
+          <div className="mt-4 grid gap-2 leading-relaxed">
+            <InlineTextarea
+              {...bind("explanation")}
+              inputRef={refTo("explanation")}
+              dir="auto"
+              aria-label={f.explanation.replace("{lang}", lang)}
+              placeholder={f.explanation.replace("{lang}", lang)}
+              className={cx(INLINE, "text-base text-muted")}
+            />
+            <InlineTextarea
+              {...bind("example")}
+              inputRef={refTo("example")}
+              dir="auto"
+              aria-label={f.example}
+              placeholder={f.example}
+              className={cx(INLINE, "text-base italic text-fg")}
+            />
+          </div>
+
+          {/* Где была строка освоения — часть речи и кнопки */}
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-t border-line pt-3">
+            <select
+              {...bind("partOfSpeech")}
+              aria-label={f.partOfSpeech}
+              className="h-9 max-w-full rounded-full bg-inset px-3 text-base font-medium text-muted outline-none ring-accent focus:ring-2 sm:text-sm"
+            >
+              {/* Без части речи в списке видно само название поля — как подсказка в пустом поле */}
+              <option value="">{f.partOfSpeech}</option>
+              {POS_CODES.map((code) => (
+                <option key={code} value={code}>
+                  {t.words.pos[code]}
+                </option>
+              ))}
+              {/* Значение не из списка (например, из импорта) — показываем, чтобы оно не потерялось */}
+              {draft.partOfSpeech && !(POS_CODES as readonly string[]).includes(draft.partOfSpeech) && (
+                <option value={draft.partOfSpeech}>{draft.partOfSpeech}</option>
+              )}
+            </select>
+            <div className="ml-auto flex gap-2">
+              <Button variant="secondary" size="sm" onClick={stopEditing}>
+                {t.cancel}
+              </Button>
+              <Button type="submit" size="sm" disabled={!valid}>
+                {t.save}
+              </Button>
+            </div>
+          </div>
+        </form>
+      </div>
     );
   }
 
@@ -67,20 +203,20 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
 
   return (
     <div
+      ref={scope}
       id={`card-${card.id}`}
-      onClick={startEditing}
-      className={cx(
-        "group cursor-pointer rounded-3xl border bg-surface p-5 transition-[border-color,box-shadow] duration-500",
-        highlighted ? "border-accent ring-4 ring-accent/20" : "border-line hover:border-accent/40",
-      )}
+      // Нажали на перевод — курсор встанет в перевод, на пример — в пример
+      onClick={(ev) => startEditing(((ev.target as HTMLElement).closest("[data-field]") as HTMLElement | null)?.dataset.field as FieldKey | undefined)}
+      className={cx(box, "group cursor-pointer p-5")}
     >
+      {dragHandle}
       <div className="flex items-start gap-3">
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
-            <h3 dir="auto" className="font-display text-xl font-extrabold text-fg">{card.word}</h3>
+            <h3 dir="auto" data-field="word" className="font-display text-xl font-extrabold text-fg">{card.word}</h3>
             {card.partOfSpeech && <Badge>{posLabel(card.partOfSpeech, t.words.pos)}</Badge>}
           </div>
-          <p dir="auto" className="mt-0.5 text-base font-medium text-accent-ink">{card.translation}</p>
+          <p dir="auto" data-field="translation" className="mt-0.5 text-base font-medium text-accent-ink">{card.translation}</p>
         </div>
         <div className="flex shrink-0 gap-0.5" onClick={(ev) => ev.stopPropagation()}>
           {onReport && (
@@ -91,7 +227,7 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
           <IconButton size="sm" label={t.words.share.action} onClick={onShare}>
             <Share2 size={16} />
           </IconButton>
-          <IconButton size="sm" label={t.edit} onClick={startEditing}>
+          <IconButton ref={editButtonRef} size="sm" label={t.edit} onClick={() => startEditing()}>
             <Pencil size={16} />
           </IconButton>
           <IconButton size="sm" label={t.delete} onClick={onDelete}>
@@ -102,8 +238,8 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
 
       {(card.explanation || card.example) && (
         <div className="mt-3 grid gap-1 text-sm leading-relaxed">
-          {card.explanation && <p dir="auto" className="text-muted">{card.explanation}</p>}
-          {card.example && <p dir="auto" className="italic text-fg">{card.example}</p>}
+          {card.explanation && <p dir="auto" data-field="explanation" className="text-muted">{card.explanation}</p>}
+          {card.example && <p dir="auto" data-field="example" className="italic text-fg">{card.example}</p>}
         </div>
       )}
 
@@ -128,5 +264,28 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
         )}
       </div>
     </div>
+  );
+}
+
+// Многострочное поле по высоте текста: начинается с одной строки, как текст на карточке, и растёт при наборе.
+// field-sizing: content пока есть не во всех браузерах, поэтому высоту ставим сами
+function InlineTextarea({ inputRef, className, ...rest }: TextareaHTMLAttributes<HTMLTextAreaElement> & { inputRef: (el: HTMLTextAreaElement | null) => void }) {
+  const own = useRef<HTMLTextAreaElement | null>(null);
+  useLayoutEffect(() => {
+    const el = own.current;
+    if (!el) return;
+    el.style.height = "auto";
+    el.style.height = `${el.scrollHeight}px`;
+  }, [rest.value]);
+  return (
+    <textarea
+      rows={1}
+      ref={(el) => {
+        own.current = el;
+        inputRef(el);
+      }}
+      className={cx("block resize-none overflow-hidden", className)}
+      {...rest}
+    />
   );
 }

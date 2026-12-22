@@ -156,7 +156,8 @@
       "other": "{n} reviews"
     },
     "accuracy": "{n}% correct",
-    "scrollTop": "Back to top"
+    "scrollTop": "Back to top",
+    "drag": "Drag to reorder"
   },
   "share": {
     "action": "Share",

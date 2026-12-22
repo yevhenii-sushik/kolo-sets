@@ -475,8 +475,10 @@ function BarTabs<T extends string>({
           >
             {active && <motion.span layoutId={pill} transition={PILL_SPRING} aria-hidden className="absolute inset-0 rounded-full bg-accent-soft" />}
             {o.icon && <span className={cx("relative inline-flex", !active && "text-special")}>{o.icon}</span>}
-            <span className="relative sm:hidden">{o.short}</span>
-            <span className="relative max-sm:hidden">{o.label}</span>
+            {/* Короткие подписи — по ширине самой панели, а не экрана: на планшете рядом с боковым меню
+                панель узкая, как на телефоне (docs/specs/15-words-tab.md, 2.3) */}
+            <span className="relative @xl:hidden">{o.short}</span>
+            <span className="relative @max-xl:hidden">{o.label}</span>
           </button>
         );
       })}
@@ -928,7 +930,10 @@ export default function WordsPage() {
            и одна строка цифр; всё, что делают со списком, — в одной парящей панели: вкладки, поиск, папка и
            новый набор. На телефоне «Новая папка» — значком у названия, а поиск свёрнут в значок и
            раскрывается на всю панель, пока вкладок не видно ── */}
-      <div className="mb-8 grid gap-4 sm:mb-10 sm:gap-6">
+      {/* @container: подписи в командной строке сжимаются по её ширине — с боковым меню на планшете
+          места меньше, чем говорит ширина экрана. grid-cols-1 (minmax(0, 1fr)): колонка не шире страницы, иначе
+          поле поиска держало панель по своей ширине и она вылезала за край (docs/specs/15-words-tab.md, 2.3) */}
+      <div className="@container mb-8 grid grid-cols-1 gap-4 sm:mb-10 sm:gap-6">
         <div className="flex items-center gap-3 sm:gap-4">
           {activeCourse && <RoundFlag code={activeCourse.id} voice={activeCourse.voice} />}
           {/* Заголовок — курс: на этой странице только его наборы и папки */}
@@ -1044,7 +1049,7 @@ export default function WordsPage() {
           )}
 
           {/* Папки и свои наборы — дело вкладки «Мои наборы»; во вкладке Kolo кнопки только отвлекали бы.
-              На телефоне «Создать набор» — круглая кнопка-значок; имя для скринридера — aria-label.
+              В узкой панели (телефон, планшет с боковым меню) «Создать набор» — круглая кнопка-значок; имя для скринридера — aria-label.
               При смене вкладки кнопки растворяются, а не пропадают рывком */}
           <AnimatePresence initial={false}>
             {tab === "my" && (
@@ -1065,9 +1070,9 @@ export default function WordsPage() {
                   aria-label={t.words.addDeck}
                   iconLeft={<Plus size={18} />}
                   onClick={() => openDraft("set")}
-                  className="max-sm:w-11 max-sm:px-0"
+                  className="@max-2xl:w-11 @max-2xl:px-0"
                 >
-                  <span className="max-sm:hidden">{t.words.addDeck}</span>
+                  <span className="@max-2xl:hidden">{t.words.addDeck}</span>
                 </Button>
               </motion.div>
             )}
