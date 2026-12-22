@@ -38,6 +38,9 @@ describe("профиль", () => {
     await assertFails(setDoc(doc(as("bob"), "users/bob"), { ...blank, stats: { ...blank.stats, quizzesTaken: 50 } }));
     await assertFails(setDoc(doc(as("bob"), "users/bob"), { ...blank, xp: 0 }));
     await assertFails(setDoc(doc(as("bob"), "users/bob"), { ...blank, inventory: {} }));
+    // Уровень курса по экзамену не вписать и при создании профиля (docs/specs/15-words-tab.md, С6)
+    await assertFails(setDoc(doc(as("bob"), "users/bob"), { ...blank, courseLevels: { nb: { level: "b2", at: new Date() } } }));
+    await assertFails(setDoc(doc(as("bob"), "users/bob"), { ...blank, examRetryAt: {} }));
   });
 
   it("владелец меняет имя, курсы и папки, но не прогресс", async () => {
@@ -67,6 +70,10 @@ describe("профиль", () => {
       "inventory.sat_gold": { n: 1 },
       "equipped.title": "legend",
       medals: ["legacy_flames"],
+      courseLevels: { nb: { level: "b2", at: new Date() } },
+      "courseLevels.nb.level": "b2",
+      examRetryAt: {},
+      "examRetryAt.nb": new Date(0),
     })) {
       await assertFails(updateDoc(doc(me, "users/alice"), { [field]: value }));
     }
@@ -101,6 +108,29 @@ describe("подписки на push", () => {
     await assertFails(setDoc(doc(me, "users/alice/push/d2"), { endpoint: "https://evil.example/" }));
     await assertFails(updateDoc(doc(me, "users/alice/push/d1"), { endpoint: "https://evil.example/" }));
     await assertFails(deleteDoc(doc(me, "users/alice/push/d1")));
+  });
+});
+
+describe("экзамены", () => {
+  // Документ экзамена хранит правильные ответы: клиент не читает его, не пишет и не удаляет (только сервер)
+  it("клиент не видит и не правит свои экзамены", async () => {
+    await env.withSecurityRulesDisabled((ctx) =>
+      setDoc(doc(ctx.firestore(), "users/alice/exams/e1"), { course: "nb", level: "a1", status: "open", questions: [] }),
+    );
+    const me = as("alice");
+    await assertFails(getDoc(doc(me, "users/alice/exams/e1")));
+    await assertFails(setDoc(doc(me, "users/alice/exams/e2"), { course: "nb", level: "b2", status: "passed" }));
+    await assertFails(updateDoc(doc(me, "users/alice/exams/e1"), { status: "passed" }));
+    await assertFails(deleteDoc(doc(me, "users/alice/exams/e1")));
+  });
+
+  it("уровень и срок пересдачи, записанные сервером, не мешают владельцу править своё и не снимаются им", async () => {
+    await seed({ ...blank, courseLevels: { nb: { level: "a1", at: new Date() } }, examRetryAt: { nb: new Date() } });
+    const me = as("alice");
+    await assertSucceeds(updateDoc(doc(me, "users/alice"), { displayName: "Alice" }));
+    await assertFails(updateDoc(doc(me, "users/alice"), { courseLevels: deleteField() }));
+    await assertFails(updateDoc(doc(me, "users/alice"), { examRetryAt: deleteField() }));
+    await assertSucceeds(getDoc(doc(me, "users/alice")));
   });
 });
 
