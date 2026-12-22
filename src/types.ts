@@ -112,6 +112,7 @@ export interface Card {
   partOfSpeech: string;      // Часть речи
   srsData: SRSData;         // Данные для интервального повторения
   createdAt: Date;
+  explanationNative?: string; // объяснение на родном языке ученика — только у готовых наборов (docs/specs/15-words-tab.md, С5); его показывает кнопка «на русском»
   presetCardId?: string;     // id карточки в готовом наборе Kolo — по нему исправляем текст, не трогая расписание (docs/specs/05-ready-sets.md)
 }
 

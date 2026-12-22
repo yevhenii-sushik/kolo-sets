@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "vaske",
       "word": "å vaske",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe rent med vann. (vasker – vasket – har vasket)",
+      "explanationTr": { "ru": "Делать чистым водой: мыть пол, посуду, а также стирать одежду." },
       "example": "Jeg vasker gulvet hver lørdag.",
       "translation": { "ru": "мыть, стирать" }
     },
@@ -14,6 +15,7 @@
       "word": "å støvsuge",
       "partOfSpeech": "verb",
       "explanation": "Å fjerne støv med en støvsuger. (støvsuger – støvsugde – har støvsugd)",
+      "explanationTr": { "ru": "Убирать пыль и мусор пылесосом." },
       "example": "Kan du støvsuge stuen?",
       "translation": { "ru": "пылесосить" }
     },
@@ -22,6 +24,7 @@
       "word": "en støvsuger",
       "partOfSpeech": "noun",
       "explanation": "En maskin som suger opp støv.",
+      "explanationTr": { "ru": "Электрический прибор, который всасывает пыль." },
       "example": "Støvsugeren står i boden.",
       "translation": { "ru": "пылесос" }
     },
@@ -30,6 +33,7 @@
       "word": "å tørke støv",
       "partOfSpeech": "phrase",
       "explanation": "Å ta bort støv med en klut.",
+      "explanationTr": { "ru": "Убирать пыль тряпкой с полок и мебели." },
       "example": "Jeg tørker støv i bokhyllen.",
       "translation": { "ru": "вытирать пыль" }
     },
@@ -38,6 +42,7 @@
       "word": "å lufte",
       "partOfSpeech": "verb",
       "explanation": "Å åpne vinduet for å slippe inn frisk luft. (lufter – luftet – har luftet)",
+      "explanationTr": { "ru": "Открыть окно, чтобы впустить свежий воздух; «lufte hunden» — выгулять собаку." },
       "example": "Vi lufter soverommet hver morgen.",
       "translation": { "ru": "проветривать" }
     },
@@ -46,6 +51,7 @@
       "word": "skitten",
       "partOfSpeech": "adjective",
       "explanation": "Ikke ren.",
+      "explanationTr": { "ru": "Покрытый грязью, не чистый; о посуде и одежде тоже." },
       "example": "Skoene dine er skitne.",
       "translation": { "ru": "грязный" }
     },
@@ -54,6 +60,7 @@
       "word": "ren",
       "partOfSpeech": "adjective",
       "explanation": "Uten skitt.",
+      "explanationTr": { "ru": "Без грязи; о воздухе и воде — чистый, свежий." },
       "example": "Er håndklærne rene?",
       "translation": { "ru": "чистый" }
     },
@@ -62,6 +69,7 @@
       "word": "en vaskemaskin",
       "partOfSpeech": "noun",
       "explanation": "En maskin som vasker klær.",
+      "explanationTr": { "ru": "Машина, которая стирает одежду." },
       "example": "Vaskemaskinen er full.",
       "translation": { "ru": "стиральная машина" }
     },
@@ -70,6 +78,7 @@
       "word": "en oppvaskmaskin",
       "partOfSpeech": "noun",
       "explanation": "En maskin som vasker tallerkener og glass.",
+      "explanationTr": { "ru": "Машина, которая моет тарелки, стаканы и приборы." },
       "example": "Sett koppene i oppvaskmaskinen.",
       "translation": { "ru": "посудомоечная машина" }
     },
@@ -78,6 +87,7 @@
       "word": "å ta oppvasken",
       "partOfSpeech": "phrase",
       "explanation": "Å vaske tallerkener, glass og bestikk.",
+      "explanationTr": { "ru": "Помыть грязную посуду после еды — руками или загрузить в машину." },
       "example": "Jeg lagde mat, så du tar oppvasken.",
       "translation": { "ru": "мыть посуду" }
     },
@@ -86,6 +96,7 @@
       "word": "søppel",
       "partOfSpeech": "noun",
       "explanation": "Ting vi kaster.",
+      "explanationTr": { "ru": "Всё, что выбрасывают; «kaste søppel» — выносить мусор." },
       "example": "Kan du ta ut søppelet?",
       "translation": { "ru": "мусор" }
     },
@@ -94,6 +105,7 @@
       "word": "å kaste",
       "partOfSpeech": "verb",
       "explanation": "Å legge noe i søppelet, eller å sende noe gjennom luften. (kaster – kastet – har kastet)",
+      "explanationTr": { "ru": "Выбросить ненужное или бросить что-то в воздух: «kaste ballen»." },
       "example": "Ikke kast brødet, det er fortsatt godt.",
       "translation": { "ru": "выбрасывать; бросать" }
     },
@@ -102,6 +114,7 @@
       "word": "å sortere",
       "partOfSpeech": "verb",
       "explanation": "Å dele ting i grupper, for eksempel plast og papir. (sorterer – sorterte – har sortert)",
+      "explanationTr": { "ru": "Разделять по группам; в Норвегии мусор сортируют: пластик, бумага, пищевые отходы." },
       "example": "I Norge sorterer vi søppel.",
       "translation": { "ru": "сортировать" }
     },
@@ -110,6 +123,7 @@
       "word": "å reparere",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe som er ødelagt, helt igjen. (reparerer – reparerte – har reparert)",
+      "explanationTr": { "ru": "Делать сломанную вещь снова рабочей." },
       "example": "Han reparerer sykkelen selv.",
       "translation": { "ru": "чинить, ремонтировать" }
     },
@@ -118,6 +132,7 @@
       "word": "ødelagt",
       "partOfSpeech": "adjective",
       "explanation": "Virker ikke lenger.",
+      "explanationTr": { "ru": "Не работает или испорчен; «ødelegge» — сломать, испортить." },
       "example": "Kjøleskapet er ødelagt.",
       "translation": { "ru": "сломанный" }
     },
@@ -126,6 +141,7 @@
       "word": "å leie",
       "partOfSpeech": "verb",
       "explanation": "Å betale for å bruke noe som er en annens. (leier – leide – har leid)",
+      "explanationTr": { "ru": "Платить за пользование чужим жильём, машиной или вещью." },
       "example": "Vi leier en leilighet i sentrum.",
       "translation": { "ru": "снимать, арендовать" }
     },
@@ -134,6 +150,7 @@
       "word": "en husleie",
       "partOfSpeech": "noun",
       "explanation": "Penger man betaler hver måned for å bo et sted.",
+      "explanationTr": { "ru": "Деньги, которые каждый месяц платят хозяину за жильё." },
       "example": "Husleien er 12 000 kroner.",
       "translation": { "ru": "квартплата" }
     },
@@ -142,6 +159,7 @@
       "word": "en utleier",
       "partOfSpeech": "noun",
       "explanation": "Den som eier boligen og leier den ut.",
+      "explanationTr": { "ru": "Хозяин жилья, который сдаёт его другим; тот, кто снимает, — «leietaker»." },
       "example": "Utleieren skal fikse vasken.",
       "translation": { "ru": "арендодатель" }
     },
@@ -150,6 +168,7 @@
       "word": "et depositum",
       "partOfSpeech": "noun",
       "explanation": "Penger man betaler før man flytter inn og får tilbake senere.",
+      "explanationTr": { "ru": "Деньги, которые платят хозяину при въезде и получают назад при выезде, если всё в порядке." },
       "example": "Depositumet er tre måneders husleie.",
       "translation": { "ru": "залог, депозит" }
     },
@@ -158,6 +177,7 @@
       "word": "å flytte",
       "partOfSpeech": "verb",
       "explanation": "Å begynne å bo et annet sted. (flytter – flyttet – har flyttet)",
+      "explanationTr": { "ru": "Переселяться на новое место жительства, а также переставлять вещи: «flytte bordet»." },
       "example": "Vi flyttet til Trondheim i fjor.",
       "translation": { "ru": "переезжать" }
     },
@@ -166,6 +186,7 @@
       "word": "strøm",
       "partOfSpeech": "noun",
       "explanation": "Det lampen, PC-en og kjøleskapet trenger for å gå.",
+      "explanationTr": { "ru": "Электричество в доме; зимой счёт за «strøm» в Норвегии бывает большим." },
       "example": "Strømmen er dyr om vinteren.",
       "translation": { "ru": "электричество" }
     },
@@ -174,6 +195,7 @@
       "word": "en regning",
       "partOfSpeech": "noun",
       "explanation": "Et papir som sier hva man må betale.",
+      "explanationTr": { "ru": "Бумага или письмо с суммой, которую нужно заплатить; в кафе — тоже «regningen»." },
       "example": "Har du betalt strømregningen?",
       "translation": { "ru": "счёт" }
     },
@@ -182,6 +204,7 @@
       "word": "å fikse",
       "partOfSpeech": "verb",
       "explanation": "Å reparere eller ordne noe. (fikser – fikset – har fikset)",
+      "explanationTr": { "ru": "Разговорное «починить» или «устроить»: «Jeg fikser det» — я разберусь." },
       "example": "Kan du fikse lampen?",
       "translation": { "ru": "чинить, налаживать" }
     }

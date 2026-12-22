@@ -11,8 +11,9 @@ import {
   translationLanguages,
   defaultTranslationLanguage,
   levelTranslationLanguages,
+  nativeExplanationLanguages,
 } from "./levels";
-import { firstMissingPreset } from "./index";
+import { firstMissingPreset, presetHasNativeExplanations } from "./index";
 
 // Проверка содержимого готовых наборов: формат, переводы, повторы (docs/specs/05-ready-sets.md).
 // Вычитки нет — тест ловит то, что можно поймать машиной
@@ -66,6 +67,27 @@ describe("готовые наборы: файлы", () => {
       // на паузе (2026-12-22) остаются в наборах A1, но не требуются
       const keys = Object.keys(card.translation).filter((k) => !paused.includes(k));
       expect(keys.sort(), `языки перевода: ${where}`).toEqual([...langs].sort());
+    }
+  });
+
+  // Объяснение на родном языке (docs/specs/15-words-tab.md, С5): норвежский A1–A2 — у каждой карточки на русском,
+  // с B1 — ни у одной. Короткое, своё (не тот же перевод) и законченное предложение
+  it.each(sets)("$path: объяснение на родном языке", ({ course, level, file }) => {
+    const langs = nativeExplanationLanguages(course, level);
+    for (const card of file.cards) {
+      const where = `${card.id} (${card.word})`;
+      if (langs.length === 0) {
+        expect(card.explanationTr, `explanationTr не нужен на ${level}: ${where}`).toBeUndefined();
+        continue;
+      }
+      expect(Object.keys(card.explanationTr ?? {}).sort(), `explanationTr: ${where}`).toEqual([...langs].sort());
+      for (const lang of langs) {
+        const text = card.explanationTr?.[lang];
+        expect(clean(text), `explanationTr.${lang}: ${where}`).toBe(true);
+        expect(text!.length, `explanationTr.${lang} длиннее 220 знаков: ${where}`).toBeLessThanOrEqual(220);
+        expect(text, `explanationTr.${lang} — законченное предложение: ${where}`).toMatch(/[.!?…»)]$/);
+        expect(text!.toLowerCase(), `explanationTr.${lang} повторяет перевод: ${where}`).not.toBe(card.translation[lang]?.toLowerCase());
+      }
     }
   });
 
@@ -161,6 +183,14 @@ describe("языки перевода по уровням", () => {
     expect(levelTranslationLanguages("nb", "A1")).toEqual(translationLanguages("nb"));
     for (const level of ["A2", "B1", "B2"] as const) expect(levelTranslationLanguages("nb", level)).toEqual(["ru"]);
     expect(levelTranslationLanguages("en", "A2")).toEqual(translationLanguages("en"));
+  });
+
+  it("объяснение на русском — у наборов A1–A2 с русским переводом", () => {
+    expect(presetHasNativeExplanations("nb-a1-food", "ru")).toBe(true);
+    expect(presetHasNativeExplanations("nb-a2-cooking", "ru")).toBe(true);
+    expect(presetHasNativeExplanations("nb-a1-food", "en")).toBe(false);
+    expect(presetHasNativeExplanations("nb-b1-career", "ru")).toBe(false);
+    expect(presetHasNativeExplanations("nb-a1-nope", "ru")).toBe(false);
   });
 
   it("«Первые шаги» не предлагают тему без перевода на язык ученика", () => {

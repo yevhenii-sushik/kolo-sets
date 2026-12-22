@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "svinge",
       "word": "å svinge",
       "partOfSpeech": "verb",
       "explanation": "Å gå eller kjøre til siden. (svinger – svingte – har svingt)",
+      "explanationTr": { "ru": "Поменять направление движения — налево или направо." },
       "example": "Sving til høyre etter broen.",
       "translation": { "ru": "поворачивать" }
     },
@@ -14,6 +15,7 @@
       "word": "forbi",
       "partOfSpeech": "preposition",
       "explanation": "Videre etter noe, uten å stoppe.",
+      "explanationTr": { "ru": "Пройти или проехать рядом и дальше, не останавливаясь." },
       "example": "Gå forbi kirken.",
       "translation": { "ru": "мимо" }
     },
@@ -22,6 +24,7 @@
       "word": "over",
       "partOfSpeech": "preposition",
       "explanation": "Fra den ene siden til den andre. Også: høyere enn.",
+      "explanationTr": { "ru": "С одной стороны на другую — «через улицу», а также выше чего-то — «над столом»." },
       "example": "Gå over gaten her.",
       "translation": { "ru": "через; над" }
     },
@@ -30,6 +33,7 @@
       "word": "gjennom",
       "partOfSpeech": "preposition",
       "explanation": "Inn på den ene siden og ut på den andre.",
+      "explanationTr": { "ru": "Внутрь с одной стороны и наружу с другой: через лес, сквозь туннель." },
       "example": "Vi gikk gjennom parken.",
       "translation": { "ru": "через, сквозь" }
     },
@@ -38,6 +42,7 @@
       "word": "langs",
       "partOfSpeech": "preposition",
       "explanation": "Ved siden av noe som er langt.",
+      "explanationTr": { "ru": "Вдоль чего-то длинного: улицы, реки, берега." },
       "example": "Gå langs elven.",
       "translation": { "ru": "вдоль" }
     },
@@ -46,6 +51,7 @@
       "word": "mot",
       "partOfSpeech": "preposition",
       "explanation": "I retning av.",
+      "explanationTr": { "ru": "В сторону чего-то, а также против: «mot sentrum», «stemme mot»." },
       "example": "Gå mot sentrum.",
       "translation": { "ru": "к, в сторону; против" }
     },
@@ -54,6 +60,7 @@
       "word": "ved siden av",
       "partOfSpeech": "preposition",
       "explanation": "Helt nær, på siden.",
+      "explanationTr": { "ru": "Совсем рядом, сбоку от чего-то." },
       "example": "Banken ligger ved siden av posten.",
       "translation": { "ru": "рядом с" }
     },
@@ -62,6 +69,7 @@
       "word": "foran",
       "partOfSpeech": "preposition",
       "explanation": "Motsatt av bak.",
+      "explanationTr": { "ru": "Спереди от чего-то, со стороны лица." },
       "example": "Vi møtes foran kinoen.",
       "translation": { "ru": "перед" }
     },
@@ -70,6 +78,7 @@
       "word": "bak",
       "partOfSpeech": "preposition",
       "explanation": "Motsatt av foran.",
+      "explanationTr": { "ru": "Сзади, с обратной стороны." },
       "example": "Parkeringen er bak huset.",
       "translation": { "ru": "за, позади" }
     },
@@ -78,6 +87,7 @@
       "word": "mellom",
       "partOfSpeech": "preposition",
       "explanation": "Med en ting på hver side.",
+      "explanationTr": { "ru": "С одной вещью с каждой стороны: между двумя домами, между тремя и четырьмя часами." },
       "example": "Kafeen ligger mellom banken og apoteket.",
       "translation": { "ru": "между" }
     },
@@ -86,6 +96,7 @@
       "word": "overfor",
       "partOfSpeech": "preposition",
       "explanation": "På den andre siden av gaten.",
+      "explanationTr": { "ru": "На другой стороне, лицом к лицу: «overfor banken» — напротив банка." },
       "example": "Butikken ligger overfor stasjonen.",
       "translation": { "ru": "напротив" }
     },
@@ -94,6 +105,7 @@
       "word": "et hjørne",
       "partOfSpeech": "noun",
       "explanation": "Der to gater eller vegger møtes.",
+      "explanationTr": { "ru": "Место, где сходятся две улицы или две стены; «på hjørnet» — на углу." },
       "example": "Det ligger en kafé på hjørnet.",
       "translation": { "ru": "угол" }
     },
@@ -102,6 +114,7 @@
       "word": "en bro",
       "partOfSpeech": "noun",
       "explanation": "Den går over vann eller en vei.",
+      "explanationTr": { "ru": "Сооружение, по которому переходят или переезжают через воду или дорогу; говорят и «bru»." },
       "example": "Gå over broen.",
       "translation": { "ru": "мост" }
     },
@@ -110,6 +123,7 @@
       "word": "en rundkjøring",
       "partOfSpeech": "noun",
       "explanation": "Et rundt kryss.",
+      "explanationTr": { "ru": "Перекрёсток с кругом, по которому машины едут, пока не повернут." },
       "example": "Kjør til høyre inn i rundkjøringen.",
       "translation": { "ru": "круговой перекрёсток" }
     },
@@ -118,6 +132,7 @@
       "word": "nær",
       "partOfSpeech": "adverb",
       "explanation": "Ikke langt unna.",
+      "explanationTr": { "ru": "Недалеко отсюда; «i nærheten» — поблизости." },
       "example": "Bor du nær skolen?",
       "translation": { "ru": "близко" }
     },
@@ -126,6 +141,7 @@
       "word": "langt unna",
       "partOfSpeech": "phrase",
       "explanation": "Et godt stykke borte.",
+      "explanationTr": { "ru": "Далеко отсюда, нужно долго идти или ехать." },
       "example": "Stasjonen er ikke langt unna.",
       "translation": { "ru": "далеко" }
     },
@@ -134,6 +150,7 @@
       "word": "å gå seg vill",
       "partOfSpeech": "phrase",
       "explanation": "Å ikke finne veien.",
+      "explanationTr": { "ru": "Потерять дорогу и не знать, куда идти." },
       "example": "Vi gikk oss vill i skogen.",
       "translation": { "ru": "заблудиться" }
     },
@@ -142,6 +159,7 @@
       "word": "en retning",
       "partOfSpeech": "noun",
       "explanation": "Hvor noe går eller peker.",
+      "explanationTr": { "ru": "Сторона, куда что-то движется или указывает." },
       "example": "Er dette riktig retning til sentrum?",
       "translation": { "ru": "направление" }
     },
@@ -150,6 +168,7 @@
       "word": "nord",
       "partOfSpeech": "noun",
       "explanation": "Retningen mot Nordpolen.",
+      "explanationTr": { "ru": "Сторона света к Северному полюсу; «Nord-Norge» — север Норвегии." },
       "example": "Tromsø ligger i Nord-Norge.",
       "translation": { "ru": "север" }
     },
@@ -158,6 +177,7 @@
       "word": "sør",
       "partOfSpeech": "noun",
       "explanation": "Motsatt av nord.",
+      "explanationTr": { "ru": "Сторона света напротив севера; «Sørlandet» — юг Норвегии." },
       "example": "Om vinteren reiser mange sørover.",
       "translation": { "ru": "юг" }
     },
@@ -166,6 +186,7 @@
       "word": "øst",
       "partOfSpeech": "noun",
       "explanation": "Der solen står opp.",
+      "explanationTr": { "ru": "Сторона, где встаёт солнце; «Østlandet» — восток Норвегии вокруг Осло." },
       "example": "Sverige ligger øst for Norge.",
       "translation": { "ru": "восток" }
     },
@@ -174,6 +195,7 @@
       "word": "vest",
       "partOfSpeech": "noun",
       "explanation": "Der solen går ned.",
+      "explanationTr": { "ru": "Сторона, где садится солнце; «Vestlandet» — запад Норвегии с фьордами." },
       "example": "Bergen ligger på Vestlandet.",
       "translation": { "ru": "запад" }
     },
@@ -182,6 +204,7 @@
       "word": "en adresse",
       "partOfSpeech": "noun",
       "explanation": "Gate, nummer og by der man bor.",
+      "explanationTr": { "ru": "Улица, номер дома и город, где кто-то живёт или что-то находится." },
       "example": "Hva er adressen din?",
       "translation": { "ru": "адрес" }
     },
@@ -190,6 +213,7 @@
       "word": "et skilt",
       "partOfSpeech": "noun",
       "explanation": "En plate med informasjon, for eksempel ved veien.",
+      "explanationTr": { "ru": "Пластина с надписью или знаком: дорожный знак, табличка, вывеска." },
       "example": "Følg skiltene til flyplassen.",
       "translation": { "ru": "знак, табличка, вывеска" }
     }

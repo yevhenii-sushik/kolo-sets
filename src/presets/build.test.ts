@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { isNewCard } from "../utils/srs";
-import { buildPresetCollection } from "./build";
+import { buildPresetCollection, syncPresetCollection } from "./build";
 import type { PresetSet } from "./levels";
 
 const set: PresetSet = {
@@ -10,7 +10,15 @@ const set: PresetSet = {
   topic: "greetings",
   version: 3,
   cards: [
-    { id: "hei", word: "hei", partOfSpeech: "interjection", explanation: "", example: "Hei!", translation: { en: "hi", ru: "привет" } },
+    {
+      id: "hei",
+      word: "hei",
+      partOfSpeech: "interjection",
+      explanation: "Vi sier det når vi møter noen.",
+      explanationTr: { ru: "Обычное приветствие." },
+      example: "Hei!",
+      translation: { en: "hi", ru: "привет" },
+    },
     { id: "takk", word: "takk", partOfSpeech: "interjection", explanation: "", example: "Takk!", translation: { en: "thanks" } },
   ],
 };
@@ -45,5 +53,49 @@ describe("buildPresetCollection", () => {
     expect(times).toEqual([...times].sort((x, y) => x - y));
     expect(new Set(times).size).toBe(times.length);
     expect(second.folderId).toBe("f1");
+  });
+});
+
+// Объяснение на родном языке (docs/specs/15-words-tab.md, С5)
+describe("объяснение на родном языке", () => {
+  it("переходит в карточку, если набор переведён на этот язык", () => {
+    const ru = buildPresetCollection(set, { ...base, lang: "ru" });
+    expect(ru.cards.map((c) => c.explanationNative)).toEqual(["Обычное приветствие.", undefined]);
+    expect("explanationNative" in ru.cards[1]).toBe(false);
+    const en = buildPresetCollection(set, { ...base, lang: "en" });
+    expect(en.cards.some((c) => "explanationNative" in c)).toBe(false);
+  });
+
+  it("уже добавленный набор догоняет файл по presetCardId, расписание и текст не трогаем", () => {
+    const old = buildPresetCollection({ ...set, cards: set.cards.map(({ explanationTr: _x, ...c }) => c) }, { ...base, lang: "ru" });
+    const studied = {
+      ...old,
+      cards: [
+        { ...old.cards[0], word: "hei!", srsData: { ...old.cards[0].srsData, repetitions: 3, interval: 6 } },
+        old.cards[1],
+        { ...old.cards[1], id: "own", presetCardId: undefined },
+      ],
+    };
+    const next = syncPresetCollection(studied, set);
+    expect(next?.cards[0]).toEqual({ ...studied.cards[0], explanationNative: "Обычное приветствие." });
+    expect(next?.cards[1]).toBe(studied.cards[1]);
+    expect(next?.cards[2]).toBe(studied.cards[2]);
+    expect(next?.preset).toEqual(studied.preset);
+    // Повторный проход ничего не меняет — записи не будет
+    expect(syncPresetCollection(next!, set)).toBeNull();
+  });
+
+  it("другой набор, набор на другом языке и свой набор не трогаем", () => {
+    const en = buildPresetCollection(set, { ...base, lang: "en" });
+    expect(syncPresetCollection(en, set)).toBeNull();
+    const ru = buildPresetCollection(set, { ...base, lang: "ru" });
+    expect(syncPresetCollection(ru, { ...set, id: "nb-a1-other" })).toBeNull();
+    expect(syncPresetCollection({ ...ru, preset: undefined }, set)).toBeNull();
+  });
+
+  it("убранное из файла объяснение уходит и из карточки", () => {
+    const ru = buildPresetCollection(set, { ...base, lang: "ru" });
+    const next = syncPresetCollection(ru, { ...set, cards: set.cards.map(({ explanationTr: _x, ...c }) => c) });
+    expect(next?.cards.some((c) => "explanationNative" in c)).toBe(false);
   });
 });

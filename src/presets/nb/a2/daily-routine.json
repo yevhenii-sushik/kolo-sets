@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "vakne",
       "word": "å våkne",
       "partOfSpeech": "verb",
       "explanation": "Å slutte å sove. (våkner – våknet – har våknet)",
+      "explanationTr": { "ru": "Перестать спать, открыть глаза; разбудить другого — «vekke»." },
       "example": "Jeg våkner klokka sju hver dag.",
       "translation": { "ru": "просыпаться" }
     },
@@ -14,6 +15,7 @@
       "word": "å stå opp",
       "partOfSpeech": "verb",
       "explanation": "Å gå ut av sengen om morgenen. (står – sto – har stått)",
+      "explanationTr": { "ru": "Подняться с кровати утром; проснуться ещё не значит встать." },
       "example": "Når står du opp i helgene?",
       "translation": { "ru": "вставать" }
     },
@@ -22,6 +24,7 @@
       "word": "å vaske seg",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre kroppen ren med vann og såpe. (vasker – vasket – har vasket)",
+      "explanationTr": { "ru": "Мыть себя — лицо, руки или всё тело; просто «vaske» — мыть что-то другое." },
       "example": "Han vasker seg før frokost.",
       "translation": { "ru": "умываться, мыться" }
     },
@@ -30,6 +33,7 @@
       "word": "å pusse tennene",
       "partOfSpeech": "phrase",
       "explanation": "Å gjøre tennene rene med en tannbørste.",
+      "explanationTr": { "ru": "Чистить зубы щёткой; дословно «полировать зубы»." },
       "example": "Husk å pusse tennene før du legger deg!",
       "translation": { "ru": "чистить зубы" }
     },
@@ -38,6 +42,7 @@
       "word": "å kle på seg",
       "partOfSpeech": "verb",
       "explanation": "Å ta på seg klærne. (kler – kledde – har kledd)",
+      "explanationTr": { "ru": "Надевать на себя одежду, собираясь утром." },
       "example": "Barna kler på seg og går til skolen.",
       "translation": { "ru": "одеваться" }
     },
@@ -46,6 +51,7 @@
       "word": "å kle av seg",
       "partOfSpeech": "verb",
       "explanation": "Å ta av seg klærne. (kler – kledde – har kledd)",
+      "explanationTr": { "ru": "Снимать с себя одежду, например перед сном." },
       "example": "Hun kler av seg og går i dusjen.",
       "translation": { "ru": "раздеваться" }
     },
@@ -54,6 +60,7 @@
       "word": "å dusje",
       "partOfSpeech": "verb",
       "explanation": "Å vaske seg under en dusj. (dusjer – dusjet – har dusjet)",
+      "explanationTr": { "ru": "Мыться под душем; то же, что «ta en dusj»." },
       "example": "Jeg dusjer etter trening.",
       "translation": { "ru": "принимать душ" }
     },
@@ -62,6 +69,7 @@
       "word": "å legge seg",
       "partOfSpeech": "verb",
       "explanation": "Å gå til sengs for å sove. (legger – la – har lagt)",
+      "explanationTr": { "ru": "Идти в кровать, чтобы спать; дословно «класть себя»." },
       "example": "Vi legger oss sent på fredager.",
       "translation": { "ru": "ложиться спать" }
     },
@@ -70,6 +78,7 @@
       "word": "å sovne",
       "partOfSpeech": "verb",
       "explanation": "Å begynne å sove. (sovner – sovnet – har sovnet)",
+      "explanationTr": { "ru": "Начать спать, погрузиться в сон; «våkne» — наоборот." },
       "example": "Babyen sovnet i bilen.",
       "translation": { "ru": "засыпать" }
     },
@@ -78,6 +87,7 @@
       "word": "en vekkerklokke",
       "partOfSpeech": "noun",
       "explanation": "En klokke som vekker oss om morgenen.",
+      "explanationTr": { "ru": "Часы или сигнал в телефоне, который будит утром." },
       "example": "Vekkerklokken ringer halv sju.",
       "translation": { "ru": "будильник" }
     },
@@ -86,6 +96,7 @@
       "word": "å skynde seg",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre noe fort fordi man har lite tid. (skynder – skyndte – har skyndt)",
+      "explanationTr": { "ru": "Делать всё быстрее, потому что мало времени; «Skynd deg!» — поторопись!" },
       "example": "Vi må skynde oss, bussen går snart!",
       "translation": { "ru": "спешить, торопиться" }
     },
@@ -94,6 +105,7 @@
       "word": "å rekke",
       "partOfSpeech": "verb",
       "explanation": "Å komme tidsnok til noe. (rekker – rakk – har rukket)",
+      "explanationTr": { "ru": "Успеть вовремя, например на автобус; не успеть — «ikke rekke bussen»." },
       "example": "Jeg rakk ikke toget i morges.",
       "translation": { "ru": "успевать" }
     },
@@ -102,6 +114,7 @@
       "word": "å komme for sent",
       "partOfSpeech": "phrase",
       "explanation": "Å komme etter at noe har begynt.",
+      "explanationTr": { "ru": "Прийти, когда что-то уже началось; дословно «прийти слишком поздно»." },
       "example": "Unnskyld at jeg kom for sent.",
       "translation": { "ru": "опаздывать" }
     },
@@ -110,6 +123,7 @@
       "word": "å pendle",
       "partOfSpeech": "verb",
       "explanation": "Å reise langt til og fra jobben hver dag. (pendler – pendlet – har pendlet)",
+      "explanationTr": { "ru": "Каждый день ездить на работу в другой город или издалека и обратно." },
       "example": "Hun pendler til Oslo med tog.",
       "translation": { "ru": "ездить на работу издалека" }
     },
@@ -118,6 +132,7 @@
       "word": "en vane",
       "partOfSpeech": "noun",
       "explanation": "Noe man gjør ofte, nesten uten å tenke.",
+      "explanationTr": { "ru": "То, что делаешь регулярно, почти не задумываясь." },
       "example": "Det er en god vane å gå en tur hver dag.",
       "translation": { "ru": "привычка" }
     },
@@ -126,6 +141,7 @@
       "word": "vanligvis",
       "partOfSpeech": "adverb",
       "explanation": "Det som skjer nesten alltid, de fleste dager.",
+      "explanationTr": { "ru": "Так бывает почти всегда, в большинство дней." },
       "example": "Vanligvis spiser jeg frokost hjemme.",
       "translation": { "ru": "обычно" }
     },
@@ -134,6 +150,7 @@
       "word": "i morges",
       "partOfSpeech": "adverb",
       "explanation": "Tidligere i dag, om morgenen.",
+      "explanationTr": { "ru": "Утром этого дня, которое уже прошло; не путай с «i morgen» — завтра." },
       "example": "Jeg drakk bare kaffe i morges.",
       "translation": { "ru": "сегодня утром" }
     },
@@ -142,6 +159,7 @@
       "word": "i kveld",
       "partOfSpeech": "adverb",
       "explanation": "Senere i dag, om kvelden.",
+      "explanationTr": { "ru": "Вечером этого дня; о прошедшем вечере — «i går kveld»." },
       "example": "Hva skal du gjøre i kveld?",
       "translation": { "ru": "сегодня вечером" }
     },
@@ -150,6 +168,7 @@
       "word": "i natt",
       "partOfSpeech": "adverb",
       "explanation": "Natten som kommer, eller natten som var.",
+      "explanationTr": { "ru": "Ночь, которая будет, или ночь, которая только что прошла, — смысл ясен из времени глагола." },
       "example": "Jeg sov dårlig i natt.",
       "translation": { "ru": "этой ночью" }
     },
@@ -158,6 +177,7 @@
       "word": "å handle",
       "partOfSpeech": "verb",
       "explanation": "Å kjøpe mat og ting i butikken. (handler – handlet – har handlet)",
+      "explanationTr": { "ru": "Покупать продукты и вещи; «handle mat» — закупаться едой." },
       "example": "Jeg handler på vei hjem fra jobben.",
       "translation": { "ru": "делать покупки" }
     },
@@ -166,6 +186,7 @@
       "word": "å rydde",
       "partOfSpeech": "verb",
       "explanation": "Å legge ting på plass. (rydder – ryddet – har ryddet)",
+      "explanationTr": { "ru": "Раскладывать вещи по местам; уборка с мытьём — «vaske»." },
       "example": "Kan du rydde rommet ditt?",
       "translation": { "ru": "убирать, наводить порядок" }
     },
@@ -174,6 +195,7 @@
       "word": "å hente",
       "partOfSpeech": "verb",
       "explanation": "Å dra et sted og ta med noen eller noe tilbake. (henter – hentet – har hentet)",
+      "explanationTr": { "ru": "Пойти или поехать за кем-то и привезти обратно: «hente barna i barnehagen»." },
       "example": "Jeg henter barna i barnehagen klokka fire.",
       "translation": { "ru": "забирать" }
     },
@@ -182,6 +204,7 @@
       "word": "en matpakke",
       "partOfSpeech": "noun",
       "explanation": "Brødskiver man tar med på jobb eller skole.",
+      "explanationTr": { "ru": "Бутерброды, которые берут из дома на работу или в школу — норвежская традиция." },
       "example": "Mange nordmenn har med matpakke på jobben.",
       "translation": { "ru": "обед с собой, бутерброды" }
     }

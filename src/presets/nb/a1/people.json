@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "familie",
       "word": "en familie",
       "partOfSpeech": "noun",
       "explanation": "Mor, far og barna deres.",
+      "explanationTr": { "ru": "Родители и дети, а шире — все родственники." },
       "example": "Familien min bor i Bergen.",
       "translation": { "en": "family", "ru": "семья", "uk": "сім'я, родина", "de": "die Familie", "es": "la familia", "fr": "la famille", "pt-BR": "a família", "lt": "šeima" }
     },
@@ -14,6 +15,7 @@
       "word": "en mor",
       "partOfSpeech": "noun",
       "explanation": "En kvinne som har barn.",
+      "explanationTr": { "ru": "Женщина по отношению к своим детям; в разговоре чаще «mamma»." },
       "example": "Moren min heter Anna.",
       "translation": { "en": "mother", "ru": "мать, мама", "uk": "мати, мама", "de": "die Mutter", "es": "la madre", "fr": "la mère", "pt-BR": "a mãe", "lt": "motina, mama" }
     },
@@ -22,6 +24,7 @@
       "word": "en far",
       "partOfSpeech": "noun",
       "explanation": "En mann som har barn.",
+      "explanationTr": { "ru": "Мужчина по отношению к своим детям; в разговоре чаще «pappa»." },
       "example": "Faren min jobber på et sykehus.",
       "translation": { "en": "father", "ru": "отец, папа", "uk": "батько, тато", "de": "der Vater", "es": "el padre", "fr": "le père", "pt-BR": "o pai", "lt": "tėvas, tėtis" }
     },
@@ -30,6 +33,7 @@
       "word": "foreldre",
       "partOfSpeech": "noun",
       "explanation": "Mor og far.",
+      "explanationTr": { "ru": "Мать и отец вместе; это слово только во множественном числе." },
       "example": "Foreldrene mine bor i Polen.",
       "translation": { "en": "parents", "ru": "родители", "uk": "батьки", "de": "die Eltern", "es": "los padres", "fr": "les parents", "pt-BR": "os pais", "lt": "tėvai" }
     },
@@ -38,6 +42,7 @@
       "word": "et barn",
       "partOfSpeech": "noun",
       "explanation": "En liten gutt eller jente.",
+      "explanationTr": { "ru": "Маленький человек, а также сын или дочь любого возраста; множественное число тоже «barn»." },
       "example": "Vi har to barn.",
       "translation": { "en": "child", "ru": "ребёнок", "uk": "дитина", "de": "das Kind", "es": "el niño, la niña", "fr": "l'enfant", "pt-BR": "a criança", "lt": "vaikas" }
     },
@@ -46,6 +51,7 @@
       "word": "en sønn",
       "partOfSpeech": "noun",
       "explanation": "Gutten til mor og far.",
+      "explanationTr": { "ru": "Ребёнок-мальчик по отношению к родителям." },
       "example": "Sønnen vår er fem år.",
       "translation": { "en": "son", "ru": "сын", "uk": "син", "de": "der Sohn", "es": "el hijo", "fr": "le fils", "pt-BR": "o filho", "lt": "sūnus" }
     },
@@ -54,6 +60,7 @@
       "word": "en datter",
       "partOfSpeech": "noun",
       "explanation": "Jenten til mor og far.",
+      "explanationTr": { "ru": "Ребёнок-девочка по отношению к родителям; мн. ч. «døtre»." },
       "example": "Datteren min går på skolen.",
       "translation": { "en": "daughter", "ru": "дочь", "uk": "донька, дочка", "de": "die Tochter", "es": "la hija", "fr": "la fille (de ses parents)", "pt-BR": "a filha", "lt": "dukra" }
     },
@@ -62,6 +69,7 @@
       "word": "en bror",
       "partOfSpeech": "noun",
       "explanation": "Han har samme mor og far som deg.",
+      "explanationTr": { "ru": "Мальчик или мужчина с теми же родителями, что у тебя; мн. ч. «brødre»." },
       "example": "Broren min heter Jonas.",
       "translation": { "en": "brother", "ru": "брат", "uk": "брат", "de": "der Bruder", "es": "el hermano", "fr": "le frère", "pt-BR": "o irmão", "lt": "brolis" }
     },
@@ -70,6 +78,7 @@
       "word": "en søster",
       "partOfSpeech": "noun",
       "explanation": "Hun har samme mor og far som deg.",
+      "explanationTr": { "ru": "Девочка или женщина с теми же родителями, что у тебя." },
       "example": "Søsteren min bor i Oslo.",
       "translation": { "en": "sister", "ru": "сестра", "uk": "сестра", "de": "die Schwester", "es": "la hermana", "fr": "la sœur", "pt-BR": "a irmã", "lt": "sesuo" }
     },
@@ -78,6 +87,7 @@
       "word": "en bestemor",
       "partOfSpeech": "noun",
       "explanation": "Moren til mor eller far.",
+      "explanationTr": { "ru": "Мать мамы или папы; точнее — «mormor» (по маме) и «farmor» (по папе)." },
       "example": "Bestemor baker gode kaker.",
       "translation": { "en": "grandmother", "ru": "бабушка", "uk": "бабуся", "de": "die Großmutter, die Oma", "es": "la abuela", "fr": "la grand-mère", "pt-BR": "a avó", "lt": "senelė, močiutė" }
     },
@@ -86,6 +96,7 @@
       "word": "en bestefar",
       "partOfSpeech": "noun",
       "explanation": "Faren til mor eller far.",
+      "explanationTr": { "ru": "Отец мамы или папы; точнее — «morfar» (по маме) и «farfar» (по папе)." },
       "example": "Bestefar leser avisen hver morgen.",
       "translation": { "en": "grandfather", "ru": "дедушка", "uk": "дідусь", "de": "der Großvater, der Opa", "es": "el abuelo", "fr": "le grand-père", "pt-BR": "o avô", "lt": "senelis" }
     },
@@ -94,6 +105,7 @@
       "word": "en mann",
       "partOfSpeech": "noun",
       "explanation": "En voksen gutt. «Mannen min» er den jeg er gift med.",
+      "explanationTr": { "ru": "Взрослый мужчина; «mannen min» — мой муж; мн. ч. «menn»." },
       "example": "Mannen min heter Erik.",
       "translation": { "en": "man, husband", "ru": "мужчина, муж", "uk": "чоловік", "de": "der Mann", "es": "el hombre, el marido", "fr": "l'homme, le mari", "pt-BR": "o homem, o marido", "lt": "vyras" }
     },
@@ -102,6 +114,7 @@
       "word": "en kvinne",
       "partOfSpeech": "noun",
       "explanation": "En voksen jente.",
+      "explanationTr": { "ru": "Взрослая женщина; в разговоре часто говорят «dame»." },
       "example": "Kvinnen på bussen snakker fransk.",
       "translation": { "en": "woman", "ru": "женщина", "uk": "жінка", "de": "die Frau", "es": "la mujer", "fr": "la femme", "pt-BR": "a mulher", "lt": "moteris" }
     },
@@ -110,6 +123,7 @@
       "word": "en kone",
       "partOfSpeech": "noun",
       "explanation": "Kvinnen som er gift med en mann.",
+      "explanationTr": { "ru": "Женщина, с которой мужчина состоит в браке; «konen min» — моя жена." },
       "example": "Konen min heter Sara.",
       "translation": { "en": "wife", "ru": "жена", "uk": "дружина", "de": "die Ehefrau", "es": "la esposa", "fr": "l'épouse", "pt-BR": "a esposa", "lt": "žmona" }
     },
@@ -118,6 +132,7 @@
       "word": "en gutt",
       "partOfSpeech": "noun",
       "explanation": "Et barn eller en ung mann.",
+      "explanationTr": { "ru": "Ребёнок или подросток мужского пола." },
       "example": "Gutten løper fort.",
       "translation": { "en": "boy", "ru": "мальчик", "uk": "хлопчик", "de": "der Junge", "es": "el chico", "fr": "le garçon", "pt-BR": "o menino", "lt": "berniukas" }
     },
@@ -126,6 +141,7 @@
       "word": "en jente",
       "partOfSpeech": "noun",
       "explanation": "Et barn eller en ung kvinne.",
+      "explanationTr": { "ru": "Ребёнок женского пола или молодая женщина; взрослых девушек тоже часто зовут «jente»." },
       "example": "Jenten heter Emma.",
       "translation": { "en": "girl", "ru": "девочка, девушка", "uk": "дівчинка, дівчина", "de": "das Mädchen", "es": "la chica", "fr": "la fille (jeune)", "pt-BR": "a menina", "lt": "mergaitė, mergina" }
     },
@@ -134,6 +150,7 @@
       "word": "en venn",
       "partOfSpeech": "noun",
       "explanation": "En person du liker og ofte er sammen med.",
+      "explanationTr": { "ru": "Человек, с которым ты дружишь; подруга — «venninne»." },
       "example": "Han er en god venn.",
       "translation": { "en": "friend", "ru": "друг", "uk": "друг", "de": "der Freund", "es": "el amigo", "fr": "l'ami", "pt-BR": "o amigo", "lt": "draugas" }
     },
@@ -142,6 +159,7 @@
       "word": "en nabo",
       "partOfSpeech": "noun",
       "explanation": "En person som bor ved siden av deg.",
+      "explanationTr": { "ru": "Человек, который живёт рядом с тобой: в соседней квартире или доме." },
       "example": "Naboen min har en stor hund.",
       "translation": { "en": "neighbour", "ru": "сосед", "uk": "сусід", "de": "der Nachbar", "es": "el vecino", "fr": "le voisin", "pt-BR": "o vizinho", "lt": "kaimynas" }
     },
@@ -150,6 +168,7 @@
       "word": "et navn",
       "partOfSpeech": "noun",
       "explanation": "Det du heter.",
+      "explanationTr": { "ru": "То, как зовут человека; «fornavn» — имя, «etternavn» — фамилия." },
       "example": "Hva er navnet ditt?",
       "translation": { "en": "name", "ru": "имя", "uk": "ім'я", "de": "der Name", "es": "el nombre", "fr": "le nom", "pt-BR": "o nome", "lt": "vardas" }
     },
@@ -158,6 +177,7 @@
       "word": "gift",
       "partOfSpeech": "adjective",
       "explanation": "Har en mann eller en kone.",
+      "explanationTr": { "ru": "Состоящий в браке — и о мужчине, и о женщине." },
       "example": "Er du gift?",
       "translation": { "en": "married", "ru": "женат, замужем", "uk": "одружений, заміжня", "de": "verheiratet", "es": "casado, casada", "fr": "marié, mariée", "pt-BR": "casado, casada", "lt": "vedęs, ištekėjusi" }
     },
@@ -166,6 +186,7 @@
       "word": "Hvor gammel er du?",
       "partOfSpeech": "phrase",
       "explanation": "Vi spør hvor mange år noen er.",
+      "explanationTr": { "ru": "Вопрос о возрасте; отвечают «Jeg er … år»." },
       "example": "Hvor gammel er du? – Jeg er tjue år.",
       "translation": { "en": "How old are you?", "ru": "Сколько тебе лет?", "uk": "Скільки тобі років?", "de": "Wie alt bist du?", "es": "¿Cuántos años tienes?", "fr": "Quel âge as-tu ?", "pt-BR": "Quantos anos você tem?", "lt": "Kiek tau metų?" }
     }

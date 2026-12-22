@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "hotell",
       "word": "et hotell",
       "partOfSpeech": "noun",
       "explanation": "Et sted der man betaler for å sove på reise.",
+      "explanationTr": { "ru": "Место, где за деньги ночуют во время поездки." },
       "example": "Hotellet ligger ved sjøen.",
       "translation": { "ru": "гостиница" }
     },
@@ -14,6 +15,7 @@
       "word": "å overnatte",
       "partOfSpeech": "verb",
       "explanation": "Å sove et sted for en natt. (overnatter – overnattet – har overnattet)",
+      "explanationTr": { "ru": "Провести ночь не дома: в гостинице, у друзей, в палатке." },
       "example": "Vi overnattet hos venner i Bergen.",
       "translation": { "ru": "ночевать" }
     },
@@ -22,6 +24,7 @@
       "word": "en koffert",
       "partOfSpeech": "noun",
       "explanation": "En stor veske til klær på reise.",
+      "explanationTr": { "ru": "Большая сумка на колёсах или с ручкой для вещей в поездке." },
       "example": "Kofferten er for tung.",
       "translation": { "ru": "чемодан" }
     },
@@ -30,6 +33,7 @@
       "word": "å pakke",
       "partOfSpeech": "verb",
       "explanation": "Å legge ting i en koffert eller sekk. (pakker – pakket – har pakket)",
+      "explanationTr": { "ru": "Складывать вещи в чемодан или рюкзак перед дорогой; «en pakke» — посылка." },
       "example": "Har du pakket ennå?",
       "translation": { "ru": "собирать вещи, упаковывать" }
     },
@@ -38,6 +42,7 @@
       "word": "et pass",
       "partOfSpeech": "noun",
       "explanation": "En liten bok som viser hvem du er når du reiser til andre land.",
+      "explanationTr": { "ru": "Документ, с которым ездят в другие страны." },
       "example": "Husk passet!",
       "translation": { "ru": "паспорт" }
     },
@@ -46,6 +51,7 @@
       "word": "i utlandet",
       "partOfSpeech": "phrase",
       "explanation": "I et annet land.",
+      "explanationTr": { "ru": "В другой стране, не в своей; «til utlandet» — за границу." },
       "example": "Hun jobbet to år i utlandet.",
       "translation": { "ru": "за границей" }
     },
@@ -54,6 +60,7 @@
       "word": "en turist",
       "partOfSpeech": "noun",
       "explanation": "En person som besøker et sted på ferie.",
+      "explanationTr": { "ru": "Человек, который приехал куда-то на отдых посмотреть место." },
       "example": "Om sommeren er det mange turister i Oslo.",
       "translation": { "ru": "турист" }
     },
@@ -62,6 +69,7 @@
       "word": "en severdighet",
       "partOfSpeech": "noun",
       "explanation": "Noe som er verdt å se.",
+      "explanationTr": { "ru": "То, что стоит посмотреть: музей, старая церковь, красивое место." },
       "example": "Hva er de største severdighetene i byen?",
       "translation": { "ru": "достопримечательность" }
     },
@@ -70,6 +78,7 @@
       "word": "å besøke",
       "partOfSpeech": "verb",
       "explanation": "Å dra for å se et sted eller en person. (besøker – besøkte – har besøkt)",
+      "explanationTr": { "ru": "Приехать в гости к человеку или посмотреть место." },
       "example": "Vi besøker besteforeldrene våre i juli.",
       "translation": { "ru": "посещать, навещать" }
     },
@@ -78,6 +87,7 @@
       "word": "en strand",
       "partOfSpeech": "noun",
       "explanation": "Sand ved sjøen.",
+      "explanationTr": { "ru": "Берег с песком или камнями у моря или озера." },
       "example": "Barna leker på stranden.",
       "translation": { "ru": "пляж" }
     },
@@ -86,6 +96,7 @@
       "word": "en sjø",
       "partOfSpeech": "noun",
       "explanation": "Salt vann rundt landet. Også: et stort vann inne i landet.",
+      "explanationTr": { "ru": "Солёная вода у берега — море; в Норвегии так зовут и большое озеро." },
       "example": "Vi bader i sjøen.",
       "translation": { "ru": "море; озеро" }
     },
@@ -94,6 +105,7 @@
       "word": "en hytte",
       "partOfSpeech": "noun",
       "explanation": "Et lite hus på fjellet, i skogen eller ved sjøen.",
+      "explanationTr": { "ru": "Небольшой загородный дом в горах, в лесу или у моря; у многих норвежцев есть своя «hytte»." },
       "example": "Familien har en hytte på fjellet.",
       "translation": { "ru": "домик, дача" }
     },
@@ -102,6 +114,7 @@
       "word": "et fjell",
       "partOfSpeech": "noun",
       "explanation": "Et veldig høyt sted i naturen.",
+      "explanationTr": { "ru": "Высокое место в природе; в Норвегии «på fjellet» — в горах, куда ездят на лыжах и в походы." },
       "example": "Vi gikk helt opp på toppen av fjellet.",
       "translation": { "ru": "гора" }
     },
@@ -110,6 +123,7 @@
       "word": "bagasje",
       "partOfSpeech": "noun",
       "explanation": "Kofferter og vesker på reise.",
+      "explanationTr": { "ru": "Все чемоданы и сумки, которые везёшь с собой в дорогу." },
       "example": "Bagasjen kom ikke fram.",
       "translation": { "ru": "багаж" }
     },
@@ -118,6 +132,7 @@
       "word": "en ankomst",
       "partOfSpeech": "noun",
       "explanation": "Når man kommer fram.",
+      "explanationTr": { "ru": "Время или место, когда приезжаешь; на табло — прилёт, прибытие." },
       "example": "Ankomst er klokka 14.20.",
       "translation": { "ru": "прибытие" }
     },
@@ -126,6 +141,7 @@
       "word": "en avgang",
       "partOfSpeech": "noun",
       "explanation": "Når et tog, et fly eller en buss går.",
+      "explanationTr": { "ru": "Время, когда уходит поезд, автобус или самолёт; на табло — отправление." },
       "example": "Neste avgang er om ti minutter.",
       "translation": { "ru": "отправление" }
     },
@@ -134,6 +150,7 @@
       "word": "utsikt",
       "partOfSpeech": "noun",
       "explanation": "Det man ser fra et høyt sted eller et vindu.",
+      "explanationTr": { "ru": "То, что видно из окна или с высокого места, обычно красивое." },
       "example": "Vi har fin utsikt over fjorden.",
       "translation": { "ru": "вид" }
     },
@@ -142,6 +159,7 @@
       "word": "en fjord",
       "partOfSpeech": "noun",
       "explanation": "En lang arm av havet inn i landet.",
+      "explanationTr": { "ru": "Узкий длинный морской залив между горами — символ Норвегии." },
       "example": "Geirangerfjorden er veldig kjent.",
       "translation": { "ru": "фьорд" }
     },
@@ -150,6 +168,7 @@
       "word": "en suvenir",
       "partOfSpeech": "noun",
       "explanation": "En ting man kjøper for å huske en reise.",
+      "explanationTr": { "ru": "Вещь, которую покупают на память о поездке." },
       "example": "Jeg kjøpte en suvenir til mamma.",
       "translation": { "ru": "сувенир" }
     },
@@ -158,6 +177,7 @@
       "word": "å oppleve",
       "partOfSpeech": "verb",
       "explanation": "Å være med på noe. (opplever – opplevde – har opplevd)",
+      "explanationTr": { "ru": "Пережить что-то лично, увидеть и почувствовать самому." },
       "example": "Vi opplevde mye på reisen.",
       "translation": { "ru": "переживать, испытывать" }
     },
@@ -166,6 +186,7 @@
       "word": "en opplevelse",
       "partOfSpeech": "noun",
       "explanation": "Noe man har vært med på.",
+      "explanationTr": { "ru": "Что-то яркое, что ты пережил сам: «en stor opplevelse»." },
       "example": "Turen var en flott opplevelse.",
       "translation": { "ru": "впечатление, событие" }
     },
@@ -174,6 +195,7 @@
       "word": "å ha det gøy",
       "partOfSpeech": "phrase",
       "explanation": "Å ha det morsomt.",
+      "explanationTr": { "ru": "Весело проводить время, развлекаться; «gøy» — разговорное «весело»." },
       "example": "Vi hadde det gøy på ferien!",
       "translation": { "ru": "весело проводить время" }
     },
@@ -182,6 +204,7 @@
       "word": "en campingplass",
       "partOfSpeech": "noun",
       "explanation": "Et sted der man kan bo i telt eller bobil.",
+      "explanationTr": { "ru": "Место, где живут в палатке, домике или доме на колёсах." },
       "example": "Vi bodde på en campingplass ved sjøen.",
       "translation": { "ru": "кемпинг" }
     }

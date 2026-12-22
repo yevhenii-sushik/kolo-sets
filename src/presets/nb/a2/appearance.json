@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "utseende",
       "word": "et utseende",
       "partOfSpeech": "noun",
       "explanation": "Hvordan noen ser ut.",
+      "explanationTr": { "ru": "То, как человек выглядит: лицо, волосы, фигура." },
       "example": "Utseendet er ikke det viktigste.",
       "translation": { "ru": "внешность" }
     },
@@ -14,6 +15,7 @@
       "word": "å se ut",
       "partOfSpeech": "verb",
       "explanation": "Å ha et visst utseende. (ser – så – har sett)",
+      "explanationTr": { "ru": "Казаться на вид: «Du ser trøtt ut» — ты выглядишь уставшим; «ut» стоит в конце." },
       "example": "Du ser trøtt ut i dag.",
       "translation": { "ru": "выглядеть" }
     },
@@ -22,6 +24,7 @@
       "word": "kort",
       "partOfSpeech": "adjective",
       "explanation": "Motsatt av lang.",
+      "explanationTr": { "ru": "Небольшой по длине или времени; о человеке маленького роста чаще говорят «lav»." },
       "example": "Hun har kort, mørkt hår.",
       "translation": { "ru": "короткий" }
     },
@@ -30,6 +33,7 @@
       "word": "lav",
       "partOfSpeech": "adjective",
       "explanation": "Motsatt av høy.",
+      "explanationTr": { "ru": "Небольшой в высоту — о человеке, доме, а также о тихом звуке или низкой цене." },
       "example": "Han er ganske lav, men sterk.",
       "translation": { "ru": "низкий, невысокий" }
     },
@@ -38,6 +42,7 @@
       "word": "tynn",
       "partOfSpeech": "adjective",
       "explanation": "Har lite fett på kroppen. Motsatt av tykk.",
+      "explanationTr": { "ru": "С малым весом или толщиной; о человеке может звучать как «слишком худой»." },
       "example": "Hunden er veldig tynn.",
       "translation": { "ru": "худой, тонкий" }
     },
@@ -46,6 +51,7 @@
       "word": "tykk",
       "partOfSpeech": "adjective",
       "explanation": "Har mye fett på kroppen, eller er bred.",
+      "explanationTr": { "ru": "Широкий или толстый — о человеке, книге, свитере; о людях звучит грубовато." },
       "example": "Boken er tykk og tung.",
       "translation": { "ru": "толстый" }
     },
@@ -54,6 +60,7 @@
       "word": "slank",
       "partOfSpeech": "adjective",
       "explanation": "Tynn på en fin måte.",
+      "explanationTr": { "ru": "Худой в хорошем смысле, с красивой фигурой." },
       "example": "Hun er høy og slank.",
       "translation": { "ru": "стройный" }
     },
@@ -62,6 +69,7 @@
       "word": "et hår",
       "partOfSpeech": "noun",
       "explanation": "Det som vokser på hodet. Flertall: hår.",
+      "explanationTr": { "ru": "Волосы на голове; одно слово и для одного волоса, и для всех: «et hår», «håret»." },
       "example": "Han har langt hår.",
       "translation": { "ru": "волосы" }
     },
@@ -70,6 +78,7 @@
       "word": "lys",
       "partOfSpeech": "adjective",
       "explanation": "Nesten hvit, ikke mørk.",
+      "explanationTr": { "ru": "Близкий к белому — о волосах, цвете, комнате; «lys» как существительное — свет." },
       "example": "Mange nordmenn har lyst hår.",
       "translation": { "ru": "светлый" }
     },
@@ -78,6 +87,7 @@
       "word": "mørk",
       "partOfSpeech": "adjective",
       "explanation": "Motsatt av lys.",
+      "explanationTr": { "ru": "Близкий к чёрному или без света — о волосах, цвете, вечере." },
       "example": "Det er mørkt ute om vinteren.",
       "translation": { "ru": "тёмный" }
     },
@@ -86,6 +96,7 @@
       "word": "krøllete",
       "partOfSpeech": "adjective",
       "explanation": "Med mange små bølger, om hår.",
+      "explanationTr": { "ru": "С кудрями, о волосах; прямые волосы — «rett hår»." },
       "example": "Datteren min har krøllete hår.",
       "translation": { "ru": "кудрявый" }
     },
@@ -94,6 +105,7 @@
       "word": "et skjegg",
       "partOfSpeech": "noun",
       "explanation": "Hår som vokser i ansiktet på menn.",
+      "explanationTr": { "ru": "Волосы на подбородке и щеках у мужчин." },
       "example": "Bestefar har langt, hvitt skjegg.",
       "translation": { "ru": "борода" }
     },
@@ -102,6 +114,7 @@
       "word": "briller",
       "partOfSpeech": "noun",
       "explanation": "To glass foran øynene, slik at man ser bedre.",
+      "explanationTr": { "ru": "Стёкла в оправе для лучшего зрения; слово только во мн. ч." },
       "example": "Jeg trenger briller for å lese.",
       "translation": { "ru": "очки" }
     },
@@ -110,6 +123,7 @@
       "word": "et ansikt",
       "partOfSpeech": "noun",
       "explanation": "Fremsiden av hodet.",
+      "explanationTr": { "ru": "Передняя часть головы: глаза, нос, рот." },
       "example": "Hun har et vennlig ansikt.",
       "translation": { "ru": "лицо" }
     },
@@ -118,6 +132,7 @@
       "word": "vakker",
       "partOfSpeech": "adjective",
       "explanation": "Veldig pen.",
+      "explanationTr": { "ru": "Очень красивый, немного торжественнее, чем «pen»." },
       "example": "For en vakker utsikt!",
       "translation": { "ru": "красивый" }
     },
@@ -126,6 +141,7 @@
       "word": "stygg",
       "partOfSpeech": "adjective",
       "explanation": "Ikke pen.",
+      "explanationTr": { "ru": "Неприятный на вид; о поступке — нехороший, злой." },
       "example": "Huset er gammelt og stygt.",
       "translation": { "ru": "некрасивый, уродливый" }
     },
@@ -134,6 +150,7 @@
       "word": "sjenert",
       "partOfSpeech": "adjective",
       "explanation": "Liker ikke å snakke med folk man ikke kjenner.",
+      "explanationTr": { "ru": "Тот, кто стесняется говорить с незнакомыми людьми." },
       "example": "Gutten er litt sjenert.",
       "translation": { "ru": "застенчивый" }
     },
@@ -142,6 +159,7 @@
       "word": "hyggelig",
       "partOfSpeech": "adjective",
       "explanation": "Vennlig og fin å være sammen med.",
+      "explanationTr": { "ru": "Приятный в общении, дружелюбный; «Det var hyggelig!» — было приятно." },
       "example": "Naboene våre er veldig hyggelige.",
       "translation": { "ru": "приятный, милый" }
     },
@@ -150,6 +168,7 @@
       "word": "flink",
       "partOfSpeech": "adjective",
       "explanation": "God til noe.",
+      "explanationTr": { "ru": "Хорошо что-то умеет: «flink til å lage mat»; детей часто хвалят «Så flink!»." },
       "example": "Hun er flink til å tegne.",
       "translation": { "ru": "способный, умелый" }
     },
@@ -158,6 +177,7 @@
       "word": "lat",
       "partOfSpeech": "adjective",
       "explanation": "Vil ikke jobbe eller gjøre noe.",
+      "explanationTr": { "ru": "Тот, кто не хочет работать или что-то делать." },
       "example": "Katten er lat og sover hele dagen.",
       "translation": { "ru": "ленивый" }
     },
@@ -166,6 +186,7 @@
       "word": "ærlig",
       "partOfSpeech": "adjective",
       "explanation": "Sier sannheten.",
+      "explanationTr": { "ru": "Говорит правду и не обманывает; «ærlig talt» — честно говоря." },
       "example": "Vær ærlig: liker du maten?",
       "translation": { "ru": "честный" }
     },
@@ -174,6 +195,7 @@
       "word": "rolig",
       "partOfSpeech": "adjective",
       "explanation": "Ikke stresset eller nervøs.",
+      "explanationTr": { "ru": "Без спешки и нервов; «Ta det rolig!» — не волнуйся, спокойно." },
       "example": "Hun er alltid rolig, også når det er travelt.",
       "translation": { "ru": "спокойный" }
     },
@@ -182,6 +204,7 @@
       "word": "sur",
       "partOfSpeech": "adjective",
       "explanation": "I dårlig humør. Også: smaker som sitron.",
+      "explanationTr": { "ru": "Хмурый, в плохом настроении, а также кислый на вкус." },
       "example": "Hvorfor er du så sur i dag?",
       "translation": { "ru": "хмурый, недовольный; кислый" }
     },
@@ -190,6 +213,7 @@
       "word": "nysgjerrig",
       "partOfSpeech": "adjective",
       "explanation": "Vil vite mye om alt.",
+      "explanationTr": { "ru": "Тот, кто хочет всё узнать, задаёт много вопросов." },
       "example": "Barn er nysgjerrige på verden.",
       "translation": { "ru": "любопытный" }
     }

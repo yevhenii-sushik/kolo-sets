@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "vei",
       "word": "en vei",
       "partOfSpeech": "noun",
       "explanation": "Der biler kjører.",
+      "explanationTr": { "ru": "Дорога для машин, а также путь куда-то: «Hvor er veien til…?»." },
       "example": "Veien er glatt i dag.",
       "translation": { "ru": "дорога" }
     },
@@ -14,6 +15,7 @@
       "word": "et kryss",
       "partOfSpeech": "noun",
       "explanation": "Der to veier møtes.",
+      "explanationTr": { "ru": "Место, где пересекаются две дороги или улицы." },
       "example": "Sving til venstre i krysset.",
       "translation": { "ru": "перекрёсток" }
     },
@@ -22,6 +24,7 @@
       "word": "et trafikklys",
       "partOfSpeech": "noun",
       "explanation": "Rødt, gult og grønt lys som viser når man kan kjøre eller gå.",
+      "explanationTr": { "ru": "Красный, жёлтый и зелёный свет, который показывает, когда можно ехать или идти." },
       "example": "Trafikklyset er rødt.",
       "translation": { "ru": "светофор" }
     },
@@ -30,6 +33,7 @@
       "word": "en fotgjengerovergang",
       "partOfSpeech": "noun",
       "explanation": "Et sted der man går over veien.",
+      "explanationTr": { "ru": "Место с полосами на дороге, где пешеходы переходят улицу; в речи — «gangfelt»." },
       "example": "Gå over ved fotgjengerovergangen.",
       "translation": { "ru": "пешеходный переход" }
     },
@@ -38,6 +42,7 @@
       "word": "et fortau",
       "partOfSpeech": "noun",
       "explanation": "Der man går ved siden av veien.",
+      "explanationTr": { "ru": "Дорожка для пешеходов вдоль улицы." },
       "example": "Sykler du på fortauet?",
       "translation": { "ru": "тротуар" }
     },
@@ -46,6 +51,7 @@
       "word": "trafikk",
       "partOfSpeech": "noun",
       "explanation": "Biler, busser og sykler på veien.",
+      "explanationTr": { "ru": "Все машины, автобусы и велосипеды на дороге; «mye trafikk» — оживлённое движение." },
       "example": "Det er mye trafikk om morgenen.",
       "translation": { "ru": "движение, трафик" }
     },
@@ -54,6 +60,7 @@
       "word": "en kø",
       "partOfSpeech": "noun",
       "explanation": "Mange som venter etter hverandre.",
+      "explanationTr": { "ru": "Люди или машины, которые ждут друг за другом: и очередь в магазине, и пробка на дороге." },
       "example": "Vi sto i kø i en time.",
       "translation": { "ru": "очередь, пробка" }
     },
@@ -62,6 +69,7 @@
       "word": "en motorvei",
       "partOfSpeech": "noun",
       "explanation": "En stor vei der man kan kjøre fort.",
+      "explanationTr": { "ru": "Большая скоростная дорога без светофоров и перекрёстков." },
       "example": "Vi tok motorveien til Gardermoen.",
       "translation": { "ru": "автомагистраль" }
     },
@@ -70,6 +78,7 @@
       "word": "et førerkort",
       "partOfSpeech": "noun",
       "explanation": "Et kort som viser at man har lov til å kjøre bil.",
+      "explanationTr": { "ru": "Документ, который даёт право водить машину; «ta førerkort» — получить права." },
       "example": "Jeg tok førerkort da jeg var atten.",
       "translation": { "ru": "водительские права" }
     },
@@ -78,6 +87,7 @@
       "word": "å parkere",
       "partOfSpeech": "verb",
       "explanation": "Å sette fra seg bilen. (parkerer – parkerte – har parkert)",
+      "explanationTr": { "ru": "Оставить машину на месте, когда приехал." },
       "example": "Hvor kan jeg parkere?",
       "translation": { "ru": "парковать" }
     },
@@ -86,6 +96,7 @@
       "word": "en parkeringsplass",
       "partOfSpeech": "noun",
       "explanation": "Et sted der man kan sette bilen.",
+      "explanationTr": { "ru": "Место, где оставляют машины; в Норвегии парковка часто платная." },
       "example": "Parkeringsplassen er full.",
       "translation": { "ru": "парковка" }
     },
@@ -94,6 +105,7 @@
       "word": "bensin",
       "partOfSpeech": "noun",
       "explanation": "Det mange biler går på.",
+      "explanationTr": { "ru": "Топливо для обычных машин; дизель — «diesel»." },
       "example": "Bensin er dyrt i Norge.",
       "translation": { "ru": "бензин" }
     },
@@ -102,6 +114,7 @@
       "word": "en elbil",
       "partOfSpeech": "noun",
       "explanation": "En bil som går på strøm.",
+      "explanationTr": { "ru": "Машина на электричестве; в Норвегии их больше, чем почти где-либо в мире." },
       "example": "Mange i Norge kjører elbil.",
       "translation": { "ru": "электромобиль" }
     },
@@ -110,6 +123,7 @@
       "word": "å lade",
       "partOfSpeech": "verb",
       "explanation": "Å fylle et batteri med strøm. (lader – ladet – har ladet)",
+      "explanationTr": { "ru": "Наполнять аккумулятор энергией: телефон, электромобиль; «en lader» — зарядка." },
       "example": "Jeg må lade telefonen.",
       "translation": { "ru": "заряжать" }
     },
@@ -118,6 +132,7 @@
       "word": "en ulykke",
       "partOfSpeech": "noun",
       "explanation": "Når noe farlig skjer, for eksempel at to biler krasjer.",
+      "explanationTr": { "ru": "Неожиданное плохое событие, где можно пострадать: ДТП, падение." },
       "example": "Det var en ulykke på motorveien.",
       "translation": { "ru": "авария, несчастный случай" }
     },
@@ -126,6 +141,7 @@
       "word": "å bremse",
       "partOfSpeech": "verb",
       "explanation": "Å gjøre farten lavere. (bremser – bremset – har bremset)",
+      "explanationTr": { "ru": "Замедлять ход машины или велосипеда; «en bremse» — тормоз." },
       "example": "Han bremset hardt.",
       "translation": { "ru": "тормозить" }
     },
@@ -134,6 +150,7 @@
       "word": "en fart",
       "partOfSpeech": "noun",
       "explanation": "Hvor fort noe går.",
+      "explanationTr": { "ru": "Насколько быстро что-то движется; «i full fart» — на полной скорости." },
       "example": "Hold farten nede ved skolen.",
       "translation": { "ru": "скорость" }
     },
@@ -142,6 +159,7 @@
       "word": "en sjåfør",
       "partOfSpeech": "noun",
       "explanation": "En som kjører en bil eller buss.",
+      "explanationTr": { "ru": "Человек, который ведёт машину или автобус, часто по работе." },
       "example": "Bussjåføren var hyggelig.",
       "translation": { "ru": "водитель" }
     },
@@ -150,6 +168,7 @@
       "word": "en passasjer",
       "partOfSpeech": "noun",
       "explanation": "En som reiser med buss, bil eller fly, men ikke kjører.",
+      "explanationTr": { "ru": "Человек, который едет в транспорте, но не управляет им." },
       "example": "Alle passasjerer må ha billett.",
       "translation": { "ru": "пассажир" }
     },
@@ -158,6 +177,7 @@
       "word": "en ferge",
       "partOfSpeech": "noun",
       "explanation": "En båt som tar biler og folk over vannet.",
+      "explanationTr": { "ru": "Судно, которое возит людей и машины через фьорд или пролив." },
       "example": "Vi tar fergen over fjorden.",
       "translation": { "ru": "паром" }
     },
@@ -166,6 +186,7 @@
       "word": "en båt",
       "partOfSpeech": "noun",
       "explanation": "Den går på vannet.",
+      "explanationTr": { "ru": "Любое небольшое судно на воде." },
       "example": "Vi tok båten ut til øyen.",
       "translation": { "ru": "лодка, катер" }
     },
@@ -174,6 +195,7 @@
       "word": "å bytte",
       "partOfSpeech": "verb",
       "explanation": "Å ta en annen i stedet. (bytter – byttet – har byttet)",
+      "explanationTr": { "ru": "Поменять одно на другое, а также пересесть: «bytte buss»." },
       "example": "Du må bytte tog i Drammen.",
       "translation": { "ru": "менять; пересаживаться" }
     },
@@ -182,6 +204,7 @@
       "word": "å gå av",
       "partOfSpeech": "phrase",
       "explanation": "Å gå ut av bussen eller toget.",
+      "explanationTr": { "ru": "Выйти из автобуса, поезда или трамвая; войти — «gå på»." },
       "example": "Jeg går av på neste holdeplass.",
       "translation": { "ru": "выходить (из транспорта)" }
     },
@@ -190,6 +213,7 @@
       "word": "en holdeplass",
       "partOfSpeech": "noun",
       "explanation": "Et sted der bussen stopper.",
+      "explanationTr": { "ru": "Место, где останавливается автобус или трамвай." },
       "example": "Holdeplassen er rett utenfor huset.",
       "translation": { "ru": "остановка" }
     }

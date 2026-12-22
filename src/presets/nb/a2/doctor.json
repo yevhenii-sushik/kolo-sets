@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "bestille-time",
       "word": "å bestille time",
       "partOfSpeech": "phrase",
       "explanation": "Å avtale tid hos legen.",
+      "explanationTr": { "ru": "Договориться о времени приёма у врача или парикмахера; «time» здесь — время записи." },
       "example": "Jeg må bestille time hos legen.",
       "translation": { "ru": "записаться на приём" }
     },
@@ -14,6 +15,7 @@
       "word": "en fastlege",
       "partOfSpeech": "noun",
       "explanation": "Legen man alltid går til.",
+      "explanationTr": { "ru": "Свой постоянный врач, к которому в Норвегии идут в первую очередь; он даёт направления к специалистам." },
       "example": "Fastlegen min heter Kari Berg.",
       "translation": { "ru": "семейный врач" }
     },
@@ -22,6 +24,7 @@
       "word": "et legekontor",
       "partOfSpeech": "noun",
       "explanation": "Der legen tar imot pasienter.",
+      "explanationTr": { "ru": "Место, где принимает врач." },
       "example": "Legekontoret åpner klokka åtte.",
       "translation": { "ru": "кабинет врача, приёмная" }
     },
@@ -30,6 +33,7 @@
       "word": "en sykepleier",
       "partOfSpeech": "noun",
       "explanation": "En person som hjelper syke, ofte på sykehus.",
+      "explanationTr": { "ru": "Человек с медицинским образованием, который ухаживает за больными, — и женщина, и мужчина." },
       "example": "Sykepleieren tok en blodprøve.",
       "translation": { "ru": "медсестра, медбрат" }
     },
@@ -38,6 +42,7 @@
       "word": "en tannlege",
       "partOfSpeech": "noun",
       "explanation": "En lege for tenner.",
+      "explanationTr": { "ru": "Врач, который лечит зубы; в Норвегии взрослые платят за него сами." },
       "example": "Jeg skal til tannlegen i morgen.",
       "translation": { "ru": "стоматолог" }
     },
@@ -46,6 +51,7 @@
       "word": "feber",
       "partOfSpeech": "noun",
       "explanation": "Når kroppen blir for varm fordi man er syk.",
+      "explanationTr": { "ru": "Высокая температура тела при болезни." },
       "example": "Barnet har høy feber.",
       "translation": { "ru": "температура, жар" }
     },
@@ -54,6 +60,7 @@
       "word": "forkjølet",
       "partOfSpeech": "adjective",
       "explanation": "Har en lett sykdom med tett nese og hoste.",
+      "explanationTr": { "ru": "Немного болен: заложен нос, кашель, но ничего серьёзного." },
       "example": "Jeg er forkjølet og blir hjemme.",
       "translation": { "ru": "простуженный" }
     },
@@ -62,6 +69,7 @@
       "word": "hoste",
       "partOfSpeech": "noun",
       "explanation": "Når man må hoste mye.",
+      "explanationTr": { "ru": "То, что бывает при простуде, когда горло раздражено; глагол тоже «å hoste»." },
       "example": "Jeg har hatt hoste i en uke.",
       "translation": { "ru": "кашель" }
     },
@@ -70,6 +78,7 @@
       "word": "vondt i halsen",
       "partOfSpeech": "phrase",
       "explanation": "Halsen gjør vondt når man svelger.",
+      "explanationTr": { "ru": "Когда больно глотать — частый признак простуды." },
       "example": "Jeg har vondt i halsen.",
       "translation": { "ru": "болит горло" }
     },
@@ -78,6 +87,7 @@
       "word": "hodepine",
       "partOfSpeech": "noun",
       "explanation": "Når hodet gjør vondt.",
+      "explanationTr": { "ru": "Боль в голове; говорят и «vondt i hodet»." },
       "example": "Jeg har hodepine i dag.",
       "translation": { "ru": "головная боль" }
     },
@@ -86,6 +96,7 @@
       "word": "kvalm",
       "partOfSpeech": "adjective",
       "explanation": "Føler at man må kaste opp.",
+      "explanationTr": { "ru": "Когда тошнит и кажется, что сейчас вырвет: «Jeg er kvalm»." },
       "example": "Jeg ble kvalm på båten.",
       "translation": { "ru": "(меня) тошнит" }
     },
@@ -94,6 +105,7 @@
       "word": "svimmel",
       "partOfSpeech": "adjective",
       "explanation": "Føler at alt går rundt.",
+      "explanationTr": { "ru": "Когда кружится голова и трудно стоять: «Jeg er svimmel»." },
       "example": "Hun ble svimmel og satte seg ned.",
       "translation": { "ru": "(у меня) кружится голова" }
     },
@@ -102,6 +114,7 @@
       "word": "en resept",
       "partOfSpeech": "noun",
       "explanation": "Et papir fra legen; med det får man medisin på apoteket.",
+      "explanationTr": { "ru": "Бумага или запись от врача, по которой в аптеке выдают лекарство; кулинарный рецепт — «oppskrift»." },
       "example": "Legen skrev ut en resept.",
       "translation": { "ru": "рецепт (врача)" }
     },
@@ -110,6 +123,7 @@
       "word": "en tablett",
       "partOfSpeech": "noun",
       "explanation": "En liten medisin man svelger.",
+      "explanationTr": { "ru": "Маленькая твёрдая порция лекарства, которую глотают." },
       "example": "Ta en tablett tre ganger om dagen.",
       "translation": { "ru": "таблетка" }
     },
@@ -118,6 +132,7 @@
       "word": "en sykemelding",
       "partOfSpeech": "noun",
       "explanation": "Et papir fra legen om at man ikke kan jobbe.",
+      "explanationTr": { "ru": "Документ от врача о том, что ты болен и не можешь работать." },
       "example": "Jeg fikk sykemelding for en uke.",
       "translation": { "ru": "больничный" }
     },
@@ -126,6 +141,7 @@
       "word": "å undersøke",
       "partOfSpeech": "verb",
       "explanation": "Å se nøye på noe. (undersøker – undersøkte – har undersøkt)",
+      "explanationTr": { "ru": "Внимательно осмотреть больного, а также изучить, проверить что-то." },
       "example": "Legen undersøkte øret mitt.",
       "translation": { "ru": "осматривать, обследовать" }
     },
@@ -134,6 +150,7 @@
       "word": "en skade",
       "partOfSpeech": "noun",
       "explanation": "Når en del av kroppen er skadet, for eksempel når man har falt.",
+      "explanationTr": { "ru": "Повреждение тела после падения или удара, а также поломка вещи." },
       "example": "Han fikk en skade i kneet.",
       "translation": { "ru": "травма, повреждение" }
     },
@@ -142,6 +159,7 @@
       "word": "å brekke",
       "partOfSpeech": "verb",
       "explanation": "Å skade noe så det går i to. (brekker – brakk – har brukket)",
+      "explanationTr": { "ru": "Сломать кость или вещь пополам: «brekke armen»." },
       "example": "Hun brakk armen på ski.",
       "translation": { "ru": "ломать" }
     },
@@ -150,6 +168,7 @@
       "word": "en arm",
       "partOfSpeech": "noun",
       "explanation": "Fra skulderen til hånden.",
+      "explanationTr": { "ru": "Рука от плеча до кисти; кисть — «hånd»." },
       "example": "Armen min gjør vondt.",
       "translation": { "ru": "рука" }
     },
@@ -158,6 +177,7 @@
       "word": "et kne",
       "partOfSpeech": "noun",
       "explanation": "Midt på beinet, der det bøyer seg.",
+      "explanationTr": { "ru": "Сустав посередине ноги, где она сгибается; мн. ч. «knær»." },
       "example": "Jeg slo kneet.",
       "translation": { "ru": "колено" }
     },
@@ -166,6 +186,7 @@
       "word": "en legevakt",
       "partOfSpeech": "noun",
       "explanation": "Der man får hjelp av lege om natten og i helgene.",
+      "explanationTr": { "ru": "Место, куда идут к врачу срочно — ночью, в выходные, когда свой врач не работает." },
       "example": "Vi måtte på legevakten i natt.",
       "translation": { "ru": "неотложка, травмпункт" }
     },
@@ -174,6 +195,7 @@
       "word": "å føle seg",
       "partOfSpeech": "verb",
       "explanation": "Å ha det på en måte. (føler – følte – har følt)",
+      "explanationTr": { "ru": "Ощущать себя: «Jeg føler meg syk» — я чувствую себя больным." },
       "example": "Jeg føler meg ikke bra.",
       "translation": { "ru": "чувствовать себя" }
     },
@@ -182,6 +204,7 @@
       "word": "å bli bedre",
       "partOfSpeech": "phrase",
       "explanation": "Å bli mer frisk.",
+      "explanationTr": { "ru": "Поправляться после болезни, а также становиться лучше вообще." },
       "example": "Håper du blir bedre snart.",
       "translation": { "ru": "поправляться" }
     },
@@ -190,6 +213,7 @@
       "word": "God bedring!",
       "partOfSpeech": "phrase",
       "explanation": "Det vi sier til en som er syk.",
+      "explanationTr": { "ru": "Пожелание больному скорее поправиться." },
       "example": "Jeg hørte at du er syk. God bedring!",
       "translation": { "ru": "Выздоравливай!" }
     }

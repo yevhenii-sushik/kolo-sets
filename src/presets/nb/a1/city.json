@@ -1,11 +1,12 @@
 {
-  "version": 3,
+  "version": 4,
   "cards": [
     {
       "id": "by",
       "word": "en by",
       "partOfSpeech": "noun",
       "explanation": "Et sted med mange hus, gater og mennesker.",
+      "explanationTr": { "ru": "Большой населённый пункт с улицами, домами и магазинами." },
       "example": "Bergen er en fin by.",
       "translation": { "en": "city, town", "ru": "город", "uk": "місто", "de": "die Stadt", "es": "la ciudad", "fr": "la ville", "pt-BR": "a cidade", "lt": "miestas" }
     },
@@ -14,6 +15,7 @@
       "word": "et sentrum",
       "partOfSpeech": "noun",
       "explanation": "Midten av byen.",
+      "explanationTr": { "ru": "Середина города, где магазины, кафе и вокзал." },
       "example": "Hotellet ligger i sentrum.",
       "translation": { "en": "city centre", "ru": "центр (города)", "uk": "центр (міста)", "de": "die Innenstadt, das Zentrum", "es": "el centro", "fr": "le centre-ville", "pt-BR": "o centro", "lt": "miesto centras" }
     },
@@ -22,6 +24,7 @@
       "word": "en gate",
       "partOfSpeech": "noun",
       "explanation": "En vei i byen.",
+      "explanationTr": { "ru": "Улица в городе с домами по сторонам; за городом — «vei»." },
       "example": "Butikken ligger i denne gaten.",
       "translation": { "en": "street", "ru": "улица", "uk": "вулиця", "de": "die Straße", "es": "la calle", "fr": "la rue", "pt-BR": "a rua", "lt": "gatvė" }
     },
@@ -30,6 +33,7 @@
       "word": "en buss",
       "partOfSpeech": "noun",
       "explanation": "En stor bil som tar mange folk.",
+      "explanationTr": { "ru": "Большая машина, которая возит много людей по маршруту." },
       "example": "Jeg tar bussen til jobben.",
       "translation": { "en": "bus", "ru": "автобус", "uk": "автобус", "de": "der Bus", "es": "el autobús", "fr": "le bus", "pt-BR": "o ônibus", "lt": "autobusas" }
     },
@@ -38,6 +42,7 @@
       "word": "et tog",
       "partOfSpeech": "noun",
       "explanation": "Det kjører på skinner.",
+      "explanationTr": { "ru": "Транспорт, который ходит по рельсам между городами." },
       "example": "Toget til Bergen går klokka åtte.",
       "translation": { "en": "train", "ru": "поезд", "uk": "поїзд, потяг", "de": "der Zug", "es": "el tren", "fr": "le train", "pt-BR": "o trem", "lt": "traukinys" }
     },
@@ -46,6 +51,7 @@
       "word": "en T-bane",
       "partOfSpeech": "noun",
       "explanation": "Et tog i byen, ofte under bakken.",
+      "explanationTr": { "ru": "Городской поезд, часто под землёй; в Норвегии он есть только в Осло." },
       "example": "Vi tar T-banen hjem.",
       "translation": { "en": "underground, metro", "ru": "метро", "uk": "метро", "de": "die U-Bahn", "es": "el metro", "fr": "le métro", "pt-BR": "o metrô", "lt": "metro" }
     },
@@ -54,6 +60,7 @@
       "word": "en bil",
       "partOfSpeech": "noun",
       "explanation": "Den har fire hjul, og vi kjører den.",
+      "explanationTr": { "ru": "Транспорт на четырёх колёсах, на котором ездят сами." },
       "example": "Vi har ikke bil.",
       "translation": { "en": "car", "ru": "машина, автомобиль", "uk": "машина, автомобіль", "de": "das Auto", "es": "el coche", "fr": "la voiture", "pt-BR": "o carro", "lt": "automobilis, mašina" }
     },
@@ -62,6 +69,7 @@
       "word": "en sykkel",
       "partOfSpeech": "noun",
       "explanation": "Den har to hjul. Vi sykler på den.",
+      "explanationTr": { "ru": "Транспорт на двух колёсах, который едет, когда крутишь педали." },
       "example": "Jeg kommer på sykkel.",
       "translation": { "en": "bicycle, bike", "ru": "велосипед", "uk": "велосипед", "de": "das Fahrrad", "es": "la bicicleta", "fr": "le vélo", "pt-BR": "a bicicleta", "lt": "dviratis" }
     },
@@ -70,6 +78,7 @@
       "word": "en stasjon",
       "partOfSpeech": "noun",
       "explanation": "Der toget eller bussen stopper.",
+      "explanationTr": { "ru": "Место, где останавливается поезд, метро или автобус." },
       "example": "Stasjonen ligger midt i byen.",
       "translation": { "en": "station", "ru": "станция, вокзал", "uk": "станція, вокзал", "de": "der Bahnhof, die Station", "es": "la estación", "fr": "la gare, la station", "pt-BR": "a estação", "lt": "stotis" }
     },
@@ -78,6 +87,7 @@
       "word": "et fly",
       "partOfSpeech": "noun",
       "explanation": "Det flyr høyt over skyene.",
+      "explanationTr": { "ru": "Транспорт, который летает по воздуху; «å fly» — лететь." },
       "example": "Flyet til London går klokka seks.",
       "translation": { "en": "plane", "ru": "самолёт", "uk": "літак", "de": "das Flugzeug", "es": "el avión", "fr": "l'avion", "pt-BR": "o avião", "lt": "lėktuvas" }
     },
@@ -86,6 +96,7 @@
       "word": "en flyplass",
       "partOfSpeech": "noun",
       "explanation": "Der flyene kommer og går.",
+      "explanationTr": { "ru": "Место, откуда улетают и куда прилетают самолёты." },
       "example": "Hvordan kommer jeg til flyplassen?",
       "translation": { "en": "airport", "ru": "аэропорт", "uk": "аеропорт", "de": "der Flughafen", "es": "el aeropuerto", "fr": "l'aéroport", "pt-BR": "o aeroporto", "lt": "oro uostas" }
     },
@@ -94,6 +105,7 @@
       "word": "en billett",
       "partOfSpeech": "noun",
       "explanation": "Vi kjøper den for å reise med buss, tog eller fly.",
+      "explanationTr": { "ru": "Бумага или запись в приложении, дающая право проехать или войти." },
       "example": "Har du billett?",
       "translation": { "en": "ticket", "ru": "билет", "uk": "квиток", "de": "die Fahrkarte, das Ticket", "es": "el billete, el boleto", "fr": "le billet", "pt-BR": "a passagem, o bilhete", "lt": "bilietas" }
     },
@@ -102,6 +114,7 @@
       "word": "et kart",
       "partOfSpeech": "noun",
       "explanation": "Det viser veien.",
+      "explanationTr": { "ru": "Рисунок местности, по которому находят дорогу." },
       "example": "Har du et kart over byen?",
       "translation": { "en": "map", "ru": "карта (местности)", "uk": "мапа", "de": "der Stadtplan, die Landkarte", "es": "el mapa", "fr": "le plan, la carte (géographique)", "pt-BR": "o mapa", "lt": "žemėlapis" }
     },
@@ -110,6 +123,7 @@
       "word": "en kirke",
       "partOfSpeech": "noun",
       "explanation": "Et hus der folk ber til Gud.",
+      "explanationTr": { "ru": "Здание, где молятся христиане." },
       "example": "Kirken er veldig gammel.",
       "translation": { "en": "church", "ru": "церковь", "uk": "церква", "de": "die Kirche", "es": "la iglesia", "fr": "l'église", "pt-BR": "a igreja", "lt": "bažnyčia" }
     },
@@ -118,6 +132,7 @@
       "word": "en park",
       "partOfSpeech": "noun",
       "explanation": "Et grønt sted i byen med trær og gress.",
+      "explanationTr": { "ru": "Зелёное место в городе с деревьями и травой, где гуляют." },
       "example": "Vi går en tur i parken.",
       "translation": { "en": "park", "ru": "парк", "uk": "парк", "de": "der Park", "es": "el parque", "fr": "le parc", "pt-BR": "o parque", "lt": "parkas" }
     },
@@ -126,6 +141,7 @@
       "word": "en restaurant",
       "partOfSpeech": "noun",
       "explanation": "Der vi kjøper og spiser mat.",
+      "explanationTr": { "ru": "Место, где за деньги едят готовую еду, обычно за столиком с официантом." },
       "example": "Vi spiser på restaurant i kveld.",
       "translation": { "en": "restaurant", "ru": "ресторан", "uk": "ресторан", "de": "das Restaurant", "es": "el restaurante", "fr": "le restaurant", "pt-BR": "o restaurante", "lt": "restoranas" }
     },
@@ -134,6 +150,7 @@
       "word": "et bibliotek",
       "partOfSpeech": "noun",
       "explanation": "Der vi låner bøker.",
+      "explanationTr": { "ru": "Место, где бесплатно берут книги на время." },
       "example": "Jeg låner bøker på biblioteket.",
       "translation": { "en": "library", "ru": "библиотека", "uk": "бібліотека", "de": "die Bibliothek", "es": "la biblioteca", "fr": "la bibliothèque", "pt-BR": "a biblioteca", "lt": "biblioteka" }
     },
@@ -142,6 +159,7 @@
       "word": "å kjøre",
       "partOfSpeech": "verb",
       "explanation": "Å bruke en bil eller en buss for å komme et sted. Nå: kjører.",
+      "explanationTr": { "ru": "Ехать на машине или автобусе, а также управлять ими; пешком — «gå»." },
       "example": "Pappa kjører meg til skolen.",
       "translation": { "en": "to drive", "ru": "ехать (на машине), водить", "uk": "їхати (машиною), керувати", "de": "fahren", "es": "conducir, ir en coche", "fr": "conduire, aller en voiture", "pt-BR": "dirigir", "lt": "važiuoti (automobiliu), vairuoti" }
     },
@@ -150,6 +168,7 @@
       "word": "Hvor er …?",
       "partOfSpeech": "phrase",
       "explanation": "Vi spør om veien.",
+      "explanationTr": { "ru": "Начало вопроса о месте: так спрашивают дорогу." },
       "example": "Unnskyld, hvor er toalettet?",
       "translation": { "en": "Where is …?", "ru": "Где …?", "uk": "Де …?", "de": "Wo ist …?", "es": "¿Dónde está …?", "fr": "Où est … ?", "pt-BR": "Onde fica …?", "lt": "Kur yra …?" }
     },
@@ -158,6 +177,7 @@
       "word": "til venstre",
       "partOfSpeech": "adverb",
       "explanation": "Motsatt av «til høyre».",
+      "explanationTr": { "ru": "В сторону левой руки." },
       "example": "Gå til venstre ved kirken.",
       "translation": { "en": "to the left", "ru": "налево", "uk": "ліворуч", "de": "links", "es": "a la izquierda", "fr": "à gauche", "pt-BR": "à esquerda", "lt": "į kairę" }
     },
@@ -166,6 +186,7 @@
       "word": "til høyre",
       "partOfSpeech": "adverb",
       "explanation": "Motsatt av «til venstre».",
+      "explanationTr": { "ru": "В сторону правой руки." },
       "example": "Butikken er til høyre.",
       "translation": { "en": "to the right", "ru": "направо", "uk": "праворуч", "de": "rechts", "es": "a la derecha", "fr": "à droite", "pt-BR": "à direita", "lt": "į dešinę" }
     },
@@ -174,6 +195,7 @@
       "word": "rett fram",
       "partOfSpeech": "adverb",
       "explanation": "Ikke til venstre og ikke til høyre. Også: rett frem.",
+      "explanationTr": { "ru": "Вперёд, не сворачивая; говорят и «rett frem»." },
       "example": "Gå rett fram, så ser du stasjonen.",
       "translation": { "en": "straight ahead", "ru": "прямо", "uk": "прямо", "de": "geradeaus", "es": "todo recto", "fr": "tout droit", "pt-BR": "em frente, reto", "lt": "tiesiai" }
     }

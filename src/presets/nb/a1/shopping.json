@@ -1,11 +1,12 @@
 {
-  "version": 3,
+  "version": 4,
   "cards": [
     {
       "id": "butikk",
       "word": "en butikk",
       "partOfSpeech": "noun",
       "explanation": "Et sted der vi kjøper ting.",
+      "explanationTr": { "ru": "Место, где покупают вещи или продукты." },
       "example": "Butikken åpner klokka ni.",
       "translation": { "en": "shop", "ru": "магазин", "uk": "магазин", "de": "das Geschäft, der Laden", "es": "la tienda", "fr": "le magasin", "pt-BR": "a loja", "lt": "parduotuvė" }
     },
@@ -14,6 +15,7 @@
       "word": "en matbutikk",
       "partOfSpeech": "noun",
       "explanation": "En butikk der vi kjøper mat.",
+      "explanationTr": { "ru": "Магазин, где покупают еду: в Норвегии это Rema, Kiwi, Coop и другие сети." },
       "example": "Jeg går på matbutikken etter jobb.",
       "translation": { "en": "grocery shop, supermarket", "ru": "продуктовый магазин", "uk": "продуктовий магазин", "de": "der Supermarkt", "es": "el supermercado", "fr": "le supermarché", "pt-BR": "o supermercado, o mercado", "lt": "maisto parduotuvė" }
     },
@@ -22,6 +24,7 @@
       "word": "penger",
       "partOfSpeech": "noun",
       "explanation": "Det vi betaler med.",
+      "explanationTr": { "ru": "Деньги вообще; слово только во множественном числе." },
       "example": "Jeg har ikke mye penger.",
       "translation": { "en": "money", "ru": "деньги", "uk": "гроші", "de": "das Geld", "es": "el dinero", "fr": "l'argent", "pt-BR": "o dinheiro", "lt": "pinigai" }
     },
@@ -30,6 +33,7 @@
       "word": "en krone",
       "partOfSpeech": "noun",
       "explanation": "Pengene i Norge heter kroner.",
+      "explanationTr": { "ru": "Норвежская денежная единица; на ценах её пишут «kr» или «NOK»." },
       "example": "Brødet koster tjue kroner.",
       "translation": { "en": "krone", "ru": "крона", "uk": "крона", "de": "die Krone", "es": "la corona", "fr": "la couronne", "pt-BR": "a coroa", "lt": "krona" }
     },
@@ -38,6 +42,7 @@
       "word": "en pris",
       "partOfSpeech": "noun",
       "explanation": "Hvor mye noe koster.",
+      "explanationTr": { "ru": "Сумма, за которую продают вещь." },
       "example": "Prisen er for høy.",
       "translation": { "en": "price", "ru": "цена", "uk": "ціна", "de": "der Preis", "es": "el precio", "fr": "le prix", "pt-BR": "o preço", "lt": "kaina" }
     },
@@ -46,6 +51,7 @@
       "word": "et tilbud",
       "partOfSpeech": "noun",
       "explanation": "Lavere pris enn vanlig.",
+      "explanationTr": { "ru": "Цена ниже обычной на время; «på tilbud» — по акции." },
       "example": "Kaffen er på tilbud denne uken.",
       "translation": { "en": "special offer", "ru": "скидка, акция", "uk": "знижка, акція", "de": "das Angebot", "es": "la oferta", "fr": "la promotion", "pt-BR": "a promoção, a oferta", "lt": "akcija, nuolaida" }
     },
@@ -54,6 +60,7 @@
       "word": "dyr",
       "partOfSpeech": "adjective",
       "explanation": "Koster mye penger.",
+      "explanationTr": { "ru": "Стоит много денег; то же слово в значении «животное» — существительное «et dyr»." },
       "example": "Denne jakken er veldig dyr.",
       "translation": { "en": "expensive", "ru": "дорогой", "uk": "дорогий", "de": "teuer", "es": "caro", "fr": "cher", "pt-BR": "caro", "lt": "brangus" }
     },
@@ -62,6 +69,7 @@
       "word": "billig",
       "partOfSpeech": "adjective",
       "explanation": "Koster lite penger.",
+      "explanationTr": { "ru": "Стоит мало денег." },
       "example": "Frukt er billig om sommeren.",
       "translation": { "en": "cheap", "ru": "дешёвый", "uk": "дешевий", "de": "billig", "es": "barato", "fr": "bon marché, pas cher", "pt-BR": "barato", "lt": "pigus" }
     },
@@ -70,6 +78,7 @@
       "word": "å kjøpe",
       "partOfSpeech": "verb",
       "explanation": "Å få noe for penger. Nå: kjøper.",
+      "explanationTr": { "ru": "Получать вещь, отдавая за неё деньги." },
       "example": "Jeg kjøper melk og brød.",
       "translation": { "en": "to buy", "ru": "покупать, купить", "uk": "купувати, купити", "de": "kaufen", "es": "comprar", "fr": "acheter", "pt-BR": "comprar", "lt": "pirkti, nupirkti" }
     },
@@ -78,6 +87,7 @@
       "word": "å betale",
       "partOfSpeech": "verb",
       "explanation": "Å gi penger for noe. Nå: betaler.",
+      "explanationTr": { "ru": "Отдавать деньги за товар или услугу; «betale med kort» — платить картой." },
       "example": "Kan jeg betale med kort?",
       "translation": { "en": "to pay", "ru": "платить", "uk": "платити", "de": "bezahlen", "es": "pagar", "fr": "payer", "pt-BR": "pagar", "lt": "mokėti" }
     },
@@ -86,6 +96,7 @@
       "word": "å koste",
       "partOfSpeech": "verb",
       "explanation": "Ha en pris. Nå: koster.",
+      "explanationTr": { "ru": "Иметь цену: «Det koster…» — это стоит…" },
       "example": "Billetten koster tjue kroner.",
       "translation": { "en": "to cost", "ru": "стоить", "uk": "коштувати", "de": "kosten", "es": "costar", "fr": "coûter", "pt-BR": "custar", "lt": "kainuoti" }
     },
@@ -94,6 +105,7 @@
       "word": "Hvor mye koster det?",
       "partOfSpeech": "phrase",
       "explanation": "Vi spør om prisen.",
+      "explanationTr": { "ru": "Вопрос о цене товара." },
       "example": "Unnskyld, hvor mye koster det?",
       "translation": { "en": "How much is it?", "ru": "Сколько это стоит?", "uk": "Скільки це коштує?", "de": "Wie viel kostet das?", "es": "¿Cuánto cuesta?", "fr": "Combien ça coûte ?", "pt-BR": "Quanto custa?", "lt": "Kiek tai kainuoja?" }
     },
@@ -102,6 +114,7 @@
       "word": "et kort",
       "partOfSpeech": "noun",
       "explanation": "Et bankkort. Vi betaler med det.",
+      "explanationTr": { "ru": "Банковская карта, а также открытка или игральная карта." },
       "example": "Jeg har glemt kortet mitt.",
       "translation": { "en": "card (bank card)", "ru": "карточка, банковская карта", "uk": "картка", "de": "die Karte (Bankkarte)", "es": "la tarjeta", "fr": "la carte (bancaire)", "pt-BR": "o cartão", "lt": "kortelė, banko kortelė" }
     },
@@ -110,6 +123,7 @@
       "word": "en kasse",
       "partOfSpeech": "noun",
       "explanation": "Der vi betaler i butikken.",
+      "explanationTr": { "ru": "Место в магазине, где платят за покупки." },
       "example": "Du betaler i kassen.",
       "translation": { "en": "checkout, till", "ru": "касса", "uk": "каса", "de": "die Kasse", "es": "la caja", "fr": "la caisse", "pt-BR": "o caixa", "lt": "kasa" }
     },
@@ -118,6 +132,7 @@
       "word": "en pose",
       "partOfSpeech": "noun",
       "explanation": "Vi har varene i den når vi går hjem.",
+      "explanationTr": { "ru": "Пакет для покупок; в Норвегии его покупают на кассе за пару крон." },
       "example": "Trenger du en pose?",
       "translation": { "en": "bag", "ru": "пакет", "uk": "пакет", "de": "die Tüte", "es": "la bolsa", "fr": "le sac", "pt-BR": "a sacola", "lt": "maišelis" }
     },
@@ -126,6 +141,7 @@
       "word": "en kvittering",
       "partOfSpeech": "noun",
       "explanation": "Et papir som viser hva du har betalt.",
+      "explanationTr": { "ru": "Бумажка, на которой видно, что и за сколько ты купил." },
       "example": "Vil du ha kvitteringen?",
       "translation": { "en": "receipt", "ru": "чек", "uk": "чек", "de": "der Kassenbon, die Quittung", "es": "el recibo, el tique", "fr": "le ticket de caisse, le reçu", "pt-BR": "o recibo, a nota", "lt": "čekis" }
     },
@@ -134,6 +150,7 @@
       "word": "åpen",
       "partOfSpeech": "adjective",
       "explanation": "Vi kan gå inn.",
+      "explanationTr": { "ru": "Можно войти — о магазине, двери, окне." },
       "example": "Er butikken åpen på søndag?",
       "translation": { "en": "open", "ru": "открытый", "uk": "відкритий", "de": "geöffnet, offen", "es": "abierto", "fr": "ouvert", "pt-BR": "aberto", "lt": "atidarytas" }
     },
@@ -142,6 +159,7 @@
       "word": "stengt",
       "partOfSpeech": "adjective",
       "explanation": "Vi kan ikke gå inn.",
+      "explanationTr": { "ru": "Не работает, войти нельзя — о магазине или дороге." },
       "example": "Banken er stengt i dag.",
       "translation": { "en": "closed", "ru": "закрытый", "uk": "зачинений", "de": "geschlossen", "es": "cerrado", "fr": "fermé", "pt-BR": "fechado", "lt": "uždarytas" }
     },
@@ -150,6 +168,7 @@
       "word": "Kan jeg få …?",
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det når vi vil ha noe i en butikk eller på en kafé.",
+      "explanationTr": { "ru": "Вежливое начало просьбы в магазине или кафе: так заказывают." },
       "example": "Kan jeg få en kaffe, takk?",
       "translation": { "en": "Can I have …?", "ru": "Можно мне …?", "uk": "Можна мені …?", "de": "Kann ich … haben?", "es": "¿Me puede dar …?", "fr": "Je peux avoir … ?", "pt-BR": "Pode me dar …?", "lt": "Ar galėčiau gauti …?" }
     },
@@ -158,6 +177,7 @@
       "word": "Jeg bare ser.",
       "partOfSpeech": "phrase",
       "explanation": "Vi sier det i butikken når vi ikke trenger hjelp.",
+      "explanationTr": { "ru": "Говорят продавцу, когда помощь не нужна." },
       "example": "Nei takk, jeg bare ser.",
       "translation": { "en": "I'm just looking.", "ru": "Я просто смотрю.", "uk": "Я просто дивлюся.", "de": "Ich schaue nur.", "es": "Solo estoy mirando.", "fr": "Je regarde seulement.", "pt-BR": "Só estou olhando.", "lt": "Aš tik žiūriu." }
     }

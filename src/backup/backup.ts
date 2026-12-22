@@ -94,6 +94,7 @@ function parseCard(raw: unknown, now: Date): Card {
     srsData: parseSrs(r.srsData, now),
     createdAt: date(r.createdAt) ?? now,
   };
+  put(card, "explanationNative", str(r.explanationNative));
   put(card, "presetCardId", str(r.presetCardId));
   return card;
 }

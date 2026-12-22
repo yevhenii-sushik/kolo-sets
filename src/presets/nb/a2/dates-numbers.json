@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "tjueen",
       "word": "tjueen",
       "partOfSpeech": "numeral",
       "explanation": "20 + 1 = 21.",
+      "explanationTr": { "ru": "Число 21: десятки и единицы пишутся слитно; старая форма — «en og tjue»." },
       "example": "Hun fyller tjueen år i dag.",
       "translation": { "ru": "двадцать один" }
     },
@@ -14,6 +15,7 @@
       "word": "tretti",
       "partOfSpeech": "numeral",
       "explanation": "30. Tre ganger ti.",
+      "explanationTr": { "ru": "Число 30; старая форма — «tredve»." },
       "example": "Det tar tretti minutter.",
       "translation": { "ru": "тридцать" }
     },
@@ -22,6 +24,7 @@
       "word": "førti",
       "partOfSpeech": "numeral",
       "explanation": "40.",
+      "explanationTr": { "ru": "Число 40; пишется с «ø», хотя «fire» — без неё." },
       "example": "Han er førti år gammel.",
       "translation": { "ru": "сорок" }
     },
@@ -30,6 +33,7 @@
       "word": "femti",
       "partOfSpeech": "numeral",
       "explanation": "50.",
+      "explanationTr": { "ru": "Число 50; не путай с «femten» — 15." },
       "example": "Billetten koster femti kroner.",
       "translation": { "ru": "пятьдесят" }
     },
@@ -38,6 +42,7 @@
       "word": "seksti",
       "partOfSpeech": "numeral",
       "explanation": "60.",
+      "explanationTr": { "ru": "Число 60; не путай с «seksten» — 16." },
       "example": "En time har seksti minutter.",
       "translation": { "ru": "шестьдесят" }
     },
@@ -46,6 +51,7 @@
       "word": "sytti",
       "partOfSpeech": "numeral",
       "explanation": "70.",
+      "explanationTr": { "ru": "Число 70; не путай с «sytten» — 17." },
       "example": "Bestemor er sytti år.",
       "translation": { "ru": "семьдесят" }
     },
@@ -54,6 +60,7 @@
       "word": "åtti",
       "partOfSpeech": "numeral",
       "explanation": "80.",
+      "explanationTr": { "ru": "Число 80; не путай с «atten» — 18." },
       "example": "Vi kjørte i åtti kilometer i timen.",
       "translation": { "ru": "восемьдесят" }
     },
@@ -62,6 +69,7 @@
       "word": "nitti",
       "partOfSpeech": "numeral",
       "explanation": "90.",
+      "explanationTr": { "ru": "Число 90; не путай с «nitten» — 19." },
       "example": "Jeg hadde nitti prosent riktig på prøven.",
       "translation": { "ru": "девяносто" }
     },
@@ -70,6 +78,7 @@
       "word": "hundre",
       "partOfSpeech": "numeral",
       "explanation": "100. Ti ganger ti.",
+      "explanationTr": { "ru": "Число 100; «hundre og fem» — сто пять, «og» ставят после сотен." },
       "example": "Jakken kostet hundre kroner på salg.",
       "translation": { "ru": "сто" }
     },
@@ -78,6 +87,7 @@
       "word": "tusen",
       "partOfSpeech": "numeral",
       "explanation": "1000. Ti ganger hundre.",
+      "explanationTr": { "ru": "Число 1000; «tusen takk» — большое спасибо." },
       "example": "Sykkelen kostet over tusen kroner.",
       "translation": { "ru": "тысяча" }
     },
@@ -86,6 +96,7 @@
       "word": "en million",
       "partOfSpeech": "noun",
       "explanation": "1 000 000. Tusen ganger tusen.",
+      "explanationTr": { "ru": "Число 1 000 000; это существительное: «to millioner»." },
       "example": "Norge har over fem millioner mennesker.",
       "translation": { "ru": "миллион" }
     },
@@ -94,6 +105,7 @@
       "word": "første",
       "partOfSpeech": "numeral",
       "explanation": "Nummer én i en rekke.",
+      "explanationTr": { "ru": "Тот, кто идёт номером один в ряду; дату пишут с точкой: «1. mai»." },
       "example": "Det er første gang jeg er i Bergen.",
       "translation": { "ru": "первый" }
     },
@@ -102,6 +114,7 @@
       "word": "andre",
       "partOfSpeech": "numeral",
       "explanation": "Nummer to i en rekke. Betyr også «ikke de samme».",
+      "explanationTr": { "ru": "Номер два в ряду, а также «другие»: «andre folk» — другие люди." },
       "example": "Vi bor i andre etasje.",
       "translation": { "ru": "второй; другие" }
     },
@@ -110,6 +123,7 @@
       "word": "tredje",
       "partOfSpeech": "numeral",
       "explanation": "Nummer tre i en rekke.",
+      "explanationTr": { "ru": "Номер три в ряду." },
       "example": "Den tredje mai har jeg bursdag.",
       "translation": { "ru": "третий" }
     },
@@ -118,6 +132,7 @@
       "word": "siste",
       "partOfSpeech": "adjective",
       "explanation": "Den som kommer helt til slutt.",
+      "explanationTr": { "ru": "Тот, что в самом конце ряда; «sist» — в прошлый раз." },
       "example": "Det er siste buss i kveld.",
       "translation": { "ru": "последний" }
     },
@@ -126,6 +141,7 @@
       "word": "en dato",
       "partOfSpeech": "noun",
       "explanation": "Dagen, måneden og året.",
+      "explanationTr": { "ru": "День, месяц и год; «Hva er datoen i dag?» — какое сегодня число?" },
       "example": "Hvilken dato er det i dag?",
       "translation": { "ru": "дата, число" }
     },
@@ -134,6 +150,7 @@
       "word": "et år",
       "partOfSpeech": "noun",
       "explanation": "Tolv måneder.",
+      "explanationTr": { "ru": "Двенадцать месяцев; «i år» — в этом году, «for to år siden» — два года назад." },
       "example": "Jeg har bodd i Norge i tre år.",
       "translation": { "ru": "год" }
     },
@@ -142,6 +159,7 @@
       "word": "en måned",
       "partOfSpeech": "noun",
       "explanation": "Omtrent fire uker. Det er tolv måneder i et år.",
+      "explanationTr": { "ru": "Примерно четыре недели; «i måneden» — в месяц, ежемесячно." },
       "example": "Husleien betales hver måned.",
       "translation": { "ru": "месяц" }
     },
@@ -150,6 +168,7 @@
       "word": "en halvdel",
       "partOfSpeech": "noun",
       "explanation": "En av to like deler.",
+      "explanationTr": { "ru": "Одна из двух равных частей." },
       "example": "Den første halvdelen av filmen var best.",
       "translation": { "ru": "половина" }
     },
@@ -158,6 +177,7 @@
       "word": "en fjerdedel",
       "partOfSpeech": "noun",
       "explanation": "En av fire like deler.",
+      "explanationTr": { "ru": "Одна из четырёх равных частей; о времени — «et kvarter», пятнадцать минут." },
       "example": "En fjerdedel av klassen er syk.",
       "translation": { "ru": "четверть" }
     },
@@ -166,6 +186,7 @@
       "word": "et tall",
       "partOfSpeech": "noun",
       "explanation": "Noe vi teller med: 1, 2, 3 …",
+      "explanationTr": { "ru": "Знак или число, которым считают; номер телефона — «nummer», а не «tall»." },
       "example": "Skriv tallet med bokstaver.",
       "translation": { "ru": "число, цифра" }
     },
@@ -174,6 +195,7 @@
       "word": "å telle",
       "partOfSpeech": "verb",
       "explanation": "Å si tallene etter hverandre. (teller – telte – har telt)",
+      "explanationTr": { "ru": "Называть числа по порядку или подсчитывать, сколько чего-то." },
       "example": "Barnet kan telle til hundre.",
       "translation": { "ru": "считать" }
     },
@@ -182,6 +204,7 @@
       "word": "en prosent",
       "partOfSpeech": "noun",
       "explanation": "En del av hundre. Tegnet er %.",
+      "explanationTr": { "ru": "Часть от ста; знак %." },
       "example": "Prisen gikk opp med ti prosent.",
       "translation": { "ru": "процент" }
     },
@@ -190,6 +213,7 @@
       "word": "omtrent",
       "partOfSpeech": "adverb",
       "explanation": "Ikke helt riktig tall, men nesten. Cirka.",
+      "explanationTr": { "ru": "Не точно, а приблизительно; синоним — «cirka»." },
       "example": "Det tar omtrent en time.",
       "translation": { "ru": "примерно, около" }
     }

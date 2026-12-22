@@ -1,11 +1,12 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "null",
       "word": "null",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 0; так говорят и о температуре, и в номерах телефонов." },
       "example": "Det er null grader ute.",
       "translation": { "en": "zero", "ru": "ноль", "uk": "нуль", "de": "null", "es": "cero", "fr": "zéro", "pt-BR": "zero", "lt": "nulis" }
     },
@@ -14,6 +15,7 @@
       "word": "en, ett",
       "partOfSpeech": "numeral",
       "explanation": "«Ett» bruker vi med et-ord: ett eple, ett hus.",
+      "explanationTr": { "ru": "Число 1: «en» перед словами с «en», «ett» перед словами с «et» — «ett hus»." },
       "example": "Jeg vil ha ett eple, takk.",
       "translation": { "en": "one", "ru": "один", "uk": "один", "de": "eins", "es": "uno", "fr": "un", "pt-BR": "um", "lt": "vienas" }
     },
@@ -22,6 +24,7 @@
       "word": "to",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 2; пишется как английское «to», но звучит «ту»." },
       "example": "Vi har to katter.",
       "translation": { "en": "two", "ru": "два", "uk": "два", "de": "zwei", "es": "dos", "fr": "deux", "pt-BR": "dois", "lt": "du" }
     },
@@ -30,6 +33,7 @@
       "word": "tre",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 3; то же слово значит «дерево»." },
       "example": "Klokka er tre.",
       "translation": { "en": "three", "ru": "три", "uk": "три", "de": "drei", "es": "tres", "fr": "trois", "pt-BR": "três", "lt": "trys" }
     },
@@ -38,6 +42,7 @@
       "word": "fire",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 4; не путай с английским «fire»." },
       "example": "Vi er fire i familien.",
       "translation": { "en": "four", "ru": "четыре", "uk": "чотири", "de": "vier", "es": "cuatro", "fr": "quatre", "pt-BR": "quatro", "lt": "keturi" }
     },
@@ -46,6 +51,7 @@
       "word": "fem",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 5." },
       "example": "Butikken åpner om fem minutter.",
       "translation": { "en": "five", "ru": "пять", "uk": "п'ять", "de": "fünf", "es": "cinco", "fr": "cinq", "pt-BR": "cinco", "lt": "penki" }
     },
@@ -54,6 +60,7 @@
       "word": "seks",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 6." },
       "example": "Jeg står opp klokka seks.",
       "translation": { "en": "six", "ru": "шесть", "uk": "шість", "de": "sechs", "es": "seis", "fr": "six", "pt-BR": "seis", "lt": "šeši" }
     },
@@ -62,6 +69,7 @@
       "word": "sju, syv",
       "partOfSpeech": "numeral",
       "explanation": "Begge formene er riktige.",
+      "explanationTr": { "ru": "Число 7: «sju» и «syv» — две равноправные формы, выбирай любую." },
       "example": "Det er sju dager i en uke.",
       "translation": { "en": "seven", "ru": "семь", "uk": "сім", "de": "sieben", "es": "siete", "fr": "sept", "pt-BR": "sete", "lt": "septyni" }
     },
@@ -70,6 +78,7 @@
       "word": "åtte",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 8; буква «å» звучит как «о»." },
       "example": "Skolen begynner klokka åtte.",
       "translation": { "en": "eight", "ru": "восемь", "uk": "вісім", "de": "acht", "es": "ocho", "fr": "huit", "pt-BR": "oito", "lt": "aštuoni" }
     },
@@ -78,6 +87,7 @@
       "word": "ni",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 9." },
       "example": "Hun er ni år gammel.",
       "translation": { "en": "nine", "ru": "девять", "uk": "дев'ять", "de": "neun", "es": "nueve", "fr": "neuf", "pt-BR": "nove", "lt": "devyni" }
     },
@@ -86,6 +96,7 @@
       "word": "ti",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 10; «ti over tre» — десять минут четвёртого." },
       "example": "Det koster ti kroner.",
       "translation": { "en": "ten", "ru": "десять", "uk": "десять", "de": "zehn", "es": "diez", "fr": "dix", "pt-BR": "dez", "lt": "dešimt" }
     },
@@ -94,6 +105,7 @@
       "word": "elleve",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 11." },
       "example": "Vi spiser lunsj klokka elleve.",
       "translation": { "en": "eleven", "ru": "одиннадцать", "uk": "одинадцять", "de": "elf", "es": "once", "fr": "onze", "pt-BR": "onze", "lt": "vienuolika" }
     },
@@ -102,6 +114,7 @@
       "word": "tolv",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 12; «klokka tolv» — полдень или полночь." },
       "example": "Et år har tolv måneder.",
       "translation": { "en": "twelve", "ru": "двенадцать", "uk": "дванадцять", "de": "zwölf", "es": "doce", "fr": "douze", "pt-BR": "doze", "lt": "dvylika" }
     },
@@ -110,6 +123,7 @@
       "word": "tretten",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 13: числа 13–19 оканчиваются на «-ten»." },
       "example": "Bussen kommer om tretten minutter.",
       "translation": { "en": "thirteen", "ru": "тринадцать", "uk": "тринадцять", "de": "dreizehn", "es": "trece", "fr": "treize", "pt-BR": "treze", "lt": "trylika" }
     },
@@ -118,6 +132,7 @@
       "word": "fjorten",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 14." },
       "example": "Ferien varer i fjorten dager.",
       "translation": { "en": "fourteen", "ru": "четырнадцать", "uk": "чотирнадцять", "de": "vierzehn", "es": "catorce", "fr": "quatorze", "pt-BR": "catorze, quatorze", "lt": "keturiolika" }
     },
@@ -126,6 +141,7 @@
       "word": "femten",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 15; «kvart» — четверть часа, то есть пятнадцать минут." },
       "example": "Jeg bor i nummer femten.",
       "translation": { "en": "fifteen", "ru": "пятнадцать", "uk": "п'ятнадцять", "de": "fünfzehn", "es": "quince", "fr": "quinze", "pt-BR": "quinze", "lt": "penkiolika" }
     },
@@ -134,6 +150,7 @@
       "word": "seksten",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 16." },
       "example": "Broren min er seksten år.",
       "translation": { "en": "sixteen", "ru": "шестнадцать", "uk": "шістнадцять", "de": "sechzehn", "es": "dieciséis", "fr": "seize", "pt-BR": "dezesseis", "lt": "šešiolika" }
     },
@@ -142,6 +159,7 @@
       "word": "sytten",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 17: «17. mai» — главный праздник Норвегии, День конституции." },
       "example": "Klassen har sytten elever.",
       "translation": { "en": "seventeen", "ru": "семнадцать", "uk": "сімнадцять", "de": "siebzehn", "es": "diecisiete", "fr": "dix-sept", "pt-BR": "dezessete", "lt": "septyniolika" }
     },
@@ -150,6 +168,7 @@
       "word": "atten",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 18; в Норвегии это возраст совершеннолетия." },
       "example": "Jeg er atten år.",
       "translation": { "en": "eighteen", "ru": "восемнадцать", "uk": "вісімнадцять", "de": "achtzehn", "es": "dieciocho", "fr": "dix-huit", "pt-BR": "dezoito", "lt": "aštuoniolika" }
     },
@@ -158,6 +177,7 @@
       "word": "nitten",
       "partOfSpeech": "numeral",
       "explanation": "",
+      "explanationTr": { "ru": "Число 19." },
       "example": "Det er nitten grader i dag.",
       "translation": { "en": "nineteen", "ru": "девятнадцать", "uk": "дев'ятнадцять", "de": "neunzehn", "es": "diecinueve", "fr": "dix-neuf", "pt-BR": "dezenove", "lt": "devyniolika" }
     },
@@ -166,6 +186,7 @@
       "word": "tjue",
       "partOfSpeech": "numeral",
       "explanation": "Gammel form: tyve.",
+      "explanationTr": { "ru": "Число 20; дальше считают «tjueen, tjueto…», а старая форма «tyve» встречается до сих пор." },
       "example": "Jeg har tjue kroner.",
       "translation": { "en": "twenty", "ru": "двадцать", "uk": "двадцять", "de": "zwanzig", "es": "veinte", "fr": "vingt", "pt-BR": "vinte", "lt": "dvidešimt" }
     }
