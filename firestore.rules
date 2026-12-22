@@ -17,10 +17,13 @@ service cloud.firestore {
     }
 
     // Опыт, орбиты, капсулы и предметы (docs/specs/02-progression.md) — только сервер, даже при создании.
-    // orbitWeeks — итоги прошлых недель для календаря орбит (docs/specs/08-profile-orbit-motion.md)
+    // orbitWeeks — итоги прошлых недель для календаря орбит (docs/specs/08-profile-orbit-motion.md).
+    // courseLevels и examRetryAt — уровень курса по экзамену и когда можно пересдать (docs/specs/15-words-tab.md, С6):
+    // здесь, а не только в serverOwnedFields, чтобы уровень нельзя было вписать и при создании профиля
     function progressionFields() {
       return ['xp', 'level', 'xpDay', 'weekXp', 'orbit', 'orbitWeeks', 'legacyFlames',
-              'capsules', 'pity', 'dust', 'inventory', 'equipped', 'medals', 'joinedAt'];
+              'capsules', 'pity', 'dust', 'inventory', 'equipped', 'medals', 'joinedAt',
+              'courseLevels', 'examRetryAt'];
     }
 
     function zeroOrAbsent(m, key) {
@@ -66,6 +69,9 @@ service cloud.firestore {
 
       // Подписки устройств на push-напоминания (users/{uid}/push) — только сервер (server/push.ts): своего правила
       // нет, клиента не пускает общий запрет внизу. Адрес push клиент передаёт через /api/push-subscribe
+
+      // Экзамены (users/{uid}/exams) — вопросы вместе с правильными ответами, только сервер (server/exams.ts):
+      // своего правила нет намеренно — клиент не должен прочесть ответы. Вопросы без ответов отдаёт /api/exam-start
     }
 
     // Daily game leaderboard:
