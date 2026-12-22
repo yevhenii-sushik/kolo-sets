@@ -96,6 +96,54 @@ describe("parseImportText", () => {
   });
 });
 
+// Ответ ИИ вставляется без правки, даже если ИИ не послушался промпта (docs/specs/15-words-tab.md, С4)
+describe("parseImportText: ответ ИИ", () => {
+  const card = "en bok; книга; Noe man leser; Jeg leser en bok; noun";
+
+  it("блок кода вокруг списка", () => {
+    const res = parseImportText("```csv\n" + card + "\nå lese; читать; Å se på tekst; Hun leser; verb\n```");
+    expect(res.words.map((w) => w.word)).toEqual(["en bok", "å lese"]);
+    expect(res.skipped).toEqual([]);
+  });
+
+  it("нумерация и маркеры списка в начале строки", () => {
+    const res = parseImportText("1. en bok; книга\n2) et hus; дом\n- en katt; кошка\n* å gå; идти\n• rask; быстрый");
+    expect(res.words.map((w) => w.word)).toEqual(["en bok", "et hus", "en katt", "å gå", "rask"]);
+    expect(res.skipped).toEqual([]);
+  });
+
+  it("строка-заголовок на любом языке интерфейса и вступление с двоеточием", () => {
+    for (const header of ["word; translation; explanation; example; part of speech", "Слово; Перевод; Объяснение", "Ord; Oversettelse", "Žodis; Vertimas"]) {
+      const res = parseImportText(`Вот список слов:\n${header}\n${card}`);
+      expect(res.words.map((w) => w.word)).toEqual(["en bok"]);
+      expect(res.skipped).toEqual([]);
+    }
+  });
+
+  it("настоящая карточка со словом «word» не принимается за заголовок", () => {
+    expect(parseImportText("word; слово").words).toHaveLength(1);
+  });
+
+  it("таблица Markdown", () => {
+    const res = parseImportText("| Слово | Перевод |\n|---|:---:|\n| en bok | книга |\n| et hus | дом |");
+    expect(res.words.map((w) => [w.word, w.translation])).toEqual([
+      ["en bok", "книга"],
+      ["et hus", "дом"],
+    ]);
+    expect(res.skipped).toEqual([]);
+  });
+
+  it("жирное слово и BOM в начале файла", () => {
+    const res = parseImportText("\uFEFF**en bok**; книга");
+    expect(res.words[0]).toMatchObject({ word: "en bok", translation: "книга" });
+  });
+
+  it("номер строки — по вставленному тексту, а в пропущенных строка как есть", () => {
+    const res = parseImportText("```\n1. en bok\n```");
+    expect(res.skipped).toEqual([{ line: 2, text: "1. en bok" }]);
+  });
+});
+
 describe("normalizeWord", () => {
   it("ударение не делает слово другим", () => {
     expect(normalizeWord("Молоко́")).toBe(normalizeWord("молоко"));

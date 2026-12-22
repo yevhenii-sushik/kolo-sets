@@ -67,11 +67,55 @@
       "renameTitle": "Nytt samlingsnavn",
       "deleteConfirm": "Slett dette ordet?",
       "importTitle": "Importer ord",
-      "importSubtitle": "Lim inn en liste — ett ord per linje",
+      "importSubtitle": "Lim inn en liste, last inn en fil eller be en KI lage den — ett ord per linje",
       "formatPattern": "ord; oversettelse; forklaring; eksempel; ordklasse",
-      "formatHint": "Skill feltene med tabulator (slik limes lister inn fra Excel, Google Regneark og Quizlet), semikolon, tankestrek eller «=». Forklaring, eksempel og ordklasse skrives på {lang}.",
-      "copyPrompt": "Kopier AI-prompt",
+      "formatHint": "Skill feltene med tabulator (slik limes lister inn fra Excel, Google Regneark og Quizlet), semikolon, tankestrek eller «=». Forklaring og eksempel skrives på {lang}, ordklasse på engelsk: noun, verb, adjective …",
+      "copyPrompt": "Kopier prompt",
       "promptCopied": "Kopiert",
+      "ai": {
+        "open": "Spør en KI",
+        "hint": "Kopier prompten, send den til ChatGPT eller Claude og lim inn svaret i feltet nedenfor – akkurat som det er.",
+        "modeLabel": "Hva KI-en skal gjøre",
+        "modeWords": "Jeg har ord",
+        "modeTopic": "Ord om et tema",
+        "wordsLabel": "Ordene dine",
+        "wordsHint": "Ett per linje, på hvilket som helst av de to språkene. Du kan la feltet stå tomt og skrive ordene i chatten.",
+        "topicLabel": "Tema",
+        "topicPlaceholder": "for eksempel kjøkken",
+        "countLabel": "Hvor mange",
+        "levelLabel": "Nivå",
+        "levelAny": "Ikke oppgi",
+        "prompt": {
+          "intro": "Jeg lærer {lang}. Lag ordkort til appen Kolo.",
+          "level": "Nivået mitt er {level}.",
+          "format": "Hvert kort er én linje med fem felt skilt med semikolon (;):\nord; oversettelse; forklaring; eksempel; ordklasse",
+          "word": "ord – på {lang}, i oppslagsform.",
+          "translation": "oversettelse – på norsk, 1–3 betydninger skilt med komma.",
+          "explanation": "forklaring – én kort setning på {lang} som forklarer ordet uten å oversette det, med enkle ord.",
+          "explanationLevel": "forklaring – én kort setning på {lang} som forklarer ordet uten å oversette det, med ord på nivå {level} eller enklere.",
+          "example": "eksempel – en kort, naturlig setning på {lang} med ordet.",
+          "pos": "ordklasse – nøyaktig én av: {codes}.",
+          "output": "Svar bare med kortlinjene: uten overskrift, nummerering, kommentarer eller kodeblokk. Ikke bruk semikolon inne i et felt.",
+          "words": "Lag et kort for hvert ord nedenfor. Hvis et ord ikke er på {lang}, oversett det til {lang} først.",
+          "topic": "Velg {n} nyttige ord om temaet «{topic}».",
+          "topicAny": "Velg {n} nyttige hverdagsord."
+        },
+        "rules": {
+          "nb": "Bokmål: substantiv med ubestemt artikkel (en, et; hunkjønnsord med en), verb med å: en bok, et hus, å lese."
+        }
+      },
+      "file": {
+        "choose": "Velg fil",
+        "dropHint": "eller dra en .csv-, .tsv-, .txt- eller .json-fil hit",
+        "drop": "Slipp filen – ordene havner i feltet",
+        "errors": {
+          "type": "Denne filtypen støttes ikke. Bruk .csv, .tsv eller .txt (eksport fra Anki og Quizlet) eller .json fra «Eksporter».",
+          "tooBig": "Filen er større enn 1 MB. Del den opp.",
+          "notKolo": "Denne .json-filen er ikke en eksport av et Kolo-sett.",
+          "empty": "Fant ingen ord i filen.",
+          "read": "Kunne ikke lese filen. Prøv igjen."
+        }
+      },
       "importFound": {
         "one": "{n} ord gjenkjent",
         "other": "{n} ord gjenkjent"
@@ -93,8 +137,7 @@
         "one": "Legg til {n} ord",
         "other": "Legg til {n} ord"
       },
-      "importButtonIdle": "Legg til ord",
-      "aiPrompt": "Lag en ordliste for læring i CSV-format (skilletegn semikolon \";\").\nVIKTIG: ord og oversettelse som vanlig, men FORKLARING, EKSEMPEL og ORDKLASSE må være strengt på språket som læres ({lang}).\n\nRadformat: ord; oversettelse; forklaring (på målspråket); eksempel (på målspråket); ordklasse (på målspråket).\n\nHer er ordlisten: [LIM INN ORDENE DINE HER]"
+      "importButtonIdle": "Legg til ord"
     },
     "fields": {
       "word": "Ord",

@@ -29,19 +29,37 @@ export interface ParsedImport {
 // Порядок важен: табуляция побеждает — в строке из таблицы «;» или тире могут быть внутри примера
 const SEPARATORS: RegExp[] = [/\t/, /;/, /\s+—\s+/, /\s+–\s+/, /\s+-\s+/, /\s*=\s*/];
 
-// Поле из CSV может прийти в кавычках: "word" → word
+// Поле из CSV может прийти в кавычках: "word" → word. ИИ любит выделять слово жирным или как код: **hund**, `hund`
 const unquote = (s: string) => {
-  const t = s.trim();
-  return t.length >= 2 && t.startsWith('"') && t.endsWith('"') ? t.slice(1, -1).trim() : t;
+  let t = s.trim();
+  if (t.length >= 2 && t.startsWith('"') && t.endsWith('"')) t = t.slice(1, -1).trim();
+  const wrap = t.match(/^(\*\*|__|`)(.+)\1$/);
+  return wrap ? wrap[2].trim() : t;
 };
 
 /** Разбить одну строку на поля; null — разделителя нет */
 export function splitLine(line: string): string[] | null {
+  // Таблица Markdown — так ИИ отвечает, если не просить иначе: | hund | собака |
+  if (line.startsWith("|")) return line.replace(/^\|/, "").replace(/\|$/, "").split("|").map(unquote);
   for (const sep of SEPARATORS) {
     if (sep.test(line)) return line.split(sep).map(unquote);
   }
   return null;
 }
+
+// Что ИИ добавляет к ответу, даже когда просят только строки (docs/specs/15-words-tab.md, С4):
+// ``` вокруг списка, нумерацию или маркеры, строку-заголовок, вступление «Вот список:».
+// Такие строки пропускаем молча, а номер и маркер срезаем — иначе каждая строка ушла бы в «не распознаны»
+const FENCE = /^(```|~~~)/;
+const TABLE_RULE = /^\|?[\s:|-]*-[\s:|-]*\|?$/; // |---|:---| — линейка под заголовком таблицы
+const LIST_MARK = /^(\d{1,4}[.)]|[-*•–—])\s+/;
+
+// Подписи столбцов на языках интерфейса и в выгрузках Anki/Quizlet. Заголовок — строка, где и слово,
+// и перевод — такие подписи: настоящая карточка «word — перевод» сюда не попадёт
+const WORD_HEADERS = new Set(["word", "слово", "ord", "žodis", "term", "front", "термин"]);
+const TRANSLATION_HEADERS = new Set(["translation", "перевод", "oversettelse", "vertimas", "definition", "meaning", "back", "значение"]);
+const isHeader = (parts: string[]) =>
+  WORD_HEADERS.has(normalizeWord(parts[0] ?? "")) && TRANSLATION_HEADERS.has(normalizeWord(parts[1] ?? ""));
 
 // Дубль — то же слово с тем же переводом без учёта регистра и лишних пробелов. Только слово сравнивать нельзя:
 // «bank» — берег и «bank» — банк — разные карточки. Диакритику не убираем: в норвежском for и før — разные слова
@@ -53,12 +71,17 @@ export function parseImportText(text: string, existing: readonly { word: string;
   const seen = new Set(existing.map((c) => keyOf(c.word, c.translation)));
   const result: ParsedImport = { words: [], skipped: [], duplicates: [] };
 
-  text.split(/\r?\n/).forEach((raw, i) => {
-    const line = raw.trim();
-    // Пустые строки и служебные строки Anki («#separator:tab», «#html:false») пропускаем молча
-    if (!line || line.startsWith("#")) return;
-    const ref = { line: i + 1, text: line };
+  // BOM в начале — от файла, сохранённого в Excel или Блокноте
+  text.replace(/^\uFEFF/, "").split(/\r?\n/).forEach((raw, i) => {
+    const trimmed = raw.trim();
+    // Пустые строки, служебные строки Anki («#separator:tab», «#html:false») и заголовки Markdown пропускаем молча
+    if (!trimmed || trimmed.startsWith("#") || FENCE.test(trimmed) || TABLE_RULE.test(trimmed)) return;
+    const line = trimmed.replace(LIST_MARK, "");
+    const ref = { line: i + 1, text: trimmed };
     const parts = splitLine(line);
+    // Вступление без разделителя («Here is your list:») — не слово, показывать его в «не распознаны» незачем
+    if (!parts && line.endsWith(":")) return;
+    if (parts && isHeader(parts)) return;
     const [word = "", translation = "", explanation = "", example = "", partOfSpeech = ""] = parts ?? [];
     if (!word || !translation) {
       result.skipped.push(ref);

@@ -69,11 +69,55 @@
       "renameTitle": "Naujas rinkinio pavadinimas",
       "deleteConfirm": "Ištrinti šį žodį?",
       "importTitle": "Importuoti žodžius",
-      "importSubtitle": "Įklijuok sąrašą – po vieną žodį eilutėje",
+      "importSubtitle": "Įklijuok sąrašą, įkelk failą arba paprašyk DI jį sudaryti – po vieną žodį eilutėje",
       "formatPattern": "žodis; vertimas; paaiškinimas; pavyzdys; kalbos dalis",
-      "formatHint": "Laukus atskirk tabuliacija (taip sąrašai įsiklijuoja iš Excel, Google Sheets ir Quizlet), kabliataškiu, brūkšniu arba „=“. Paaiškinimas, pavyzdys ir kalbos dalis rašomi mokoma kalba ({lang}).",
-      "copyPrompt": "Kopijuoti DI užklausą",
+      "formatHint": "Laukus atskirk tabuliacija (taip sąrašai įsiklijuoja iš Excel, Google Sheets ir Quizlet), kabliataškiu, brūkšniu arba „=“. Paaiškinimas ir pavyzdys rašomi mokoma kalba ({lang}), kalbos dalis – angliškai: noun, verb, adjective…",
+      "copyPrompt": "Kopijuoti užklausą",
       "promptCopied": "Nukopijuota",
+      "ai": {
+        "open": "Paprašyti DI",
+        "hint": "Nukopijuok užklausą, nusiųsk ją į ChatGPT arba Claude ir įklijuok atsakymą į lauką žemiau – tokį, koks yra.",
+        "modeLabel": "Ko paprašyti DI",
+        "modeWords": "Turiu žodžių",
+        "modeTopic": "Žodžiai tema",
+        "wordsLabel": "Tavo žodžiai",
+        "wordsHint": "Po vieną eilutėje, bet kuria iš dviejų kalbų. Gali palikti tuščią ir parašyti žodžius pokalbyje.",
+        "topicLabel": "Tema",
+        "topicPlaceholder": "pavyzdžiui, virtuvė",
+        "countLabel": "Kiek",
+        "levelLabel": "Lygis",
+        "levelAny": "Nenurodyti",
+        "prompt": {
+          "intro": "Mokausi {lang} kalbos. Sudaryk žodžių korteles programėlei Kolo.",
+          "level": "Mano lygis – {level}.",
+          "format": "Kiekviena kortelė – viena eilutė iš penkių laukų, atskirtų kabliataškiu (;):\nžodis; vertimas; paaiškinimas; pavyzdys; kalbos dalis",
+          "word": "žodis – {lang} kalba, žodyno forma.",
+          "translation": "vertimas – lietuvių kalba, 1–3 reikšmės, atskirtos kableliais.",
+          "explanation": "paaiškinimas – vienas trumpas sakinys {lang} kalba, kuris paaiškina žodį jo neverčiant, paprastais žodžiais.",
+          "explanationLevel": "paaiškinimas – vienas trumpas sakinys {lang} kalba, kuris paaiškina žodį jo neverčiant, {level} lygio ar paprastesniais žodžiais.",
+          "example": "pavyzdys – trumpas, natūralus sakinys {lang} kalba su šiuo žodžiu.",
+          "pos": "kalbos dalis – lygiai viena iš: {codes}.",
+          "output": "Atsakyk tik kortelių eilutėmis: be antraštės, numeracijos, komentarų ir kodo bloko. Lauko viduje nenaudok kabliataškio.",
+          "words": "Sudaryk kortelę kiekvienam žodžiui žemiau. Jei žodis ne {lang} kalba, pirmiausia išversk jį į {lang} kalbą.",
+          "topic": "Parink {n} naudingų žodžių tema „{topic}“.",
+          "topicAny": "Parink {n} naudingų kasdienių žodžių."
+        },
+        "rules": {
+          "nb": "Bukmolas: daiktavardis su nežymimuoju artikeliu (en, et; moteriškosios giminės – su en), veiksmažodis su å: en bok, et hus, å lese."
+        }
+      },
+      "file": {
+        "choose": "Pasirinkti failą",
+        "dropHint": "arba nutempk čia .csv, .tsv, .txt ar .json failą",
+        "drop": "Paleisk failą – jo žodžiai atsiras lauke",
+        "errors": {
+          "type": "Toks failas netinka. Reikia .csv, .tsv ar .txt (Anki ir Quizlet eksportas) arba .json iš „Eksportuoti“.",
+          "tooBig": "Failas didesnis nei 1 MB. Padalyk jį į dalis.",
+          "notKolo": "Šis .json nėra Kolo rinkinio eksportas.",
+          "empty": "Faile nerasta žodžių.",
+          "read": "Nepavyko perskaityti failo. Bandyk dar kartą."
+        }
+      },
       "importFound": {
         "one": "Atpažintas {n} žodis",
         "few": "Atpažinti {n} žodžiai",
@@ -99,8 +143,7 @@
         "few": "Pridėti {n} žodžius",
         "other": "Pridėti {n} žodžių"
       },
-      "importButtonIdle": "Pridėti žodžių",
-      "aiPrompt": "Sudaryk žodžių sąrašą mokymuisi CSV formatu (atskirta kabliataškiu „;“).\nSVARBU: žodis ir vertimas – kaip įprasta, bet PAAIŠKINIMAS, PAVYZDYS ir KALBOS DALIS turi būti griežtai mokoma kalba ({lang}).\n\nEilutės formatas: žodis; vertimas; paaiškinimas (mokoma kalba); pavyzdys (mokoma kalba); kalbos dalis (mokoma kalba).\n\nŠtai žodžių sąrašas: [ĮKLIJUOK SAVO ŽODŽIUS ČIA]"
+      "importButtonIdle": "Pridėti žodžių"
     },
     "fields": {
       "word": "Žodis",

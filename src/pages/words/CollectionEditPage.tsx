@@ -424,6 +424,7 @@ export default function CollectionEditPage() {
         existing={collection?.cards ?? []}
         lang={courseNameInline(courseCode, getLanguageInfo(language).htmlLang)}
         courseCode={courseCode}
+        presetId={collection?.preset?.id}
       />
       <ConfirmDialog {...confirmState} onConfirm={handleConfirm} onCancel={handleCancel} />
       {collection && (

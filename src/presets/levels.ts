@@ -158,6 +158,14 @@ export interface PresetSet extends PresetFile {
 
 export const presetId = (course: string, level: PresetLevel, topic: string) => `${course}-${level.toLowerCase()}-${topic}`;
 
+// Уровень и тема набора по id готового набора ('nb-b1-work' → B1, work): промпт ИИ в импорте
+// просит слова того же уровня (docs/specs/15-words-tab.md, С4)
+export const parsePresetId = (id: string): { level: PresetLevel; topic: string } | null => {
+  const m = id.match(/^.+?-([abc][12])-(.+)$/);
+  const level = m?.[1].toUpperCase() as PresetLevel | undefined;
+  return m && level && PRESET_LEVELS.includes(level) ? { level, topic: m[2] } : null;
+};
+
 const topicRank = (level: PresetLevel, topic: string) => {
   const i = PRESET_TOPICS[level].indexOf(topic);
   return i === -1 ? Number.MAX_SAFE_INTEGER : i;

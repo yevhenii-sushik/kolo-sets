@@ -67,11 +67,55 @@
       "renameTitle": "New collection name",
       "deleteConfirm": "Delete this word?",
       "importTitle": "Import words",
-      "importSubtitle": "Paste a bulk list — one word per line",
+      "importSubtitle": "Paste a list, load a file or ask an AI to make one — one word per line",
       "formatPattern": "word; translation; explanation; example; part of speech",
-      "formatHint": "Separate fields with a tab (that's how lists paste from Excel, Google Sheets and Quizlet), a semicolon, a dash or “=”. Explanation, example and part of speech go in {lang}.",
-      "copyPrompt": "Copy AI prompt",
+      "formatHint": "Separate fields with a tab (that's how lists paste from Excel, Google Sheets and Quizlet), a semicolon, a dash or “=”. Explanation and example go in {lang}; part of speech in English: noun, verb, adjective…",
+      "copyPrompt": "Copy prompt",
       "promptCopied": "Copied",
+      "ai": {
+        "open": "Ask an AI",
+        "hint": "Copy the prompt, send it to ChatGPT or Claude and paste the reply into the field below — as it is.",
+        "modeLabel": "What to ask the AI",
+        "modeWords": "I have words",
+        "modeTopic": "Words on a topic",
+        "wordsLabel": "Your words",
+        "wordsHint": "One per line, in either language. You can leave it empty and add them in the chat.",
+        "topicLabel": "Topic",
+        "topicPlaceholder": "e.g. kitchen",
+        "countLabel": "How many",
+        "levelLabel": "Level",
+        "levelAny": "Don't say",
+        "prompt": {
+          "intro": "I'm learning {lang}. Make word cards for the Kolo app.",
+          "level": "My level is {level}.",
+          "format": "Each card is one line of five fields separated by a semicolon (;):\nword; translation; explanation; example; part of speech",
+          "word": "word — in {lang}, in its dictionary form.",
+          "translation": "translation — in English, 1–3 meanings separated by commas.",
+          "explanation": "explanation — one short sentence in {lang} that explains the word without translating it, in simple words.",
+          "explanationLevel": "explanation — one short sentence in {lang} that explains the word without translating it, in {level}-level words or simpler.",
+          "example": "example — a short, natural sentence in {lang} with this word.",
+          "pos": "part of speech — exactly one of: {codes}.",
+          "output": "Reply with the card lines only: no heading, no numbering, no comments and no code block. Don't use a semicolon inside a field.",
+          "words": "Make a card for each word below. If a word is not in {lang}, translate it into {lang} first.",
+          "topic": "Choose {n} useful words on the topic “{topic}”.",
+          "topicAny": "Choose {n} useful everyday words."
+        },
+        "rules": {
+          "nb": "Bokmål: a noun with its indefinite article (en, et; feminine nouns with en), a verb with å: en bok, et hus, å lese."
+        }
+      },
+      "file": {
+        "choose": "Choose a file",
+        "dropHint": "or drag a .csv, .tsv, .txt or .json file here",
+        "drop": "Drop the file — its words go into the field",
+        "errors": {
+          "type": "This file type isn't supported. Use .csv, .tsv or .txt (Anki and Quizlet exports) or .json from “Export”.",
+          "tooBig": "The file is larger than 1 MB. Split it into parts.",
+          "notKolo": "This .json isn't a Kolo set export.",
+          "empty": "No words found in the file.",
+          "read": "Couldn't read the file. Try again."
+        }
+      },
       "importFound": {
         "one": "{n} word recognised",
         "other": "{n} words recognised"
@@ -93,8 +137,7 @@
         "one": "Add {n} word",
         "other": "Add {n} words"
       },
-      "importButtonIdle": "Add words",
-      "aiPrompt": "Create a word list for learning in CSV format (semicolon-separated \";\").\nIMPORTANT: word and translation as usual, but the EXPLANATION, EXAMPLE and PART OF SPEECH must be strictly in the language being learned ({lang}).\n\nRow format: word; translation; explanation (in the target language); example (in the target language); part of speech (in the target language).\n\nHere's the word list: [PASTE YOUR WORDS HERE]"
+      "importButtonIdle": "Add words"
     },
     "fields": {
       "word": "Word",
