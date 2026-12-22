@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ChangeEvent, type ReactNode } from "react";
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Ban, Camera, Check, ChevronRight, Globe, ImageIcon, Orbit, Pencil, Quote, type LucideIcon } from "lucide-react";
 import { updateProfile } from "firebase/auth";
@@ -74,6 +74,22 @@ export function ProfileHeader({ stats }: { stats: ProfileStat[] }) {
   const [saving, setSaving] = useState(false);
   const fileRef = useRef<HTMLInputElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+
+  // «Изменить профиль» в настройках ведёт сюда с ?edit=1: правка открывается сразу, а не ждёт второго нажатия.
+  // Метку снимаем, чтобы «Назад» и обновление страницы не открывали правку снова
+  const [params, setParams] = useSearchParams();
+  useEffect(() => {
+    if (params.get("edit") !== "1") return;
+    setEditing(true);
+    setParams(
+      (prev) => {
+        const next = new URLSearchParams(prev);
+        next.delete("edit");
+        return next;
+      },
+      { replace: true },
+    );
+  }, [params, setParams]);
 
   // Вне правки карточка показывает сохранённое
   useEffect(() => {

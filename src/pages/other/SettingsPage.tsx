@@ -345,7 +345,7 @@ export default function SettingsPage() {
               {isTrial && <span className="text-xs text-faint">{s.account.trial.method}</span>}
             </span>
           </div>
-          <SettingsRow icon={<UserRound size={16} />} tone="accent" title={t.profile.edit} to="/profile" />
+          <SettingsRow icon={<UserRound size={16} />} tone="accent" title={t.profile.edit} to="/profile?edit=1" />
           {hasPassword && (
             <SettingsRow
               icon={<KeyRound size={16} />}
