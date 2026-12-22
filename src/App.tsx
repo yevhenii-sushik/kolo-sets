@@ -51,7 +51,6 @@ const OtherPage = lazy(pages.other);
 const SettingsPage = lazy(pages.settings);
 const UpdatesPage = lazy(pages.updates);
 const SupportPage = lazy(pages.support);
-const ExplorePage = lazy(pages.explore);
 const StartPage = lazy(pages.start);
 const CoursesPage = lazy(pages.courses);
 const AddCoursePage = lazy(pages.addCourse);
@@ -236,7 +235,8 @@ function AppContent() {
         {/* «Данные и аккаунт» переехали в настройки; старый адрес — из прежних версий документов */}
         <Route path="/other/data-management" element={<Navigate to="/other/settings" replace />} />
         <Route path="/other/support" element={<SupportPage />} />
-        <Route path="/other/explore" element={<ExplorePage />} />
+        {/* Страницы «Ещё от Dakuta» больше нет: Woky — прямо во вкладке «Ещё» */}
+        <Route path="/other/explore" element={<Navigate to="/other" replace />} />
         <Route path="/admin" element={<AdminPage />} />
       </Route>
 

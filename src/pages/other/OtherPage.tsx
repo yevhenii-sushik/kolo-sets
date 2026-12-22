@@ -1,11 +1,11 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ChevronRight, Cookie, Languages, LayoutDashboard, LifeBuoy, Rocket, Scale, ShieldCheck, SlidersHorizontal } from "lucide-react";
+import { ChevronRight, Cookie, Languages, LayoutDashboard, LifeBuoy, Rocket, Scale, ShieldCheck, SlidersHorizontal } from "lucide-react";
 import type { ElementType } from "react";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
 import { useIsAdmin } from "../../api/admin";
 import { Card, Heading } from "../../ui";
-import { DakutaLogo } from "../../components/brand/DakutaLogo";
+import { WokyPromo } from "../../components/other/WokyPromo";
 import { AppVersion } from "../../components/other/AppVersion";
 
 // Ссылка-строка в группе: иконка, название, пояснение, шеврон
@@ -41,14 +41,13 @@ function Group({ title, children }: { title: string; children: React.ReactNode }
 }
 
 // «Ещё»: курсы, настройки (аккаунт, оформление, копия), что нового и поддержка, документы;
-// ниже — другие приложения Dakuta (они про норвежский — только тем, кто его учит)
+// ниже — Woky, грамматика норвежского от Dakuta (только тем, кто его учит)
 export default function OtherPage() {
   const { t } = useI18n();
   const { courses } = useData();
   const isAdmin = useIsAdmin();
   const learnsNorwegian = courses.some((c) => c.id === "nb");
   const o = t.other;
-  const promo = t.explore.promo;
 
   return (
     <div className="grid grid-cols-1 gap-6">
@@ -71,23 +70,8 @@ export default function OtherPage() {
         </Group>
       </div>
 
-      {/* Другие приложения команды — ночной блок, как подвал сайта */}
-      {learnsNorwegian && (
-      <Link
-        to="/other/explore"
-        className="group grid gap-6 rounded-4xl bg-brand-night p-6 text-white transition-transform active:scale-[0.99] sm:grid-cols-[1fr_auto] sm:items-center sm:p-8"
-      >
-        <div className="grid justify-items-start gap-3">
-          <DakutaLogo size={36} />
-          <p className="font-display text-2xl font-extrabold leading-tight sm:text-3xl">{promo.title}</p>
-          <p className="max-w-md text-sm text-white/70">{promo.subtitle}</p>
-        </div>
-        <span className="inline-flex h-11 items-center gap-2 justify-self-start rounded-full bg-white px-5 text-sm font-semibold text-brand-night transition-[gap] group-hover:gap-3">
-          {promo.cta}
-          <ArrowRight size={16} />
-        </span>
-      </Link>
-      )}
+      {/* Другое приложение команды — Woky, про норвежский: только тем, кто его учит */}
+      {learnsNorwegian && <WokyPromo />}
 
       <AppVersion />
     </div>

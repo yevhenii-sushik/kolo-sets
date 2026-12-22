@@ -12,6 +12,8 @@ const SRC = join(ROOT, "src");
 const BRAND_HEX = new Set([
   "#13121B", "#6366F1", "#A5B4FC", "#C0553B", "#F3ECE2", "#E6DCCF", "#1E1915",
   "#747775", "#1F1F1F", "#131314", "#8E918F", "#E3E3E3",
+  // Woky — его фирменная бумага, синий, малиновый, шалфей, горчица и чернила (карточка во вкладке «Ещё»)
+  "#F4EDDC", "#FFFBF2", "#F6EFDD", "#2F5E9E", "#C23E63", "#A5BF98", "#EDC945", "#1B1A17", "#4A453C", "#E2D6BC",
 ]);
 
 const UTIL = "(?:bg|text|border(?:-[trblxy])?|ring|ring-offset|from|via|to|fill|stroke|decoration|accent|placeholder|caret|outline|divide|shadow)";

@@ -24,7 +24,6 @@ export const pages = {
   settings: () => import("./other/SettingsPage"),
   updates: () => import("./other/UpdatesPage"),
   support: () => import("./other/SupportPage"),
-  explore: () => import("./other/ExplorePage"),
   start: () => import("./courses/StartPage"),
   courses: () => import("./courses/CoursesPage"),
   addCourse: () => import("./courses/AddCoursePage"),
