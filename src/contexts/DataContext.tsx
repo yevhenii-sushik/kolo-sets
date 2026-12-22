@@ -21,6 +21,8 @@ import {
 } from '../firebase/firestore';
 import { getCollections, deleteCollection, noteCollectionChanges, saveCollectionChanges, updateCollectionMeta } from '../utils/storage';
 import { saveInBackground } from '../utils/backgroundSave';
+import { loadPreset, presetHasNativeExplanations } from '../presets';
+import { syncPresetCollection } from '../presets/build';
 import { AchievementType, Collection, Course, Folder } from '../types';
 import { COURSES_VERSION, planCourses } from '../courses/plan';
 import { courseCodeFromLanguage, defaultVoice } from '../courses/languages';
@@ -456,6 +458,35 @@ export function DataProvider({ children }: { children: ReactNode }) {
       }
     })();
   }, [user, coursesReady, plan, setCollections, patchProfile]);
+
+  // Уже добавленные наборы Kolo догоняют файлы наборов по presetCardId (src/presets/build.ts,
+  // syncPresetCollection) — сейчас это объяснение на родном языке (docs/specs/15-words-tab.md, С5). Раз за вход
+  // и по ответу сервера, а не по копии из кэша: правка ляжет поверх свежих карточек. В базу уходят только
+  // изменённые карточки. Без сети файл набора может не загрузиться — тогда догоним при следующем запуске
+  const presetSyncRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (!user || !coursesReady || presetSyncRef.current === user.uid) return;
+    presetSyncRef.current = user.uid;
+    const uid = user.uid;
+    const ids = [
+      ...new Set(
+        collectionsRef.current.flatMap(c =>
+          c.preset && presetHasNativeExplanations(c.preset.id, c.preset.lang) ? [c.preset.id] : [],
+        ),
+      ),
+    ];
+    if (ids.length === 0) return;
+    (async () => {
+      const sets = await Promise.all(ids.map(id => loadPreset(id).catch(() => null)));
+      if (uidRef.current !== uid) return;
+      const byId = new Map(sets.flatMap(set => (set ? [[set.id, set] as const] : [])));
+      for (const col of collectionsRef.current) {
+        const set = col.preset ? byId.get(col.preset.id) : undefined;
+        const next = set ? syncPresetCollection(col, set) : null;
+        if (next) void saveCollection(next);
+      }
+    })();
+  }, [user, coursesReady, saveCollection]);
 
   // При запуске: тренировки, не дошедшие до сервера (не было сети), — без празднования, оно было бы
   // про вчерашнюю тренировку; затем итоги прошедших недель (щит сработал, серию можно починить)

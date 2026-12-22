@@ -1,4 +1,4 @@
-import { PRESET_LEVELS, comparePresets, levelTranslationLanguages, presetId, type PresetFile, type PresetLevel, type PresetSet } from "./levels";
+import { PRESET_LEVELS, comparePresets, levelTranslationLanguages, nativeExplanationLanguages, presetId, type PresetFile, type PresetLevel, type PresetSet } from "./levels";
 import type { Language } from "../locales/languages";
 
 export * from "./levels";
@@ -52,3 +52,10 @@ export async function loadPreset(id: string): Promise<PresetSet | null> {
   const file = await ref.load();
   return { id: ref.id, course: ref.course, level: ref.level, topic: ref.topic, version: file.version, cards: file.cards };
 }
+
+// Есть ли у карточек набора объяснение на этом языке — без загрузки набора. По нему уже добавленные наборы
+// догоняют только те файлы, где есть что дописать (DataContext, syncPresetCollection): наборы B1–B2 не грузим зря
+export const presetHasNativeExplanations = (id: string, lang: string): boolean => {
+  const ref = REFS.find((r) => r.id === id);
+  return !!ref && (nativeExplanationLanguages(ref.course, ref.level) as readonly string[]).includes(lang);
+};

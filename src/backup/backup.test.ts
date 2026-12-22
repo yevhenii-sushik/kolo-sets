@@ -25,6 +25,7 @@ const card: Required<Card> = {
   partOfSpeech: "noun",
   srsData: srs,
   createdAt: new Date("2026-12-10T09:00:00.000Z"),
+  explanationNative: "White drink from a cow.",
   presetCardId: "ru-a1-food-3",
 };
 

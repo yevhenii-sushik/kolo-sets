@@ -137,6 +137,9 @@ export interface PresetCard {
   word: string;
   partOfSpeech: string; // ключ из words.pos
   explanation: string; // на изучаемом языке, может быть пустым
+  // То же объяснение на родном языке ученика: ключ — код языка интерфейса. Не перевод слова, а смысл и оттенки
+  // употребления. Есть только там, где разрешает nativeExplanationLanguages (норвежский A1–A2 — на русском)
+  explanationTr?: Partial<Record<Language, string>>;
   example: string;
   // Ключ — код языка интерфейса. Переводы на языки на паузе (PAUSED_LANGUAGES) в старых наборах остаются,
   // но не показываются
@@ -194,3 +197,13 @@ export const levelTranslationLanguages = (course: string, level: PresetLevel): L
   const only = LEVEL_TRANSLATIONS[course]?.[level];
   return only ? all.filter((code) => only.includes(code)) : all;
 };
+
+// На каких языках у карточек уровня есть объяснение на родном языке ученика (explanationTr). Решение пользователя
+// 2026-12-22 (docs/specs/15-words-tab.md, С5): объяснение по умолчанию на изучаемом языке, а до B1 рядом кнопка
+// «на русском» — новичку норвежское объяснение не всегда по силам. С B1 — только норвежский: поле запрещено
+const NATIVE_EXPLANATIONS: Record<string, Partial<Record<PresetLevel, readonly Language[]>>> = {
+  nb: { A1: ["ru"], A2: ["ru"] },
+};
+
+export const nativeExplanationLanguages = (course: string, level: PresetLevel): readonly Language[] =>
+  NATIVE_EXPLANATIONS[course]?.[level] ?? [];
