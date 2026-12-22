@@ -261,7 +261,7 @@
     "closeReasons": {
       "article": "Counted — but mind the article.",
       "accents": "Counted — but check the special letters (like å, é, ü).",
-      "typo": "Counted — but there's a typo. It's marked below."
+      "typo": "Counted — but there's a typo."
     },
     "correctAnswer": "Correct answer:",
     "yourAnswer": "Your answer:",

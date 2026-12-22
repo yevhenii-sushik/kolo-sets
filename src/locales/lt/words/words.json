@@ -268,7 +268,7 @@
     "closeReasons": {
       "article": "Įskaityta – bet atkreipk dėmesį į artikelį.",
       "accents": "Įskaityta – bet patikrink ypatingas raides (pvz., å, é, ü).",
-      "typo": "Įskaityta – bet yra rašybos klaida. Ji pažymėta žemiau."
+      "typo": "Įskaityta – bet yra rašybos klaida."
     },
     "correctAnswer": "Teisingas atsakymas:",
     "yourAnswer": "Tavo atsakymas:",
