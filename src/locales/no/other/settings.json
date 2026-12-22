@@ -147,5 +147,9 @@
   },
   "courses": {
     "title": "Kurs og stemmer"
+  },
+  "explanations": {
+    "title": "Forklaringer alltid {lang}",
+    "desc": "I Kolo-sett på A1–A2 – med en gang, ikke bak knappen. Men det lønner seg å forstå {course} først: da sitter ordene bedre."
   }
 }

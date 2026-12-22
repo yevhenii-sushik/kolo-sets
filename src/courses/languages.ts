@@ -92,7 +92,7 @@ export function courseCodeFromLanguage(language: string | undefined): string {
   return BY_CODE.has(base) ? base : base || "nb";
 }
 
-const capitalize = (s: string, locale: string) => (s ? s.charAt(0).toLocaleUpperCase(locale) + s.slice(1) : s);
+export const capitalize = (s: string, locale: string) => (s ? s.charAt(0).toLocaleUpperCase(locale) + s.slice(1) : s);
 
 // Браузер знает названия не всех языков. Chrome без своих данных, например, об албанском отдаёт самоназвание на
 // языке устройства («Albansk» на норвежском компьютере), а без названия на языке интерфейса — сам код («Se» вместо

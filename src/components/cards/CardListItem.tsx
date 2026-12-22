@@ -11,6 +11,7 @@ import { Badge, Button, IconButton, cx } from "../../ui";
 import { WordDraft, trimWord } from "./WordFields";
 import { POS_CODES, normalizePos, posLabel } from "../../data/partsOfSpeech";
 import { DUR, tween } from "../../design/motion";
+import Explanation, { useLangPhrase } from "./Explanation";
 
 interface CardListItemProps {
   card: Card;
@@ -20,6 +21,7 @@ interface CardListItemProps {
   onReport?: () => void; // карточка из готового набора Kolo: ошибку можно отправить команде (ReportMistakeModal)
   highlighted?: boolean; // пришли к этой карточке из поиска на вкладке «Слова»
   courseCode: string; // язык курса — для подписей полей при правке
+  nativeLang?: string; // язык перевода набора Kolo — на нём объяснение по кнопке (docs/specs/15-words-tab.md, С5б)
   dragHandle?: ReactNode; // язычок перетаскивания (сортируемая обёртка в CollectionEditPage); при правке не показываем
 }
 
@@ -33,7 +35,7 @@ const INLINE = "-mx-2 -my-1 w-[calc(100%+1rem)] rounded-xl bg-inset px-2 py-1 ou
 // По нажатию (или карандашу) карточка сама становится формой (docs/specs/15-words-tab.md, 2.1): поля — на месте
 // текста тем же шрифтом, рамка и отступы те же, высота меняется плавно. Раньше её мгновенно заменяла форма
 // WordFields другой высоты и раскладки, и экран прыгал
-export default function CardListItem({ card, onSave, onDelete, onShare, onReport, highlighted = false, courseCode, dragHandle }: CardListItemProps) {
+export default function CardListItem({ card, onSave, onDelete, onShare, onReport, highlighted = false, courseCode, nativeLang, dragHandle }: CardListItemProps) {
   const { t, language } = useI18n();
   const e = t.words.editCollection;
   const f = e.fields;
@@ -42,6 +44,7 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
   const reduceMotion = useReducedMotion();
   const fieldRefs = useRef<Partial<Record<FieldKey, HTMLInputElement | HTMLTextAreaElement | null>>>({});
   const editButtonRef = useRef<HTMLButtonElement>(null);
+  const { phrase } = useLangPhrase();
 
   // Смена вида: запоминаем высоту, меняем содержимое сразу (flushSync), меряем новую и ведём высоту от старой
   // к новой. Верх карточки стоит на месте — она остаётся под пальцем, сдвигается только то, что ниже
@@ -153,6 +156,10 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
               placeholder={f.explanation.replace("{lang}", lang)}
               className={cx(INLINE, "text-base text-muted")}
             />
+            {/* Объяснение на родном языке — перевод текста Kolo: своё объяснение остаётся без него (editCard) */}
+            {nativeLang && card.explanationNative && draft.explanation.trim() !== card.explanation.trim() && (
+              <p className="text-xs text-faint">{t.words.explain.editNote.replace("{lang}", phrase(nativeLang))}</p>
+            )}
             <InlineTextarea
               {...bind("example")}
               inputRef={refTo("example")}
@@ -196,6 +203,9 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
     );
   }
 
+  // Объяснение на родном языке — у слов набора Kolo (язык — из набора); при правке объяснения оно уходит (editCard)
+  const native = card.explanationNative && nativeLang ? { text: card.explanationNative, lang: nativeLang } : undefined;
+
   // Освоение — по интервалу повторения, максимум 5 делений
   const level = Math.min(5, card.srsData?.interval || 0);
   const total = card.srsData.totalReviews ?? 0;
@@ -236,9 +246,9 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
         </div>
       </div>
 
-      {(card.explanation || card.example) && (
+      {(card.explanation || card.example || native) && (
         <div className="mt-3 grid gap-1 text-sm leading-relaxed">
-          {card.explanation && <p dir="auto" data-field="explanation" className="text-muted">{card.explanation}</p>}
+          <Explanation text={card.explanation} native={native} course={courseCode} field="explanation" className="text-muted" />
           {card.example && <p dir="auto" data-field="example" className="italic text-fg">{card.example}</p>}
         </div>
       )}

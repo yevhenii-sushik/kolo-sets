@@ -55,7 +55,8 @@
             { "title": "På alle enheter", "text": "Kolo kjører i nettleseren på datamaskinen og mobilen. Legg det til på hjemskjermen, så åpnes det som en app." },
             { "title": "Synkronisert", "text": "Med en konto lagres settene og fremgangen din i skyen og synkroniseres mellom enhetene dine." },
             { "title": "Fungerer uten nett", "text": "Mistet du nettet midt i en økt? Økten lagres og telles med så snart du er på nett igjen." },
-            { "title": "Nivåer og eksamener", "text": "I norsk med russisk oversettelse er Kolo-settene delt inn i nivåer fra A1 til B2. Neste nivå åpnes med en eksamen: 40 spørsmål, 80 % for å bestå. Vil du rett til B1 eller B2, tar du en samlet eksamen. Består du, får kurset et nivåmerke." }
+            { "title": "Nivåer og eksamener", "text": "I norsk med russisk oversettelse er Kolo-settene delt inn i nivåer fra A1 til B2. Neste nivå åpnes med en eksamen: 40 spørsmål, 80 % for å bestå. Vil du rett til B1 eller B2, tar du en samlet eksamen. Består du, får kurset et nivåmerke." },
+            { "title": "Forklaringer på russisk", "text": "I norsk A1–A2 med russisk oversettelse forklares ordet på norsk, og en knapp ved siden av viser forklaringen på russisk. Du kan ha russisk på for godt – rett fra kortet eller i innstillingene for læring." }
           ]
         }
       ]

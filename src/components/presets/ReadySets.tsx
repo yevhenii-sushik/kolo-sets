@@ -27,6 +27,7 @@ import {
 import { buildPresetCollection } from "../../presets/build";
 import { levelProgress, presetProgress, type LevelProgress, type PresetProgress } from "../../presets/progress";
 import { SetPlanRing } from "../cards/SetPlanView";
+import { ExplanationSwitch, useExplanationView } from "../cards/Explanation";
 import type { Collection } from "../../types";
 import { levelState, pickedLockedLevel, toPresetLevel, unlocksLevel, type ExamPlan, type LevelState } from "../../exams/levels";
 import { useCourseExam } from "../../exams/useCourseExam";
@@ -505,24 +506,7 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
                 </Badge>
               )}
             </div>
-            {/* Свой скролл у списка: кнопка «Добавить» под ним видна сразу, без прокрутки окна */}
-            <ul className="mt-4 max-h-[45dvh] divide-y divide-line overflow-y-auto rounded-2xl border border-line">
-              {preview.cards.map((card) => (
-                <li key={card.id} className="grid gap-1 px-4 py-3">
-                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
-                    <span lang={activeCourse.voice} className="font-semibold text-fg">
-                      {card.word}
-                    </span>
-                    <span className="text-sm text-muted">{card.translation[lang] ?? card.translation.en}</span>
-                  </div>
-                  {card.example && (
-                    <p lang={activeCourse.voice} className="text-xs text-faint">
-                      {card.example}
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ul>
+            <PreviewWords key={preview.id} set={preview} lang={lang} voice={activeCourse.voice} />
             {/* Наборы без вычитки: ошибку можно отправить команде прямо отсюда (сообщение — через сервер, нужен вход) */}
             {user && (
               <Button variant="ghost" size="sm" iconLeft={<Flag size={14} />} onClick={() => openReport(preview)} className="mt-2">
@@ -550,6 +534,51 @@ type LevelSummary = { level: PresetLevel; sets: PresetSet[]; progress: LevelProg
 // Ряд уровней — вкладки: код уровня, на широком экране название и доля слов уровня в работе, под ними полоска того же.
 // Прогресс — по учёбе, а не по добавленным наборам (docs/specs/15-words-tab.md, С3): добавить можно всё разом, а
 // учится уровень словами. Подложка выбранного уровня переезжает к новому, как пилюля вкладок; стрелки ← → переключают
+// Слова в просмотре набора: слово, перевод, объяснение, пример. Объяснение на родном языке (explanationTr, норвежский
+// A1–A2) — одним переключателем на весь список (docs/specs/15-words-tab.md, С5б): кнопка у каждого из 25 слов
+// забила бы список. Своё состояние у каждого просмотра (key) — другой набор открывается как стоит в настройке
+function PreviewWords({ set, lang, voice }: { set: PresetSet; lang: Language; voice: string }) {
+  const view = useExplanationView();
+  const nativeOf = (card: PresetSet["cards"][number]) => (card.explanationTr as Record<string, string | undefined> | undefined)?.[lang];
+  const hasNative = set.cards.some(nativeOf);
+  return (
+    <>
+      {hasNative && (
+        <div className="mt-3">
+          <ExplanationSwitch view={view} nativeLang={lang} course={set.course} />
+        </div>
+      )}
+      {/* Свой скролл у списка: кнопка «Добавить» под ним видна сразу, без прокрутки окна */}
+      <ul className="mt-4 max-h-[45dvh] divide-y divide-line overflow-y-auto rounded-2xl border border-line">
+        {set.cards.map((card) => {
+          const native = view.showNative ? nativeOf(card) : undefined;
+          const explanation = native ?? card.explanation;
+          return (
+            <li key={card.id} className="grid gap-1 px-4 py-3">
+              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
+                <span lang={voice} className="font-semibold text-fg">
+                  {card.word}
+                </span>
+                <span className="text-sm text-muted">{card.translation[lang] ?? card.translation.en}</span>
+              </div>
+              {explanation && (
+                <p lang={native ? lang : voice} className="text-xs text-muted">
+                  {explanation}
+                </p>
+              )}
+              {card.example && (
+                <p lang={voice} className="text-xs text-faint">
+                  {card.example}
+                </p>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </>
+  );
+}
+
 function LevelRail({
   levels,
   value,

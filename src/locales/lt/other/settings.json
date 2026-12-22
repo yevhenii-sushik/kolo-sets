@@ -153,5 +153,9 @@
   },
   "courses": {
     "title": "Kursai ir balsai"
+  },
+  "explanations": {
+    "title": "Paaiškinimai visada {lang}",
+    "desc": "Kolo rinkiniuose A1–A2 – iš karto, o ne paspaudus mygtuką. Bet pirmiausia suprasti {course} naudingiau: taip žodžiai įsimenami tvirčiau."
   }
 }

@@ -29,6 +29,9 @@ export interface LearningPrefs {
   /** Звуки и озвучка */
   sound: boolean;
   reminder: ReminderPrefs;
+  /** Объяснение слова сразу на родном языке, а не на изучаемом (docs/specs/15-words-tab.md, С5): решение
+   *  пользователя 2026-12-22 — по умолчанию объяснение на изучаемом языке, родной — по кнопке или насовсем */
+  nativeExplanations: boolean;
 }
 
 /** Что лежит в аккаунте или на устройстве: каждой настройки может не быть */
@@ -39,9 +42,10 @@ export const DEFAULT_PREFS: LearningPrefs = {
   dailyNew: DAILY_NEW as DailyNew,
   sound: true,
   reminder: { enabled: false, hour: 20, minute: 0 },
+  nativeExplanations: false,
 };
 
-const PREF_KEYS: PrefKey[] = ["dailyNew", "sound", "reminder"];
+const PREF_KEYS: PrefKey[] = ["dailyNew", "sound", "reminder", "nativeExplanations"];
 
 const isInt = (v: unknown, min: number, max: number): v is number =>
   typeof v === "number" && Number.isInteger(v) && v >= min && v <= max;
@@ -62,6 +66,7 @@ export function parsePrefs(raw: unknown): StoredPrefs {
   if (typeof r.sound === "boolean") out.sound = r.sound;
   const reminder = parseReminder(r.reminder);
   if (reminder) out.reminder = reminder;
+  if (typeof r.nativeExplanations === "boolean") out.nativeExplanations = r.nativeExplanations;
   return out;
 }
 
@@ -80,9 +85,11 @@ export function missingFromAccount(account: StoredPrefs, device: StoredPrefs): S
 }
 
 // ── Копия на устройстве ─────────────────────────────────────────────────────
-// Ключи прежние: под ними настройки жили до шага 9, они же перечислены в политике cookie
+// Ключи прежние: под ними настройки жили до шага 9, они же перечислены в политике cookie. Копия нужна только
+// настройкам, которые читают без React (звук, темп); у объяснений её нет: их показывает интерфейс, а профиль
+// с prefs и так лежит в кэше устройства (profileCache) — и новый ключ не пришлось бы вписывать в политику
 
-const DEVICE_KEYS: Record<PrefKey, string> = {
+const DEVICE_KEYS: Record<Exclude<PrefKey, "nativeExplanations">, string> = {
   dailyNew: "kolo_daily_new",
   sound: "soundEnabled",
   reminder: "kolo_reminder_v1",

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { isNewCard } from "../utils/srs";
-import { buildPresetCollection, syncPresetCollection } from "./build";
+import { buildPresetCollection, editCard, syncPresetCollection } from "./build";
 import type { PresetSet } from "./levels";
 
 const set: PresetSet = {
@@ -91,6 +91,27 @@ describe("объяснение на родном языке", () => {
     const ru = buildPresetCollection(set, { ...base, lang: "ru" });
     expect(syncPresetCollection(ru, { ...set, id: "nb-a1-other" })).toBeNull();
     expect(syncPresetCollection({ ...ru, preset: undefined }, set)).toBeNull();
+  });
+
+  // С5б: русское объяснение — перевод объяснения Kolo; к своему тексту человека оно не подходит
+  it("своё объяснение — без русского: сверка его не возвращает, а текст Kolo — возвращает", () => {
+    const ru = buildPresetCollection(set, { ...base, lang: "ru" });
+    const own = { ...ru, cards: [{ ...ru.cards[0], explanation: "Mitt eget." }, ru.cards[1]] };
+    const next = syncPresetCollection(own, set);
+    expect("explanationNative" in next!.cards[0]).toBe(false);
+    expect(next!.cards[0].explanation).toBe("Mitt eget.");
+    expect(syncPresetCollection(next!, set)).toBeNull();
+    const back = { ...next!, cards: [{ ...next!.cards[0], explanation: " Vi sier det når vi møter noen. " }, next!.cards[1]] };
+    expect(syncPresetCollection(back, set)?.cards[0].explanationNative).toBe("Обычное приветствие.");
+  });
+
+  it("правка объяснения на месте убирает русское, правка слова или перевода — нет", () => {
+    const card = buildPresetCollection(set, { ...base, lang: "ru" }).cards[0];
+    const fields = { word: card.word, translation: card.translation, explanation: card.explanation, example: card.example, partOfSpeech: card.partOfSpeech };
+    expect(editCard(card, { ...fields, word: "hei!", translation: "здравствуй" }).explanationNative).toBe("Обычное приветствие.");
+    const edited = editCard(card, { ...fields, explanation: "Noe annet." });
+    expect("explanationNative" in edited).toBe(false);
+    expect(edited).toMatchObject({ id: card.id, explanation: "Noe annet.", presetCardId: "hei" });
   });
 
   it("убранное из файла объяснение уходит и из карточки", () => {

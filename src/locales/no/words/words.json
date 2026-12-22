@@ -848,5 +848,15 @@
     "finished": "Denne eksamenen er allerede sendt.",
     "notFound": "Denne eksamenen finnes ikke.",
     "sendFailed": "Kunne ikke sende svarene. Sjekk tilkoblingen og prøv igjen – svarene er lagret på denne skjermen."
+  },
+  "explain": {
+    "in": {
+      "ru": "på russisk",
+      "nb": "på norsk"
+    },
+    "always": "Alltid {lang}",
+    "hint": "Prøv å forstå det {lang} først – da sitter ordene bedre.",
+    "saved": "Ferdig. Du kan endre dette i innstillingene for læring.",
+    "editNote": "Endrer du forklaringen, forsvinner forklaringen {lang} – den er skrevet til teksten fra Kolo."
   }
 }

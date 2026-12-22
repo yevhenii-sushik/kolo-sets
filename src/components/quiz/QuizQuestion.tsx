@@ -11,6 +11,7 @@ import ChoiceButton, { choiceState } from "../session/ChoiceButton";
 import QuestionCard, { ListenButton, QuestionPrompt, QuestionTag, StreakChip } from "../session/QuestionCard";
 import { posLabel } from "../../data/partsOfSpeech";
 import AnswerDiff from "../session/AnswerDiff";
+import Explanation, { useNativeExplanation } from "../cards/Explanation";
 
 export interface QuizFeedback {
   answer: string; // "" — «Не знаю» / «Не помню»
@@ -60,6 +61,9 @@ export default function QuizQuestionComponent({
   const [added, setAdded] = useState(false);
   const lastSubmitTimeRef = useRef(0);
   const nextButton = useRef<HTMLButtonElement>(null);
+  // Объяснение на родном языке — в разборе по кнопке (docs/specs/15-words-tab.md, С5б). В самом вопросе
+  // «слово по описанию» — только норвежское: русское подсказало бы ответ
+  const { native, course } = useNativeExplanation(question.card);
   const typing = isTyping(question.type);
   const listening = question.type === TaskType.LISTEN;
   const described = question.type === TaskType.WORD_BY_EXPLANATION || question.type === TaskType.WRITE_WORD_BY_EXPLANATION;
@@ -283,11 +287,7 @@ export default function QuizQuestionComponent({
               <p dir="auto" className="text-sm text-accent-ink">
                 {question.card.translation}
               </p>
-              {question.card.explanation && (
-                <p dir="auto" className="text-sm text-muted">
-                  {question.card.explanation}
-                </p>
-              )}
+              <Explanation key={question.card.id} text={question.card.explanation} native={native} course={course} className="text-sm text-muted" />
               {question.card.example && (
                 <p dir="auto" className="text-sm italic text-muted">
                   {question.card.example}
