@@ -25,6 +25,8 @@ import {
   type PresetSet,
 } from "../../presets";
 import { buildPresetCollection } from "../../presets/build";
+import { levelProgress, presetProgress, type LevelProgress, type PresetProgress } from "../../presets/progress";
+import { SetPlanRing } from "../cards/SetPlanView";
 import type { Collection } from "../../types";
 
 // Папка уровня — оранжевая, как Kolo (первый цвет палитры папок, FOLDER_COLORS в WordsPage)
@@ -46,8 +48,12 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   const setsCount = (n: number) => plural(locale, n, t.words.library.setsCount);
   const topicTitle = (topic: string) => (r.topics as Record<string, string>)[topic] ?? topic;
   const folderName = (level: PresetLevel) => r.folder.replace("{level}", level);
-  const progressLabel = (added: number, total: number) =>
-    r.levelProgress.replace("{added}", String(added)).replace("{total}", String(total));
+  const setsLabel = (p: LevelProgress) => r.levelProgress.replace("{added}", String(p.added)).replace("{total}", String(p.sets));
+  const wordsLabel = (p: LevelProgress) => r.wordsProgress.replace("{started}", String(p.started)).replace("{total}", String(p.words));
+  // Доля слов уровня в работе — вниз: 100 % только когда в работе все
+  const percent = (p: LevelProgress) =>
+    new Intl.NumberFormat(locale, { style: "percent" }).format(p.words ? Math.floor((p.started / p.words) * 100) / 100 : 0);
+  const ofTotal = (x: number, y: number) => t.words.collectionCard.ofTotal.replace("{x}", String(x)).replace("{y}", String(y));
   const { user } = useAuth();
   const { activeCourse, collections, folders, contentReady, setCollections, createFolder, checkAchievements } = useData();
   const { success, error, toastState, hideToast } = useToast();
@@ -74,11 +80,9 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   const langs = course ? translationLanguages(course) : [];
   const lang = chosenLang && langs.includes(chosenLang) ? chosenLang : course ? defaultTranslationLanguage(course, language) : language;
 
-  // Уже добавленные в этот курс: id готового набора → id набора человека
-  const added = useMemo(
-    () => new Map(collections.flatMap((c) => (c.preset ? [[c.preset.id, c.id] as const] : []))),
-    [collections],
-  );
+  // Уже добавленные в этот курс: id готового набора → свой набор и как он учится (presets/progress.ts). Считаем по
+  // тем же наборам, что видны в «Моих наборах»: удалённый оттуда набор здесь сразу снова «+»
+  const added = useMemo(() => presetProgress(collections), [collections]);
 
   // Уровень без перевода на выбранный язык (норвежский A2–B2 — только на русский, presets/levels.ts) остаётся
   // в ряду уровней: вместо колод он объясняет, на каком языке есть перевод
@@ -86,12 +90,10 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
     () =>
       PRESET_LEVELS.map((level) => {
         const levelSets = (sets ?? []).filter((s) => s.level === level);
-        const addedCount = levelSets.filter((s) => added.has(s.id)).length;
         return {
           level,
           sets: levelSets,
-          added: addedCount,
-          words: levelSets.reduce((n, s) => n + s.cards.length, 0),
+          progress: levelProgress(levelSets, added),
           available: course ? levelTranslationLanguages(course, level).includes(lang) : false,
         };
       }).filter((l) => l.sets.length > 0),
@@ -104,7 +106,7 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   const asked = searchParams.get("level")?.toUpperCase();
   const current: LevelInfo | undefined =
     levels.find((l) => l.level === asked) ??
-    levels.find((l) => l.available && l.added < l.sets.length) ??
+    levels.find((l) => l.available && l.progress.added < l.sets.length) ??
     levels.find((l) => l.available) ??
     levels[0];
   const selectLevel = (level: PresetLevel) =>
@@ -116,6 +118,12 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
       },
       { replace: true },
     );
+  // Уровень, открытый по умолчанию, закрепляем в адресе: иначе после «Добавить все» (или последнего «+») экран
+  // перескакивал на следующий уровень, а «Назад» из своего набора возвращал не туда, откуда его открыли
+  const currentLevel = current?.level;
+  useEffect(() => {
+    if (currentLevel && asked !== currentLevel) selectLevel(currentLevel);
+  }, [currentLevel, asked]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const languageName = (code: Language) => new Intl.DisplayNames([locale], { type: "language" }).of(code) ?? getLanguageInfo(code).label;
   const hiddenLevels = levels.filter((l) => !l.available).map((l) => l.level);
@@ -123,7 +131,7 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
 
   const [busy, setBusy] = useState<string | null>(null);
   const [preview, setPreview] = useState<PresetSet | null>(null);
-  const previewAdded = preview ? added.get(preview.id) : undefined;
+  const previewAdded = preview ? added.get(preview.id)?.collectionId : undefined;
   // Окно ошибки открывается вместо просмотра (два окна разом закрывались бы по Esc вместе),
   // после него человек возвращается к списку слов
   const [report, setReport] = useState<ReportTarget | null>(null);
@@ -255,7 +263,15 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
       ) : (
         <>
           {levels.length > 1 && (
-            <LevelRail levels={levels} value={current.level} onChange={selectLevel} label={r.levelPicker} names={r.levels} progressLabel={progressLabel} />
+            <LevelRail
+              levels={levels}
+              value={current.level}
+              onChange={selectLevel}
+              label={r.levelPicker}
+              names={r.levels}
+              progressLabel={(p) => `${wordsLabel(p)}. ${setsLabel(p)}`}
+              percent={percent}
+            />
           )}
 
           {/* Смена уровня — старый растворяется, новый проявляется с небольшим сдвигом, как вкладки «Слов» */}
@@ -274,12 +290,14 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
               <LevelHero
                 info={current}
                 name={r.levels[current.level]}
-                meta={`${current.level} · ${setsCount(current.sets.length)} · ${wordsCount(current.words)}`}
+                meta={`${current.level} · ${setsCount(current.sets.length)} · ${wordsCount(current.progress.words)}`}
                 subtitle={r.subtitle}
-                caption={r.addedCaption}
-                progressLabel={progressLabel(current.added, current.sets.length)}
+                caption={r.startedCaption}
+                ofWords={r.ofWords.replace("{total}", String(current.progress.words))}
+                wordsLabel={wordsLabel(current.progress)}
+                setsLabel={setsLabel(current.progress)}
                 action={
-                  !current.available ? null : current.added < current.sets.length ? (
+                  !current.available ? null : current.progress.added < current.sets.length ? (
                     <div className="grid justify-items-start gap-2.5">
                       <Button
                         size="lg"
@@ -343,12 +361,19 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
                         .join(" · ")}
                       voice={activeCourse.voice}
                       count={wordsCount(set.cards.length)}
-                      added={added.has(set.id)}
-                      addedLabel={r.added}
+                      progress={added.get(set.id)}
+                      ofTotal={ofTotal}
+                      startedLabel={t.words.collectionCard.started}
+                      learnedLabel={r.learned}
                       addLabel={r.addNamed.replace("{name}", topicTitle(set.topic))}
                       busy={busy === set.id}
                       disabled={busy !== null}
-                      onOpen={() => setPreview(set)}
+                      onOpen={() => {
+                        // Добавленный набор открывается своим: там его слова, учёба и правка. Не добавленный — просмотр
+                        const own = added.get(set.id);
+                        if (own) navigate(`/collection/${own.collectionId}/edit`);
+                        else setPreview(set);
+                      }}
                       onAdd={() => addSet(set)}
                     />
                   ))}
@@ -450,10 +475,11 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   );
 }
 
-type LevelSummary = { level: PresetLevel; sets: PresetSet[]; added: number };
+type LevelSummary = { level: PresetLevel; sets: PresetSet[]; progress: LevelProgress };
 
-// Ряд уровней — вкладки: код уровня, на широком экране название и «1/16», полоска добавленных наборов.
-// Подложка выбранного уровня переезжает к новому, как пилюля вкладок; стрелки ← → переключают уровни
+// Ряд уровней — вкладки: код уровня, на широком экране название и доля слов уровня в работе, под ними полоска того же.
+// Прогресс — по учёбе, а не по добавленным наборам (docs/specs/15-words-tab.md, С3): добавить можно всё разом, а
+// учится уровень словами. Подложка выбранного уровня переезжает к новому, как пилюля вкладок; стрелки ← → переключают
 function LevelRail({
   levels,
   value,
@@ -461,13 +487,15 @@ function LevelRail({
   label,
   names,
   progressLabel,
+  percent,
 }: {
   levels: LevelSummary[];
   value: PresetLevel;
   onChange: (level: PresetLevel) => void;
   label: string;
   names: Record<PresetLevel, string>;
-  progressLabel: (added: number, total: number) => string;
+  progressLabel: (p: LevelProgress) => string;
+  percent: (p: LevelProgress) => string;
 }) {
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
   const onKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
@@ -483,8 +511,8 @@ function LevelRail({
     <div role="tablist" aria-label={label} onKeyDown={onKeyDown} className="grid auto-cols-fr grid-flow-col gap-2 sm:gap-3">
       {levels.map((l, i) => {
         const on = l.level === value;
-        const total = l.sets.length;
-        const done = l.added === total;
+        const p = l.progress;
+        const done = p.words > 0 && p.started === p.words;
         return (
           <button
             key={l.level}
@@ -508,15 +536,15 @@ function LevelRail({
             <span className="relative flex items-baseline justify-between gap-2">
               <span className={cx("font-display text-xl font-extrabold leading-none sm:text-2xl", on ? "text-accent-ink" : "text-fg")}>{l.level}</span>
               <span className="text-xs font-semibold tabular-nums text-faint max-sm:hidden">
-                {done ? <Check size={14} aria-hidden className="text-success" /> : `${l.added}/${total}`}
+                {done ? <Check size={14} aria-hidden className="text-success" /> : percent(p)}
               </span>
             </span>
             <span className="relative truncate text-sm font-medium text-muted max-sm:hidden">{names[l.level]}</span>
-            {/* Полоска — сколько наборов уровня уже у человека; скринридеру — словами */}
-            <span className="relative block h-1.5 overflow-hidden rounded-full bg-track" role="img" aria-label={progressLabel(l.added, total)}>
+            {/* Полоска — сколько слов уровня уже в работе; скринридеру — словами, вместе с добавленными наборами */}
+            <span className="relative block h-1.5 overflow-hidden rounded-full bg-track" role="img" aria-label={progressLabel(p)}>
               <span
                 className={cx("absolute inset-y-0 left-0 rounded-full transition-[width] duration-500", done ? "bg-success" : "bg-accent")}
-                style={{ width: `${total ? (l.added / total) * 100 : 0}%` }}
+                style={{ width: `${p.words ? (p.started / p.words) * 100 : 0}%` }}
               />
             </span>
           </button>
@@ -527,15 +555,18 @@ function LevelRail({
 }
 
 // Карточка уровня — инверсная, как главная карточка на «Главной»: что за уровень, одна фраза и «Добавить все».
-// Справа — кольцо добавленных наборов в сцене «Орбиты»: launch — новые слова заходят на орбиту, calm — всё на месте.
-// На телефоне сцена выглядывает из угла, а кольца нет: прогресс уже на плитке уровня
+// Справа — кольцо слов уровня в работе в сцене «Орбиты», под ним — сколько наборов добавлено (второй строкой: учёба
+// важнее, чем «добавил»). launch — пока есть что добавить, calm — всё на месте. На телефоне сцена выглядывает из
+// угла, а вместо кольца — те же две строки под фразой. В С6–С7 здесь же появится «Сдать экзамен»
 function LevelHero({
   info,
   name,
   meta,
   subtitle,
   caption,
-  progressLabel,
+  ofWords,
+  wordsLabel,
+  setsLabel,
   action,
 }: {
   info: LevelSummary;
@@ -543,12 +574,14 @@ function LevelHero({
   meta: string;
   subtitle: string;
   caption: string;
-  progressLabel: string;
+  ofWords: string;
+  wordsLabel: string;
+  setsLabel: string;
   action: ReactNode;
 }) {
-  const total = info.sets.length;
-  const done = info.added === total;
-  const scene = done ? "calm" : "launch";
+  const p = info.progress;
+  const scene = p.added === p.sets ? "calm" : "launch";
+  const done = p.words > 0 && p.started === p.words;
   return (
     <Card tone="inverse" padding="lg" className="relative grid gap-6 overflow-hidden sm:grid-cols-[1fr_auto] sm:items-center sm:gap-10">
       <OrbitScene kind={scene} tone="inverse" className="absolute -right-20 -top-20 h-48 w-48 sm:hidden" />
@@ -560,35 +593,44 @@ function LevelHero({
         <Text size="sm" tone="inverse" className="max-w-md">
           {subtitle}
         </Text>
+        <div className="grid gap-0.5 sm:hidden">
+          <span className="text-sm font-semibold tabular-nums text-on-inverse">{wordsLabel}</span>
+          <span className="text-xs tabular-nums text-on-inverse/75">{setsLabel}</span>
+        </div>
         {action && <div className="mt-2">{action}</div>}
       </div>
-      <div className="relative grid justify-items-center gap-2 text-center max-sm:hidden">
-        <div className="relative grid place-items-center">
+      <div className="relative grid justify-items-center gap-1 text-center max-sm:hidden">
+        <div className="relative mb-1 grid place-items-center">
           <OrbitScene kind={scene} tone="inverse" halo className="absolute left-1/2 top-1/2 h-68 w-68 -translate-x-1/2 -translate-y-1/2" />
-          <Ring value={total ? info.added / total : 0} size={120} stroke={9} track="inverse" tone={done ? "success" : "accent"} label={progressLabel}>
-            <span className="font-display text-3xl font-extrabold tabular-nums leading-none text-on-inverse">
-              {info.added}
-              <span className="text-lg text-on-inverse/50">/{total}</span>
+          <Ring value={p.words ? p.started / p.words : 0} size={120} stroke={9} track="inverse" tone={done ? "success" : "accent"} label={wordsLabel}>
+            <span className="grid justify-items-center gap-1">
+              <span className="font-display text-3xl font-extrabold tabular-nums leading-none text-on-inverse">{p.started}</span>
+              <span className="text-xs font-semibold tabular-nums leading-none text-on-inverse/60">{ofWords}</span>
             </span>
           </Ring>
         </div>
         <span className="relative text-sm font-semibold text-on-inverse/75">{caption}</span>
+        <span className="relative text-xs tabular-nums text-on-inverse/60">{setsLabel}</span>
       </div>
     </Card>
   );
 }
 
 // Готовый набор — колода, как свои наборы в «Мои наборы» (docs/specs/12-deck-card.md): за картой выглядывает
-// рубашка, при наведении она отходит. Вся карта открывает просмотр слов (кнопка в названии растянута на карту),
-// «+» в углу лежит поверх неё и добавляет набор сразу, без окна
+// рубашка, при наведении она отходит. Три состояния (docs/specs/15-words-tab.md, С3): не добавлен — «+» в углу,
+// он лежит поверх карты и добавляет набор сразу, без окна, а карта открывает просмотр слов; добавлен — внизу кольцо
+// плана своего набора и «x из y в работе», как на своей колоде, а карта открывает свой набор; выучен (все слова
+// крепкие) — отметка «Выучен». Галочки «добавлен» больше нет: её путали с «выучен»
 function PresetDeck({
   icon: Icon,
   title,
   words,
   voice,
   count,
-  added,
-  addedLabel,
+  progress,
+  ofTotal,
+  startedLabel,
+  learnedLabel,
   addLabel,
   busy,
   disabled,
@@ -600,14 +642,20 @@ function PresetDeck({
   words: string;
   voice: string;
   count: string;
-  added: boolean;
-  addedLabel: string;
+  progress: PresetProgress | undefined;
+  ofTotal: (x: number, y: number) => string;
+  startedLabel: string;
+  learnedLabel: string;
   addLabel: string;
   busy: boolean;
   disabled: boolean;
   onOpen: () => void;
   onAdd: () => void;
 }) {
+  const plan = progress?.plan;
+  const learned = !!progress?.learned;
+  const started = plan ? `${ofTotal(plan.total - plan.fresh, plan.total)} ${startedLabel}` : "";
+  const status = learned ? learnedLabel : started;
   return (
     <li className="group relative h-full">
       <div
@@ -617,29 +665,24 @@ function PresetDeck({
       <div
         className={cx(
           "relative flex h-full min-h-44 flex-col rounded-3xl border bg-surface p-4 shadow-sm transition-colors sm:p-5",
-          added ? "border-success/30" : "border-line group-hover:border-accent/30",
+          learned ? "border-success/30" : "border-line group-hover:border-accent/30",
         )}
       >
         <div className="flex items-start justify-between gap-2">
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-special-soft text-special">
             <Icon size={22} aria-hidden />
           </span>
-          {/* Галочка и «+» сменяют друг друга с лёгким масштабом: набор «лёг» в свои */}
-          <AnimatePresence mode="wait" initial={false}>
-            {added ? (
+          {/* «+» исчезает с лёгким масштабом: набор «лёг» в свои, а внизу появилось его кольцо */}
+          <AnimatePresence initial={false}>
+            {!progress && (
               <motion.span
-                key="added"
+                key="add"
                 initial={{ opacity: 0, scale: 0.6 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.6 }}
                 transition={tween(DUR.fast)}
-                title={addedLabel}
-                className="-mr-1 -mt-1 grid h-9 w-9 place-items-center rounded-full bg-success-soft text-success"
+                className="relative z-10 -mr-1 -mt-1"
               >
-                <Check size={18} aria-hidden />
-              </motion.span>
-            ) : (
-              <motion.span key="add" initial={{ opacity: 0, scale: 0.6 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: 0.6 }} transition={tween(DUR.fast)} className="relative z-10 -mr-1 -mt-1">
                 <IconButton size="sm" variant="soft" label={addLabel} disabled={disabled} onClick={onAdd}>
                   {busy ? <Spinner size={16} /> : <Plus size={18} />}
                 </IconButton>
@@ -655,14 +698,32 @@ function PresetDeck({
             className="text-left after:absolute after:inset-0 after:rounded-3xl focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:-outline-offset-2 focus-visible:after:outline-accent"
           >
             {title}
-            {added && <span className="sr-only"> · {addedLabel}</span>}
+            {status && <span className="sr-only"> · {status}</span>}
           </button>
         </h3>
         {/* Первые слова — что внутри, не открывая */}
         <p lang={voice} className="mt-1 truncate text-xs text-faint">
           {words}
         </p>
-        <p className="mt-auto pt-4 text-xs font-semibold text-muted">{count}</p>
+        {plan ? (
+          // Как внизу своей колоды: кольцо плана и подпись. Подпись может перенестись на узкой колоде — не обрезаем
+          <div aria-hidden className="mt-auto flex items-center gap-2.5 pt-4">
+            <SetPlanRing plan={plan} label={status} size={32} stroke={4} />
+            <div className="min-w-0 leading-tight">
+              {learned ? (
+                <p className="flex items-center gap-1 text-sm font-semibold text-success">
+                  <Check size={14} aria-hidden />
+                  {learnedLabel}
+                </p>
+              ) : (
+                <p className="text-sm font-semibold tabular-nums text-fg">{ofTotal(plan.total - plan.fresh, plan.total)}</p>
+              )}
+              <p className="text-xs text-muted">{learned ? count : startedLabel}</p>
+            </div>
+          </div>
+        ) : (
+          <p className="mt-auto pt-4 text-xs font-semibold text-muted">{count}</p>
+        )}
       </div>
     </li>
   );
