@@ -104,10 +104,14 @@ const collisionDetection: CollisionDetection = (args) => {
   return targets.length > 0 ? targets : closestCenter(args);
 };
 
+// Сетка колод. Три колонки — только с 1280 px: на 1024 рядом с боковым меню колода выходила 232 px, и в верхней
+// строке «150 žodžių» обрезалось, а «Учить» уходила на свою строку (docs/specs/15-words-tab.md, 1.1)
+const DECK_GRID = "grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 xl:grid-cols-3";
+
 // Форма списка наборов на время загрузки — те же карты, что у CollectionCard (колода: min-h-56)
 const CollectionSkeleton = ({ label }: { label: string }) => (
   <Loading label={label}>
-    <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+    <div className={DECK_GRID}>
       {[1, 2, 3, 4, 5, 6].map((i) => (
         <div key={i} className="h-56 rounded-4xl border border-line bg-surface p-5">
           <Skeleton className="mb-5 h-4 w-1/4" />
@@ -1139,7 +1143,7 @@ export default function WordsPage() {
                       </Card>
                     ) : (
                       <SortableContext items={folderCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
-                        <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+                        <div className={DECK_GRID}>
                           {setDraftCard}
                           {folderCollections.map(renderCard)}
                         </div>
@@ -1171,7 +1175,7 @@ export default function WordsPage() {
                           {lib.favorites}
                         </SectionLabel>
                         <SortableContext items={favoriteCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
-                          <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">{favoriteCollections.map(renderCard)}</div>
+                          <div className={DECK_GRID}>{favoriteCollections.map(renderCard)}</div>
                         </SortableContext>
                       </div>
                     )}
@@ -1183,7 +1187,7 @@ export default function WordsPage() {
                           <SectionLabel count={regularCollections.length}>{lib.all}</SectionLabel>
                         )}
                         <SortableContext items={regularCollections.map((c) => c.id)} strategy={rectSortingStrategy}>
-                          <div className="grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 lg:grid-cols-3">
+                          <div className={DECK_GRID}>
                             {setDraftCard}
                             {regularCollections.map(renderCard)}
                           </div>

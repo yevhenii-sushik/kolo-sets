@@ -27,6 +27,7 @@ import { SetPlanBar, SetPlanLegend } from "../../components/cards/SetPlanView";
 import { setPlan } from "../../perigee/setPlan";
 import ReportMistakeModal, { type ReportTarget } from "../../components/presets/ReportMistakeModal";
 import Toast from "../../components/ui/Toast";
+import { NavHeaderPortal } from "../layouts/navHeaderSlot";
 
 // Короткое появление по шкале движения (src/design/motion.ts): страница и так проявляется при переходе
 const fadeUp = (delay = 0) => ({
@@ -72,8 +73,8 @@ export default function CollectionEditPage() {
   const [renameValue, setRenameValue] = useState("");
 
   // Большой заголовок тает по прокрутке, и в то же время (одна и та же позиция прокрутки, без
-  // отдельных анимаций — от них была дёрганность) проявляется закреплённая полоса под шапкой
-  // NavLayout. Кнопка «наверх» — на более глубоком пороге.
+  // отдельных анимаций — от них была дёрганность) в шапке NavLayout проявляются название и кнопки.
+  // Кнопка «наверх» — на более глубоком пороге.
   const { scrollY } = useScroll();
   const headerScrollOpacity = useTransform(scrollY, [0, 140], [1, 0]);
   const dockedOpacity = useTransform(scrollY, [90, 150], [0, 1]);
@@ -249,15 +250,20 @@ export default function CollectionEditPage() {
           <IconButton variant={cardCount > 0 ? "surface" : "soft"} label={e.addCard} onClick={() => setIsAddModalOpen(true)}>
             <Plus size={18} />
           </IconButton>
-          <IconButton variant="surface" label={e.import} onClick={() => setIsImportModalOpen(true)}>
-            <Upload size={18} />
-          </IconButton>
-          <IconButton variant="surface" label={t.words.shareSet.action} onClick={() => setShowShareSet(true)} disabled={cardCount === 0}>
-            <Share2 size={18} />
-          </IconButton>
-          <IconButton variant="surface" label={e.export} onClick={handleExport} disabled={isExporting || cardCount === 0}>
-            <Download size={18} />
-          </IconButton>
+          {/* В шапке на телефоне рядом с «назад» места мало: только «Учить» и «Добавить», чтобы название
+              не сжималось до пары букв. Импорт, ссылка и экспорт — в начале страницы. Прячем обёрткой:
+              класс hidden на самой кнопке её inline-flex не перебивает (src/design/README.md) */}
+          <span className="hidden sm:contents">
+            <IconButton variant="surface" label={e.import} onClick={() => setIsImportModalOpen(true)}>
+              <Upload size={18} />
+            </IconButton>
+            <IconButton variant="surface" label={t.words.shareSet.action} onClick={() => setShowShareSet(true)} disabled={cardCount === 0}>
+              <Share2 size={18} />
+            </IconButton>
+            <IconButton variant="surface" label={e.export} onClick={handleExport} disabled={isExporting || cardCount === 0}>
+              <Download size={18} />
+            </IconButton>
+          </span>
         </>
       ) : (
         <>
@@ -352,17 +358,21 @@ export default function CollectionEditPage() {
         <div className="flex flex-wrap gap-2">{actions(false)}</div>
       </motion.header>
 
-      {/* ── Закреплённая полоса: появляется, когда заголовок ушёл вверх ── */}
+      {/* ── Заголовок в шапке: когда большой заголовок ушёл вверх, название и кнопки встают в шапку
+          приложения справа от «назад» — шапка одна (docs/specs/15-words-tab.md, 1.2) ── */}
       {collection && (
-        <motion.div
-          style={{ opacity: dockedOpacity }}
-          className={`fixed inset-x-0 top-14 z-40 border-b border-line bg-bg/90 backdrop-blur-xl ${isDocked ? "" : "pointer-events-none"}`}
-        >
-          <div className="mx-auto flex max-w-3xl items-center justify-between gap-3 px-5 py-2.5 sm:px-6 lg:px-8">
-            <p className="truncate font-display text-lg font-extrabold text-fg">{collection?.name}</p>
+        <NavHeaderPortal>
+          <motion.div
+            style={{ opacity: dockedOpacity }}
+            // Пока заголовок не ушёл, кнопки в шапке невидимы — и недоступны с клавиатуры и скринридеру.
+            // React 18 не знает inert: пустая строка включает атрибут, undefined убирает
+            {...({ inert: isDocked ? undefined : "" } as object)}
+            className={`mx-auto flex w-full max-w-3xl items-center justify-between gap-3 ${isDocked ? "" : "pointer-events-none"}`}
+          >
+            <p className="min-w-0 truncate font-display text-lg font-extrabold text-fg">{collection.name}</p>
             <div className="flex shrink-0 gap-1.5">{actions(true)}</div>
-          </div>
-        </motion.div>
+          </motion.div>
+        </NavHeaderPortal>
       )}
 
       {/* ── Список слов ── */}

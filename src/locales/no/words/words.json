@@ -261,7 +261,7 @@
     "closeReasons": {
       "article": "Godkjent – men pass på artikkelen.",
       "accents": "Godkjent – men sjekk spesialbokstavene (som å, é, ü).",
-      "typo": "Godkjent – men det er en skrivefeil, den er markert under."
+      "typo": "Godkjent – men det er en skrivefeil."
     },
     "correctAnswer": "Riktig svar:",
     "yourAnswer": "Ditt svar:",

@@ -12,6 +12,7 @@ import {
   Pencil,
   Play,
   Plus,
+  RotateCcw,
   Star,
   Trash2,
   X,
@@ -313,13 +314,27 @@ export default function CollectionCard({ collection, onDelete, onToggleFavorite,
           {/* Язычок сверху — взять колоду и перетащить (в папку или на другое место); его передаёт сортируемая обёртка */}
           {dragHandle}
 
-          {/* Сколько слов и сколько ждут сегодня; справа — избранное и меню */}
-          <div className="flex items-center gap-2">
-            <span className="text-sm text-muted">{plural(locale, total, c.words)}</span>
+          {/* Сколько слов и сколько ждут сегодня; справа — избранное и меню. Строка не переносится
+              (docs/specs/15-words-tab.md, 1.1): на узкой колоде и в длинных языках («til gjennomgang»,
+              «kartoti šiandien») фраза у значка толкала кнопки. Значок — только число, фраза — для скринридера
+              и во всплывающей подсказке; если и так тесно, обрезается «23 слова», а не кнопки */}
+          <div className="flex min-w-0 items-center gap-2 whitespace-nowrap">
+            <span className="min-w-0 truncate text-sm text-muted">{plural(locale, total, c.words)}</span>
             {dueToday > 0 && (
-              <Badge tone="accent" className="tabular-nums">
-                {dueToday} {c.dueToday}
-              </Badge>
+              <>
+                {/* Под растянутой ссылкой набора подсказка (title) не всплыла бы, а поверх неё значок глушил бы
+                    нажатие. Поэтому значок — своя ссылка туда же, поверх (z-10): нажатие открывает набор, при
+                    наведении — полная фраза. Для скринридера и клавиатуры её нет — фраза рядом, sr-only */}
+                <Link to={setPath} tabIndex={-1} aria-hidden title={`${dueToday} ${c.dueToday}`} className="relative z-10 shrink-0">
+                  <Badge tone="accent" className="tabular-nums">
+                    <RotateCcw size={12} strokeWidth={2.5} />
+                    {dueToday}
+                  </Badge>
+                </Link>
+                <span className="sr-only">
+                  {dueToday} {c.dueToday}
+                </span>
+              </>
             )}
             {/* z-10 — поверх ссылки набора: она растянута на всю карту и идёт в разметке позже этой строки */}
             <div className="relative z-10 -my-1.5 -mr-2 ml-auto flex shrink-0 items-center">
