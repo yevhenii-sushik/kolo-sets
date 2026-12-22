@@ -19,6 +19,7 @@ import { Badge, Button, Card, Field, Heading, IconButton, Input, Loading, Modal,
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
 import { courseFlag, courseName } from "../../courses/languages";
+import { CourseLevelBadge } from "../../components/exams/CourseLevelBadge";
 import {
   buildCollection,
   deleteCollection,
@@ -938,9 +939,13 @@ export default function WordsPage() {
           {activeCourse && <RoundFlag code={activeCourse.id} voice={activeCourse.voice} />}
           {/* Заголовок — курс: на этой странице только его наборы и папки */}
           <div className="min-w-0 flex-1 sm:flex sm:items-center sm:justify-between sm:gap-6">
-            <Heading size={1} className="break-words">
-              {activeCourse ? courseName(activeCourse.id, getLanguageInfo(language).htmlLang) : t.words.title}
-            </Heading>
+            {/* Рядом с курсом — уровень, подтверждённый экзаменом (С7.3): «A2 ✓» */}
+            <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-1">
+              <Heading size={1} className="min-w-0 break-words">
+                {activeCourse ? courseName(activeCourse.id, getLanguageInfo(language).htmlLang) : t.words.title}
+              </Heading>
+              {activeCourse && <CourseLevelBadge course={activeCourse.id} className="px-3 py-1.5 text-sm" />}
+            </div>
             {!collectionsLoading && collections.length > 0 && (
               <Text size="sm" tone="muted" className="mt-1 flex flex-wrap items-center gap-x-1.5 sm:mt-0 sm:shrink-0 sm:text-base">
                 <span>{setsCount(collections.length)}</span>

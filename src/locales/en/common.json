@@ -265,7 +265,18 @@
         "Add five words with translations.",
         "Then straight into your first lesson."
       ],
-      "ownStart": "Create my first set"
+      "ownStart": "Create my first set",
+      "levelTitle": "What's your level?",
+      "levelText": "A1 is open to everyone. Higher levels open with an exam: take it right away or later.",
+      "levelZero": "From scratch",
+      "levelZeroHint": "Start with the very first words",
+      "levelSome": "I know a few words",
+      "levelOpensBy": "Opens with the {exam} exam",
+      "levelOpensByCombined": "Opens with the combined {exam} exam",
+      "examTitle": "Start with the exam?",
+      "examText": "Take it now or later: the exam will wait on the level card in the “{tab}” tab. Until then A1 is open.",
+      "examNow": "Take the exam now",
+      "examLater": "Later: first lesson"
     }
   }
 }

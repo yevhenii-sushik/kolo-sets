@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
-import { ArrowLeft, ArrowRight, Check } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, GraduationCap } from "lucide-react";
 import { useAuth } from "../../contexts/AuthContext";
 import { useData } from "../../contexts/DataContext";
 import { useI18n } from "../../contexts/I18nContext";
@@ -12,18 +12,37 @@ import { OrbitRing } from "../../components/progress/OrbitRing";
 import { topicIcon } from "../../components/presets/topicIcons";
 import { courseName } from "../../courses/languages";
 import { getLanguageInfo, type Language } from "../../locales/languages";
-import { defaultTranslationLanguage, firstMissingPreset, hasPresets, loadPreset, type PresetSet } from "../../presets";
+import { PRESET_LEVELS, defaultTranslationLanguage, firstMissingPreset, hasPresets, loadPreset, type PresetLevel, type PresetSet } from "../../presets";
 import { buildPresetCollection } from "../../presets/build";
 import { finishOnboarding } from "../../utils/firstRun";
 import { plural } from "../../utils/plural";
 import { DEFAULT_GOAL } from "../../../server/core/orbit";
+import { EXAM_COURSES } from "../../../server/core/exam";
+import { hasExams, levelState, toExamLevel, type ExamPlan } from "../../exams/levels";
+import { useExamTexts } from "../../exams/texts";
 
 // Пошаговый первый вход (решение пользователя 2026-11-28, как у Duolingo): один вопрос на экран — язык →
 // сколько дней в неделю → «твой первый урок» → урок. Один путь для всех новичков: и для пробы, и для тех, кто
 // зарегистрировался. Пробный аккаунт создаётся только на последнем шаге, под кнопкой «Начать урок» — там и строка
-// согласия (на лендинге её больше нет). Цель недели выбирается здесь, а не окном после урока
-type Step = "language" | "goal" | "lesson";
+// согласия (на лендинге её больше нет). Цель недели выбирается здесь, а не окном после урока.
+// У норвежского на русском между языком и целью — «Твой уровень» (docs/specs/15-words-tab.md, С7.5): уровень
+// выше A1 не открывается выбором, а подсказывает экзамен — сдать сразу или позже с карточки уровня
+type Step = "language" | "level" | "goal" | "lesson";
 const STEPS: readonly Step[] = ["language", "goal", "lesson"];
+const LEVEL_STEPS: readonly Step[] = ["language", "level", "goal", "lesson"];
+
+// «С нуля» и A1 — одно и то же для доступа (A1 открыт всем), разница только в подписи
+type Picked = "zero" | PresetLevel;
+
+// Шаг уровня — только у курса с экзаменами и переводом, на котором они идут: норвежский с русским
+const withLevelStep = (code: string, ui: Language) => hasExams(code) && defaultTranslationLanguage(code, ui) === EXAM_COURSES[code].translation;
+
+// Экзамен, который откроет выбранный уровень (для новичка ничего не подтверждено); null — экзамен не нужен
+const examFor = (code: string, level: Picked): ExamPlan | null => {
+  if (level === "zero") return null;
+  const state = levelState(code, level, null);
+  return state.kind === "locked" ? state.exam : null;
+};
 
 const firstPreset = (code: string, ui: Language) => {
   const first = firstMissingPreset(code, new Set(), defaultTranslationLanguage(code, ui));
@@ -39,8 +58,12 @@ export default function StartPage() {
   const { user, startTrial } = useAuth();
   const { courses, coursesReady, addCourse, saveCollection, setWeeklyGoal } = useData();
 
+  const exam = useExamTexts();
   const [step, setStep] = useState<Step>("language");
   const [pick, setPick] = useState<{ code: string; voice: string } | null>(null);
+  const [level, setLevel] = useState<Picked>("zero");
+  // Последний шаг: «Сдать экзамен сейчас» ведёт на экзамен, а не в первый урок
+  const [examNow, setExamNow] = useState(false);
   const [goal, setGoal] = useState(DEFAULT_GOAL);
   const [preset, setPreset] = useState<PresetSet | null>(null);
   const [launching, setLaunching] = useState(false);
@@ -48,6 +71,9 @@ export default function StartPage() {
   const ran = useRef(false);
 
   const withPresets = !!pick && hasPresets(pick.code);
+  const levelStep = !!pick && withLevelStep(pick.code, language);
+  const steps = levelStep ? LEVEL_STEPS : STEPS;
+  const plan = pick && levelStep ? examFor(pick.code, level) : null;
 
   // Первая тема грузится, пока человек выбирает ритм недели
   useEffect(() => {
@@ -65,10 +91,17 @@ export default function StartPage() {
     ran.current = true;
     void (async () => {
       try {
-        await addCourse(pick.code, pick.voice);
+        // Уровень выше A1 запоминается в курсе: карточка уровня в «Наборах Kolo» подскажет его экзамен
+        await addCourse(pick.code, pick.voice, plan ? toExamLevel(level as PresetLevel) : undefined);
         // Цель — в фоне: урок ждать её не должен
         setWeeklyGoal(goal).catch(() => {});
         finishOnboarding();
+        if (plan && examNow) {
+          // Под экзаменом — вкладка «Наборы Kolo» на выбранном уровне: «Закрыть» и итог экзамена ведут туда
+          navigate(`/words?tab=kolo&level=${toExamLevel(level as PresetLevel)}`, { replace: true });
+          navigate(`/exam/${pick.code}/${plan.level}`);
+          return;
+        }
         const set = hasPresets(pick.code) ? (preset ?? (await firstPreset(pick.code, language))) : null;
         if (!set) {
           // Готовых наборов нет — главная со сценарием «Первый набор» из «Первых шагов»
@@ -96,8 +129,9 @@ export default function StartPage() {
     })();
   }, [launching, user, coursesReady]); // eslint-disable-line react-hooks/exhaustive-deps
 
-  const begin = async () => {
+  const begin = async (toExam = false) => {
     setFailed(false);
+    setExamNow(toExam);
     setLaunching(true);
     if (user) return;
     try {
@@ -119,8 +153,15 @@ export default function StartPage() {
   }
   if (!launching && user && courses.length > 0) return <Navigate to="/" replace />;
 
-  const index = STEPS.indexOf(step);
-  const back = step === "goal" ? () => setStep("language") : step === "lesson" ? () => setStep("goal") : null;
+  const index = steps.indexOf(step);
+  const back =
+    step === "level"
+      ? () => setStep("language")
+      : step === "goal"
+        ? () => setStep(levelStep ? "level" : "language")
+        : step === "lesson"
+          ? () => setStep("goal")
+          : null;
   const TopicIcon = preset ? topicIcon(preset.topic) : null;
   const topicName = preset ? ((t.words.ready.topics as Record<string, string>)[preset.topic] ?? preset.topic) : "";
 
@@ -135,8 +176,8 @@ export default function StartPage() {
           <Logo />
         )}
         {/* Шаги — полосой, как у Duolingo: видно, что вопросов немного */}
-        <div className="flex flex-1 gap-1.5" role="progressbar" aria-valuemin={1} aria-valuemax={STEPS.length} aria-valuenow={index + 1} aria-label={f.progress.replace("{n}", String(index + 1)).replace("{total}", String(STEPS.length))}>
-          {STEPS.map((s, i) => (
+        <div className="flex flex-1 gap-1.5" role="progressbar" aria-valuemin={1} aria-valuemax={steps.length} aria-valuenow={index + 1} aria-label={f.progress.replace("{n}", String(index + 1)).replace("{total}", String(steps.length))}>
+          {steps.map((s, i) => (
             <span key={s} className={cx("h-2 flex-1 rounded-full transition-colors", i <= index ? "bg-accent" : "bg-track")} />
           ))}
         </div>
@@ -153,9 +194,60 @@ export default function StartPage() {
             submitLabel={t.next}
             onPick={async (code, voice) => {
               setPick({ code, voice });
-              setStep("goal");
+              setLevel("zero");
+              setStep(withLevelStep(code, language) ? "level" : "goal");
             }}
           />
+        </main>
+      )}
+
+      {step === "level" && pick && (
+        <main className="mx-auto grid max-w-md gap-6 px-4 pb-16 pt-6 sm:px-6 sm:pt-10">
+          <div className="grid gap-3">
+            <Heading size={1}>{f.levelTitle}</Heading>
+            <Text tone="muted">{f.levelText}</Text>
+          </div>
+          <div role="radiogroup" aria-label={f.levelTitle} className="grid gap-2">
+            {(["zero", ...PRESET_LEVELS] as Picked[]).map((option) => {
+              const selected = option === level;
+              const needs = examFor(pick.code, option);
+              const hint =
+                option === "zero"
+                  ? f.levelZeroHint
+                  : !needs
+                    ? f.levelSome
+                    : (needs.levels.length > 1 ? f.levelOpensByCombined : f.levelOpensBy).replace("{exam}", exam.range(needs));
+              return (
+                <button
+                  key={option}
+                  type="button"
+                  role="radio"
+                  aria-checked={selected}
+                  onClick={() => setLevel(option)}
+                  className={cx(
+                    "flex items-center gap-3 rounded-2xl border px-3.5 py-2.5 text-left transition-colors",
+                    selected ? "border-accent bg-accent-soft" : "border-line bg-surface hover:bg-inset",
+                  )}
+                >
+                  <span
+                    className={cx(
+                      "grid h-10 w-10 shrink-0 place-items-center rounded-xl font-display text-base font-extrabold",
+                      selected ? "bg-accent text-on-accent" : "bg-inset text-muted",
+                    )}
+                  >
+                    {option === "zero" ? "0" : option}
+                  </span>
+                  <span className="grid min-w-0">
+                    <span className="font-semibold text-fg">{option === "zero" ? f.levelZero : t.words.ready.levels[option]}</span>
+                    <span className="text-sm text-muted">{hint}</span>
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <Button size="lg" fullWidth iconRight={<ArrowRight size={18} />} onClick={() => setStep("goal")}>
+            {t.next}
+          </Button>
         </main>
       )}
 
@@ -183,7 +275,24 @@ export default function StartPage() {
 
       {step === "lesson" && pick && (
         <main className="mx-auto grid max-w-md gap-6 px-4 pb-16 pt-6 sm:px-6 sm:pt-10">
-          {withPresets ? (
+          {plan ? (
+            // Выбран уровень выше A1: экзамен сейчас или позже. «Позже» — обычный первый урок A1
+            <>
+              <Heading size={1}>{f.examTitle}</Heading>
+              <div className="flex items-center gap-4 rounded-3xl border border-line bg-surface p-4">
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-accent-soft text-accent-ink">
+                  <GraduationCap size={22} aria-hidden />
+                </span>
+                <span className="grid min-w-0 flex-1 gap-0.5">
+                  <span className="font-semibold text-fg">{exam.title(plan)}</span>
+                  <span className="text-sm text-muted">{exam.facts(plan)}</span>
+                </span>
+              </div>
+              <Text tone="muted">
+                {exam.ex.opens.replace("{level}", level as PresetLevel)} {f.examText.replace("{tab}", t.words.tabs.kolo)}
+              </Text>
+            </>
+          ) : withPresets ? (
             <>
               <Heading size={1}>{f.lessonTitle}</Heading>
               {preset && TopicIcon ? (
@@ -226,9 +335,20 @@ export default function StartPage() {
           )}
 
           <div className="grid gap-3">
-            <Button size="lg" fullWidth iconRight={<ArrowRight size={18} />} loading={launching} onClick={begin}>
-              {withPresets ? f.lessonStart : f.ownStart}
-            </Button>
+            {plan ? (
+              <>
+                <Button size="lg" fullWidth iconRight={<ArrowRight size={18} />} loading={launching && examNow} disabled={launching} onClick={() => begin(true)}>
+                  {f.examNow}
+                </Button>
+                <Button size="lg" variant="secondary" fullWidth loading={launching && !examNow} disabled={launching} onClick={() => begin(false)}>
+                  {f.examLater}
+                </Button>
+              </>
+            ) : (
+              <Button size="lg" fullWidth iconRight={<ArrowRight size={18} />} loading={launching} onClick={() => begin()}>
+                {withPresets ? f.lessonStart : f.ownStart}
+              </Button>
+            )}
             {/* Пробный аккаунт создаётся этой кнопкой — согласие строкой под ней (без галочки, решение 2026-11-28) */}
             {!user && (
               <p className="text-center text-xs leading-snug text-faint">

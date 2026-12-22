@@ -40,6 +40,7 @@ import {
 import { announceFirstSession, announceMedals, announceProgress, clearProgressMoments } from '../components/progress/ProgressMoments';
 import { localDateKey } from '../utils/progress';
 import { readCache, writeCache, profileCacheKey, progressionCacheKey } from '../utils/profileCache';
+import { examProfilePatch, type ExamOutcome } from '../exams/levels';
 import {
   forgetDroppedDevicePref,
   hasDroppedPref,
@@ -78,8 +79,9 @@ interface DataContextType {
   /** Добавляет папки, которых ещё нет (восстановление из копии, src/backup/backup.ts). Сеть не ждёт */
   addFolders: (folders: Folder[]) => void;
   setActiveCourse: (id: string) => Promise<void>;
-  /** Добавить курс (или переключиться, если он уже есть) и сделать его активным */
-  addCourse: (code: string, voice?: string) => Promise<void>;
+  /** Добавить курс (или переключиться, если он уже есть) и сделать его активным. pickedLevel — уровень, названный
+   *  при первом входе (docs/specs/15-words-tab.md, С7.5) */
+  addCourse: (code: string, voice?: string, pickedLevel?: string) => Promise<void>;
   updateCourseVoice: (id: string, voice: string) => Promise<void>;
   /** Удаляет курс вместе с его наборами и папками */
   removeCourse: (id: string) => Promise<void>;
@@ -112,6 +114,8 @@ interface DataContextType {
   loot: Loot;
   /** Ответ сервера после действия с наградами */
   applyLoot: (loot: Loot) => void;
+  /** Ответ сервера об экзамене (уровень курса, срок пересдачи) — сразу на экране; сами поля пишет только сервер */
+  applyExam: (course: string, outcome: ExamOutcome) => void;
   /** Ответ сервера с опытом и орбитой (покупка щита и т. п.) */
   applyProgression: (p: Progression | null | undefined, celebrate: boolean) => void;
   /** Настройки обучения из аккаунта: темп новых слов, звук, напоминание (src/prefs/learning.ts) */
@@ -295,6 +299,16 @@ export function DataProvider({ children }: { children: ReactNode }) {
   }, [user, patchProfile]);
 
   const applyLoot = useCallback((l: Loot) => patchProfile({ ...l }), [patchProfile]);
+
+  // Как applyLoot: в копию профиля — то, что сервер уже записал, чтобы значок и открытый уровень появились сразу
+  const applyExam = useCallback((course: string, outcome: ExamOutcome) => {
+    if (!user) return;
+    setProfileState((prev: any) => {
+      const next = { ...(prev ?? {}), ...examProfilePatch(prev, course, outcome) };
+      writeProfileCache(user.uid, next);
+      return next;
+    });
+  }, [user]);
 
   const loot = useMemo<Loot>(() => ({
     // Кэш опыта с этапа 2a капсул не знает — на него не опираемся
@@ -541,9 +555,10 @@ export function DataProvider({ children }: { children: ReactNode }) {
   );
 
   const addCourse = useCallback(
-    async (code: string, voice?: string) => {
+    async (code: string, voice?: string, pickedLevel?: string) => {
       if (plan.courses.some(c => c.id === code)) return saveCourses({ activeCourseId: code });
-      const next = [...plan.courses, { id: code, voice: voice ?? defaultVoice(code), addedAt: new Date() }];
+      const course: Course = { id: code, voice: voice ?? defaultVoice(code), addedAt: new Date(), ...(pickedLevel ? { pickedLevel } : {}) };
+      const next = [...plan.courses, course];
       return saveCourses({ courses: next, activeCourseId: code });
     },
     [plan.courses, saveCourses],
@@ -693,6 +708,7 @@ export function DataProvider({ children }: { children: ReactNode }) {
         setWeeklyGoal,
         loot,
         applyLoot,
+        applyExam,
         applyProgression,
         prefs,
         setPrefs,

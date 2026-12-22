@@ -40,9 +40,17 @@ export async function loadCoursePresets(course: string): Promise<PresetSet[]> {
 }
 
 // Первая тема курса, которой ещё нет у человека (по порядку уровней и тем) — без загрузки наборов.
-// Её предлагает сценарий «Первый набор» в «Первых шагах». Уровни без перевода на lang пропускаем
-export const firstMissingPreset = (course: string, added: ReadonlySet<string>, lang: Language) => {
-  const ref = REFS.find((r) => r.course === course && !added.has(r.id) && levelTranslationLanguages(course, r.level).includes(lang));
+// Её предлагает сценарий «Первый набор» в «Первых шагах». Уровни без перевода на lang пропускаем, как и закрытые
+// до экзамена (isOpen, docs/specs/15-words-tab.md, С7)
+export const firstMissingPreset = (
+  course: string,
+  added: ReadonlySet<string>,
+  lang: Language,
+  isOpen: (level: PresetLevel) => boolean = () => true,
+) => {
+  const ref = REFS.find(
+    (r) => r.course === course && !added.has(r.id) && levelTranslationLanguages(course, r.level).includes(lang) && isOpen(r.level),
+  );
   return ref ? { id: ref.id, level: ref.level, topic: ref.topic } : null;
 };
 

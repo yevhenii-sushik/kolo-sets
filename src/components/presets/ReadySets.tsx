@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent, type ReactNode } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
-import { Check, Flag, Plus, type LucideIcon } from "lucide-react";
+import { Check, Flag, GraduationCap, Lock, Plus, type LucideIcon } from "lucide-react";
 import { Alert, Badge, Button, Card, Heading, IconButton, Loading, Modal, Ring, Segmented, Select, Skeleton, Spinner, Text, cx } from "../../ui";
 import { DUR, PILL_SPRING, tween } from "../../design/motion";
 import Toast from "../ui/Toast";
@@ -28,6 +28,9 @@ import { buildPresetCollection } from "../../presets/build";
 import { levelProgress, presetProgress, type LevelProgress, type PresetProgress } from "../../presets/progress";
 import { SetPlanRing } from "../cards/SetPlanView";
 import type { Collection } from "../../types";
+import { levelState, pickedLockedLevel, toPresetLevel, unlocksLevel, type ExamPlan, type LevelState } from "../../exams/levels";
+import { useCourseExam } from "../../exams/useCourseExam";
+import { useExamTexts } from "../../exams/texts";
 
 // Папка уровня — оранжевая, как Kolo (первый цвет палитры папок, FOLDER_COLORS в WordsPage)
 const LEVEL_FOLDER_COLOR = "#FF5A1F";
@@ -35,9 +38,13 @@ const LEVEL_FOLDER_COLOR = "#FF5A1F";
 // Языков перевода больше — переключатель не влезет на телефон, тогда нативный список
 const SEGMENTED_MAX = 4;
 
+const lockOf = (state: LevelState | undefined) => (state?.kind === "locked" ? state.exam : null);
+
 // Вкладка «Наборы Kolo» на «Словах» (docs/specs/14-kolo-sets-tab.md): один уровень за раз — ряд уровней,
 // инверсная карточка уровня с «Добавить все», язык перевода и сетка колод. Набор копируется в наборы человека
-// и дальше живёт как свой (docs/specs/05-ready-sets.md). Курс уже в шапке «Слов» — здесь его нет
+// и дальше живёт как свой (docs/specs/05-ready-sets.md). Курс уже в шапке «Слов» — здесь его нет.
+// У курса с экзаменами (норвежский с русским, docs/specs/15-words-tab.md, С7) уровни выше открытого закрыты: вместо
+// «Добавить все» и «+» — экзамен, который их открывает. Добавленные раньше наборы закрытого уровня остаются
 export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
@@ -57,6 +64,8 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   const { user } = useAuth();
   const { activeCourse, collections, folders, contentReady, setCollections, createFolder, checkAchievements } = useData();
   const { success, error, toastState, hideToast } = useToast();
+  const exam = useCourseExam();
+  const texts = useExamTexts();
 
   const course = activeCourse?.id;
   const [loaded, setLoaded] = useState<{ course: string; sets: PresetSet[] } | null>(null);
@@ -95,18 +104,22 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
           sets: levelSets,
           progress: levelProgress(levelSets, added),
           available: course ? levelTranslationLanguages(course, level).includes(lang) : false,
+          state: levelState(course, level, exam.confirmed),
         };
       }).filter((l) => l.sets.length > 0),
-    [sets, added, course, lang],
+    [sets, added, course, lang, exam.confirmed],
   );
   type LevelInfo = (typeof levels)[number];
 
   // Уровень — в адресе (/words?tab=kolo&level=a2): «Назад» из набора возвращает на него же. Без уровня в адресе —
-  // первый, где ещё есть что добавить, то есть тот, на котором человек сейчас
+  // уровень, названный при первом входе, пока он закрыт (там его экзамен, С7.5), иначе первый, где ещё есть что
+  // добавить, или первый закрытый — то есть тот, на котором человек сейчас, или путь дальше
   const asked = searchParams.get("level")?.toUpperCase();
+  const picked = pickedLockedLevel(course, exam.picked, exam.confirmed);
   const current: LevelInfo | undefined =
     levels.find((l) => l.level === asked) ??
-    levels.find((l) => l.available && l.progress.added < l.sets.length) ??
+    levels.find((l) => l.available && l.level === picked) ??
+    levels.find((l) => l.available && (l.state.kind === "locked" || l.progress.added < l.sets.length)) ??
     levels.find((l) => l.available) ??
     levels[0];
   const selectLevel = (level: PresetLevel) =>
@@ -132,6 +145,15 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   const [busy, setBusy] = useState<string | null>(null);
   const [preview, setPreview] = useState<PresetSet | null>(null);
   const previewAdded = preview ? added.get(preview.id)?.collectionId : undefined;
+  const previewLock = preview && !previewAdded ? lockOf(levels.find((l) => l.level === preview.level)?.state) : null;
+  const takeExam = (plan: ExamPlan) => navigate(`/exam/${course}/${plan.level}`);
+  // Что даст экзамен открытого уровня: следующий уровень, а у B2 — подтверждение и значок
+  const levelOpensHint = (plan: ExamPlan) => {
+    const next = unlocksLevel(plan.level);
+    return next
+      ? texts.ex.opens.replace("{level}", toPresetLevel(next))
+      : texts.ex.confirms.replace("{level}", toPresetLevel(plan.level));
+  };
   // Окно ошибки открывается вместо просмотра (два окна разом закрывались бы по Esc вместе),
   // после него человек возвращается к списку слов
   const [report, setReport] = useState<ReportTarget | null>(null);
@@ -152,8 +174,12 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
       ...extra,
     });
 
+  // Закрытый уровень сюда не пускает интерфейс; проверка — на случай устаревшего экрана. Сервер наборы не проверяет:
+  // это свои данные человека, закрыт только путь добавления (решение 2026-12-22)
+  const lockedLevel = (level: PresetLevel) => levels.find((l) => l.level === level)?.state.kind === "locked";
+
   const addSet = async (set: PresetSet) => {
-    if (!activeCourse || busy) return;
+    if (!activeCourse || busy || lockedLevel(set.level)) return;
     setBusy(set.id);
     try {
       const col = build(set, new Date());
@@ -185,7 +211,7 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   // Весь уровень: недостающие темы — в папку уровня, слова идут по порядку тем (createdAt, presets/build.ts)
   const addLevel = async (level: PresetLevel, levelSets: PresetSet[]) => {
     const missing = levelSets.filter((s) => !added.has(s.id));
-    if (!activeCourse || busy || missing.length === 0) return;
+    if (!activeCourse || busy || missing.length === 0 || lockedLevel(level)) return;
     setBusy(level);
     try {
       const folder = folderName(level);
@@ -271,6 +297,7 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
               names={r.levels}
               progressLabel={(p) => `${wordsLabel(p)}. ${setsLabel(p)}`}
               percent={percent}
+              lockedLabel={texts.ex.locked}
             />
           )}
 
@@ -291,13 +318,24 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
                 info={current}
                 name={r.levels[current.level]}
                 meta={`${current.level} · ${setsCount(current.sets.length)} · ${wordsCount(current.progress.words)}`}
-                subtitle={r.subtitle}
+                subtitle={current.state.kind === "locked" ? texts.ex.lockedText : r.subtitle}
+                locked={current.state.kind === "locked"}
+                passed={current.state.kind === "confirmed" ? texts.ex.passed : undefined}
                 caption={r.startedCaption}
                 ofWords={r.ofWords.replace("{total}", String(current.progress.words))}
                 wordsLabel={wordsLabel(current.progress)}
                 setsLabel={setsLabel(current.progress)}
                 action={
-                  !current.available ? null : current.progress.added < current.sets.length ? (
+                  !current.available ? null : current.state.kind === "locked" ? (
+                    <ExamUnlock
+                      title={texts.unlock(current.state.exam, current.level)}
+                      facts={texts.facts(current.state.exam)}
+                      take={texts.take(current.state.exam)}
+                      retry={exam.retryAt ? texts.retry(exam.retryAt) : null}
+                      picked={picked === current.level ? texts.ex.picked.replace("{level}", current.level) : null}
+                      onTake={() => current.state.kind === "locked" && takeExam(current.state.exam)}
+                    />
+                  ) : current.progress.added < current.sets.length ? (
                     <div className="grid justify-items-start gap-2.5">
                       <Button
                         size="lg"
@@ -318,6 +356,17 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
                       {r.levelDone}
                     </Badge>
                   )
+                }
+                exam={
+                  // Открытый, но не подтверждённый уровень: его экзамен открывает следующий (у B2 — значок «B2 ✓»)
+                  current.available && current.state.kind === "open" ? (
+                    <ExamNext
+                      take={texts.take(current.state.exam)}
+                      hint={levelOpensHint(current.state.exam)}
+                      retry={exam.retryAt ? texts.retry(exam.retryAt) : null}
+                      onTake={() => current.state.kind === "open" && takeExam(current.state.exam)}
+                    />
+                  ) : null
                 }
               />
 
@@ -366,6 +415,8 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
                       startedLabel={t.words.collectionCard.started}
                       learnedLabel={r.learned}
                       addLabel={r.addNamed.replace("{name}", topicTitle(set.topic))}
+                      locked={current.state.kind === "locked"}
+                      lockedLabel={texts.ex.locked}
                       busy={busy === set.id}
                       disabled={busy !== null}
                       onOpen={() => {
@@ -402,7 +453,26 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
         title={preview ? topicTitle(preview.topic) : undefined}
         footer={
           preview &&
-          (previewAdded ? (
+          (previewLock ? (
+            // Закрытый уровень: набор можно посмотреть, а добавить — после экзамена
+            <div className="grid w-full gap-3">
+              <Text size="sm" tone="muted">
+                {texts.ex.addLocked.replace("{exam}", texts.range(previewLock))}
+              </Text>
+              <Button
+                iconLeft={<GraduationCap size={18} />}
+                disabled={!!exam.retryAt}
+                onClick={() => takeExam(previewLock)}
+              >
+                {texts.take(previewLock)}
+              </Button>
+              {exam.retryAt && (
+                <Text size="xs" tone="faint">
+                  {texts.retry(exam.retryAt)}
+                </Text>
+              )}
+            </div>
+          ) : previewAdded ? (
             <>
               <Button variant="secondary" onClick={() => navigate(`/collection/${previewAdded}/edit`)}>
                 {r.openSet}
@@ -475,7 +545,7 @@ export default function ReadySets({ onCreate }: { onCreate: () => void }) {
   );
 }
 
-type LevelSummary = { level: PresetLevel; sets: PresetSet[]; progress: LevelProgress };
+type LevelSummary = { level: PresetLevel; sets: PresetSet[]; progress: LevelProgress; state: LevelState };
 
 // Ряд уровней — вкладки: код уровня, на широком экране название и доля слов уровня в работе, под ними полоска того же.
 // Прогресс — по учёбе, а не по добавленным наборам (docs/specs/15-words-tab.md, С3): добавить можно всё разом, а
@@ -488,6 +558,7 @@ function LevelRail({
   names,
   progressLabel,
   percent,
+  lockedLabel,
 }: {
   levels: LevelSummary[];
   value: PresetLevel;
@@ -496,6 +567,7 @@ function LevelRail({
   names: Record<PresetLevel, string>;
   progressLabel: (p: LevelProgress) => string;
   percent: (p: LevelProgress) => string;
+  lockedLabel: string;
 }) {
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
   const onKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
@@ -513,6 +585,7 @@ function LevelRail({
         const on = l.level === value;
         const p = l.progress;
         const done = p.words > 0 && p.started === p.words;
+        const locked = l.state.kind === "locked";
         return (
           <button
             key={l.level}
@@ -534,10 +607,20 @@ function LevelRail({
           >
             {on && <motion.span layoutId="level-rail-pill" transition={PILL_SPRING} aria-hidden className="absolute -inset-px rounded-3xl border border-accent bg-accent-soft" />}
             <span className="relative flex items-baseline justify-between gap-2">
-              <span className={cx("font-display text-xl font-extrabold leading-none sm:text-2xl", on ? "text-accent-ink" : "text-fg")}>{l.level}</span>
-              <span className="text-xs font-semibold tabular-nums text-faint max-sm:hidden">
-                {done ? <Check size={14} aria-hidden className="text-success" /> : percent(p)}
+              <span className={cx("font-display text-xl font-extrabold leading-none sm:text-2xl", on ? "text-accent-ink" : locked ? "text-muted" : "text-fg")}>
+                {l.level}
               </span>
+              {/* Закрытый уровень — замок на любой ширине: на телефоне это единственный знак, что он закрыт */}
+              {locked ? (
+                <span className="text-faint">
+                  <Lock size={14} aria-hidden />
+                  <span className="sr-only">{lockedLabel}</span>
+                </span>
+              ) : (
+                <span className="text-xs font-semibold tabular-nums text-faint max-sm:hidden">
+                  {done ? <Check size={14} aria-hidden className="text-success" /> : percent(p)}
+                </span>
+              )}
             </span>
             <span className="relative truncate text-sm font-medium text-muted max-sm:hidden">{names[l.level]}</span>
             {/* Полоска — сколько слов уровня уже в работе; скринридеру — словами, вместе с добавленными наборами */}
@@ -557,7 +640,9 @@ function LevelRail({
 // Карточка уровня — инверсная, как главная карточка на «Главной»: что за уровень, одна фраза и «Добавить все».
 // Справа — кольцо слов уровня в работе в сцене «Орбиты», под ним — сколько наборов добавлено (второй строкой: учёба
 // важнее, чем «добавил»). launch — пока есть что добавить, calm — всё на месте. На телефоне сцена выглядывает из
-// угла, а вместо кольца — те же две строки под фразой. В С6–С7 здесь же появится «Сдать экзамен»
+// угла, а вместо кольца — те же две строки под фразой. Закрытый уровень (С7): вместо «Добавить все» — экзамен,
+// который его открывает, сцена — дрейф. У открытого уровня под «Добавить все» — тихая кнопка его экзамена (exam),
+// у подтверждённого — отметка «Экзамен сдан» рядом с меткой уровня
 function LevelHero({
   info,
   name,
@@ -568,6 +653,9 @@ function LevelHero({
   wordsLabel,
   setsLabel,
   action,
+  exam,
+  locked = false,
+  passed,
 }: {
   info: LevelSummary;
   name: string;
@@ -578,15 +666,26 @@ function LevelHero({
   wordsLabel: string;
   setsLabel: string;
   action: ReactNode;
+  exam?: ReactNode;
+  locked?: boolean;
+  passed?: string;
 }) {
   const p = info.progress;
-  const scene = p.added === p.sets ? "calm" : "launch";
+  const scene = locked ? "drift" : p.added === p.sets ? "calm" : "launch";
   const done = p.words > 0 && p.started === p.words;
   return (
     <Card tone="inverse" padding="lg" className="relative grid gap-6 overflow-hidden sm:grid-cols-[1fr_auto] sm:items-center sm:gap-10">
       <OrbitScene kind={scene} tone="inverse" className="absolute -right-20 -top-20 h-48 w-48 sm:hidden" />
       <div className="relative grid justify-items-start gap-3">
-        <span className="rounded-full bg-on-inverse/10 px-3 py-1 text-xs font-semibold text-on-inverse/85 max-sm:mr-20">{meta}</span>
+        <div className="flex flex-wrap items-center gap-2 max-sm:mr-20">
+          <span className="rounded-full bg-on-inverse/10 px-3 py-1 text-xs font-semibold text-on-inverse/85">{meta}</span>
+          {passed && (
+            <Badge tone="success">
+              <Check size={12} aria-hidden />
+              {passed}
+            </Badge>
+          )}
+        </div>
         <Heading size={1} as="h2" tone="inverse" className="break-words hyphens-auto max-sm:pr-8">
           {name}
         </Heading>
@@ -598,6 +697,7 @@ function LevelHero({
           <span className="text-xs tabular-nums text-on-inverse/75">{setsLabel}</span>
         </div>
         {action && <div className="mt-2">{action}</div>}
+        {exam}
       </div>
       <div className="relative grid justify-items-center gap-1 text-center max-sm:hidden">
         <div className="relative mb-1 grid place-items-center">
@@ -632,6 +732,8 @@ function PresetDeck({
   startedLabel,
   learnedLabel,
   addLabel,
+  locked,
+  lockedLabel,
   busy,
   disabled,
   onOpen,
@@ -647,6 +749,8 @@ function PresetDeck({
   startedLabel: string;
   learnedLabel: string;
   addLabel: string;
+  locked: boolean; // уровень закрыт: «+» нет, набор добавляется после экзамена; просмотр слов открыт
+  lockedLabel: string;
   busy: boolean;
   disabled: boolean;
   onOpen: () => void;
@@ -655,7 +759,7 @@ function PresetDeck({
   const plan = progress?.plan;
   const learned = !!progress?.learned;
   const started = plan ? `${ofTotal(plan.total - plan.fresh, plan.total)} ${startedLabel}` : "";
-  const status = learned ? learnedLabel : started;
+  const status = learned ? learnedLabel : started || (locked ? lockedLabel : "");
   return (
     <li className="group relative h-full">
       <div
@@ -673,8 +777,13 @@ function PresetDeck({
             <Icon size={22} aria-hidden />
           </span>
           {/* «+» исчезает с лёгким масштабом: набор «лёг» в свои, а внизу появилось его кольцо */}
+          {!progress && locked && (
+            <span className="-mr-1 -mt-1 grid h-9 w-9 place-items-center rounded-full bg-inset text-faint">
+              <Lock size={16} aria-hidden />
+            </span>
+          )}
           <AnimatePresence initial={false}>
-            {!progress && (
+            {!progress && !locked && (
               <motion.span
                 key="add"
                 initial={{ opacity: 0, scale: 0.6 }}
@@ -726,5 +835,62 @@ function PresetDeck({
         )}
       </div>
     </li>
+  );
+}
+
+// Закрытый уровень на карточке уровня: что сдать, чтобы его открыть, сколько вопросов и какой порог, кнопка экзамена.
+// После провала кнопка ждёт: под ней — когда можно снова (examRetryAt; решает сервер, здесь — подсказка)
+function ExamUnlock({
+  title,
+  facts,
+  take,
+  retry,
+  picked,
+  onTake,
+}: {
+  title: string;
+  facts: string;
+  take: string;
+  retry: string | null;
+  picked: string | null;
+  onTake: () => void;
+}) {
+  return (
+    <div className="grid max-w-md justify-items-start gap-3">
+      <div className="grid gap-1">
+        <p className="flex items-start gap-2 font-semibold text-on-inverse">
+          <Lock size={18} aria-hidden className="mt-0.5 shrink-0" />
+          {title}
+        </p>
+        <p className="pl-6.5 text-xs tabular-nums text-on-inverse/75">{facts}</p>
+      </div>
+      <Button size="lg" iconLeft={<GraduationCap size={20} />} disabled={!!retry} onClick={onTake} className="max-w-full">
+        <span className="truncate">{take}</span>
+      </Button>
+      {retry && <p className="text-sm font-semibold text-on-inverse">{retry}</p>}
+      {picked && (
+        <Text size="xs" tone="inverse">
+          {picked}
+        </Text>
+      )}
+    </div>
+  );
+}
+
+// Экзамен открытого уровня — тихой кнопкой под «Добавить все»: главное здесь — учить, экзамен — когда готов
+function ExamNext({ take, hint, retry, onTake }: { take: string; hint: string; retry: string | null; onTake: () => void }) {
+  return (
+    <div className="mt-1 grid justify-self-stretch justify-items-start gap-1.5 border-t border-on-inverse/10 pt-4">
+      <button
+        type="button"
+        onClick={onTake}
+        disabled={!!retry}
+        className="inline-flex h-9 max-w-full items-center gap-1.5 rounded-full bg-on-inverse/10 px-4 text-sm font-semibold text-on-inverse transition-colors hover:bg-on-inverse/15 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:pointer-events-none disabled:opacity-50"
+      >
+        <GraduationCap size={16} aria-hidden className="shrink-0" />
+        <span className="truncate">{take}</span>
+      </button>
+      <span className="text-xs text-on-inverse/75">{retry ?? hint}</span>
+    </div>
   );
 }

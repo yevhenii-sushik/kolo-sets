@@ -265,7 +265,18 @@
         "Legg til fem ord med oversettelse.",
         "Så rett til den første leksjonen."
       ],
-      "ownStart": "Lag mitt første sett"
+      "ownStart": "Lag mitt første sett",
+      "levelTitle": "Hvilket nivå er du på?",
+      "levelText": "A1 er åpent for alle. Høyere nivåer åpnes med en eksamen – ta den nå eller senere.",
+      "levelZero": "Fra null",
+      "levelZeroHint": "Vi begynner med de aller første ordene",
+      "levelSome": "Jeg kan noen ord",
+      "levelOpensBy": "Åpnes med eksamen {exam}",
+      "levelOpensByCombined": "Åpnes med samlet eksamen {exam}",
+      "examTitle": "Begynne med eksamen?",
+      "examText": "Du kan ta den nå eller senere – eksamenen venter på nivåkortet i fanen «{tab}». Til da er A1 åpent.",
+      "examNow": "Ta eksamen nå",
+      "examLater": "Senere – første leksjon"
     }
   }
 }

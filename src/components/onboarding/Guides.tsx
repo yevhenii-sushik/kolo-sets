@@ -11,6 +11,7 @@ import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
 import { defaultTranslationLanguage, firstMissingPreset, hasPresets, loadPreset, type PresetSet } from "../../presets";
 import { buildPresetCollection } from "../../presets/build";
+import { courseLevelOf, isLevelOpen } from "../../exams/levels";
 import { topicIcon } from "../presets/topicIcons";
 
 // Сценарии «Первых шагов» (главная): каждый пункт списка открывает свой — с подсказками и настоящим
@@ -62,7 +63,7 @@ export function SetGuide({
   const g = t.home.firstSteps.guides.set;
   const r = t.words.ready;
   const navigate = useNavigate();
-  const { activeCourse, collections, saveCollection, checkAchievements } = useData();
+  const { activeCourse, collections, saveCollection, checkAchievements, profile } = useData();
   const locale = getLanguageInfo(language).htmlLang;
   const course = activeCourse?.id;
   const [mode, setMode] = useState<"ready" | "own">("own");
@@ -72,12 +73,14 @@ export function SetGuide({
   // Предлагаемая тема — первая по порядку, которой у человека ещё нет. Грузится только она
   const offer = useMemo(() => {
     if (!course || !hasPresets(course)) return null;
+    const confirmed = courseLevelOf(profile, course);
     return firstMissingPreset(
       course,
       new Set(collections.flatMap((c) => (c.preset ? [c.preset.id] : []))),
       defaultTranslationLanguage(course, language),
+      (level) => isLevelOpen(course, level, confirmed),
     );
-  }, [course, collections, language]);
+  }, [course, collections, language, profile]);
   const [preset, setPreset] = useState<PresetSet | null>(null);
   const [presetFailed, setPresetFailed] = useState(false);
 

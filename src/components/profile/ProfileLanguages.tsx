@@ -8,6 +8,7 @@ import { courseFlag, courseName } from "../../courses/languages";
 import { memoryStrength, type Strength } from "../../utils/srs";
 import { plural } from "../../utils/plural";
 import { Card, Heading, cx } from "../../ui";
+import { CourseLevelBadge } from "../exams/CourseLevelBadge";
 
 // Сила памяти слов курса — та же шкала, что значок на флэшкарте (srs.ts → memoryStrength): крепкие, крепнут,
 // учатся, новые. Полоска показывает, как слова переезжают слева направо
@@ -64,7 +65,11 @@ export function ProfileLanguages() {
                 <span aria-hidden className="text-2xl leading-none">
                   {courseFlag(course.id, course.voice)}
                 </span>
-                <span className="min-w-0 flex-1 truncate font-semibold text-fg">{courseName(course.id, locale)}</span>
+                <span className="flex min-w-0 flex-1 items-center gap-2">
+                  <span className="min-w-0 truncate font-semibold text-fg">{courseName(course.id, locale)}</span>
+                  {/* Уровень, подтверждённый экзаменом (docs/specs/15-words-tab.md, С7.3) */}
+                  <CourseLevelBadge course={course.id} />
+                </span>
                 <span className="shrink-0 text-sm tabular-nums text-muted">{plural(locale, total, t.words.collectionCard.words)}</span>
                 <ChevronRight size={16} className="shrink-0 text-faint" aria-hidden />
               </span>

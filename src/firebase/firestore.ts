@@ -404,7 +404,12 @@ export const parseCourses = (raw: unknown): Course[] =>
   Array.isArray(raw)
     ? raw
         .filter((c: any) => c && typeof c.id === 'string')
-        .map((c: any) => ({ id: c.id, voice: typeof c.voice === 'string' ? c.voice : c.id, addedAt: toDate(c.addedAt) }))
+        .map((c: any): Course => ({
+          id: c.id,
+          voice: typeof c.voice === 'string' ? c.voice : c.id,
+          addedAt: toDate(c.addedAt),
+          ...(typeof c.pickedLevel === 'string' ? { pickedLevel: c.pickedLevel } : {}),
+        }))
     : [];
 
 // Пишет только переданные поля; массивы заменяются целиком
@@ -414,7 +419,12 @@ export const saveCoursesState = async (
 ): Promise<void> => {
   const payload: Record<string, unknown> = {};
   if (data.courses) {
-    payload.courses = data.courses.map(c => ({ id: c.id, voice: c.voice, addedAt: Timestamp.fromDate(c.addedAt) }));
+    payload.courses = data.courses.map(c => ({
+      id: c.id,
+      voice: c.voice,
+      addedAt: Timestamp.fromDate(c.addedAt),
+      ...(c.pickedLevel ? { pickedLevel: c.pickedLevel } : {}),
+    }));
   }
   if (data.activeCourseId !== undefined) payload.activeCourseId = data.activeCourseId;
   if (data.folders) payload.folders = serializeFolders(data.folders);

@@ -273,7 +273,18 @@
         "Pridėk penkis žodžius su vertimais.",
         "Tada iš karto į pirmąją pamoką."
       ],
-      "ownStart": "Sukurti pirmą rinkinį"
+      "ownStart": "Sukurti pirmą rinkinį",
+      "levelTitle": "Koks tavo lygis?",
+      "levelText": "A1 atviras visiems. Aukštesni lygiai atsirakina išlaikius egzaminą – laikyti gali iš karto arba vėliau.",
+      "levelZero": "Nuo nulio",
+      "levelZeroHint": "Pradėsime nuo pačių pirmų žodžių",
+      "levelSome": "Moku kelis žodžius",
+      "levelOpensBy": "Atrakina {exam} egzaminas",
+      "levelOpensByCombined": "Atrakina jungtinis {exam} egzaminas",
+      "examTitle": "Pradėti nuo egzamino?",
+      "examText": "Laikyti gali dabar arba vėliau – egzaminas lauks lygio kortelėje skiltyje „{tab}“. Iki tol atviras A1.",
+      "examNow": "Laikyti egzaminą dabar",
+      "examLater": "Vėliau – pirma pamoka"
     }
   }
 }
