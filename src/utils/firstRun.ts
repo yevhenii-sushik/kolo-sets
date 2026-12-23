@@ -4,6 +4,7 @@
 export const ONBOARDING_STORAGE_KEY = "kolo_onboarding_v1";
 const COACH_PREFIX = "kolo_coach_";
 const FIRST_STEPS_PREFIX = "kolo_first_steps_";
+const PROFILE_NUDGE_PREFIX = "kolo_profile_nudge_";
 
 const read = (key: string) => {
   try {
@@ -25,7 +26,6 @@ const write = (key: string, value: string | null) => {
 // Подсказки на месте: показываются, пока человек не прошёл это действие до конца
 // quiz — строка-подсказка в первом тесте: верный ответ идёт дальше сам, «Не знаю» — честный ответ
 export type Coach = "flashcards" | "quiz" | "perigee";
-const COACHES: Coach[] = ["flashcards", "quiz", "perigee"];
 
 export const coachSeen = (c: Coach) => read(COACH_PREFIX + c) === "seen";
 export const markCoachSeen = (c: Coach) => write(COACH_PREFIX + c, "seen");
@@ -42,9 +42,6 @@ export const setFirstSteps = (uid: string, mark: "active" | "done") => write(FIR
 export const onboardingDone = () => !!read(ONBOARDING_STORAGE_KEY);
 export const finishOnboarding = () => write(ONBOARDING_STORAGE_KEY, "done");
 
-// «Пройти знакомство заново» (настройки, поддержка): вступление, подсказки и первые шаги — с начала
-export function restartOnboarding(uid?: string) {
-  write(ONBOARDING_STORAGE_KEY, null);
-  COACHES.forEach((c) => write(COACH_PREFIX + c, null));
-  if (uid) write(FIRST_STEPS_PREFIX + uid, null);
-}
+// Карточка «Сделай профиль своим» в профиле (components/profile/ProfileNudge.tsx): скрыта — на этом устройстве
+export const profileNudgeHidden = (uid: string) => read(PROFILE_NUDGE_PREFIX + uid) === "hidden";
+export const hideProfileNudge = (uid: string) => write(PROFILE_NUDGE_PREFIX + uid, "hidden");

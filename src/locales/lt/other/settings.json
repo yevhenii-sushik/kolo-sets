@@ -146,10 +146,9 @@
     "logoutDesc": "Tavo rinkiniai ir pažanga lieka – prisijunk vėl, kada tik norėsi.",
     "dangerTitle": "Paskyros ištrynimas"
   },
-  "tour": {
-    "title": "Programėlės apžvalga",
-    "hint": "Trumpai apie svarbiausia: rinkiniai, mokymasis ir savaitės orbitos. Atsidaro pradžios ekrane.",
-    "button": "Rodyti dar kartą"
+  "guide": {
+    "title": "Kaip veikia Kolo",
+    "hint": "Mokymosi režimai, kaip Perigee parenka kartojimus, orbitos ir apdovanojimai. Anglų kalba"
   },
   "courses": {
     "title": "Kursai ir balsai"

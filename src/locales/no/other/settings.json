@@ -140,10 +140,9 @@
     "logoutDesc": "Settene og fremgangen din blir lagret – logg inn igjen når du vil.",
     "dangerTitle": "Slett konto"
   },
-  "tour": {
-    "title": "Omvisning i appen",
-    "hint": "En kort omvisning i det viktigste: sett, øving og ukens bane. Den åpnes på forsiden.",
-    "button": "Vis igjen"
+  "guide": {
+    "title": "Slik fungerer Kolo",
+    "hint": "Øvingsmåter, hvordan Perigee velger repetisjoner, baner og belønninger"
   },
   "courses": {
     "title": "Kurs og stemmer"

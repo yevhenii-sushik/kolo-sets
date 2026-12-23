@@ -9,6 +9,15 @@
   "save": "Išsaugoti",
   "cancel": "Atšaukti",
   "edit": "Redaguoti profilį",
+  "nudge": {
+    "title": "Pasidaryk profilį savo",
+    "progress": "Atlikta {n} iš {total}",
+    "name": "Pridėk vardą",
+    "photo": "Pridėk nuotrauką",
+    "look": "Pasipuošk kuo nors iš kolekcijos",
+    "action": "Užpildyti",
+    "hide": "Slėpti"
+  },
   "editShort": "Keisti",
   "logoutTitle": "Atsijungti",
   "logoutConfirm": "Atsijungti nuo Kolo šiame įrenginyje?",

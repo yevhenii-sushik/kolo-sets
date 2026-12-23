@@ -140,10 +140,9 @@
     "logoutDesc": "Your sets and progress stay — sign in again whenever you like.",
     "dangerTitle": "Delete account"
   },
-  "tour": {
-    "title": "App tour",
-    "hint": "A quick tour of the basics: sets, practice and weekly orbits. It opens on the home screen.",
-    "button": "Show again"
+  "guide": {
+    "title": "How Kolo works",
+    "hint": "Practice modes, how Perigee picks reviews, orbits and rewards"
   },
   "courses": {
     "title": "Courses and voices"

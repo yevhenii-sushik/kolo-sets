@@ -48,7 +48,6 @@ import Toast from "../../components/ui/Toast";
 import { PageHeader } from "../../components/other/PageSection";
 import { Segmented, SettingsGroup, SettingsRow } from "../../components/other/SettingsList";
 import { DAILY_NEW_OPTIONS, DailyNew } from "../../prefs/learning";
-import { restartOnboarding } from "../../utils/firstRun";
 import { openSaveProgress } from "../../components/auth/SaveProgress";
 import { useLangPhrase } from "../../components/cards/Explanation";
 
@@ -557,18 +556,10 @@ export default function SettingsPage() {
           <input ref={fileRef} type="file" accept=".json,application/json" className="hidden" onChange={handleFile} />
         </SettingsGroup>
 
-        {/* ── Помощь: тур открывается на главной — сбрасываем отметку «знакомство пройдено» ── */}
+        {/* ── Помощь: гид «Как устроен Kolo». Раньше здесь был повтор тура новичка — из трёх экранов было непонятно,
+            зачем он (решение 2026-12-23); тур остался только для первого входа ── */}
         <SettingsGroup id="help" title={s.groups.help}>
-          <SettingsRow
-            icon={<Compass size={16} />}
-            tone="special"
-            title={s.tour.title}
-            description={s.tour.hint}
-            onClick={() => {
-              restartOnboarding(user?.uid);
-              navigate("/");
-            }}
-          />
+          <SettingsRow icon={<Compass size={16} />} tone="special" title={s.guide.title} description={s.guide.hint} to="/how-it-works" />
           <SettingsRow icon={<LifeBuoy size={16} />} tone="success" title={t.other.support} to="/other/support" />
         </SettingsGroup>
 

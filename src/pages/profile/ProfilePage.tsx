@@ -9,6 +9,7 @@ import { formatDuration } from "../../utils/progress";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
 import { ProfileHeader } from "../../components/profile/ProfileHeader";
+import { ProfileNudge } from "../../components/profile/ProfileNudge";
 import { MedalShelf, MedalSheet, NearMedals, type ShelfMedal } from "../../components/profile/MedalShelf";
 import { ProfileLanguages } from "../../components/profile/ProfileLanguages";
 import { CapsuleArt } from "../../components/rewards/CapsuleArt";
@@ -59,6 +60,7 @@ export default function ProfilePage() {
     loot,
   } = useData();
   const [capsuleOpen, setCapsuleOpen] = useState(false);
+  const [editing, setEditing] = useState(false);
   const r = t.rewards;
   const orbit = progression?.orbit;
   const legacyFlames: number | null = typeof rawProfile?.legacyFlames === "number" ? rawProfile.legacyFlames : null;
@@ -222,7 +224,10 @@ export default function ProfilePage() {
             label: p.stats.totalWords,
           },
         ]}
+        onEditing={setEditing}
       />
+
+      <ProfileNudge editing={editing} />
 
       {/* ── Капсула ждёт: главный повод зайти в профиль после тренировки ── */}
       {loot.capsules > 0 && (

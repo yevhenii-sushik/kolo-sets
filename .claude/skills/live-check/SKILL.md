@@ -61,3 +61,9 @@ the asked page), and saves the screenshots to `shots/`. An empty `problems` list
   Playwright's Chromium cannot subscribe.
 - Never send the support form or a mistake report on production: it posts to the team's chat.
 - Each run writes to a new screenshot folder: removing files by a glob in the scratchpad is blocked.
+- Delete a throwaway email account within 5 minutes of signing in, or keep its password in an env var: Firebase
+  refuses to delete an older sign-in (`auth/requires-recent-login`). The app then wipes the data but keeps the
+  sign-in, and without the password you cannot sign in again to finish.
+- Another session editing files reloads the shared dev server's pages (HMR), which resets multi-step flows such as
+  `/start`. Run your own server with `server.hmr: false` and `server.watch.ignored: ["**/*"]` on another port
+  (restart it to pick up your edits). The sign-in is per origin: copy the IndexedDB `firebaseLocalStorageDb` record.

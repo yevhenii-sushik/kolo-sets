@@ -9,6 +9,15 @@
   "save": "Save",
   "cancel": "Cancel",
   "edit": "Edit profile",
+  "nudge": {
+    "title": "Make the profile yours",
+    "progress": "{n} of {total} done",
+    "name": "Add your name",
+    "photo": "Add a photo",
+    "look": "Wear something from your collection",
+    "action": "Fill in",
+    "hide": "Hide"
+  },
   "editShort": "Edit",
   "logoutTitle": "Log out",
   "logoutConfirm": "Log out of Kolo on this device?",

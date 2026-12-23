@@ -9,6 +9,15 @@
   "save": "Lagre",
   "cancel": "Avbryt",
   "edit": "Rediger profilen",
+  "nudge": {
+    "title": "Gjør profilen til din",
+    "progress": "{n} av {total} ferdig",
+    "name": "Legg til navnet ditt",
+    "photo": "Legg til et bilde",
+    "look": "Bruk noe fra samlingen din",
+    "action": "Fyll ut",
+    "hide": "Skjul"
+  },
   "editShort": "Endre",
   "logoutTitle": "Logg ut",
   "logoutConfirm": "Logge ut av Kolo på denne enheten?",

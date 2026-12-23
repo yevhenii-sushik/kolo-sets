@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
 import {
   Bug,
   CheckCircle2,
@@ -13,7 +12,6 @@ import {
 } from "lucide-react";
 import { useAuth } from "../../contexts/AuthContext";
 import { useI18n } from "../../contexts/I18nContext";
-import { restartOnboarding } from "../../utils/firstRun";
 import {
   Alert,
   Button,
@@ -47,7 +45,6 @@ const TOPICS: readonly { id: Topic; icon: typeof Bug }[] = [
 export default function SupportPage() {
   const { user } = useAuth();
   const { t } = useI18n();
-  const navigate = useNavigate();
   const sp = t.other.supportPage;
   const email = user?.email ?? "";
 
@@ -230,12 +227,9 @@ export default function SupportPage() {
         <SettingsRow
           icon={<Compass size={16} />}
           tone="special"
-          title={t.settings.tour.title}
-          description={t.settings.tour.hint}
-          onClick={() => {
-            restartOnboarding(user?.uid);
-            navigate("/");
-          }}
+          title={t.settings.guide.title}
+          description={t.settings.guide.hint}
+          to="/how-it-works"
         />
       </SettingsGroup>
     </div>

@@ -51,7 +51,8 @@ const SLOT_ICON: Record<ItemKind, LucideIcon> = {
 // Шапка профиля (docs/specs/08-profile-orbit-motion.md → «Профиль»): одна и та же карточка в просмотре и в правке.
 // В правке на ней появляются точки правки, под ней — панель вида, внизу экрана — «Отмена» и «Сохранить».
 // Примеренное сразу видно на карточке; сохраняется одним запросом, отмена возвращает надетое
-export function ProfileHeader({ stats }: { stats: ProfileStat[] }) {
+// onEditing — правка открыта или закрыта: под шапкой на это время прячется карточка «Сделай профиль своим»
+export function ProfileHeader({ stats, onEditing }: { stats: ProfileStat[]; onEditing?: (editing: boolean) => void }) {
   const { t } = useI18n();
   const p = t.profile;
   const lk = p.look;
@@ -90,6 +91,8 @@ export function ProfileHeader({ stats }: { stats: ProfileStat[] }) {
       { replace: true },
     );
   }, [params, setParams]);
+
+  useEffect(() => onEditing?.(editing), [editing, onEditing]);
 
   // Вне правки карточка показывает сохранённое
   useEffect(() => {
