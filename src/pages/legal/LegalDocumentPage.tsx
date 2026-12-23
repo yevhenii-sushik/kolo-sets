@@ -281,8 +281,9 @@ export default function LegalDocumentPage({ doc }: { doc: DocKey }) {
     </ol>
   );
 
+  // Юридический текст цитируют и копируют (адреса, пункты) — здесь выделение остаётся
   return (
-    <article>
+    <article className="select-text">
       {/* ── Шапка документа ── */}
       <motion.header initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35 }} className="grid gap-8">
         <div className="grid justify-items-start gap-5">

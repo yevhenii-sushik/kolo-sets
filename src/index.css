@@ -6,8 +6,32 @@
   :root {
     color-scheme: light dark;
   }
+  /* Двойное касание не приближает страницу (щипок гасят viewport и src/utils/browserGuards.ts).
+     touch-action у потомков сужается от предков, поэтому хватает корня */
+  html {
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+  }
+  /* Приложение, а не страница: текст не выделяется, а долгое нажатие в iOS не открывает предпросмотр
+     ссылки и меню картинки. Выделять можно поля ввода и то, что помечено select-text */
   body {
     @apply bg-bg text-fg transition-colors duration-300;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+  }
+  input,
+  textarea,
+  [contenteditable]:not([contenteditable="false"]),
+  .select-text {
+    -webkit-user-select: text;
+    user-select: text;
+    -webkit-touch-callout: default;
+  }
+  /* Картинку и знак нельзя утащить мышью: это тоже «выделение» */
+  img,
+  svg {
+    -webkit-user-drag: none;
   }
 }
 

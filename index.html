@@ -1,8 +1,13 @@
 <!doctype html>
-<html lang="en">
+<!-- translate="no" и notranslate: встроенный переводчик браузера переписывает узлы React и ломает
+     локализацию — тексты и так на языке человека (4 языка интерфейса) -->
+<html lang="en" translate="no" class="notranslate">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Без масштаба, как у приложения: maximum-scale=1 ещё и не даёт iOS приближать поле ввода при фокусе.
+         Щипок в iOS Safari этот тег не останавливает — его гасит src/utils/browserGuards.ts -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="google" content="notranslate" />
     <!-- Эти теги видят поисковики до запуска JS и мессенджеры, которые JS не запускают вовсе.
          Во вкладке приложения заголовок потом станет «Kolo», у лендинга и документов — свой (src/utils/pageMeta.ts) -->
     <title>Kolo — learn words in almost any language</title>

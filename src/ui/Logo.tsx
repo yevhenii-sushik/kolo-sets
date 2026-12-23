@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { cx } from "./cx";
 
 // Знак Kolo «Орбита»: кольцо и спутник — слово уходит на орбиту и возвращается, когда его пора повторить.
@@ -20,9 +21,30 @@ const RING: Record<LogoTone, string> = {
 const DOT: Record<LogoTone, string> = { brand: "fill-fg", inverse: "fill-on-inverse", night: "fill-white", mono: "fill-current" };
 const TEXT: Record<LogoTone, string> = { brand: "text-fg", inverse: "text-on-inverse", night: "text-white", mono: "" };
 
-// Спутник делает оборот при наведении на ближайший родитель с классом group (обычно ссылка на главную)
-const ORBIT_ON_HOVER =
-  "motion-safe:transition-transform motion-safe:duration-700 motion-safe:ease-in-out group-hover:rotate-[360deg]";
+// Спутник делает оборот при наведении на ближайший родитель с классом group (обычно ссылка на главную),
+// иначе на сам логотип. Оборот всегда доходит до конца и только вперёд: переход по group-hover при уходе
+// курсора крутил спутник обратно, а орбита в обе стороны не ходит. Новое наведение во время оборота
+// его не перезапускает. Только мышь и перо: на касание это сразу переход по ссылке
+function useOrbitOnHover() {
+  const ref = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    const mark = ref.current;
+    const target = mark?.closest(".group") ?? mark;
+    if (!mark || !target) return;
+    let turn: Animation | null = null;
+    const spin = (e: Event) => {
+      if ((e as PointerEvent).pointerType === "touch") return;
+      if (turn?.playState === "running" || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      turn = mark.animate([{ transform: "rotate(0deg)" }, { transform: "rotate(360deg)" }], {
+        duration: 700,
+        easing: "ease-in-out",
+      });
+    };
+    target.addEventListener("pointerenter", spin);
+    return () => target.removeEventListener("pointerenter", spin);
+  }, []);
+  return ref;
+}
 
 export function LogoMark({
   size = 32,
@@ -58,6 +80,7 @@ const SIZES = {
 // Логотип: знак + «kolo». В заголовках страниц и превью — «Kolo» (src/design/README.md → «Название»).
 export function Logo({ size = "md", tone = "brand", className }: { size?: keyof typeof SIZES; tone?: LogoTone; className?: string }) {
   const s = SIZES[size];
+  const orbit = useOrbitOnHover();
   return (
     <span
       className={cx(
@@ -68,7 +91,9 @@ export function Logo({ size = "md", tone = "brand", className }: { size?: keyof 
         className,
       )}
     >
-      <LogoMark size={s.mark} tone={tone} className={ORBIT_ON_HOVER} />
+      <span ref={orbit} className="flex shrink-0">
+        <LogoMark size={s.mark} tone={tone} />
+      </span>
       kolo
     </span>
   );
