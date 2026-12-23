@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "chto",
@@ -70,7 +70,7 @@
       "word": "в",
       "partOfSpeech": "preposition",
       "explanation": "Где: в доме. Куда: в магазин.",
-      "example": "Я живу́ в Москве́.",
+      "example": "Я живу́ в Норве́гии.",
       "translation": { "en": "in, to (into)", "uk": "в, у", "no": "i, til", "de": "in", "es": "en, a", "fr": "dans, à, en", "pt-BR": "em, para", "lt": "į, -e (viduje)" }
     },
     {
@@ -101,7 +101,7 @@
       "id": "iz",
       "word": "из",
       "partOfSpeech": "preposition",
-      "explanation": "Откуда: из дома, из России.",
+      "explanation": "Откуда: из дома, из школы.",
       "example": "Он прие́хал из Ита́лии.",
       "translation": { "en": "from, out of", "uk": "з, із", "no": "fra", "de": "von, aus", "es": "de, desde", "fr": "de", "pt-BR": "de", "lt": "iš, nuo" }
     },

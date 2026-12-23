@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "semya",
@@ -30,7 +30,7 @@
       "word": "роди́тели",
       "partOfSpeech": "noun",
       "explanation": "Мама и папа.",
-      "example": "Мои́ роди́тели живу́т в Москве́.",
+      "example": "Мои́ роди́тели живу́т далеко́.",
       "translation": { "en": "parents", "uk": "батьки", "no": "foreldre", "de": "die Eltern", "es": "los padres", "fr": "les parents", "pt-BR": "os pais", "lt": "tėvai" }
     },
     {

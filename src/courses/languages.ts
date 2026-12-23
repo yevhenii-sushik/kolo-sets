@@ -28,7 +28,9 @@ export const COURSE_LANGUAGES: CourseLanguage[] = [
   { code: "pt", popular: true, variants: [v("pt-BR", "🇧🇷"), v("pt-PT", "🇵🇹")] },
   { code: "pl", popular: true, variants: [v("pl-PL", "🇵🇱")] },
   { code: "uk", popular: true, variants: [v("uk-UA", "🇺🇦")] },
-  { code: "ru", popular: true, variants: [v("ru-RU", "🇷🇺")] }, // с готовыми наборами (docs/specs/10-russian-course.md)
+  // Без флага и без названия страны (решение 2026-12-23): вместо флага — буквы кода, как у эсперанто.
+  // С готовыми наборами (docs/specs/10-russian-course.md)
+  { code: "ru", popular: true, variants: [v("ru-RU")] },
   { code: "ja", popular: true, variants: [v("ja-JP", "🇯🇵")] },
   { code: "ko", popular: true, variants: [v("ko-KR", "🇰🇷")] },
   { code: "zh", popular: true, variants: [v("zh-CN", "🇨🇳"), v("zh-TW", "🇹🇼")] },
@@ -129,10 +131,13 @@ export function courseEndonym(code: string): string {
   return capitalize(displayName(nameCode, nameCode) ?? "", nameCode);
 }
 
+// Страны, которые приложение не называет (решение 2026-12-23): у курса русского нет ни флага, ни подписи «Россия»
+const UNNAMED_REGIONS = new Set(["RU"]);
+
 // «США», «Великобритания» — для выбора варианта произношения
 export function variantRegionName(voice: string, uiLocale: string): string | undefined {
   const region = voice.split("-")[1];
-  if (!region || region.length !== 2) return undefined;
+  if (!region || region.length !== 2 || UNNAMED_REGIONS.has(region.toUpperCase())) return undefined;
   try {
     return new Intl.DisplayNames([uiLocale], { type: "region" }).of(region);
   } catch {

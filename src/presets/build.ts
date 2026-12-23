@@ -2,6 +2,7 @@ import type { Card, Collection } from "../types";
 import type { Language } from "../locales/languages";
 import { initialSRS } from "../utils/srs";
 import type { PresetCard, PresetSet } from "./levels";
+import { RETIRED_TEXTS, textHash, type RetiredField } from "./retired";
 
 export interface BuildOptions {
   lang: Language; // язык перевода
@@ -63,11 +64,24 @@ export function editCard(card: Card, patch: Omit<Card, "id" | "srsData" | "creat
   return rest;
 }
 
+// Убранный из файла текст Kolo (src/presets/retired.ts) → текст из файла; свой текст человека остаётся
+const RETIRED_FIELDS: RetiredField[] = ["example", "explanation"];
+function replaceRetired(card: Card, source: PresetCard, setId: string): Card {
+  const retired = RETIRED_TEXTS[setId]?.[source.id];
+  if (!retired) return card;
+  let next = card;
+  for (const field of RETIRED_FIELDS) {
+    if (retired[field] && textHash(card[field] ?? "") === retired[field]) next = { ...next, [field]: source[field] ?? "" };
+  }
+  return next;
+}
+
 // Уже добавленный набор Kolo: поля, которые человек не правит сам, догоняют файл набора по presetCardId —
-// расписание, id и текст карточки не трогаем. Пока это объяснение на родном языке (explanationNative): оно
+// расписание, id и текст карточки не трогаем. Это объяснение на родном языке (explanationNative): оно
 // появилось после того, как наборы A1–A2 уже добавляли (docs/specs/15-words-tab.md, С5). Слово, перевод и
 // объяснение человек мог поправить сам, поэтому их исправления по новой version — отдельный шаг
-// (docs/specs/05-ready-sets.md, «Не в первой волне»). Своё объяснение — без русского (sameExplanation).
+// (docs/specs/05-ready-sets.md, «Не в первой волне»). Исключение — убранные тексты Kolo (replaceRetired): они
+// меняются, только пока совпадают со старым текстом. Своё объяснение — без русского (sameExplanation).
 // null — менять нечего, записи не будет
 export function syncPresetCollection(col: Collection, set: PresetSet): Collection | null {
   if (!col.preset || col.preset.id !== set.id) return null;
@@ -77,10 +91,11 @@ export function syncPresetCollection(col: Collection, set: PresetSet): Collectio
   const cards = col.cards.map((card) => {
     const source = card.presetCardId ? byId.get(card.presetCardId) : undefined;
     if (!source) return card;
-    const text = sameExplanation(card, source) ? nativeExplanation(source, lang).explanationNative : undefined;
-    if (card.explanationNative === text) return card;
+    const fixed = replaceRetired(card, source, set.id);
+    const text = sameExplanation(fixed, source) ? nativeExplanation(source, lang).explanationNative : undefined;
+    if (fixed === card && card.explanationNative === text) return card;
     changed = true;
-    const { explanationNative: _old, ...rest } = card;
+    const { explanationNative: _old, ...rest } = fixed;
     return text ? { ...rest, explanationNative: text } : rest;
   });
   return changed ? { ...col, cards } : null;

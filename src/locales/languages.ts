@@ -15,7 +15,8 @@ export const LANGUAGES = [
   { code: 'en', label: 'English', flag: '🇬🇧', htmlLang: 'en', app: true },
   { code: 'lt', label: 'Lietuvių', flag: '🇱🇹', htmlLang: 'lt', app: true },
   { code: 'no', label: 'Norsk', flag: '🇳🇴', htmlLang: 'nb', app: true },
-  { code: 'ru', label: 'Русский', flag: '🇷🇺', htmlLang: 'ru', app: true },
+  // Без флага (решение 2026-12-23): в списках на его месте буквы кода (components/other/FlagMark)
+  { code: 'ru', label: 'Русский', flag: undefined, htmlLang: 'ru', app: true },
 ] as const;
 
 // Языки на паузе: старые переводы в готовых наборах для них остаются (тест наборов их допускает, но не требует)

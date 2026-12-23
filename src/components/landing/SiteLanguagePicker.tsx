@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Check, ChevronDown } from "lucide-react";
 import { useI18n } from "../../contexts/I18nContext";
 import { LANGUAGES, getLanguageInfo } from "../../locales/languages";
+import FlagMark from "../other/FlagMark";
 
 export default function SiteLanguagePicker() {
   const { t, language, setLanguage } = useI18n();
@@ -35,7 +36,7 @@ export default function SiteLanguagePicker() {
         aria-label={`${t.landing.nav.siteLanguage}: ${current.label}`}
         className="flex items-center gap-2 h-9 px-3 rounded-full text-sm font-medium text-muted hover:bg-inset hover:text-fg transition-colors"
       >
-        <span className="text-base leading-none">{current.flag}</span>
+        <FlagMark flag={current.flag} code={current.code} className="text-base" />
         <span className="hidden sm:inline text-fg">{current.label}</span>
         <ChevronDown size={14} className={`transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
@@ -67,7 +68,7 @@ export default function SiteLanguagePicker() {
                       : "text-fg hover:bg-inset "
                   }`}
                 >
-                  <span className="text-lg leading-none">{lang.flag}</span>
+                  <FlagMark flag={lang.flag} code={lang.code} className="text-lg" />
                   <span className="flex-1 text-left">{lang.label}</span>
                   {lang.code === language && <Check size={15} />}
                 </button>

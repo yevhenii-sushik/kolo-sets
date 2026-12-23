@@ -47,7 +47,7 @@ Kolo Sets puts this principle into practice with a clean, distraction-free inter
 
 ### 🌍 Multilingual Interface
 
-- Full UI in **🇬🇧 English**, **🇳🇴 Norsk**, and **🇷🇺 Русский**
+- Full UI in **🇬🇧 English**, **🇳🇴 Norsk**, and **Русский**
 - Instant language switching — no reload required
 - i18n-ready architecture for easy addition of new languages
 

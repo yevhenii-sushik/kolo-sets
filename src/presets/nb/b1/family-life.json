@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "baby",
@@ -30,7 +30,7 @@
       "word": "født",
       "partOfSpeech": "adjective",
       "explanation": "Kommet til verden.",
-      "example": "Jeg er født i 1990 og vokste opp i Murmansk.",
+      "example": "Jeg er født i 1990 og vokste opp i Tromsø.",
       "translation": { "ru": "рождённый" }
     },
     {
@@ -158,7 +158,7 @@
       "word": "å vokse opp",
       "partOfSpeech": "phrase",
       "explanation": "Å bli voksen.",
-      "example": "Jeg vokste opp i Murmansk, men har bodd i Norge i ti år.",
+      "example": "Jeg vokste opp i Polen, men har bodd i Norge i ti år.",
       "translation": { "ru": "вырасти" }
     },
     {

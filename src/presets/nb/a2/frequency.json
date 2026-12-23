@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "alltid",
@@ -115,7 +115,7 @@
       "partOfSpeech": "adverb",
       "explanation": "Før.",
       "explanationTr": { "ru": "Раньше, в прошлом или раньше обычного времени." },
-      "example": "Tidligere bodde jeg i Russland.",
+      "example": "Tidligere bodde jeg i Bergen.",
       "translation": { "ru": "раньше" }
     },
     {

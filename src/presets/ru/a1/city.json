@@ -1,12 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "gorod",
       "word": "го́род",
       "partOfSpeech": "noun",
       "explanation": "Много домов, улиц и людей.",
-      "example": "Москва́ — большо́й го́род.",
+      "example": "О́сло — краси́вый го́род.",
       "translation": { "en": "city", "uk": "місто", "no": "by", "de": "die Stadt", "es": "la ciudad", "fr": "la ville", "pt-BR": "a cidade", "lt": "miestas" }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "cards": [
     {
       "id": "hei",
@@ -150,7 +150,7 @@
       "word": "Jeg kommer fra …",
       "partOfSpeech": "phrase",
       "explanation": "Vi sier hvilket land vi er fra.",
-      "explanationTr": { "ru": "Так говорят о своей стране или городе: «Jeg kommer fra Russland»." },
+      "explanationTr": { "ru": "Так говорят о своей стране или городе: «Jeg kommer fra Polen»." },
       "example": "Jeg kommer fra Ukraina.",
       "translation": { "en": "I'm from …", "ru": "Я из …", "uk": "Я з …", "de": "Ich komme aus …", "es": "Soy de …", "fr": "Je viens de …", "pt-BR": "Eu sou de …", "lt": "Aš iš …" }
     },

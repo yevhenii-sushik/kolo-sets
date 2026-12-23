@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "cards": [
     {
       "id": "bank",
@@ -79,7 +79,7 @@
       "partOfSpeech": "noun",
       "explanation": "Et lite merke man setter på et brev.",
       "explanationTr": { "ru": "Маленькая наклейка на конверте, которая показывает, что отправка оплачена." },
-      "example": "Et frimerke til Russland, takk.",
+      "example": "Et frimerke til Sverige, takk.",
       "translation": { "ru": "марка" }
     },
     {

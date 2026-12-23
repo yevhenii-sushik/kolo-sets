@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "det-gjor-ikke-noe",
@@ -142,7 +142,7 @@
       "word": "Ikke sant?",
       "partOfSpeech": "phrase",
       "explanation": "Er det ikke riktig?",
-      "example": "Du er fra Russland, ikke sant?",
+      "example": "Du er fra Litauen, ikke sant?",
       "translation": { "ru": "Не так ли? Правда?" }
     },
     {

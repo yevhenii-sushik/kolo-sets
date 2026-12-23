@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": [
     {
       "id": "nol",
@@ -166,7 +166,7 @@
       "word": "два́дцать",
       "partOfSpeech": "numeral",
       "explanation": "20",
-      "example": "Э́то сто́ит два́дцать рубле́й.",
+      "example": "Э́то сто́ит два́дцать е́вро.",
       "translation": { "en": "twenty", "uk": "двадцять", "no": "tjue", "de": "zwanzig", "es": "veinte", "fr": "vingt", "pt-BR": "vinte", "lt": "dvidešimt" }
     }
   ]

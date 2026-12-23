@@ -9,6 +9,7 @@ import { memoryStrength, type Strength } from "../../utils/srs";
 import { plural } from "../../utils/plural";
 import { Card, Heading, cx } from "../../ui";
 import { CourseLevelBadge } from "../exams/CourseLevelBadge";
+import FlagMark from "../other/FlagMark";
 
 // Сила памяти слов курса — та же шкала, что значок на флэшкарте (srs.ts → memoryStrength): крепкие, крепнут,
 // учатся, новые. Полоска показывает, как слова переезжают слева направо
@@ -62,9 +63,7 @@ export function ProfileLanguages() {
               className="-mx-2 grid w-[calc(100%+1rem)] gap-2 rounded-2xl px-2 py-2 text-left transition-colors hover:bg-inset/60"
             >
               <span className="flex items-center gap-3">
-                <span aria-hidden className="text-2xl leading-none">
-                  {courseFlag(course.id, course.voice)}
-                </span>
+                <FlagMark flag={courseFlag(course.id, course.voice)} code={course.id} size="lg" className="text-2xl" />
                 <span className="flex min-w-0 flex-1 items-center gap-2">
                   <span className="min-w-0 truncate font-semibold text-fg">{courseName(course.id, locale)}</span>
                   {/* Уровень, подтверждённый экзаменом (docs/specs/15-words-tab.md, С7.3) */}

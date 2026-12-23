@@ -47,6 +47,7 @@ import ConfirmDialog from "../../components/ConfirmDialog";
 import Toast from "../../components/ui/Toast";
 import { PageHeader } from "../../components/other/PageSection";
 import { Segmented, SettingsGroup, SettingsRow } from "../../components/other/SettingsList";
+import FlagMark from "../../components/other/FlagMark";
 import { DAILY_NEW_OPTIONS, DailyNew } from "../../prefs/learning";
 import { openSaveProgress } from "../../components/auth/SaveProgress";
 import { useLangPhrase } from "../../components/cards/Explanation";
@@ -398,7 +399,7 @@ export default function SettingsPage() {
             icon={<Languages size={16} />}
             tone="info"
             title={s.language.title}
-            value={`${currentLanguage.flag} ${currentLanguage.label}`}
+            value={[currentLanguage.flag, currentLanguage.label].filter(Boolean).join(" ")}
             onClick={() => setPicker("language")}
           />
         </SettingsGroup>
@@ -595,9 +596,7 @@ export default function SettingsPage() {
                   active ? "bg-accent-soft text-accent-ink" : "text-fg hover:bg-inset",
                 )}
               >
-                <span aria-hidden className="text-xl leading-none">
-                  {lang.flag}
-                </span>
+                <FlagMark flag={lang.flag} code={lang.code} className="text-xl" />
                 <span lang={lang.code} className="flex-1 truncate">
                   {lang.label}
                 </span>

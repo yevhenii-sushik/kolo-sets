@@ -114,11 +114,12 @@ export default function CoursesPage() {
                   </Select>
                 </Field>
               ) : (
-                // Один вариант — произношение просто подписью, чтобы карточки курсов были одинаковыми
+                // Один вариант — произношение просто подписью, чтобы карточки курсов были одинаковыми. Без страны
+                // (эсперанто, русский — см. UNNAMED_REGIONS) подпись — название языка, а не код вроде «ru-RU»
                 <div className="grid gap-1.5">
                   <p className="text-sm font-medium text-fg">{c.pronunciation}</p>
                   <p className="text-sm text-muted">
-                    {[lang?.variants[0]?.flag, variantRegionName(course.voice, locale) ?? course.voice].filter(Boolean).join(" ")}
+                    {[lang?.variants[0]?.flag, variantRegionName(course.voice, locale) ?? name].filter(Boolean).join(" ")}
                   </p>
                 </div>
               )}
