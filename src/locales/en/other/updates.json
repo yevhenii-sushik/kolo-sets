@@ -12,9 +12,13 @@
     {
       "number": "0.6.2",
       "date": "December 2026",
-      "title": "Edit right where it is",
-      "intro": "Sets, folders and words now change in place, with no windows popping up, and typing on iPhone no longer leaves the menu floating in the middle of the screen.",
+      "title": "Your week in orbit",
+      "intro": "Home is now a night sky with your week circling a planet and one button to start. Sets, folders and words change right where they are, and typing on iPhone no longer leaves the menu floating in the middle of the screen.",
       "features": [
+        {
+          "title": "A new Home",
+          "text": "Your week is a planet with seven days around it: the days you practised glow orange, and today is ringed. Below it, one button starts today’s session. Within reach shows how close your next capsule and your next medal are."
+        },
         {
           "title": "Rename in place",
           "text": "Tap the pencil next to a set or a folder and its name turns into a field right where it stands. Folder colours open just below it. Press Enter or tap anywhere else to save, Esc to cancel."
@@ -29,7 +33,7 @@
         }
       ],
       "fixes": [
-        "The Words header matches Home, so the flag and title stay put when you switch tabs.",
+        "The Words header no longer jumps when you switch between My sets and Kolo sets.",
         "Deck cards no longer overlap the labels above them or get cut off at the edge of the page.",
         "Editing a word leaves room between the fields, and they fade in instead of snapping."
       ]
