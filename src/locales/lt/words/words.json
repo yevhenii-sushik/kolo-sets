@@ -164,7 +164,7 @@
     },
     "accuracy": "{n} % teisingai",
     "scrollTop": "Į viršų",
-    "drag": "Vilk, kad pakeistum tvarką"
+    "drag": "Vilk, kad pakeistum tvarką. Šia tvarka nauji žodžiai ateis į sesiją"
   },
   "share": {
     "action": "Dalintis",

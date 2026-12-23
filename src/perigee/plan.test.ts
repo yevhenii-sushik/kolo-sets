@@ -59,6 +59,21 @@ describe("pickCards", () => {
   });
 });
 
+describe("pickCards: порядок новых слов", () => {
+  it("внутри набора — по месту в наборе, а не по дате добавления", () => {
+    const [a, b, c] = [card(), card(), card()]; // добавлены в порядке a, b, c
+    const picked = pickCards([set([c, a, b])], now); // человек переставил c наверх
+    expect(picked.map((p) => p.card.id)).toEqual([c.id, a.id, b.id]);
+  });
+
+  it("наборы — по дате создания: сначала слова раньше заведённого набора", () => {
+    const [n1, n2, o1, o2] = [card(), card(), card(), card()];
+    const newer = { ...set([n1, n2], "newer"), createdAt: daysAgo(10) };
+    const older = { ...set([o1, o2], "older"), createdAt: daysAgo(50) };
+    expect(pickCards([newer, older], now).map((p) => p.card.id)).toEqual([o1.id, o2.id, n1.id, n2.id]);
+  });
+});
+
 describe("pickCards по одному набору", () => {
   it("слова только из набора, а дневной лимит — общий для курса", () => {
     const learnedToday = Array.from({ length: DAILY_NEW - 2 }, () => updateSRSData(card(), REMEMBER, now));

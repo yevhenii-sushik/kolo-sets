@@ -69,15 +69,21 @@ export const newLeftToday = (collections: Collection[], now: Date, dailyNew: num
   Math.max(0, dailyNew - introducedOn(collections.flatMap((c) => c.cards), now));
 
 /**
- * Слова для сессии: сначала к повторению (самые просроченные), потом новые (старые первыми)
+ * Слова для сессии: сначала к повторению (самые просроченные), потом новые — по порядку в наборе
  * в пределах лимита. extra — «Ещё новые слова» в обход дневного лимита.
  */
 // only — сессия по одному набору (кнопка «Учить» в наборе). Дневной лимит новых слов всё равно считаем
 // по всему курсу: иначе его легко обойти, проходя наборы по очереди
 export function pickCards(collections: Collection[], now: Date, extra = false, only?: string, dailyNew: number = DAILY_NEW): PlanCard[] {
-  const all = collections
-    .filter((col) => !only || col.id === only)
-    .flatMap((col) => col.cards.map((card) => ({ key: `${col.id}/${card.id}`, card, collectionId: col.id })));
+  // Новые слова — в том порядке, в каком человек их расставил в наборе (решение 2026-12-23, docs/specs/15-words-tab.md):
+  // раньше брали по дате добавления, и перестановка на очередь не влияла. Наборы — по дате создания (раньше
+  // заведённый — раньше), при равной — как пришли; внутри набора — по месту карточки
+  const sets = collections
+    .map((col, i) => ({ col, i }))
+    .filter(({ col }) => !only || col.id === only)
+    .sort((a, b) => time(a.col.createdAt) - time(b.col.createdAt) || a.i - b.i)
+    .map(({ col }) => col);
+  const all = sets.flatMap((col) => col.cards.map((card) => ({ key: `${col.id}/${card.id}`, card, collectionId: col.id })));
   const due = all
     .filter((c) => isDueAt(c.card, now))
     .sort((a, b) => time(a.card.srsData.nextReview) - time(b.card.srsData.nextReview))
@@ -85,8 +91,7 @@ export function pickCards(collections: Collection[], now: Date, extra = false, o
     .map((c) => ({ ...c, isNew: false }));
   const allowance = extra ? NEW_PER_SESSION : newLeftToday(collections, now, dailyNew);
   const fresh = all
-    .filter((c) => isNewCard(c.card))
-    .sort((a, b) => time(a.card.createdAt) - time(b.card.createdAt))
+    .filter((c) => isNewCard(c.card)) // all уже идёт по наборам и местам в них
     .slice(0, Math.min(SESSION_CARDS - due.length, NEW_PER_SESSION, allowance))
     .map((c) => ({ ...c, isNew: true }));
   return [...due, ...fresh];

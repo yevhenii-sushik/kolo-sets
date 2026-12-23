@@ -157,7 +157,7 @@
     },
     "accuracy": "{n} % riktig",
     "scrollTop": "Til toppen",
-    "drag": "Dra for å endre rekkefølgen"
+    "drag": "Dra for å endre rekkefølgen. Nye ord kommer inn i økten i denne rekkefølgen"
   },
   "share": {
     "action": "Del",

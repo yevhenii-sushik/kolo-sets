@@ -157,7 +157,7 @@
     },
     "accuracy": "{n}% correct",
     "scrollTop": "Back to top",
-    "drag": "Drag to reorder"
+    "drag": "Drag to reorder. New words come into the session in this order"
   },
   "share": {
     "action": "Share",
