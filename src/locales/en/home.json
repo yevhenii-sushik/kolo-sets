@@ -1,47 +1,8 @@
 {
-  "greeting": {
-    "morning": [
-      "Good morning",
-      "Fresh brain, fresh words",
-      "Coffee first, words second?",
-      "The early bird gets the words"
-    ],
-    "afternoon": [
-      "Good afternoon",
-      "Lunch break? Perfect for five words",
-      "Halfway through the day",
-      "A good moment for a quick round"
-    ],
-    "evening": [
-      "Good evening",
-      "Evenings are for words",
-      "Wind down with a quick review",
-      "One more round before the day ends?"
-    ],
-    "night": [
-      "Still up?",
-      "Night owl mode",
-      "A quiet hour for words",
-      "Midnight vocabulary club"
-    ]
-  },
   "guest": "Guest",
   "tip": {
     "title": "Tip"
   },
-  "stats": {
-    "working": {
-      "one": "word in progress",
-      "other": "words in progress"
-    },
-    "workingHint": "held for less than a month",
-    "strong": {
-      "one": "strong word",
-      "other": "strong words"
-    },
-    "strongHint": "held for a month or longer"
-  },
-  "achievements": "Achievements",
   "tipRefresh": "Another tip",
   "review": {
     "sessionTitle": {
@@ -76,11 +37,6 @@
     "limitText": "Perigee will bring today's words back tomorrow — that's how they stick. Want more anyway? Go ahead.",
     "limitButton": "More new words"
   },
-  "week": {
-    "counted": "Today counts",
-    "open": "Today is still ahead",
-    "closed": "Orbit closed"
-  },
   "nudge": {
     "away": {
       "one": "{n} day without practice — your words are drifting off orbit.",
@@ -107,15 +63,14 @@
       "Small steps every day beat big plans for Monday."
     ]
   },
-  "milestone": {
-    "label": "Next milestone",
-    "left": {
-      "one": "{n} more word held for a week or longer",
-      "other": "{n} more words held for a week or longer"
-    },
-    "target": "{m} words",
-    "done": "All milestones reached",
-    "learn": "Learn"
+  "ahead": {
+    "title": "Within reach",
+    "level": {
+      "left": {
+        "one": "{n} more XP, and a capsule is yours",
+        "other": "{n} more XP, and a capsule is yours"
+      }
+    }
   },
   "tips": {
     "brain_1": {

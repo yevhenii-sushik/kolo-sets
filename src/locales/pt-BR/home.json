@@ -1,47 +1,8 @@
 {
-  "greeting": {
-    "morning": [
-      "Bom dia",
-      "Mente fresca, palavras frescas",
-      "Primeiro o café, depois as palavras?",
-      "Deus ajuda quem cedo revisa"
-    ],
-    "afternoon": [
-      "Boa tarde",
-      "Hora do almoço? Perfeita para cinco palavras",
-      "Metade do dia já foi",
-      "Um bom momento para uma rodada rápida"
-    ],
-    "evening": [
-      "Boa noite",
-      "A noite é das palavras",
-      "Relaxe com uma revisão rápida",
-      "Mais uma rodada antes de o dia acabar?"
-    ],
-    "night": [
-      "Ainda sem dormir?",
-      "Modo coruja",
-      "Uma hora tranquila para as palavras",
-      "Clube do vocabulário da meia-noite"
-    ]
-  },
   "guest": "Visitante",
   "tip": {
     "title": "Dica"
   },
-  "stats": {
-    "working": {
-      "one": "palavra em andamento",
-      "other": "palavras em andamento"
-    },
-    "workingHint": "duram menos de um mês",
-    "strong": {
-      "one": "palavra firme",
-      "other": "palavras firmes"
-    },
-    "strongHint": "duram um mês ou mais"
-  },
-  "achievements": "Conquistas",
   "tipRefresh": "Outra dica",
   "review": {
     "sessionTitle": {
@@ -76,11 +37,6 @@
     "limitText": "Amanhã o Perigee traz de volta as palavras de hoje: é assim que elas ficam. Quer mais mesmo assim? Vá em frente.",
     "limitButton": "Mais palavras novas"
   },
-  "week": {
-    "counted": "Hoje já conta",
-    "open": "Hoje ainda falta",
-    "closed": "Órbita fechada"
-  },
   "nudge": {
     "away": {
       "one": "{n} dia sem praticar: suas palavras estão saindo de órbita.",
@@ -106,16 +62,6 @@
       "Seu eu do futuro agradece. Em dois idiomas.",
       "Passos pequenos todo dia valem mais que grandes planos para segunda."
     ]
-  },
-  "milestone": {
-    "label": "Próximo marco",
-    "left": {
-      "one": "Falta {n} palavra que dure uma semana ou mais",
-      "other": "Faltam {n} palavras que durem uma semana ou mais"
-    },
-    "target": "{m} palavras",
-    "done": "Todos os marcos alcançados",
-    "learn": "Aprender"
   },
   "firstSteps": {
     "title": "Primeiros passos",

@@ -1,47 +1,8 @@
 {
-  "greeting": {
-    "morning": [
-      "Buenos días",
-      "Mente fresca, palabras frescas",
-      "¿Primero café y luego palabras?",
-      "A quien madruga, las palabras le ayudan"
-    ],
-    "afternoon": [
-      "Buenas tardes",
-      "¿Pausa para comer? Perfecta para cinco palabras",
-      "Ya pasó medio día",
-      "Buen momento para una ronda rápida"
-    ],
-    "evening": [
-      "Buenas noches",
-      "Las noches son para las palabras",
-      "Relájate con un repaso rápido",
-      "¿Una ronda más antes de que acabe el día?"
-    ],
-    "night": [
-      "¿Aún sin dormir?",
-      "Modo búho",
-      "Una hora tranquila para las palabras",
-      "Club de vocabulario de medianoche"
-    ]
-  },
   "guest": "Invitado",
   "tip": {
     "title": "Consejo"
   },
-  "stats": {
-    "working": {
-      "one": "palabra en marcha",
-      "other": "palabras en marcha"
-    },
-    "workingHint": "aguantan menos de un mes",
-    "strong": {
-      "one": "palabra firme",
-      "other": "palabras firmes"
-    },
-    "strongHint": "aguantan un mes o más"
-  },
-  "achievements": "Logros",
   "tipRefresh": "Otro consejo",
   "review": {
     "sessionTitle": {
@@ -76,11 +37,6 @@
     "limitText": "Mañana Perigee te traerá de vuelta las palabras de hoy: así se quedan. ¿Quieres más de todos modos? Adelante.",
     "limitButton": "Más palabras nuevas"
   },
-  "week": {
-    "counted": "Hoy ya cuenta",
-    "open": "Hoy aún está por hacer",
-    "closed": "Órbita cerrada"
-  },
   "nudge": {
     "away": {
       "one": "{n} día sin practicar: tus palabras se salen de órbita.",
@@ -106,16 +62,6 @@
       "Tu yo del futuro te da las gracias. En dos idiomas.",
       "Pasos pequeños cada día valen más que grandes planes para el lunes."
     ]
-  },
-  "milestone": {
-    "label": "Próximo hito",
-    "left": {
-      "one": "Falta {n} palabra que aguante una semana o más",
-      "other": "Faltan {n} palabras que aguanten una semana o más"
-    },
-    "target": "{m} palabras",
-    "done": "Todos los hitos alcanzados",
-    "learn": "Aprender"
   },
   "firstSteps": {
     "title": "Primeros pasos",

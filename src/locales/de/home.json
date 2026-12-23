@@ -1,47 +1,8 @@
 {
-  "greeting": {
-    "morning": [
-      "Guten Morgen",
-      "Frischer Kopf, frische Wörter",
-      "Erst Kaffee, dann Wörter?",
-      "Morgenstund hat Wörter im Mund"
-    ],
-    "afternoon": [
-      "Guten Tag",
-      "Mittagspause? Perfekt für fünf Wörter",
-      "Halbzeit für heute",
-      "Ein guter Moment für eine schnelle Runde"
-    ],
-    "evening": [
-      "Guten Abend",
-      "Der Abend gehört den Wörtern",
-      "Zum Runterkommen: eine kurze Wiederholung",
-      "Noch eine Runde, bevor der Tag vorbei ist?"
-    ],
-    "night": [
-      "Noch wach?",
-      "Nachteulen-Modus",
-      "Eine ruhige Stunde für Wörter",
-      "Mitternachtsclub der Vokabeln"
-    ]
-  },
   "guest": "Gast",
   "tip": {
     "title": "Tipp"
   },
-  "stats": {
-    "working": {
-      "one": "Wort in Arbeit",
-      "other": "Wörter in Arbeit"
-    },
-    "workingHint": "sitzen unter einem Monat",
-    "strong": {
-      "one": "Wort, das sitzt",
-      "other": "Wörter, die sitzen"
-    },
-    "strongHint": "einen Monat und länger"
-  },
-  "achievements": "Erfolge",
   "tipRefresh": "Noch ein Tipp",
   "review": {
     "sessionTitle": {
@@ -76,11 +37,6 @@
     "limitText": "Morgen bringt Perigee die Wörter von heute zurück – so bleiben sie hängen. Willst du trotzdem mehr? Nur zu.",
     "limitButton": "Mehr neue Wörter"
   },
-  "week": {
-    "counted": "Heute zählt",
-    "open": "Heute steht noch aus",
-    "closed": "Orbit geschlossen"
-  },
   "nudge": {
     "away": {
       "one": "{n} Tag ohne Übung – deine Wörter driften aus dem Orbit.",
@@ -106,16 +62,6 @@
       "Dein zukünftiges Ich sagt danke. In zwei Sprachen.",
       "Kleine Schritte jeden Tag schlagen große Pläne für Montag."
     ]
-  },
-  "milestone": {
-    "label": "Nächstes Etappenziel",
-    "left": {
-      "one": "Noch {n} Wort, das eine Woche und länger sitzt",
-      "other": "Noch {n} Wörter, die eine Woche und länger sitzen"
-    },
-    "target": "{m} Wörter",
-    "done": "Alle Etappenziele erreicht",
-    "learn": "Lernen"
   },
   "firstSteps": {
     "title": "Erste Schritte",

@@ -1,47 +1,8 @@
 {
-  "greeting": {
-    "morning": [
-      "Bonjour",
-      "Esprit frais, mots frais",
-      "D'abord le café, ensuite les mots ?",
-      "Le monde appartient à ceux qui révisent tôt"
-    ],
-    "afternoon": [
-      "Bon après-midi",
-      "Pause déjeuner ? Parfait pour cinq mots",
-      "La moitié de la journée est passée",
-      "Un bon moment pour un tour rapide"
-    ],
-    "evening": [
-      "Bonsoir",
-      "Le soir, c'est pour les mots",
-      "Décompresse avec une petite révision",
-      "Encore un tour avant la fin de la journée ?"
-    ],
-    "night": [
-      "Toujours debout ?",
-      "Mode oiseau de nuit",
-      "Une heure calme pour les mots",
-      "Le club de vocabulaire de minuit"
-    ]
-  },
   "guest": "Invité",
   "tip": {
     "title": "Astuce"
   },
-  "stats": {
-    "working": {
-      "one": "mot en cours",
-      "other": "mots en cours"
-    },
-    "workingHint": "tiennent moins d'un mois",
-    "strong": {
-      "one": "mot solide",
-      "other": "mots solides"
-    },
-    "strongHint": "tiennent un mois ou plus"
-  },
-  "achievements": "Succès",
   "tipRefresh": "Une autre astuce",
   "review": {
     "sessionTitle": {
@@ -76,11 +37,6 @@
     "limitText": "Demain, Perigee te ramènera les mots d'aujourd'hui : c'est comme ça qu'ils restent. Tu en veux plus quand même ? Vas-y.",
     "limitButton": "Plus de nouveaux mots"
   },
-  "week": {
-    "counted": "Aujourd'hui compte",
-    "open": "Aujourd'hui reste à faire",
-    "closed": "Orbite bouclée"
-  },
   "nudge": {
     "away": {
       "one": "{n} jour sans pratique : tes mots dérivent hors de leur orbite.",
@@ -106,16 +62,6 @@
       "Ton futur toi te dit merci. En deux langues.",
       "De petits pas chaque jour valent mieux que de grands projets pour lundi."
     ]
-  },
-  "milestone": {
-    "label": "Prochain palier",
-    "left": {
-      "one": "Encore {n} mot qui tient une semaine ou plus",
-      "other": "Encore {n} mots qui tiennent une semaine ou plus"
-    },
-    "target": "{m} mots",
-    "done": "Tous les paliers atteints",
-    "learn": "Apprendre"
   },
   "firstSteps": {
     "title": "Premiers pas",

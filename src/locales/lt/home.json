@@ -1,49 +1,8 @@
 {
-  "greeting": {
-    "morning": [
-      "Labas rytas",
-      "Švieži protas – švieži žodžiai",
-      "Pirma kava, paskui žodžiai?",
-      "Kas anksti keliasi, tam žodžiai sekasi"
-    ],
-    "afternoon": [
-      "Laba diena",
-      "Pietų pertrauka? Puiki proga penkiems žodžiams",
-      "Pusė dienos jau praėjo",
-      "Geras metas greitam ratui"
-    ],
-    "evening": [
-      "Labas vakaras",
-      "Vakarai skirti žodžiams",
-      "Atsipalaiduok su greitu kartojimu",
-      "Dar vienas ratas prieš dienos pabaigą?"
-    ],
-    "night": [
-      "Dar nemiegi?",
-      "Naktinės pelėdos režimas",
-      "Rami valanda žodžiams",
-      "Vidurnakčio žodžių klubas"
-    ]
-  },
   "guest": "Svečias",
   "tip": {
     "title": "Patarimas"
   },
-  "stats": {
-    "working": {
-      "one": "mokomas žodis",
-      "few": "mokomi žodžiai",
-      "other": "mokomų žodžių"
-    },
-    "workingHint": "atmintyje trumpiau nei mėnesį",
-    "strong": {
-      "one": "tvirtas žodis",
-      "few": "tvirti žodžiai",
-      "other": "tvirtų žodžių"
-    },
-    "strongHint": "atmintyje mėnesį ar ilgiau"
-  },
-  "achievements": "Pasiekimai",
   "tipRefresh": "Kitas patarimas",
   "review": {
     "sessionTitle": {
@@ -82,11 +41,6 @@
     "limitText": "Perigee rytoj sugrąžins šiandienos žodžius – taip jie įsitvirtina. Vis tiek nori daugiau? Pirmyn.",
     "limitButton": "Daugiau naujų žodžių"
   },
-  "week": {
-    "counted": "Šiandiena įskaityta",
-    "open": "Šiandiena dar priešaky",
-    "closed": "Orbita uždaryta"
-  },
   "nudge": {
     "away": {
       "one": "{n} diena be mokymosi – tavo žodžiai slysta nuo orbitos.",
@@ -115,16 +69,16 @@
       "Maži žingsniai kasdien geriau nei dideli planai pirmadieniui."
     ]
   },
-  "milestone": {
-    "label": "Kitas etapas",
-    "left": {
-      "one": "Dar {n} žodis, išlaikytas savaitę ar ilgiau",
-      "few": "Dar {n} žodžiai, išlaikyti savaitę ar ilgiau",
-      "other": "Dar {n} žodžių, išlaikytų savaitę ar ilgiau"
-    },
-    "target": "Žodžių: {m}",
-    "done": "Visi etapai pasiekti",
-    "learn": "Mokytis"
+  "ahead": {
+    "title": "Jau arti",
+    "level": {
+      "left": {
+        "one": "Dar {n} XP – ir kapsulė tavo",
+        "few": "Dar {n} XP – ir kapsulė tavo",
+        "many": "Dar {n} XP – ir kapsulė tavo",
+        "other": "Dar {n} XP – ir kapsulė tavo"
+      }
+    }
   },
   "firstSteps": {
     "title": "Pirmi žingsniai",

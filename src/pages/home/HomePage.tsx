@@ -1,46 +1,46 @@
 import { useState, useMemo } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check, Lightbulb, RotateCw, ShieldCheck, Sprout, Trophy } from "lucide-react";
+import { ArrowRight, ChevronRight, Lightbulb, Medal, RotateCw, Sparkles } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
-import { useAuth } from "../../contexts/AuthContext";
 import { TIPS_ICONS } from "../../data/home/tips";
 import DailyGameWidget from "../../components/game/DailyGameWidget";
 import { FirstSteps, FirstStepsGuides, useFirstSteps } from "../../components/onboarding/FirstSteps";
 import { FEATURES } from "../../config/features";
 import { isNewCard } from "../../utils/storage";
 import { SESSION_CARDS, newLeftToday } from "../../perigee/plan";
-import { SESSIONS_SHOWN, forecastSession, knowledge } from "../../perigee/forecast";
+import { SESSIONS_SHOWN, forecastSession } from "../../perigee/forecast";
 import { localDateKey } from "../../utils/progress";
-import { medalCount } from "../../progression/medals";
+import { achievementsFor } from "../../utils/achievements";
+import { closest } from "../../progression/medalShelf";
+import { rewardsAhead, type AheadRow } from "../../progression/ahead";
+import { useAchievementProgress } from "../../hooks/useAchievementProgress";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural, type PluralForms } from "../../utils/plural";
 import { ButtonLink, Card, Heading, IconButton, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
-import { OrbitRing } from "../../components/progress/OrbitRing";
+import { WeekDays, WeekStatus } from "../../components/progress/WeekOrbit";
 import { OrbitScene, type SceneKind } from "../../components/scenes/OrbitScene";
 import { pickNudge } from "../../motivation/nudge";
 import { useMediaQuery } from "../../hooks/useMediaQuery";
 
-const MILESTONES = [10, 25, 50, 100, 200, 500];
-
-// Главная: приветствие → что делать сейчас (у новичка — «Первые шаги», дальше — повторение, новые слова
-// или наборы) с орбитой недели → знания → игра дня и совет (оба пока выключены). В главной карточке — «голос» Kolo (фраза по
-// настоящим данным: перерыв, орбита недели, вчерашний счёт) и живая сцена под состояние слов (docs/roadmap.md, «Живой Kolo»).
-// Главная зовёт на одну сессию, а не показывает гору, и считает знания, а не добавленное (шаг 12 в docs/specs/06-audit-fixes.md)
+// Главная — экран «Сегодня» (docs/specs/16-home.md, варианты Б и В): одна кнопка общей сессии Perigee — больше её
+// нигде нет, — дни недели и «Уже близко» (награды, до которых ближе всего). Приветствие с именем, кубок, цифры
+// знаний и веха убраны (решение 2026-12-23): имя и медали — в профиле, кольцо орбиты — в шапке.
+// В главной карточке — «голос» Kolo (фраза по настоящим данным) и живая сцена под состояние слов (docs/roadmap.md,
+// «Живой Kolo»). Главная зовёт на одну сессию, а не показывает гору (шаг 12 в docs/specs/06-audit-fixes.md)
 export default function HomePage() {
   const { t, language } = useI18n();
   const h = t.home;
-  const { profile, collections, totalCards, profileLoading, contentReady, progression, loot, prefs } = useData();
-  const { user } = useAuth();
+  const { profile, collections, totalCards, contentReady, progression, prefs } = useData();
   const locale = getLanguageInfo(language).htmlLang;
   const count = (n: number, forms: PluralForms) => plural(locale, n, forms);
 
   const firstSteps = useFirstSteps();
   const wide = useMediaQuery("(min-width: 640px)"); // sm: где стоит сцена главной карточки
-  // Без наборов главная соврала бы: «Начни с первого набора», «0 слов», а через полсекунды
-  // перескочила бы на «12 слов к повторению». Обычно наборы уже есть в кэше устройства и
-  // скелетона не видно; он нужен при первом входе с устройства и пока наборов ещё нет
+  // Без наборов главная соврала бы: «Начни с первого набора», а через полсекунды перескочила бы на
+  // «12 слов к повторению». Обычно наборы уже есть в кэше устройства и скелетона не видно; он нужен при
+  // первом входе с устройства и пока наборов ещё нет
   const loading = !contentReady;
   const reveal = useReveal(loading);
 
@@ -81,12 +81,6 @@ export default function HomePage() {
     return profile?.studyHistory?.find((d: any) => d.date === today)?.cardsStudied ?? 0;
   }, [profile?.studyHistory]);
 
-  // ── Орбита недели: то же кольцо, что в шапке, но крупно и с сегодняшним днём. Раньше здесь было кольцо карточек за день —
-  // два одинаковых кольца с разным смыслом (находка Л4)
-  const orbit = progression?.orbit;
-  const orbitDone = orbit ? Math.min(orbit.days.length, orbit.goal) : 0;
-  const todayCounted = !!orbit?.days.includes(localDateKey(new Date()));
-
   // «Голос» главной: что сказать именно сейчас (src/motivation/nudge.ts). Пока наборов нет, говорить
   // о перерывах и орбитах рано — там и так «Начни с первого набора»
   const nudge = useMemo(() => {
@@ -106,54 +100,24 @@ export default function HomePage() {
     return typeof line === "string" ? line : count(n.n ?? 0, line);
   }, [collections.length, totalCards, todayStudied, session.due, profile?.studyHistory, progression?.orbit, h, locale]);
 
-  // ── Знания и веха: следующее круглое число слов, которые держатся неделю и дольше (почему не крепких — forecast.ts) ──
-  const known = useMemo(() => knowledge(collections), [collections]);
-  const nextMilestone = MILESTONES.find((m) => known.held < m) ?? null;
-  const milestonePct = nextMilestone ? Math.min(100, Math.round((known.held / nextMilestone) * 100)) : 100;
-
-  const greeting = useMemo(() => {
-    const hour = new Date().getHours();
-    const period = hour >= 5 && hour < 12 ? "morning" : hour >= 12 && hour < 18 ? "afternoon" : hour >= 18 && hour < 23 ? "evening" : "night";
-    const options = h.greeting[period];
-    return options[(hour + new Date().getDate()) % options.length];
-  }, [h.greeting]);
-
-  // Имя из профиля, а если его там нет (старые аккаунты) — из аккаунта, как в профиле
-  const name = (profile?.displayName || user?.displayName)?.split(" ")[0] || (profileLoading ? "…" : h.guest);
-  // Тот же счёт медалей, что в профиле (src/progression/medals.ts)
-  const medals = medalCount({
-    achievements: profile?.achievements ?? [],
-    medals: loot.medals,
-    legacyFlames: typeof profile?.legacyFlames === "number" ? profile.legacyFlames : null,
-  });
+  // ── Уже близко: уровень и ближайшая медаль (src/progression/ahead.ts). Медаль — как «почти получено»
+  // в профиле: тот же расчёт прогресса (hooks/useAchievementProgress)
+  const progressOf = useAchievementProgress();
+  const unlocked = useMemo<string[]>(() => profile?.achievements ?? [], [profile?.achievements]);
+  const nearMedal = useMemo(() => closest(achievementsFor(unlocked), unlocked, progressOf, 1)[0], [unlocked, progressOf]);
+  const ahead = useMemo(
+    () =>
+      rewardsAhead({
+        xp: progression?.xp,
+        medal: nearMedal && { id: nearMedal.item.id, current: nearMedal.progress.current, target: nearMedal.progress.target },
+      }),
+    [progression?.xp, nearMedal],
+  );
+  const orbit = progression?.orbit;
 
   return (
     <div className="grid gap-4 sm:gap-5">
-      {/* ── Приветствие ── */}
-      <header className="flex items-center justify-between gap-4">
-        <div className="flex min-w-0 items-center gap-3">
-          {profile?.photoURL || user?.photoURL ? (
-            <img src={profile?.photoURL || user?.photoURL || ""} alt="" className="h-12 w-12 shrink-0 rounded-full object-cover" />
-          ) : (
-            <span aria-hidden className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-accent-soft font-display text-lg font-extrabold text-accent-ink">
-              {name.charAt(0).toUpperCase()}
-            </span>
-          )}
-          <div className="min-w-0">
-            <Text size="sm" tone="muted">
-              {greeting}
-            </Text>
-            <Heading size={1} className="truncate">
-              {name}
-            </Heading>
-          </div>
-        </div>
-        <ButtonLink to="/profile" variant="secondary" size="sm" iconLeft={<Trophy size={16} />} aria-label={h.achievements} title={h.achievements}>
-          {medals.unlocked}/{medals.total}
-        </ButtonLink>
-      </header>
-
-      {/* ── Что делать сейчас: у новичка — «Первые шаги»; потом — повторение, новые слова или наборы; справа — орбита недели ── */}
+      {/* ── Что делать сейчас: у новичка — «Первые шаги»; потом — повторение, новые слова или наборы ── */}
       <FirstStepsGuides model={firstSteps} />
       {loading ? (
         <HomeSkeleton label={t.loading} />
@@ -162,9 +126,8 @@ export default function HomePage() {
       {firstSteps.mode !== "hidden" ? (
         <FirstSteps model={firstSteps} />
       ) : (
-      <Card tone="inverse" padding="lg" className="relative grid gap-8 overflow-hidden sm:grid-cols-[1fr_auto] sm:items-center">
-        {/* Сцена: на телефоне выглядывает из правого верхнего угла (орбита недели — внизу карточки), на широком
-            экране обходит кольцо недели — слова-спутники кружат вокруг неё */}
+      <Card tone="inverse" padding="lg" className="relative grid gap-8 overflow-hidden sm:min-h-72 sm:grid-cols-[1fr_auto] sm:items-center">
+        {/* Сцена: на телефоне выглядывает из правого верхнего угла, на широком экране стоит справа от текста */}
         {!wide && <OrbitScene kind={now.scene} tone="inverse" className="absolute -right-16 -top-16 h-52 w-52" />}
         <div className="relative grid justify-items-start gap-3">
           {nudge && (
@@ -179,79 +142,43 @@ export default function HomePage() {
           <Heading size={1} as="h2" tone="inverse">
             {now.title}
           </Heading>
-          <Text tone="inverse">{now.text}</Text>
+          <Text tone="inverse" className="max-w-md">
+            {now.text}
+          </Text>
           <ButtonLink to={now.to} size="lg" iconRight={<ArrowRight size={18} />} className="mt-2">
             {now.button}
           </ButtonLink>
         </div>
-        <div className="relative flex items-center gap-4 sm:grid sm:justify-items-center sm:gap-3 sm:text-center">
-          {/* relative у кольца и подписи — чтобы они лежали поверх сцены */}
-          <div className="relative grid shrink-0 place-items-center">
-            {wide && (
-              <OrbitScene kind={now.scene} tone="inverse" halo className="absolute left-1/2 top-1/2 h-68 w-68 -translate-x-1/2 -translate-y-1/2" />
-            )}
-            <span className="relative">
-              {/* Сервер ещё ни разу не ответил — кольцо без цифр: «0 из 3» было бы неправдой */}
-              <OrbitRing
-                goal={orbit?.goal ?? 3}
-                done={orbitDone}
-                closed={orbit?.closed ?? false}
-                size={112}
-                track="inverse"
-                label={orbit && `${t.orbit.label}: ${t.orbit.daysOf.replace("{done}", String(orbitDone)).replace("{goal}", String(orbit.goal))}`}
-              >
-                {orbit && (
-                  <span className="font-display text-2xl font-extrabold tabular-nums text-on-inverse">
-                    {orbitDone}
-                    <span className="text-base text-on-inverse/50">/{orbit.goal}</span>
-                  </span>
-                )}
-              </OrbitRing>
-            </span>
-          </div>
-          <div className="relative">
-            <p className="text-sm font-semibold text-on-inverse">{t.orbit.label}</p>
-            {orbit && (
-              <p className="flex items-center gap-1.5 text-sm text-on-inverse/75 sm:justify-center">
-                {todayCounted && <Check size={14} strokeWidth={3} aria-hidden className="shrink-0" />}
-                {todayCounted ? h.week.counted : orbit.closed ? h.week.closed : h.week.open}
-              </p>
-            )}
-          </div>
-        </div>
+        {wide && <OrbitScene kind={now.scene} tone="inverse" halo className="relative h-56 w-56" />}
       </Card>
       )}
 
-      {/* ── Знания и веха ── */}
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        <StatCard icon={<Sprout size={18} />} value={known.working} label={count(known.working, h.stats.working)} hint={h.stats.workingHint} />
-        <StatCard icon={<ShieldCheck size={18} />} value={known.strong} label={count(known.strong, h.stats.strong)} hint={h.stats.strongHint} />
-        <Card className="col-span-2 grid content-between gap-4">
-          <div className="flex items-baseline justify-between gap-3">
-            <p className="text-sm font-semibold text-fg">{h.milestone.label}</p>
-            {nextMilestone && <p className="text-sm text-faint tabular-nums">{h.milestone.target.replace("{m}", String(nextMilestone))}</p>}
-          </div>
-          <div className="h-2 overflow-hidden rounded-full bg-track">
-            <motion.div
-              initial={{ width: 0 }}
-              animate={{ width: `${milestonePct}%` }}
-              transition={{ duration: 0.5, ease: "easeOut" }}
-              className="h-full rounded-full bg-info"
-            />
-          </div>
-          <div className="flex items-center justify-between gap-3">
-            <p className="text-sm text-muted">{nextMilestone ? count(nextMilestone - known.held, h.milestone.left) : h.milestone.done}</p>
-            {/* Ведёт туда же, куда главная кнопка, — учить. Учить нечего или дневной лимит новых исчерпан — ссылки нет:
-                «Учить» молча повело бы в обход лимита */}
-            {now.to === "/learn" && (
-              <Link to={now.to} className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-accent-ink hover:underline underline-offset-2">
-                {h.milestone.learn}
-                <ArrowRight size={14} aria-hidden />
-              </Link>
-            )}
-          </div>
-        </Card>
-      </div>
+      {/* ── Неделя и «Уже близко». Сервер ещё ни разу не ответил — ни того ни другого: «0 из 3» было бы неправдой ── */}
+      {orbit && (
+        <div className={cx("grid gap-4 sm:gap-5", ahead.length > 0 && "md:grid-cols-2")}>
+          <Card className="grid content-start gap-4">
+            <Link to="/orbit" className="-m-1 flex items-center justify-between gap-3 rounded-xl p-1 transition-colors hover:bg-inset/60">
+              <span className="text-sm font-semibold text-fg">{t.orbit.label}</span>
+              <span className="flex items-center gap-1 text-sm text-muted tabular-nums">
+                {t.orbit.daysOf.replace("{done}", String(Math.min(orbit.days.length, orbit.goal))).replace("{goal}", String(orbit.goal))}
+                <ChevronRight size={16} aria-hidden />
+              </span>
+            </Link>
+            <WeekDays orbit={orbit} />
+            <WeekStatus orbit={orbit} />
+          </Card>
+          {ahead.length > 0 && (
+            <Card className="grid content-start gap-2">
+              <h2 className="mb-1 text-sm font-semibold text-fg">{h.ahead.title}</h2>
+              <ul className="grid gap-1">
+                {ahead.map((row) => (
+                  <AheadItem key={row.kind} row={row} />
+                ))}
+              </ul>
+            </Card>
+          )}
+        </div>
+      )}
 
       </div>
       )}
@@ -264,6 +191,44 @@ export default function HomePage() {
         </div>
       )}
     </div>
+  );
+}
+
+// Строка «Уже близко»: что это, сколько осталось и полоса. Ведёт туда, где награда видна целиком:
+// уровень — к наградам, медаль — в профиль
+function AheadItem({ row }: { row: AheadRow }) {
+  const { t, language } = useI18n();
+  const a = t.home.ahead;
+  const locale = getLanguageInfo(language).htmlLang;
+  const medal = row.kind === "medal" ? (t.profile.achievementsList as Record<string, { name: string; description: string } | undefined>)[row.id] : null;
+  const item =
+    row.kind === "level"
+      ? { to: "/rewards", icon: <Sparkles size={18} />, title: t.orbit.moments.level.replace("{n}", String(row.level)), text: plural(locale, row.left, a.level.left) }
+      : { to: "/profile", icon: <Medal size={18} />, title: medal?.name ?? "", text: medal?.description ?? "" };
+  const pct = Math.min(100, Math.round((row.done / row.target) * 100));
+  return (
+    <li>
+      <Link to={item.to} className="-mx-2 flex items-center gap-3 rounded-2xl px-2 py-2 transition-colors hover:bg-inset/60">
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-accent-soft text-accent-ink">{item.icon}</span>
+        <span className="grid min-w-0 flex-1 gap-1.5">
+          <span className="flex items-baseline justify-between gap-3">
+            <span className="truncate text-sm font-semibold text-fg">{item.title}</span>
+            <span className="shrink-0 text-xs font-semibold text-faint tabular-nums">
+              {row.done}/{row.target}
+            </span>
+          </span>
+          <span className="h-1.5 overflow-hidden rounded-full bg-track">
+            <motion.span
+              className="block h-full rounded-full bg-accent"
+              initial={{ width: 0 }}
+              animate={{ width: `${pct}%` }}
+              transition={{ duration: 0.5, ease: "easeOut" }}
+            />
+          </span>
+          <span className="truncate text-sm text-muted">{item.text}</span>
+        </span>
+      </Link>
+    </li>
   );
 }
 
@@ -315,32 +280,17 @@ function TipOfDay() {
   );
 }
 
-// Форма главной на время загрузки: крупная карточка «что делать сейчас», две цифры и веха
+// Форма главной на время загрузки: крупная карточка «что делать сейчас», неделя и «Уже близко»
 function HomeSkeleton({ label }: { label: string }) {
   return (
     <Loading label={label}>
       <div className="grid gap-4 sm:gap-5">
-        <Skeleton className="h-96 rounded-4xl sm:h-64" />
-        <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-          <Skeleton tone="surface" className="h-40 rounded-4xl" />
-          <Skeleton tone="surface" className="h-40 rounded-4xl" />
-          <Skeleton tone="surface" className="col-span-2 h-32 rounded-4xl lg:h-40" />
+        <Skeleton className="h-96 rounded-4xl sm:h-72" />
+        <div className="grid gap-4 sm:gap-5 md:grid-cols-2">
+          <Skeleton tone="surface" className="h-44 rounded-4xl" />
+          <Skeleton tone="surface" className="h-44 rounded-4xl" />
         </div>
       </div>
     </Loading>
-  );
-}
-
-function StatCard({ icon, value, label, hint }: { icon: React.ReactNode; value: number; label: string; hint: string }) {
-  return (
-    // content-start: подписи бывают в одну и в две строки, а числа двух карточек должны стоять на одной высоте
-    <Card className="grid content-start gap-6">
-      <span className="grid h-9 w-9 place-items-center rounded-xl bg-inset text-muted">{icon}</span>
-      <div>
-        <p className="font-display text-3xl font-extrabold leading-none text-fg tabular-nums">{value}</p>
-        <p className="mt-1.5 text-sm font-semibold text-fg">{label}</p>
-        <p className="text-sm leading-snug text-muted">{hint}</p>
-      </div>
-    </Card>
   );
 }

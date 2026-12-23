@@ -1,10 +1,11 @@
-import { useState, useMemo, useCallback } from "react";
+import { useState, useMemo } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth } from "../../contexts/AuthContext";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
-import { UserProfile, Achievement } from "../../types";
-import { achievementsFor, getAchievementProgress } from "../../utils/achievements";
+import { UserProfile } from "../../types";
+import { achievementsFor } from "../../utils/achievements";
+import { useAchievementProgress } from "../../hooks/useAchievementProgress";
 import { formatDuration } from "../../utils/progress";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
@@ -17,7 +18,6 @@ import { CapsuleOpenModal } from "../../components/rewards/CapsuleOpenModal";
 import { ItemArt } from "../../components/rewards/ItemArt";
 import { CAPSULE_ITEMS, COLLECTIONS } from "../../../server/core/items";
 import { BETA_MEDAL } from "../../../server/core/loot";
-import { countCards } from "../../../server/core/cards";
 import { medalCount } from "../../progression/medals";
 import { closest } from "../../progression/medalShelf";
 import {
@@ -53,7 +53,6 @@ export default function ProfilePage() {
   const {
     profile: rawProfile,
     allTotalCards: totalCards,
-    allCollections: collections,
     profileLoading,
     refreshProfile,
     progression,
@@ -91,18 +90,8 @@ export default function ProfilePage() {
     };
   }, [rawProfile, user, t.home.guest]);
 
-  // Медали за слова и наборы сервер считает по начатым словам (server/core/cards.ts) — прогресс считаем так же,
-  // иначе после готового набора полоса «50 слов» полная, а медаль закрыта (docs/specs/06-audit-fixes.md, шаг 1)
-  const started = useMemo(() => countCards(collections), [collections]);
-  const progressOf = useCallback(
-    (a: Achievement) =>
-      getAchievementProgress(a, profile, started.startedCards, {
-        collectionsCount: started.startedSets,
-        hasCollection: collections.length > 0,
-        orbit,
-      }),
-    [profile, started, collections.length, orbit],
-  );
+  // Прогресс к медалям — тот же, что у «Уже близко» на главной
+  const progressOf = useAchievementProgress();
 
   // Все медали полки: памятные (бета, огоньки, собранные коллекции), нынешние достижения и прежние, если получены
   const shelf = useMemo<ShelfMedal[]>(() => {

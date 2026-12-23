@@ -1,47 +1,8 @@
 {
-  "greeting": {
-    "morning": [
-      "God morgen",
-      "Frisk hjerne, friske ord",
-      "Kaffe først, ord etterpå?",
-      "Morgenstund har ord i munn"
-    ],
-    "afternoon": [
-      "God dag",
-      "Lunsjpause? Perfekt for fem ord",
-      "Halvveis gjennom dagen",
-      "Et godt øyeblikk for en rask runde"
-    ],
-    "evening": [
-      "God kveld",
-      "Kvelden er for ord",
-      "Senk skuldrene med en rask repetisjon",
-      "En runde til før dagen er over?"
-    ],
-    "night": [
-      "Fortsatt våken?",
-      "Nattugle-modus",
-      "En stille time for ord",
-      "Midnattsklubben for ord"
-    ]
-  },
   "guest": "Gjest",
   "tip": {
     "title": "Tips"
   },
-  "stats": {
-    "working": {
-      "one": "ord i gang",
-      "other": "ord i gang"
-    },
-    "workingHint": "sitter i under en måned",
-    "strong": {
-      "one": "ord som sitter",
-      "other": "ord som sitter"
-    },
-    "strongHint": "i en måned eller lenger"
-  },
-  "achievements": "Prestasjoner",
   "tipRefresh": "Et annet tips",
   "review": {
     "sessionTitle": {
@@ -76,11 +37,6 @@
     "limitText": "I morgen tar Perigee frem dagens ord igjen – slik sitter de bedre. Vil du ha flere likevel? Bare kjør på.",
     "limitButton": "Flere nye ord"
   },
-  "week": {
-    "counted": "I dag teller",
-    "open": "I dag gjenstår",
-    "closed": "Banen er lukket"
-  },
   "nudge": {
     "away": {
       "one": "{n} dag uten øving – ordene dine driver ut av bane.",
@@ -107,15 +63,14 @@
       "Små steg hver dag slår store planer for mandag."
     ]
   },
-  "milestone": {
-    "label": "Neste milepæl",
-    "left": {
-      "one": "{n} ord til som sitter i en uke eller lenger",
-      "other": "{n} ord til som sitter i en uke eller lenger"
-    },
-    "target": "{m} ord",
-    "done": "Alle milepæler er nådd",
-    "learn": "Studer"
+  "ahead": {
+    "title": "Nesten der",
+    "level": {
+      "left": {
+        "one": "{n} XP til, så er kapselen din",
+        "other": "{n} XP til, så er kapselen din"
+      }
+    }
   },
   "tips": {
     "brain_1": {
