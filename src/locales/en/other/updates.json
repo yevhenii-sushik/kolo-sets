@@ -10,6 +10,31 @@
   },
   "versions": [
     {
+      "number": "0.6.2",
+      "date": "December 2026",
+      "title": "Edit right where it is",
+      "intro": "Sets, folders and words now change in place, with no windows popping up, and typing on iPhone no longer leaves the menu floating in the middle of the screen.",
+      "features": [
+        {
+          "title": "Rename in place",
+          "text": "Tap the pencil next to a set or a folder and its name turns into a field right where it stands. Folder colours open just below it. Press Enter or tap anywhere else to save, Esc to cancel."
+        },
+        {
+          "title": "A new set looks like a deck",
+          "text": "A new set appears as an empty deck at the start of the list, waiting for a name. Type one and tap outside to create it; leave it empty and it disappears."
+        },
+        {
+          "title": "Typing on iPhone",
+          "text": "While the keyboard is open, the bottom menu steps aside, and Cancel and Save sit right above the keys instead of hanging halfway up the screen."
+        }
+      ],
+      "fixes": [
+        "The Words header matches Home, so the flag and title stay put when you switch tabs.",
+        "Deck cards no longer overlap the labels above them or get cut off at the edge of the page.",
+        "Editing a word leaves room between the fields, and they fade in instead of snapping."
+      ]
+    },
+    {
       "number": "0.6.1",
       "date": "December 2026",
       "title": "Your order, your profile",
