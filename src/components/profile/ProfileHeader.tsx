@@ -7,6 +7,7 @@ import { useAuth } from "../../contexts/AuthContext";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
 import { useToast } from "../../hooks/useToast";
+import { useKeyboardTop } from "../../hooks/useKeyboard";
 import { updateUserProfile } from "../../firebase/firestore";
 import { uploadAvatar, AvatarUploadError } from "../../utils/avatarUpload";
 import { saveLook } from "../../api/progress";
@@ -55,6 +56,8 @@ const SLOT_ICON: Record<ItemKind, LucideIcon> = {
 export function ProfileHeader({ stats, onEditing }: { stats: ProfileStat[]; onEditing?: (editing: boolean) => void }) {
   const { t } = useI18n();
   const p = t.profile;
+  // Пока открыта клавиатура, «Отмена / Сохранить» стоит вплотную над ней, а не над спрятанным меню (hooks/useKeyboard)
+  const kbTop = useKeyboardTop();
   const lk = p.look;
   const { user } = useAuth();
   const { profile: raw, refreshProfile, progression, loot, applyLoot } = useData();
@@ -417,7 +420,8 @@ export function ProfileHeader({ stats, onEditing }: { stats: ProfileStat[]; onEd
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 16 }}
             transition={tween(DUR.base)}
-            className="pointer-events-none fixed inset-x-0 bottom-24 z-60 flex justify-center px-4 md:bottom-6"
+            className={cx("pointer-events-none fixed inset-x-0 z-60 flex justify-center px-4", kbTop === null ? "bottom-24 md:bottom-6" : "-translate-y-full pb-2")}
+            style={kbTop === null ? undefined : { top: kbTop }}
           >
             <div className="pointer-events-auto flex w-full max-w-sm gap-2 rounded-full border border-line bg-surface/95 p-2 shadow-xl backdrop-blur">
               <Button variant="ghost" className="flex-1" onClick={() => setEditing(false)} disabled={saving}>

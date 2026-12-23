@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Button } from "../../ui";
+import { Button, cx } from "../../ui";
+import { useKeyboardTop } from "../../hooks/useKeyboard";
 import { DUR, tween } from "../../design/motion";
 import { useI18n } from "../../contexts/I18nContext";
 
@@ -19,6 +20,8 @@ export default function DraftBar({
   onSave: () => void;
 }) {
   const { t } = useI18n();
+  // Пока открыта клавиатура, панель стоит вплотную над ней, а не над спрятанным меню (hooks/useKeyboard)
+  const kbTop = useKeyboardTop();
 
   useEffect(() => {
     if (!open) return;
@@ -38,7 +41,8 @@ export default function DraftBar({
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 16 }}
           transition={tween(DUR.base)}
-          className="pointer-events-none fixed inset-x-0 bottom-24 z-60 flex justify-center px-4 md:bottom-6"
+          className={cx("pointer-events-none fixed inset-x-0 z-60 flex justify-center px-4", kbTop === null ? "bottom-24 md:bottom-6" : "-translate-y-full pb-2")}
+          style={kbTop === null ? undefined : { top: kbTop }}
         >
           {/* mousedown не уводит фокус из поля: клавиатура телефона не прячется до нажатия */}
           <div

@@ -5,12 +5,16 @@ import { useData } from "../../contexts/DataContext";
 import { motion } from "framer-motion";
 import { PILL_SPRING } from "../../design/motion";
 import { cx } from "../../ui";
+import { useKeyboardOpen } from "../../hooks/useKeyboard";
 
 // Нижняя навигация на телефоне
 export default function BottomNav() {
   const { t } = useI18n();
   // Неоткрытые капсулы — точка на «Профиле»
   const { loot } = useData();
+  // Пока открыта клавиатура, меню не нужно: iOS не прячет его под клавиатуру, а поднимает посреди экрана
+  const keyboard = useKeyboardOpen();
+  if (keyboard) return null;
 
   return (
     <nav className="md:hidden fixed inset-x-0 bottom-0 z-50 flex h-24 items-center justify-around border-t border-line bg-bg/90 px-2 pb-[max(1.25rem,env(safe-area-inset-bottom))] backdrop-blur-lg">
