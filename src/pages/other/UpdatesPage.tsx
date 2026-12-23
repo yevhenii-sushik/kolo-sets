@@ -35,9 +35,11 @@ export default function UpdatesPage() {
 
   return (
     <div className="mx-auto lg:flex lg:max-w-232 lg:items-start lg:gap-10">
-      <nav aria-label={u.sidebarTitle} className="sticky top-24 hidden w-48 shrink-0 lg:block">
+      {/* Список версий — до низа окна (6rem сверху под шапку, 2rem снизу), а не на 70 % высоты: раньше он обрывался
+          посреди экрана и прокручивался, хотя место было. Прокрутка остаётся, только если версий больше, чем влезает */}
+      <nav aria-label={u.sidebarTitle} className="sticky top-24 hidden max-h-[calc(100dvh-8rem)] w-48 shrink-0 flex-col lg:flex">
         <p className="mb-3 px-3 text-sm font-semibold text-muted">{u.sidebarTitle}</p>
-        <ul className="no-scrollbar grid max-h-[70vh] gap-0.5 overflow-y-auto">
+        <ul className="no-scrollbar grid min-h-0 gap-0.5 overflow-y-auto">
           {versions.map((v) => {
             const active = activeVersion === v.number;
             return (

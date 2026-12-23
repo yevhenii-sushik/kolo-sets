@@ -10,6 +10,33 @@
   },
   "versions": [
     {
+      "number": "0.6.1",
+      "date": "December 2026",
+      "title": "Your order, your profile",
+      "intro": "New words now come in the order you give them, your profile tells you what it’s still missing, and Kolo behaves more like an app than a web page.",
+      "features": [
+        {
+          "title": "New words in your order",
+          "text": "The session brings in new words the way they stand in the set, top to bottom, and the set you added first comes first. Drag a word higher and you’ll meet it sooner."
+        },
+        {
+          "title": "Make the profile yours",
+          "text": "Your profile shows what’s still missing — a name, a photo, something from your collection to wear — with a button straight into editing. Not now? Hide it."
+        },
+        {
+          "title": "Feels like an app",
+          "text": "Pages no longer zoom when you pinch or double-tap, text doesn’t get selected while you tap through cards, and a long press on iPhone or iPad no longer opens a link preview. The browser’s translator stays off too: Kolo is already in your language, and the translator used to scramble it."
+        }
+      ],
+      "fixes": [
+        "“Edit profile” in Settings opens your profile ready to edit.",
+        "“How Kolo works” in Settings and Support opens the guide instead of replaying the welcome tour.",
+        "“Discover more” in the More tab takes you straight to Woky.",
+        "The What’s new sidebar reaches the bottom of the window instead of stopping halfway and scrolling.",
+        "The Kolo logo turns only forward when you point at it."
+      ]
+    },
+    {
       "number": "0.6.0",
       "date": "December 2026",
       "title": "Levels, exams and Norwegian up to B2",
