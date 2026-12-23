@@ -237,14 +237,22 @@ describe("опыт и орбиты", () => {
   });
 });
 
+// Пояс, где сейчас полдень. Ночью (0–5) и рано утром (5–7) первая тренировка даёт ещё и «Сову» или «Жаворонка»:
+// с ними опыт переходит за 100, уровень 2 приносит вторую капсулу, и тест падал по ночам. Etc/GMT-N — это UTC+N
+const noonZone = () => {
+  const offset = 12 - new Date().getUTCHours(); // от −11 до +12, все такие пояса есть
+  return offset >= 0 ? `Etc/GMT-${offset}` : `Etc/GMT+${-offset}`;
+};
+
 describe("капсулы, пыль и предметы", () => {
   const user = () => db().doc(`users/${UID}`);
 
   it("первая тренировка дарит капсулу, синхронизация — нет; открыть — предмет в инвентаре, капсул меньше", async () => {
-    const sync = await (await call(syncFn, { timezone: "Europe/Oslo" })).json();
+    const timezone = noonZone();
+    const sync = await (await call(syncFn, { timezone })).json();
     expect(sync.progression.capsules).toEqual({ count: 0, gained: 0 });
     expect((await call(capsuleFn, {})).status).toBe(409); // капсул ещё нет
-    const { progression } = await (await call(sessionFn, session())).json();
+    const { progression } = await (await call(sessionFn, session({ timezone }))).json();
     expect(progression.capsules).toEqual({ count: 1, gained: 1 });
 
     const res = await call(capsuleFn, {});
