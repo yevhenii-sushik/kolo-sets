@@ -1,4 +1,30 @@
 {
+  "greeting": {
+    "morning": [
+      "Good morning",
+      "Fresh brain, fresh words",
+      "Coffee first, words second?",
+      "The early bird gets the words"
+    ],
+    "afternoon": [
+      "Good afternoon",
+      "Lunch break? Perfect for five words",
+      "Halfway through the day",
+      "A good moment for a quick round"
+    ],
+    "evening": [
+      "Good evening",
+      "Evenings are for words",
+      "Wind down with a quick review",
+      "One more round before the day ends?"
+    ],
+    "night": [
+      "Still up?",
+      "Night owl mode",
+      "A quiet hour for words",
+      "Midnight vocabulary club"
+    ]
+  },
   "guest": "Guest",
   "tip": {
     "title": "Tip"

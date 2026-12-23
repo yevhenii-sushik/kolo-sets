@@ -1,4 +1,30 @@
 {
+  "greeting": {
+    "morning": [
+      "Buenos días",
+      "Mente fresca, palabras frescas",
+      "¿Primero café y luego palabras?",
+      "A quien madruga, las palabras le ayudan"
+    ],
+    "afternoon": [
+      "Buenas tardes",
+      "¿Pausa para comer? Perfecta para cinco palabras",
+      "Ya pasó medio día",
+      "Buen momento para una ronda rápida"
+    ],
+    "evening": [
+      "Buenas noches",
+      "Las noches son para las palabras",
+      "Relájate con un repaso rápido",
+      "¿Una ronda más antes de que acabe el día?"
+    ],
+    "night": [
+      "¿Aún sin dormir?",
+      "Modo búho",
+      "Una hora tranquila para las palabras",
+      "Club de vocabulario de medianoche"
+    ]
+  },
   "guest": "Invitado",
   "tip": {
     "title": "Consejo"

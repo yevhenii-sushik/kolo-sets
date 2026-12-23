@@ -1,4 +1,30 @@
 {
+  "greeting": {
+    "morning": [
+      "Labas rytas",
+      "Švieži protas – švieži žodžiai",
+      "Pirma kava, paskui žodžiai?",
+      "Kas anksti keliasi, tam žodžiai sekasi"
+    ],
+    "afternoon": [
+      "Laba diena",
+      "Pietų pertrauka? Puiki proga penkiems žodžiams",
+      "Pusė dienos jau praėjo",
+      "Geras metas greitam ratui"
+    ],
+    "evening": [
+      "Labas vakaras",
+      "Vakarai skirti žodžiams",
+      "Atsipalaiduok su greitu kartojimu",
+      "Dar vienas ratas prieš dienos pabaigą?"
+    ],
+    "night": [
+      "Dar nemiegi?",
+      "Naktinės pelėdos režimas",
+      "Rami valanda žodžiams",
+      "Vidurnakčio žodžių klubas"
+    ]
+  },
   "guest": "Svečias",
   "tip": {
     "title": "Patarimas"

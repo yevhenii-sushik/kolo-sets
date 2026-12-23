@@ -1,4 +1,30 @@
 {
+  "greeting": {
+    "morning": [
+      "God morgen",
+      "Frisk hjerne, friske ord",
+      "Kaffe først, ord etterpå?",
+      "Morgenstund har ord i munn"
+    ],
+    "afternoon": [
+      "God dag",
+      "Lunsjpause? Perfekt for fem ord",
+      "Halvveis gjennom dagen",
+      "Et godt øyeblikk for en rask runde"
+    ],
+    "evening": [
+      "God kveld",
+      "Kvelden er for ord",
+      "Senk skuldrene med en rask repetisjon",
+      "En runde til før dagen er over?"
+    ],
+    "night": [
+      "Fortsatt våken?",
+      "Nattugle-modus",
+      "En stille time for ord",
+      "Midnattsklubben for ord"
+    ]
+  },
   "guest": "Gjest",
   "tip": {
     "title": "Tips"

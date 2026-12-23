@@ -1,4 +1,30 @@
 {
+  "greeting": {
+    "morning": [
+      "Bonjour",
+      "Esprit frais, mots frais",
+      "D'abord le café, ensuite les mots ?",
+      "Le monde appartient à ceux qui révisent tôt"
+    ],
+    "afternoon": [
+      "Bon après-midi",
+      "Pause déjeuner ? Parfait pour cinq mots",
+      "La moitié de la journée est passée",
+      "Un bon moment pour un tour rapide"
+    ],
+    "evening": [
+      "Bonsoir",
+      "Le soir, c'est pour les mots",
+      "Décompresse avec une petite révision",
+      "Encore un tour avant la fin de la journée ?"
+    ],
+    "night": [
+      "Toujours debout ?",
+      "Mode oiseau de nuit",
+      "Une heure calme pour les mots",
+      "Le club de vocabulaire de minuit"
+    ]
+  },
   "guest": "Invité",
   "tip": {
     "title": "Astuce"

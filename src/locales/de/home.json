@@ -1,4 +1,30 @@
 {
+  "greeting": {
+    "morning": [
+      "Guten Morgen",
+      "Frischer Kopf, frische Wörter",
+      "Erst Kaffee, dann Wörter?",
+      "Morgenstund hat Wörter im Mund"
+    ],
+    "afternoon": [
+      "Guten Tag",
+      "Mittagspause? Perfekt für fünf Wörter",
+      "Halbzeit für heute",
+      "Ein guter Moment für eine schnelle Runde"
+    ],
+    "evening": [
+      "Guten Abend",
+      "Der Abend gehört den Wörtern",
+      "Zum Runterkommen: eine kurze Wiederholung",
+      "Noch eine Runde, bevor der Tag vorbei ist?"
+    ],
+    "night": [
+      "Noch wach?",
+      "Nachteulen-Modus",
+      "Eine ruhige Stunde für Wörter",
+      "Mitternachtsclub der Vokabeln"
+    ]
+  },
   "guest": "Gast",
   "tip": {
     "title": "Tipp"

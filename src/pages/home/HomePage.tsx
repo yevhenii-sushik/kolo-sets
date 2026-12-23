@@ -1,6 +1,5 @@
 import { useState, useMemo } from "react";
-import { Link } from "react-router-dom";
-import { ArrowRight, ChevronRight, Lightbulb, Medal, RotateCw, Sparkles } from "lucide-react";
+import { Lightbulb, RotateCw } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
@@ -14,19 +13,20 @@ import { SESSIONS_SHOWN, forecastSession } from "../../perigee/forecast";
 import { localDateKey } from "../../utils/progress";
 import { achievementsFor } from "../../utils/achievements";
 import { closest } from "../../progression/medalShelf";
-import { rewardsAhead, type AheadRow } from "../../progression/ahead";
+import { rewardsAhead } from "../../progression/ahead";
 import { useAchievementProgress } from "../../hooks/useAchievementProgress";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural, type PluralForms } from "../../utils/plural";
-import { ButtonLink, Card, Heading, IconButton, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
-import { WeekDays, WeekStatus } from "../../components/progress/WeekOrbit";
-import { OrbitScene, type SceneKind } from "../../components/scenes/OrbitScene";
+import { Card, Heading, IconButton, Loading, Skeleton, cx, useReveal } from "../../ui";
+import { HomeHeader, AheadTiles } from "../../components/home/HomeParts";
+import { OrbitHero } from "../../components/home/OrbitHero";
+import type { SceneKind } from "../../components/scenes/OrbitScene";
 import { pickNudge } from "../../motivation/nudge";
-import { useMediaQuery } from "../../hooks/useMediaQuery";
 
-// Главная — экран «Сегодня» (docs/specs/16-home.md, варианты Б и В): одна кнопка общей сессии Perigee — больше её
-// нигде нет, — дни недели и «Уже близко» (награды, до которых ближе всего). Приветствие с именем, кубок, цифры
-// знаний и веха убраны (решение 2026-12-23): имя и медали — в профиле, кольцо орбиты — в шапке.
+// Главная — экран «Сегодня» (docs/specs/16-home.md, варианты Б и В): аватар в надетом кольце и приветствие, главная
+// карточка с орбитой настоящих слов следующей сессии и одной кнопкой общей сессии Perigee (больше её нигде нет),
+// неделя полосой и «Уже близко» — капсула за уровень и ближайшая медаль. Цифры знаний, веха и кубок убраны
+// (решение 2026-12-23).
 // В главной карточке — «голос» Kolo (фраза по настоящим данным) и живая сцена под состояние слов (docs/roadmap.md,
 // «Живой Kolo»). Главная зовёт на одну сессию, а не показывает гору (шаг 12 в docs/specs/06-audit-fixes.md)
 export default function HomePage() {
@@ -37,7 +37,6 @@ export default function HomePage() {
   const count = (n: number, forms: PluralForms) => plural(locale, n, forms);
 
   const firstSteps = useFirstSteps();
-  const wide = useMediaQuery("(min-width: 640px)"); // sm: где стоит сцена главной карточки
   // Без наборов главная соврала бы: «Начни с первого набора», а через полсекунды перескочила бы на
   // «12 слов к повторению». Обычно наборы уже есть в кэше устройства и скелетона не видно; он нужен при
   // первом входе с устройства и пока наборов ещё нет
@@ -109,76 +108,24 @@ export default function HomePage() {
     () =>
       rewardsAhead({
         xp: progression?.xp,
-        medal: nearMedal && { id: nearMedal.item.id, current: nearMedal.progress.current, target: nearMedal.progress.target },
+        medal: nearMedal && { id: nearMedal.item.id, icon: nearMedal.item.icon, current: nearMedal.progress.current, target: nearMedal.progress.target },
       }),
     [progression?.xp, nearMedal],
   );
   const orbit = progression?.orbit;
 
   return (
-    <div className="grid gap-4 sm:gap-5">
-      {/* ── Что делать сейчас: у новичка — «Первые шаги»; потом — повторение, новые слова или наборы ── */}
+    <div className="grid gap-5 sm:gap-6">
+      {/* У новичка вместо неба — «Первые шаги» под обычной шапкой: кнопка «Учить» там была бы второй главной */}
+      {firstSteps.mode !== "hidden" && <HomeHeader />}
       <FirstStepsGuides model={firstSteps} />
       {loading ? (
         <HomeSkeleton label={t.loading} />
       ) : (
-      <div className={cx("grid gap-4 sm:gap-5", reveal)}>
-      {firstSteps.mode !== "hidden" ? (
-        <FirstSteps model={firstSteps} />
-      ) : (
-      <Card tone="inverse" padding="lg" className="relative grid gap-8 overflow-hidden sm:min-h-72 sm:grid-cols-[1fr_auto] sm:items-center">
-        {/* Сцена: на телефоне выглядывает из правого верхнего угла, на широком экране стоит справа от текста */}
-        {!wide && <OrbitScene kind={now.scene} tone="inverse" className="absolute -right-16 -top-16 h-52 w-52" />}
-        <div className="relative grid justify-items-start gap-3">
-          {nudge && (
-            <p className="flex max-w-md items-start gap-2 pr-20 text-sm font-semibold leading-snug text-on-inverse/85 sm:pr-0">
-              <span aria-hidden className="relative mt-1.5 flex h-2 w-2 shrink-0">
-                <span className="absolute inset-0 rounded-full bg-accent motion-safe:animate-ping" />
-                <span className="relative h-2 w-2 rounded-full bg-accent" />
-              </span>
-              {nudge}
-            </p>
-          )}
-          <Heading size={1} as="h2" tone="inverse">
-            {now.title}
-          </Heading>
-          <Text tone="inverse" className="max-w-md">
-            {now.text}
-          </Text>
-          <ButtonLink to={now.to} size="lg" iconRight={<ArrowRight size={18} />} className="mt-2">
-            {now.button}
-          </ButtonLink>
-        </div>
-        {wide && <OrbitScene kind={now.scene} tone="inverse" halo className="relative h-56 w-56" />}
-      </Card>
-      )}
+      <div className={cx("grid gap-5 sm:gap-6", reveal)}>
+      {firstSteps.mode !== "hidden" ? <FirstSteps model={firstSteps} /> : <OrbitHero now={now} nudge={nudge} orbit={orbit} />}
 
-      {/* ── Неделя и «Уже близко». Сервер ещё ни разу не ответил — ни того ни другого: «0 из 3» было бы неправдой ── */}
-      {orbit && (
-        <div className={cx("grid gap-4 sm:gap-5", ahead.length > 0 && "md:grid-cols-2")}>
-          <Card className="grid content-start gap-4">
-            <Link to="/orbit" className="-m-1 flex items-center justify-between gap-3 rounded-xl p-1 transition-colors hover:bg-inset/60">
-              <span className="text-sm font-semibold text-fg">{t.orbit.label}</span>
-              <span className="flex items-center gap-1 text-sm text-muted tabular-nums">
-                {t.orbit.daysOf.replace("{done}", String(Math.min(orbit.days.length, orbit.goal))).replace("{goal}", String(orbit.goal))}
-                <ChevronRight size={16} aria-hidden />
-              </span>
-            </Link>
-            <WeekDays orbit={orbit} />
-            <WeekStatus orbit={orbit} />
-          </Card>
-          {ahead.length > 0 && (
-            <Card className="grid content-start gap-2">
-              <h2 className="mb-1 text-sm font-semibold text-fg">{h.ahead.title}</h2>
-              <ul className="grid gap-1">
-                {ahead.map((row) => (
-                  <AheadItem key={row.kind} row={row} />
-                ))}
-              </ul>
-            </Card>
-          )}
-        </div>
-      )}
+      <AheadTiles rows={ahead} />
 
       </div>
       )}
@@ -191,44 +138,6 @@ export default function HomePage() {
         </div>
       )}
     </div>
-  );
-}
-
-// Строка «Уже близко»: что это, сколько осталось и полоса. Ведёт туда, где награда видна целиком:
-// уровень — к наградам, медаль — в профиль
-function AheadItem({ row }: { row: AheadRow }) {
-  const { t, language } = useI18n();
-  const a = t.home.ahead;
-  const locale = getLanguageInfo(language).htmlLang;
-  const medal = row.kind === "medal" ? (t.profile.achievementsList as Record<string, { name: string; description: string } | undefined>)[row.id] : null;
-  const item =
-    row.kind === "level"
-      ? { to: "/rewards", icon: <Sparkles size={18} />, title: t.orbit.moments.level.replace("{n}", String(row.level)), text: plural(locale, row.left, a.level.left) }
-      : { to: "/profile", icon: <Medal size={18} />, title: medal?.name ?? "", text: medal?.description ?? "" };
-  const pct = Math.min(100, Math.round((row.done / row.target) * 100));
-  return (
-    <li>
-      <Link to={item.to} className="-mx-2 flex items-center gap-3 rounded-2xl px-2 py-2 transition-colors hover:bg-inset/60">
-        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-accent-soft text-accent-ink">{item.icon}</span>
-        <span className="grid min-w-0 flex-1 gap-1.5">
-          <span className="flex items-baseline justify-between gap-3">
-            <span className="truncate text-sm font-semibold text-fg">{item.title}</span>
-            <span className="shrink-0 text-xs font-semibold text-faint tabular-nums">
-              {row.done}/{row.target}
-            </span>
-          </span>
-          <span className="h-1.5 overflow-hidden rounded-full bg-track">
-            <motion.span
-              className="block h-full rounded-full bg-accent"
-              initial={{ width: 0 }}
-              animate={{ width: `${pct}%` }}
-              transition={{ duration: 0.5, ease: "easeOut" }}
-            />
-          </span>
-          <span className="truncate text-sm text-muted">{item.text}</span>
-        </span>
-      </Link>
-    </li>
   );
 }
 
@@ -280,13 +189,13 @@ function TipOfDay() {
   );
 }
 
-// Форма главной на время загрузки: крупная карточка «что делать сейчас», неделя и «Уже близко»
+// Форма главной на время загрузки: небо с планетой и две плитки «Уже близко»
 function HomeSkeleton({ label }: { label: string }) {
   return (
     <Loading label={label}>
       <div className="grid gap-4 sm:gap-5">
-        <Skeleton className="h-96 rounded-4xl sm:h-72" />
-        <div className="grid gap-4 sm:gap-5 md:grid-cols-2">
+        <Skeleton className="h-160 rounded-4xl md:h-96" />
+        <div className="grid grid-cols-2 gap-4">
           <Skeleton tone="surface" className="h-44 rounded-4xl" />
           <Skeleton tone="surface" className="h-44 rounded-4xl" />
         </div>
