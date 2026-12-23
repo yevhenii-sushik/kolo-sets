@@ -12,6 +12,7 @@ import QuestionCard, { ListenButton, QuestionPrompt, QuestionTag, StreakChip } f
 import { posLabel } from "../../data/partsOfSpeech";
 import AnswerDiff from "../session/AnswerDiff";
 import Explanation, { useNativeExplanation } from "../cards/Explanation";
+import { NO_SUGGESTIONS } from "../../utils/noSuggestions";
 
 export interface QuizFeedback {
   answer: string; // "" — «Не знаю» / «Не помню»
@@ -182,11 +183,8 @@ export default function QuizQuestionComponent({
               placeholder={q.placeholder}
               invalid={!!feedback && !correct}
               aria-label={q.placeholder}
-              // Иначе телефон «исправляет» иностранное слово на слово своего языка и ставит заглавную
-              autoCapitalize="none"
-              autoCorrect="off"
-              autoComplete="off"
-              spellCheck={false}
+              // Без исправлений и подсказок телефона (utils/noSuggestions)
+              {...NO_SUGGESTIONS}
             />
             {/* Синоним из набора — не ошибка, но спрашиваем другое слово: поле остаётся открытым */}
             {synonym && !feedback && (

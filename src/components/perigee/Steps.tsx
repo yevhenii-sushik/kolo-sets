@@ -18,6 +18,7 @@ import { SWIPE, swipeLabels } from "../session/ratingLabels";
 import AnswerDiff from "../session/AnswerDiff";
 import QuestionCard, { ListenButton, QuestionPrompt, QuestionTag, StreakChip } from "../session/QuestionCard";
 import Explanation, { useNativeExplanation } from "../cards/Explanation";
+import { NO_SUGGESTIONS } from "../../utils/noSuggestions";
 
 // Шаги сессии Perigee (docs/specs/perigee.md): знакомство, выбор, ввод, пропуск в примере, аудирование,
 // флэшкарта наоборот. Каждый шаг сам показывает разбор и зовёт onAnswer один раз — когда пользователь готов
@@ -352,10 +353,8 @@ export function TypeStep({
           invalid={result === "wrong"}
           placeholder={q.placeholder}
           aria-label={q.placeholder}
-          autoCapitalize="none"
-          autoCorrect="off"
-          autoComplete="off"
-          spellCheck={false}
+          // Без исправлений и подсказок телефона (utils/noSuggestions)
+          {...NO_SUGGESTIONS}
         />
         {!verdict && (
           <div className="grid gap-2 sm:grid-cols-2">

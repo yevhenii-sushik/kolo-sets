@@ -14,6 +14,7 @@ import { useCourseExam } from "../../exams/useCourseExam";
 import { useExamTexts } from "../../exams/texts";
 import { courseName } from "../../courses/languages";
 import { answerOf, dropDraft, examMistakes, formatLeft, readDraft, saveDraft } from "../../exams/run";
+import { NO_SUGGESTIONS } from "../../utils/noSuggestions";
 
 // Экран — внутри <main> макета (EmptyLayout), поэтому свои блоки — div
 // Вариант засчитывается не сразу: выбор подсвечивается, чтобы было видно, что нажалось, — и следующий вопрос
@@ -425,11 +426,8 @@ function Written({
         onChange={(e) => setText(e.target.value)}
         placeholder={placeholder}
         aria-label={placeholder}
-        // Иначе телефон «исправляет» норвежское слово на слово своего языка и ставит заглавную
-        autoCapitalize="none"
-        autoCorrect="off"
-        autoComplete="off"
-        spellCheck={false}
+        // Без исправлений и подсказок телефона (utils/noSuggestions)
+        {...NO_SUGGESTIONS}
       />
       <div className="grid grid-cols-2 gap-2">
         <Button type="button" variant="secondary" size="lg" onClick={() => onSubmit(null)}>
