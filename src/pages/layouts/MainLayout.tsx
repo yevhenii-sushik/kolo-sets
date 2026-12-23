@@ -176,6 +176,7 @@ export default function MainLayout() {
             низ страницы частично под нижним меню на мобилке.
             min-w-0: без него flex-элемент не уже своего содержимого, и на планшете рядом с боковым меню
             «Слова» уезжали вбок на 110–190 px (docs/specs/15-words-tab.md, 2.3) */}
+        {/* Поля px-… — те же, что выворачивает AnimatedOutlet (components/ui/PageTransition): меняются вместе */}
         <main className="flex-1 w-full min-w-0 max-w-5xl mx-auto pt-6 pb-24 md:pb-6 px-5 sm:px-6 lg:px-8">
           <TrialBanner />
           <VerifyEmailBanner />

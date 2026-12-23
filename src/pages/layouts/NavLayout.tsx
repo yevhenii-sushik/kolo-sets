@@ -29,7 +29,8 @@ export default function NavLayout() {
           </div>
         </header>
 
-        {/* max-w-5xl — место для боковой колонки «Обновлений»; узкие страницы сужают себя сами */}
+        {/* max-w-5xl — место для боковой колонки «Обновлений»; узкие страницы сужают себя сами.
+            Поля px-… — те же, что выворачивает AnimatedOutlet (components/ui/PageTransition): меняются вместе */}
         <main className="mx-auto max-w-5xl px-5 pb-16 pt-24 sm:px-6 lg:px-8">
           {/* Своя граница: кнопка «назад» остаётся на месте, пока грузится код страницы */}
           <Suspense fallback={<PageLoading />}>

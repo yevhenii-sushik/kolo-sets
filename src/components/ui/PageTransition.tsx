@@ -54,8 +54,11 @@ export function AnimatedOutlet({ kind }: { kind: "tabs" | "stack" }) {
     [location.pathname], // eslint-disable-line react-hooks/exhaustive-deps
   );
   return (
-    // overflow-x-clip: въезд сбоку не даёт боковой прокрутки и, в отличие от hidden, не ломает sticky внутри страниц
-    <div className="relative overflow-x-clip">
+    // overflow-x-clip: въезд сбоку не даёт боковой прокрутки и, в отличие от hidden, не ломает sticky внутри страниц.
+    // Край обрезки — не край содержимого, а край <main>: обёртка заходит в поля макета (-mx) и возвращает их (px),
+    // те же, что у <main> в MainLayout и NavLayout. Иначе по краю содержимого резалось всё, что чуть выходит за него, —
+    // рубашки колоды при наведении, тени карточек
+    <div className="relative -mx-5 overflow-x-clip px-5 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
       <AnimatePresence mode="popLayout" custom={custom}>
         <motion.div
           key={location.pathname}

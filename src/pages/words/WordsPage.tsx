@@ -15,7 +15,7 @@ import {
   Search,
   X,
 } from "lucide-react";
-import { Badge, Button, Card, Field, Heading, IconButton, Input, Loading, Modal, Skeleton, Text, cx, useReveal } from "../../ui";
+import { Badge, Button, Card, Heading, IconButton, Loading, Skeleton, Text, cx, useReveal } from "../../ui";
 import { getLanguageInfo } from "../../locales/languages";
 import { plural } from "../../utils/plural";
 import { courseFlag, courseName } from "../../courses/languages";
@@ -67,6 +67,7 @@ import { CSS } from "@dnd-kit/utilities";
 import { hasPresets } from "../../presets";
 import { AnimatePresence, motion } from "framer-motion";
 import { DUR, PILL_SPRING, tween } from "../../design/motion";
+import AutoTextarea, { blurDecides, nameKeys } from "../../components/ui/AutoTextarea";
 
 type WordsTab = "my" | "kolo";
 
@@ -86,7 +87,7 @@ const FOLDER_COLORS = [
   { id: "indigo", hex: "#6366F1" },
 ] as const;
 // Новой папке — первый цвет, которого ещё нет у папок курса (начиная с синего), чтобы папки различались
-// без выбора: создаётся она прямо в ленте, без окна. Цвет потом меняется в «Изменить папку»
+// без выбора: создаётся она прямо в ленте, без окна. Цвет потом меняется в шапке открытой папки (карандаш)
 const NEW_FOLDER_ORDER = [...FOLDER_COLORS.slice(1), FOLDER_COLORS[0]].map((c) => c.hex);
 const nextFolderColor = (folders: FolderType[]) =>
   NEW_FOLDER_ORDER.find((hex) => !folders.some((f) => f.color === hex)) ?? NEW_FOLDER_ORDER[folders.length % NEW_FOLDER_ORDER.length];
@@ -124,77 +125,6 @@ const CollectionSkeleton = ({ label }: { label: string }) => (
   </Loading>
 );
 
-// ── Окно папки: изменить название и цвет. Новую папку создают прямо в ленте (FolderDraftChip) ──
-function FolderModal({
-  folder,
-  onClose,
-  onSave,
-}: {
-  folder: FolderType | null;
-  onClose: () => void;
-  onSave: (name: string, color: string) => void;
-}) {
-  const { t } = useI18n();
-  const f = t.words.folderModal;
-  const [name, setName] = useState("");
-  const [color, setColor] = useState<string>(FOLDER_COLORS[1].hex);
-
-  // Каждое открытие — с данными этой папки
-  useEffect(() => {
-    if (!folder) return;
-    setName(folder.name);
-    setColor(folder.color);
-  }, [folder]);
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!name.trim()) return;
-    onSave(name.trim(), color);
-  };
-
-  return (
-    <Modal open={folder !== null} onClose={onClose} title={f.editTitle} size="sm">
-      <form onSubmit={handleSubmit} className="grid gap-5">
-        <Field label={f.name} htmlFor="folder-name">
-          <Input id="folder-name" autoFocus value={name} onChange={(e) => setName(e.target.value)} placeholder={f.placeholder} />
-        </Field>
-        <fieldset className="grid gap-2">
-          <legend className="mb-1.5 text-sm font-medium text-fg">{f.color}</legend>
-          <div className="flex flex-wrap gap-2">
-            {FOLDER_COLORS.map(({ id, hex }) => (
-              <button
-                key={id}
-                type="button"
-                onClick={() => setColor(hex)}
-                aria-label={f.colors[id]}
-                aria-pressed={color === hex}
-                style={{ backgroundColor: hex }}
-                className={cx(
-                  "grid h-9 w-9 place-items-center rounded-xl transition-transform hover:scale-105",
-                  color === hex && "ring-2 ring-fg ring-offset-2 ring-offset-surface",
-                )}
-              >
-                {color === hex && <Check size={16} className="text-white" strokeWidth={3} />}
-              </button>
-            ))}
-          </div>
-        </fieldset>
-        <Button type="submit" size="lg" fullWidth disabled={!name.trim()}>
-          {f.save}
-        </Button>
-      </form>
-    </Modal>
-  );
-}
-
-// Enter в поле черновика сохраняет (кроме ввода иероглифов и т. п.: там Enter подтверждает слово)
-const enterSaves = (onSave: () => void) => (e: React.KeyboardEvent<HTMLInputElement>) => {
-  if (e.key === "Enter" && !e.nativeEvent.isComposing) {
-    e.preventDefault();
-    onSave();
-  }
-};
-
 // ── Новая папка — плашкой в ленте, той же формы, что FolderChip, с полем для названия ──
 function FolderDraftChip({
   inputRef,
@@ -202,12 +132,14 @@ function FolderDraftChip({
   color,
   onChange,
   onSave,
+  onCancel,
 }: {
-  inputRef: React.RefObject<HTMLInputElement>;
+  inputRef: React.RefObject<HTMLInputElement | HTMLTextAreaElement>;
   name: string;
   color: string;
   onChange: (name: string) => void;
   onSave: () => void;
+  onCancel: () => void;
 }) {
   const { t } = useI18n();
   const f = t.words.folderModal;
@@ -223,11 +155,12 @@ function FolderDraftChip({
         <FolderPlus size={16} />
       </span>
       <input
-        ref={inputRef}
+        ref={inputRef as React.RefObject<HTMLInputElement>}
         autoFocus
         value={name}
         onChange={(e) => onChange(e.target.value)}
-        onKeyDown={enterSaves(onSave)}
+        onKeyDown={nameKeys(onSave, onCancel)}
+        onBlur={blurDecides(() => name.trim().length > 0, onSave, onCancel)}
         enterKeyHint="done"
         aria-label={f.name}
         placeholder={f.placeholder}
@@ -237,17 +170,21 @@ function FolderDraftChip({
   );
 }
 
-// ── Новый набор — карточкой в начале сетки, той же формы, что CollectionCard, с полем для названия ──
+// ── Новый набор — карточкой в начале сетки, той же раскладки, что у пустой колоды (CollectionCard): число слов,
+// название крупно и строка «пока нет слов». Вместо названия — поле того же шрифта, без своей плашки: карта сама
+// показывает, что её сейчас называют (оранжевая рамка с ореолом), а длинная подсказка переносится, а не режется ──
 function SetDraftCard({
   inputRef,
   name,
   onChange,
   onSave,
+  onCancel,
 }: {
-  inputRef: React.RefObject<HTMLInputElement>;
+  inputRef: React.RefObject<HTMLInputElement | HTMLTextAreaElement>;
   name: string;
   onChange: (name: string) => void;
   onSave: () => void;
+  onCancel: () => void;
 }) {
   const { t, language } = useI18n();
   const m = t.words.createModal;
@@ -256,21 +193,22 @@ function SetDraftCard({
       initial={{ opacity: 0, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
       transition={tween(DUR.base)}
-      className="flex h-full min-h-56 flex-col rounded-4xl border border-accent bg-surface p-5 shadow-sm"
+      className="flex h-full min-h-56 flex-col rounded-4xl border border-accent bg-surface p-5 shadow-sm ring-4 ring-accent/10"
     >
-      {/* Та же лицевая карта, что у колоды (CollectionCard), только вместо названия — поле */}
       <p className="text-sm text-muted">{plural(getLanguageInfo(language).htmlLang, 0, t.words.collectionCard.words)}</p>
-      <input
-        ref={inputRef}
+      <AutoTextarea
+        inputRef={inputRef as React.RefObject<HTMLTextAreaElement>}
         autoFocus
         value={name}
-        onChange={(e) => onChange(e.target.value)}
-        onKeyDown={enterSaves(onSave)}
+        onChange={(e) => onChange(e.target.value.replace(/\n/g, " "))}
+        onKeyDown={nameKeys(onSave, onCancel)}
+        onBlur={blurDecides(() => name.trim().length > 0, onSave, onCancel)}
         enterKeyHint="done"
         aria-label={m.nameLabel}
         placeholder={m.namePlaceholder}
-        className="-mx-2 mt-3 w-[calc(100%+1rem)] rounded-xl bg-inset px-2 py-1 font-display text-2xl font-extrabold leading-tight text-fg outline-none ring-accent placeholder:text-hint focus:ring-2"
+        className="mt-4 w-full bg-transparent font-display text-2xl font-extrabold leading-tight text-fg caret-accent outline-none placeholder:text-hint"
       />
+      <p className="mt-1.5 text-sm text-faint">{t.words.editCollection.noCards}</p>
     </motion.div>
   );
 }
@@ -363,61 +301,159 @@ function FolderChip({ folder, count, countLabel }: { folder: FolderType; count: 
   );
 }
 
+// Правка папки на месте (без окна): название становится полем того же шрифта, под ним раскрываются цвета,
+// а карандаш становится галочкой «Сохранить». Сохранить — ещё Enter или нажатие мимо; отмена — Escape
+type FolderEdit = { name: string; color: string };
+
 function FolderHeader({
   folder,
   count,
   dragging,
+  edit,
+  onEditChange,
   onBack,
   onEdit,
   onDelete,
+  onSave,
+  onCancel,
 }: {
   folder: FolderType;
   count: string;
   dragging: boolean;
+  edit: FolderEdit | null;
+  onEditChange: (edit: FolderEdit) => void;
   onBack: () => void;
   onEdit: () => void;
   onDelete: () => void;
+  onSave: () => void;
+  onCancel: () => void;
 }) {
   const { t } = useI18n();
   const lib = t.words.library;
+  const f = t.words.folderModal;
   const { setNodeRef, isOver } = useDroppable({ id: ROOT_DROP });
+  // Подложка поля проявляется в следующем кадре после появления поля, а не возникает сразу
+  const [fieldShown, setFieldShown] = useState(false);
+  const editing = edit !== null;
+  useEffect(() => {
+    if (!editing) return setFieldShown(false);
+    const frame = requestAnimationFrame(() => setFieldShown(true));
+    return () => cancelAnimationFrame(frame);
+  }, [editing]);
+  const color = edit?.color ?? folder.color;
+  // Фокус ушёл из поля в цвета (Tab) — правка продолжается; мимо — решает blurDecides
+  const onBlur = (e: React.FocusEvent) => {
+    if ((e.relatedTarget as HTMLElement | null)?.closest("[data-folder-edit]")) return;
+    blurDecides(() => Boolean(edit?.name.trim()), onSave, onCancel)();
+  };
 
   return (
-    <div
-      ref={setNodeRef}
-      className={cx(
-        "mb-5 flex items-center gap-3 rounded-2xl outline-offset-4 transition-colors",
-        dragging && "outline-2 outline-dashed",
-        dragging && (isOver ? "bg-accent-soft outline-accent" : "outline-line"),
-      )}
-    >
-      <IconButton variant="surface" label={lib.back} onClick={onBack}>
-        <ArrowLeft size={18} />
-      </IconButton>
-      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl" style={{ backgroundColor: folder.color + "1F", color: folder.color }}>
-        <FolderOpen size={20} />
-      </span>
-      <div className="min-w-0 flex-1">
-        <h2 className="truncate text-lg font-semibold text-fg">{folder.name}</h2>
-        <p className="text-sm text-muted">{dragging ? lib.dropOut : count}</p>
-      </div>
-      {!dragging && (
-        <div className="flex shrink-0 items-center">
-          <IconButton label={lib.editFolder} onClick={onEdit}>
-            <Pencil size={18} />
-          </IconButton>
-          <IconButton label={lib.deleteFolder} onClick={onDelete}>
-            <Trash2 size={18} />
-          </IconButton>
+    <div className="mb-8">
+      <div
+        ref={setNodeRef}
+        className={cx(
+          "flex items-center gap-3 rounded-2xl outline-offset-4 transition-colors",
+          dragging && "outline-2 outline-dashed",
+          dragging && (isOver ? "bg-accent-soft outline-accent" : "outline-line"),
+        )}
+      >
+        <IconButton variant="surface" label={lib.back} onClick={onBack}>
+          <ArrowLeft size={18} />
+        </IconButton>
+        <span
+          className="grid h-10 w-10 shrink-0 place-items-center rounded-xl transition-colors duration-300"
+          style={{ backgroundColor: color + "1F", color }}
+        >
+          <FolderOpen size={20} />
+        </span>
+        <div className="min-w-0 flex-1">
+          {edit ? (
+            <input
+              data-folder-edit
+              autoFocus
+              value={edit.name}
+              onChange={(e) => onEditChange({ ...edit, name: e.target.value })}
+              onKeyDown={nameKeys(onSave, onCancel)}
+              onBlur={onBlur}
+              enterKeyHint="done"
+              aria-label={f.name}
+              placeholder={f.placeholder}
+              className={cx(
+                "-mx-2 mb-1 block w-[calc(100%+1rem)] rounded-xl px-2 text-lg font-semibold leading-7 text-fg outline-none ring-accent transition-[background-color,box-shadow] duration-300 ease-out placeholder:text-hint focus:ring-2",
+                fieldShown ? "bg-inset" : "bg-transparent",
+              )}
+            />
+          ) : (
+            <h2 className="truncate text-lg font-semibold leading-7 text-fg">{folder.name}</h2>
+          )}
+          <p className="text-sm text-muted">{dragging ? lib.dropOut : count}</p>
         </div>
-      )}
+        {!dragging && (
+          <div className="flex shrink-0 items-center">
+            {/* Галочка не уводит фокус из поля (mousedown): иначе blur сохранил бы раньше нажатия, и нажатие
+                пришлось бы на вернувшийся карандаш */}
+            {edit ? (
+              <IconButton variant="soft" label={t.save} onMouseDown={(e) => e.preventDefault()} onClick={onSave} disabled={!edit.name.trim()}>
+                <Check size={18} />
+              </IconButton>
+            ) : (
+              <>
+                <IconButton label={lib.editFolder} onClick={onEdit}>
+                  <Pencil size={18} />
+                </IconButton>
+                <IconButton label={lib.deleteFolder} onClick={onDelete}>
+                  <Trash2 size={18} />
+                </IconButton>
+              </>
+            )}
+          </div>
+        )}
+      </div>
+
+      {/* Цвета раскрываются под названием, с отступом до него (назад 44 + значок 40 + два зазора 12 = 108 px).
+          Нажатие на цвет не уводит фокус из поля (mousedown), поэтому правка не заканчивается */}
+      <AnimatePresence initial={false}>
+        {edit && (
+          <motion.div
+            key="colors"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={tween(DUR.slow)}
+            className="overflow-hidden"
+          >
+            <div data-folder-edit role="group" aria-label={f.color} className="flex flex-wrap gap-2 pt-4 sm:pl-27">
+              {FOLDER_COLORS.map(({ id, hex }) => (
+                <button
+                  key={id}
+                  type="button"
+                  onMouseDown={(e) => e.preventDefault()}
+                  onClick={() => onEditChange({ ...edit, color: hex })}
+                  onBlur={onBlur}
+                  aria-label={f.colors[id]}
+                  aria-pressed={edit.color === hex}
+                  style={{ backgroundColor: hex }}
+                  className={cx(
+                    "grid h-8 w-8 place-items-center rounded-full transition-transform duration-200 hover:scale-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+                    edit.color === hex && "ring-2 ring-fg ring-offset-2 ring-offset-bg",
+                  )}
+                >
+                  {edit.color === hex && <Check size={14} className="text-white" strokeWidth={3} />}
+                </button>
+              ))}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }
 
+// mb-8: рубашки колоды выглядывают над картой на ~20 px, а при наведении расходятся ещё выше (CollectionCard) —
+// с mb-3 они ложились на подпись
 function SectionLabel({ children, count, icon }: { children: React.ReactNode; count: number; icon?: React.ReactNode }) {
   return (
-    <div className="mb-3 flex items-center gap-2">
+    <div className="mb-8 flex items-center gap-2">
       {icon}
       <h2 className="text-sm font-semibold text-fg">{children}</h2>
       <Badge>{count}</Badge>
@@ -432,12 +468,12 @@ function RoundFlag({ code, voice }: { code: string; voice?: string }) {
   return (
     <span
       aria-hidden
-      className="grid h-9 w-9 shrink-0 place-items-center overflow-hidden rounded-full bg-inset leading-none ring-1 ring-line sm:h-10 sm:w-10"
+      className="grid h-12 w-12 shrink-0 place-items-center overflow-hidden rounded-full bg-inset leading-none ring-1 ring-line"
     >
       {flag ? (
-        <span className="block scale-125 text-5xl sm:scale-150">{flag}</span>
+        <span className="block scale-150 text-6xl">{flag}</span>
       ) : (
-        <span className="font-display text-xs font-extrabold uppercase text-muted">{code.slice(0, 2)}</span>
+        <span className="font-display text-sm font-extrabold uppercase text-muted">{code.slice(0, 2)}</span>
       )}
     </span>
   );
@@ -529,7 +565,7 @@ export default function WordsPage() {
     [setSearchParams],
   );
   // Окно «Изменить папку»; новая папка — черновиком в ленте
-  const [editingFolder, setEditingFolder] = useState<FolderType | null>(null);
+  const [folderEdit, setFolderEdit] = useState<FolderEdit | null>(null);
   // Открытая папка — в адресе (/words?folder=id), как в Finder: «Назад» закрывает её,
   // а из тренировки (navigate(-1)) возвращаешься в неё же
   const openFolderId = searchParams.get("folder");
@@ -577,7 +613,9 @@ export default function WordsPage() {
   // Черновик нового набора или папки (см. Draft). Пока он есть, внизу — «Отмена» и «Сохранить»
   const [draft, setDraft] = useState<Draft | null>(null);
   const [draftName, setDraftName] = useState("");
-  const draftInputRef = useRef<HTMLInputElement>(null);
+  const draftInputRef = useRef<HTMLInputElement | HTMLTextAreaElement>(null);
+  const draftRef = useRef(draft);
+  draftRef.current = draft;
   const cancelDraft = useCallback(() => {
     setDraft(null);
     setDraftName("");
@@ -699,15 +737,27 @@ export default function WordsPage() {
     else dropParam("folder");
   };
 
-  const handleSaveFolder = (name: string, color: string) => {
-    const target = editingFolder;
-    setEditingFolder(null);
-    if (target) updateFolder(target.id, { name, color });
+  // Правка открытой папки на месте. Пустое название не сохраняем — правка просто закрывается
+  const cancelFolderEdit = useCallback(() => setFolderEdit(null), []);
+  // Ref, а не состояние: после Enter поле исчезает, и его blur (если браузер его пошлёт) придёт со старым
+  // обработчиком — он не должен сохранить второй раз
+  const folderEditRef = useRef(folderEdit);
+  folderEditRef.current = folderEdit;
+  const saveFolderEdit = () => {
+    if (!openFolder || !folderEdit || !folderEditRef.current) return;
+    folderEditRef.current = null;
+    const name = folderEdit.name.trim();
+    setFolderEdit(null);
+    if (name && (name !== openFolder.name || folderEdit.color !== openFolder.color)) {
+      updateFolder(openFolder.id, { name, color: folderEdit.color });
+    }
   };
 
   const saveDraft = async () => {
     const name = draftName.trim();
-    if (!draft || !name) return;
+    // draftRef — как folderEditRef: второй вызов от blur исчезающего поля ничего не создаёт
+    if (!draft || !name || !draftRef.current) return;
+    draftRef.current = null;
     const target = draft;
     cancelDraft();
     if (target.kind === "set") {
@@ -840,9 +890,12 @@ export default function WordsPage() {
   useEffect(() => {
     const prev = draftScope.current;
     const course = activeCourse?.id ?? prev.course;
-    if ((prev.course && course !== prev.course) || openFolderId !== prev.folder) cancelDraft();
+    if ((prev.course && course !== prev.course) || openFolderId !== prev.folder) {
+      cancelDraft();
+      cancelFolderEdit();
+    }
     draftScope.current = { course, folder: openFolderId };
-  }, [activeCourse?.id, openFolderId, cancelDraft]);
+  }, [activeCourse?.id, openFolderId, cancelDraft, cancelFolderEdit]);
 
   // Искать есть в чём — только когда в курсе есть слова; среди наборов Kolo поиска нет
   const reveal = useReveal(!contentReady);
@@ -884,10 +937,17 @@ export default function WordsPage() {
   // Черновик виден там, где его начали, и только в списке своих наборов
   const draftHere = draft && tab === "my" && !search && contentReady && draft.folderId === (openFolder?.id ?? null) ? draft : null;
   const setDraftCard = draftHere?.kind === "set" && (
-    <SetDraftCard inputRef={draftInputRef} name={draftName} onChange={setDraftName} onSave={saveDraft} />
+    <SetDraftCard inputRef={draftInputRef} name={draftName} onChange={setDraftName} onSave={saveDraft} onCancel={cancelDraft} />
   );
   const folderDraftChip = draftHere?.kind === "folder" && (
-    <FolderDraftChip inputRef={draftInputRef} name={draftName} color={nextFolderColor(folders)} onChange={setDraftName} onSave={saveDraft} />
+    <FolderDraftChip
+      inputRef={draftInputRef}
+      name={draftName}
+      color={nextFolderColor(folders)}
+      onChange={setDraftName}
+      onSave={saveDraft}
+      onCancel={cancelDraft}
+    />
   );
 
   const folderCounts = useMemo(() => {
@@ -935,34 +995,33 @@ export default function WordsPage() {
           места меньше, чем говорит ширина экрана. grid-cols-1 (minmax(0, 1fr)): колонка не шире страницы, иначе
           поле поиска держало панель по своей ширине и она вылезала за край (docs/specs/15-words-tab.md, 2.3) */}
       <div className="@container mb-8 grid grid-cols-1 gap-4 sm:mb-10 sm:gap-6">
-        <div className="flex items-center gap-3 sm:gap-4">
+        {/* Шапка повторяет приветствие главной (HomePage): круг 48 px, строка мелким текстом над заголовком и
+            заголовок в одну строку — при переходе между вкладками круг и название стоят на месте. Строку цифр
+            держим и пока наборы грузятся (min-h-5), иначе заголовок съехал бы вниз, когда они придут */}
+        <div className="flex items-center gap-3">
           {activeCourse && <RoundFlag code={activeCourse.id} voice={activeCourse.voice} />}
           {/* Заголовок — курс: на этой странице только его наборы и папки */}
-          <div className="min-w-0 flex-1 sm:flex sm:items-center sm:justify-between sm:gap-6">
+          <div className="min-w-0 flex-1">
+            <Text size="sm" tone="muted" className="min-h-5 truncate">
+              {!collectionsLoading && collections.length > 0 && (
+                <>
+                  {setsCount(collections.length)}
+                  {wordsTotal > 0 && <span aria-hidden> · </span>}
+                  {wordsTotal > 0 && plural(htmlLang, wordsTotal, t.words.collectionCard.words)}
+                  {dueTotal > 0 && <span aria-hidden> · </span>}
+                  {dueTotal > 0 && (
+                    <span className="font-semibold text-accent-ink">{plural(htmlLang, dueTotal, t.words.perigee.due)}</span>
+                  )}
+                </>
+              )}
+            </Text>
             {/* Рядом с курсом — уровень, подтверждённый экзаменом (С7.3): «A2 ✓» */}
-            <div className="flex min-w-0 flex-wrap items-center gap-x-3 gap-y-1">
-              <Heading size={1} className="min-w-0 break-words">
+            <div className="flex min-w-0 items-center gap-3">
+              <Heading size={1} className="min-w-0 truncate">
                 {activeCourse ? courseName(activeCourse.id, getLanguageInfo(language).htmlLang) : t.words.title}
               </Heading>
               {activeCourse && <CourseLevelBadge course={activeCourse.id} className="px-3 py-1.5 text-sm" />}
             </div>
-            {!collectionsLoading && collections.length > 0 && (
-              <Text size="sm" tone="muted" className="mt-1 flex flex-wrap items-center gap-x-1.5 sm:mt-0 sm:shrink-0 sm:text-base">
-                <span>{setsCount(collections.length)}</span>
-                {wordsTotal > 0 && (
-                  <>
-                    <span aria-hidden>·</span>
-                    <span>{plural(htmlLang, wordsTotal, t.words.collectionCard.words)}</span>
-                  </>
-                )}
-                {dueTotal > 0 && (
-                  <>
-                    <span aria-hidden>·</span>
-                    <span className="font-semibold text-accent-ink">{plural(htmlLang, dueTotal, t.words.perigee.due)}</span>
-                  </>
-                )}
-              </Text>
-            )}
           </div>
           {tab === "my" && !openFolder && (
             <IconButton variant="surface" label={lib.newFolder} onClick={() => openDraft("folder")} className="sm:hidden">
@@ -1138,12 +1197,19 @@ export default function WordsPage() {
                       folder={openFolder}
                       count={setsCount(folderCollections.length)}
                       dragging={draggedId !== null}
+                      edit={folderEdit}
+                      onEditChange={setFolderEdit}
                       onBack={closeFolder}
-                      onEdit={() => setEditingFolder(openFolder)}
+                      onEdit={() => {
+                        cancelDraft();
+                        setFolderEdit({ name: openFolder.name, color: openFolder.color });
+                      }}
                       onDelete={() => handleDeleteFolder(openFolder)}
+                      onSave={saveFolderEdit}
+                      onCancel={cancelFolderEdit}
                     />
                     {/* Новая папка из меню набора: здесь — только черновик, остальные папки — в корне */}
-                    {folderDraftChip && <div className="mb-5 flex">{folderDraftChip}</div>}
+                    {folderDraftChip && <div className="mb-8 flex">{folderDraftChip}</div>}
                     {folderCollections.length === 0 && !setDraftCard ? (
                       <Card tone="inset" className="grid justify-items-center gap-2 py-8 text-center">
                         <OrbitScene kind="empty" className="h-24 w-24" />
@@ -1214,7 +1280,6 @@ export default function WordsPage() {
       </div>
 
       <DraftBar open={draftHere !== null} canSave={draftName.trim().length > 0} onCancel={cancelDraft} onSave={saveDraft} />
-      <FolderModal folder={editingFolder} onClose={() => setEditingFolder(null)} onSave={handleSaveFolder} />
       <ConfirmDialog
         {...confirmState}
         onConfirm={handleConfirm}

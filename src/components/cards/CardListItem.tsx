@@ -1,6 +1,6 @@
-import { useLayoutEffect, useRef, useState, type ReactNode, type TextareaHTMLAttributes } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { flushSync } from "react-dom";
-import { useAnimate, useReducedMotion } from "framer-motion";
+import { motion, useAnimate, useReducedMotion } from "framer-motion";
 import { Flag, Pencil, Share2, Trash2 } from "lucide-react";
 import { Card } from "../../types";
 import { useI18n } from "../../contexts/I18nContext";
@@ -12,6 +12,7 @@ import { WordDraft, trimWord } from "./WordFields";
 import { POS_CODES, normalizePos, posLabel } from "../../data/partsOfSpeech";
 import { DUR, tween } from "../../design/motion";
 import Explanation, { useLangPhrase } from "./Explanation";
+import AutoTextarea from "../ui/AutoTextarea";
 
 interface CardListItemProps {
   card: Card;
@@ -27,9 +28,19 @@ interface CardListItemProps {
 
 type FieldKey = keyof WordDraft;
 
-// Поле правки на месте текста: те же шрифт и место, что у текста карточки. Отступ внутри погашен отступом
-// снаружи (-mx-2 -my-1), поэтому слово в поле стоит ровно там, где стояло на карточке
-const INLINE = "-mx-2 -my-1 w-[calc(100%+1rem)] rounded-xl bg-inset px-2 py-1 outline-none ring-accent placeholder:text-hint focus:ring-2";
+// Поле правки на месте текста: тот же шрифт, что у текста карточки; отступ внутри по бокам погашен отступом снаружи
+// (-mx-2), поэтому слово в поле стоит там же по горизонтали. По вертикали поля не наезжают друг на друга — между
+// ними воздух (gap-2), иначе плашки слипались. Подложка проявляется (FIELD_HIDDEN → FIELD_SHOWN), а не возникает
+const INLINE =
+  "-mx-2 w-[calc(100%+1rem)] rounded-xl px-2 py-1.5 outline-none ring-accent transition-[background-color,box-shadow] duration-300 ease-out placeholder:text-hint focus:ring-2";
+const FIELD_HIDDEN = "bg-transparent";
+const FIELD_SHOWN = "bg-inset";
+// То, чего на карточке не было (строка с частью речи и кнопками, пустые поля), проявляется с маленьким сдвигом
+const appear = (delay = 0) => ({
+  initial: { opacity: 0, y: 4 },
+  animate: { opacity: 1, y: 0 },
+  transition: { ...tween(DUR.base), delay },
+});
 
 // Слово в списке набора: компактно — слово, часть речи, перевод, объяснение, пример, освоение.
 // По нажатию (или карандашу) карточка сама становится формой (docs/specs/15-words-tab.md, 2.1): поля — на месте
@@ -40,6 +51,7 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
   const e = t.words.editCollection;
   const f = e.fields;
   const [draft, setDraft] = useState<WordDraft | null>(null);
+  const [fieldsShown, setFieldsShown] = useState(false);
   const [scope, animate] = useAnimate<HTMLDivElement>();
   const reduceMotion = useReducedMotion();
   const fieldRefs = useRef<Partial<Record<FieldKey, HTMLInputElement | HTMLTextAreaElement | null>>>({});
@@ -51,8 +63,13 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
   const morph = (next: WordDraft | null, focus?: () => void) => {
     const box = scope.current;
     const from = box?.offsetHeight ?? 0;
-    flushSync(() => setDraft(next));
+    flushSync(() => {
+      setDraft(next);
+      setFieldsShown(false);
+    });
     focus?.();
+    // Подложки полей — в следующем кадре: первый кадр формы рисуется без них, и переход их проявляет
+    if (next) requestAnimationFrame(() => setFieldsShown(true));
     if (!box || reduceMotion) return;
     box.style.height = "";
     const to = box.offsetHeight;
@@ -102,6 +119,7 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
   );
 
   if (draft) {
+    const fieldBg = fieldsShown ? FIELD_SHOWN : FIELD_HIDDEN;
     const lang = courseNameInline(courseCode, getLanguageInfo(language).htmlLang);
     return (
       <div ref={scope} id={`card-${card.id}`} className={box}>
@@ -125,7 +143,7 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
           className="p-5"
         >
           {/* Слово и перевод — на своих местах, тем же шрифтом; справа, где были значки, — пусто */}
-          <div className="grid gap-0.5">
+          <div className="-my-1.5 grid gap-2">
             <input
               {...bind("word")}
               ref={refTo("word")}
@@ -133,7 +151,7 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
               required
               aria-label={f.word}
               placeholder={f.word}
-              className={cx(INLINE, "font-display text-xl font-extrabold text-fg")}
+              className={cx(INLINE, fieldBg, "font-display text-xl font-extrabold text-fg")}
             />
             <input
               {...bind("translation")}
@@ -142,36 +160,36 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
               required
               aria-label={f.translation}
               placeholder={f.translation}
-              className={cx(INLINE, "mt-1 text-base font-medium text-accent-ink")}
+              className={cx(INLINE, fieldBg, "text-base font-medium text-accent-ink")}
             />
           </div>
 
           {/* Объяснение и пример — где были. 16 px, а не 14, как на карточке: иначе iOS увеличивает страницу */}
-          <div className="mt-4 grid gap-2 leading-relaxed">
-            <InlineTextarea
+          <div className="mt-5 grid gap-2 leading-relaxed">
+            <AutoTextarea
               {...bind("explanation")}
               inputRef={refTo("explanation")}
               dir="auto"
               aria-label={f.explanation.replace("{lang}", lang)}
               placeholder={f.explanation.replace("{lang}", lang)}
-              className={cx(INLINE, "text-base text-muted")}
+              className={cx(INLINE, fieldBg, "text-base text-muted")}
             />
             {/* Объяснение на родном языке — перевод текста Kolo: своё объяснение остаётся без него (editCard) */}
             {nativeLang && card.explanationNative && draft.explanation.trim() !== card.explanation.trim() && (
-              <p className="text-xs text-faint">{t.words.explain.editNote.replace("{lang}", phrase(nativeLang))}</p>
+              <motion.p {...appear()} className="text-xs text-faint">{t.words.explain.editNote.replace("{lang}", phrase(nativeLang))}</motion.p>
             )}
-            <InlineTextarea
+            <AutoTextarea
               {...bind("example")}
               inputRef={refTo("example")}
               dir="auto"
               aria-label={f.example}
               placeholder={f.example}
-              className={cx(INLINE, "text-base italic text-fg")}
+              className={cx(INLINE, fieldBg, "text-base italic text-fg")}
             />
           </div>
 
           {/* Где была строка освоения — часть речи и кнопки */}
-          <div className="mt-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-t border-line pt-3">
+          <motion.div {...appear(0.05)} className="mt-5 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-t border-line pt-4">
             <select
               {...bind("partOfSpeech")}
               aria-label={f.partOfSpeech}
@@ -197,7 +215,7 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
                 {t.save}
               </Button>
             </div>
-          </div>
+          </motion.div>
         </form>
       </div>
     );
@@ -274,28 +292,5 @@ export default function CardListItem({ card, onSave, onDelete, onShare, onReport
         )}
       </div>
     </div>
-  );
-}
-
-// Многострочное поле по высоте текста: начинается с одной строки, как текст на карточке, и растёт при наборе.
-// field-sizing: content пока есть не во всех браузерах, поэтому высоту ставим сами
-function InlineTextarea({ inputRef, className, ...rest }: TextareaHTMLAttributes<HTMLTextAreaElement> & { inputRef: (el: HTMLTextAreaElement | null) => void }) {
-  const own = useRef<HTMLTextAreaElement | null>(null);
-  useLayoutEffect(() => {
-    const el = own.current;
-    if (!el) return;
-    el.style.height = "auto";
-    el.style.height = `${el.scrollHeight}px`;
-  }, [rest.value]);
-  return (
-    <textarea
-      rows={1}
-      ref={(el) => {
-        own.current = el;
-        inputRef(el);
-      }}
-      className={cx("block resize-none overflow-hidden", className)}
-      {...rest}
-    />
   );
 }

@@ -11,8 +11,9 @@ import { useI18n } from "../../contexts/I18nContext";
 import { useData } from "../../contexts/DataContext";
 import { useConfirm } from "../../hooks/useConfirm";
 import { useToast } from "../../hooks/useToast";
-import { Plus, Upload, Download, Pencil, ArrowUp, Layers, Play, CloudOff, RotateCw, Share2 } from "lucide-react";
-import { Button, Card as UiCard, Field, Heading, IconButton, Input, Loading, Modal, Skeleton, Text } from "../../ui";
+import { Plus, Upload, Download, Pencil, ArrowUp, Layers, Play, CloudOff, RotateCw, Share2, Check } from "lucide-react";
+import { Button, Card as UiCard, Heading, IconButton, Loading, Skeleton, Text, cx } from "../../ui";
+import AutoTextarea, { blurDecides, nameKeys } from "../../components/ui/AutoTextarea";
 import { getLanguageInfo } from "../../locales/languages";
 import { courseCodeFromLanguage, courseNameInline } from "../../courses/languages";
 import { plural } from "../../utils/plural";
@@ -98,11 +99,19 @@ export default function CollectionEditPage() {
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
   const [isImportModalOpen, setIsImportModalOpen] = useState(false);
   const [isExporting, setIsExporting] = useState(false);
-  const [showRenameModal, setShowRenameModal] = useState(false);
   const [showModes, setShowModes] = useState(false);
   // Набор по ссылке (docs/specs/07-shared-sets.md)
   const [showShareSet, setShowShareSet] = useState(false);
-  const [renameValue, setRenameValue] = useState("");
+  // Название правят на месте (без окна): заголовок становится полем того же шрифта. null — не правят
+  const [renameValue, setRenameValue] = useState<string | null>(null);
+  // Подложка поля проявляется в следующем кадре, а не возникает вместе с полем
+  const [renameShown, setRenameShown] = useState(false);
+  const renaming = renameValue !== null;
+  useEffect(() => {
+    if (!renaming) return setRenameShown(false);
+    const frame = requestAnimationFrame(() => setRenameShown(true));
+    return () => cancelAnimationFrame(frame);
+  }, [renaming]);
 
   // Большой заголовок тает по прокрутке, и в то же время (одна и та же позиция прокрутки, без
   // отдельных анимаций — от них была дёрганность) в шапке NavLayout проявляются название и кнопки.
@@ -242,13 +251,20 @@ export default function CollectionEditPage() {
   const handleRenameCollection = () => {
     if (!collection) return;
     setRenameValue(collection.name);
-    setShowRenameModal(true);
   };
 
+  // Ref: после Enter поле исчезает, и его blur (если браузер его пошлёт) не должен сохранить второй раз
+  const renameRef = useRef(renameValue);
+  renameRef.current = renameValue;
   const handleRenameSubmit = () => {
-    if (!collection || !renameValue.trim()) return;
-    setCollection({ ...collection, name: renameValue.trim() });
-    setShowRenameModal(false);
+    const name = renameRef.current?.trim();
+    renameRef.current = null;
+    setRenameValue(null);
+    if (collection && name && name !== collection.name) setCollection({ ...collection, name });
+  };
+  const cancelRename = () => {
+    renameRef.current = null;
+    setRenameValue(null);
   };
 
   const handleExport = async () => {
@@ -386,12 +402,47 @@ export default function CollectionEditPage() {
       <motion.header className="mb-10 grid gap-5" {...fadeUp(0)}>
         <motion.div style={{ opacity: headerScrollOpacity }} className="grid gap-2">
           <div className="flex items-start gap-1">
-            <Heading size="display">{collection?.name}</Heading>
-            {collection && (
-              <IconButton label={e.rename} onClick={handleRenameCollection} className="mt-0.5 sm:mt-2">
-                <Pencil size={20} />
-              </IconButton>
+            {renameValue !== null ? (
+              // Тот же шрифт и место, что у заголовка (Heading display): поле не сдвигает страницу. Курсор — в конец.
+              // w-full обязателен: без ширины в процентах textarea держит ширину в 20 знаков этого кегля и на телефоне
+              // раздвигала страницу за край экрана
+              <AutoTextarea
+                autoFocus
+                onFocus={(ev) => ev.currentTarget.setSelectionRange(ev.currentTarget.value.length, ev.currentTarget.value.length)}
+                value={renameValue}
+                onChange={(ev) => setRenameValue(ev.target.value.replace(/\n/g, " "))}
+                onKeyDown={nameKeys(handleRenameSubmit, cancelRename)}
+                onBlur={blurDecides(() => Boolean(renameRef.current?.trim()), handleRenameSubmit, cancelRename)}
+                enterKeyHint="done"
+                aria-label={t.words.createModal.nameLabel}
+                placeholder={t.words.createModal.namePlaceholder}
+                className={cx(
+                  "-mx-3 -my-1 w-full min-w-0 flex-1 rounded-2xl px-3 py-1 font-display text-4xl font-extrabold leading-[1.08] tracking-tight text-fg outline-none ring-accent transition-[background-color,box-shadow] duration-300 ease-out placeholder:text-hint focus:ring-2 sm:text-5xl",
+                  renameShown ? "bg-inset" : "bg-transparent",
+                )}
+              />
+            ) : (
+              <Heading size="display">{collection?.name}</Heading>
             )}
+            {/* Карандаш на время правки становится галочкой «Сохранить» на том же месте. Она не уводит фокус из
+                поля (mousedown): иначе blur сохранил бы раньше нажатия, и нажатие пришлось бы на вернувшийся карандаш */}
+            {collection &&
+              (renameValue !== null ? (
+                <IconButton
+                  variant="soft"
+                  label={t.save}
+                  onMouseDown={(ev) => ev.preventDefault()}
+                  onClick={handleRenameSubmit}
+                  disabled={!renameValue.trim()}
+                  className="ml-3 mt-0.5 shrink-0 sm:mt-2"
+                >
+                  <Check size={20} />
+                </IconButton>
+              ) : (
+                <IconButton label={e.rename} onClick={handleRenameCollection} className="mt-0.5 shrink-0 sm:mt-2">
+                  <Pencil size={20} />
+                </IconButton>
+              ))}
           </div>
           {collection && (
             <Text tone="muted">{plural(getLanguageInfo(language).htmlLang, cardCount, t.words.collectionCard.words)}</Text>
@@ -519,34 +570,6 @@ export default function CollectionEditPage() {
         duration={toastState.duration}
         onClose={hideToast}
       />
-
-      {/* ── Переименование ── */}
-      <Modal
-        open={showRenameModal}
-        onClose={() => setShowRenameModal(false)}
-        title={e.modals.renameTitle}
-        size="sm"
-        footer={
-          <>
-            <Button variant="secondary" onClick={() => setShowRenameModal(false)}>
-              {t.cancel}
-            </Button>
-            <Button onClick={handleRenameSubmit} disabled={!renameValue.trim()}>
-              {t.save}
-            </Button>
-          </>
-        }
-      >
-        <Field label={t.words.createModal.nameLabel} htmlFor="rename-collection">
-          <Input
-            id="rename-collection"
-            autoFocus
-            value={renameValue}
-            onChange={(ev) => setRenameValue(ev.target.value)}
-            onKeyDown={(ev) => ev.key === "Enter" && handleRenameSubmit()}
-          />
-        </Field>
-      </Modal>
 
       {/* ── Наверх: когда ушли глубоко в список ── */}
       <AnimatePresence>
